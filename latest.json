@@ -1,7 +1,7 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-11-28T23:27:35.196Z",
- "mode": "watch",
+ "updatedAt": "2026-11-28T23:31:43.766Z",
+ "mode": "briefing",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
   {
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": -0.2,
+  "war": -0.1,
   "politics": -0.9,
-  "rates": -0.2,
-  "trade": -0.1,
+  "rates": 0,
+  "trade": 0,
   "fx": -0.2,
-  "energy": -0.4,
+  "energy": -0.2,
   "market": -0.2,
   "credit": -0.3,
   "disaster": 0.4,
-  "policy": 0
+  "policy": 0.1
  },
  "rates": {
   "war": {
-   "rate": 1.2,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
@@ -142,12 +142,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 2.4,
+   "rate": 2.6,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 4,
+   "rate": 4.2,
    "saturated": 1,
    "queries": 2
   },
@@ -157,7 +157,7 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1.3,
+   "rate": 1.7,
    "saturated": 0,
    "queries": 1
   },
@@ -177,7 +177,7 @@
    "queries": 1
   },
   "policy": {
-   "rate": 1.7,
+   "rate": 2,
    "saturated": 0,
    "queries": 1
   }
@@ -403,8 +403,61 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 40,
-    "spike": 0,
+    "score": 41,
+    "spike": 0.1,
+    "news": true,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 4.34,
+     "unit": "%",
+     "z": 1.4,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "큰 사건 단어 '공매도 금지'",
+     "코스피 +4.34%"
+    ]
+   }
+  },
+  {
+   "id": "w02vih",
+   "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+   "firstSeen": "2026-11-27T21:02:00.000Z",
+   "lastSeen": "2026-11-28T23:30:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "policy"
+   ],
+   "critical": [
+    "policy"
+   ],
+   "links": [
+    {
+     "title": "\"10조원으로 증시 안정? 100조원은 있어야\", 증안펀드 가동 채비",
+     "link": "http://www.metroseoul.co.kr/article/20261129500003",
+     "host": "metroseoul.co.kr",
+     "at": "2026-11-28T23:30:00.000Z"
+    },
+    {
+     "title": "10조 7,600억 원 증안펀드 가동 채비…공매도 금지엔 신중",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202611290005",
+     "host": "ikbc.co.kr",
+     "at": "2026-11-28T23:26:00.000Z"
+    },
+    {
+     "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+     "link": "https://www.hankyung.com/article/2026112964327",
+     "host": "hankyung.com",
+     "at": "2026-11-28T22:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 41,
+    "spike": 0.1,
     "news": true,
     "reaction": {
      "symbol": "^KS11",
@@ -462,56 +515,9 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
-    "spike": 0,
+    "score": 40,
+    "spike": 0.1,
     "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 4.34,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "큰 사건 단어 '공매도 금지'",
-     "코스피 +4.34%"
-    ]
-   }
-  },
-  {
-   "id": "w02vih",
-   "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
-   "firstSeen": "2026-11-27T21:02:00.000Z",
-   "lastSeen": "2026-11-28T23:26:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "policy"
-   ],
-   "critical": [
-    "policy"
-   ],
-   "links": [
-    {
-     "title": "10조 7,600억 원 증안펀드 가동 채비…공매도 금지엔 신중",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202611290005",
-     "host": "ikbc.co.kr",
-     "at": "2026-11-28T23:26:00.000Z"
-    },
-    {
-     "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
-     "link": "https://www.hankyung.com/article/2026112964327",
-     "host": "hankyung.com",
-     "at": "2026-11-28T22:36:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 37,
-    "spike": 0,
-    "news": true,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
@@ -684,59 +690,49 @@
    }
   },
   {
-   "id": "1ixuj8z",
-   "title": "[뉴욕증시 주간결산] 젠슨 황 복귀에 엔비디아 20%↑…S&P500 5.6% 올라 1년...",
-   "firstSeen": "2026-11-28T00:10:00.000Z",
-   "lastSeen": "2026-11-28T22:28:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "id": "48qo3r",
+   "title": "고금리·AI 거품론·美 관세… 반도체 호황 속 '삼각파도' 대비해야",
+   "firstSeen": "2026-11-28T05:02:00.000Z",
+   "lastSeen": "2026-11-28T23:28:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
-    "politics",
-    "market"
+    "rates",
+    "trade",
+    "energy",
+    "policy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[서학개미 레이더] 엔비디아(NVDA) 30% 급등…젠슨 황, 12월 1일 의회 면...",
-     "link": "http://coinreaders.com/274258",
-     "host": "coinreaders.com",
-     "at": "2026-11-28T22:28:00.000Z"
+     "title": "[글로벌 주간 브리핑] AI 거품론에 흔들린 증시…반도체 규제·유가 불안...",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321183",
+     "host": "wolyo.co.kr",
+     "at": "2026-11-28T23:28:00.000Z"
     },
     {
-     "title": "약발 다한 '트럼프 풋'…젠슨 황 복귀 효과도 '반짝'",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611280017&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-11-28T02:16:00.000Z"
-    },
-    {
-     "title": "[위클리 PICK 3] 젠슨 황 엔비디아 CEO 복귀부터 美, 한국에 과잉생산 관...",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147571",
-     "host": "opinionnews.co.kr",
-     "at": "2026-11-28T01:00:00.000Z"
-    },
-    {
-     "title": "[뉴욕증시 주간결산] 젠슨 황 복귀에 엔비디아 20%↑…S&P500 5.6% 올라 1년...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95838",
-     "host": "thefairnews.co.kr",
-     "at": "2026-11-28T00:10:00.000Z"
+     "title": "고금리·AI 거품론·美 관세… 반도체 호황 속 '삼각파도' 대비해야",
+     "link": "https://www.thescoop.co.kr/news/articleView.html?idxno=312440",
+     "host": "thescoop.co.kr",
+     "at": "2026-11-28T05:02:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 0,
+    "score": 20,
+    "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 4.34,
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 2.94,
      "unit": "%",
-     "z": 1.4,
+     "z": 1.9,
      "date": "2026-11-27"
     },
     "why": [
-     "코스피 +4.34%"
+     "금 +2.94%"
     ]
    }
   },
@@ -1157,11 +1153,11 @@
   }
  ],
  "briefing": {
-  "id": "2026-11-28-us",
+  "id": "2026-11-29-pre",
   "version": "I1-2026-11-06",
-  "slot": "us",
-  "title": "미국 장 브리핑",
-  "at": "2026-11-28T13:05:50.171Z",
+  "slot": "pre",
+  "title": "장 전 브리핑",
+  "at": "2026-11-28T23:31:43.766Z",
   "headline": "S&P500 +1.6% · 나스닥 +2.31% · 달러 환율 −0.72% · 주의 3건: 하마스 소식통 \"이스라엘, 지도자 아들 살해 시도했으나 실패\"",
   "markets": [
    {
@@ -1304,99 +1300,9 @@
     }
    },
    {
-    "id": "16ibryt",
-    "title": "‘계엄 2년’ 앞두고 조희대 탄핵 정국…국힘, ‘사법부 독립’ 여론전",
-    "firstSeen": "2026-11-26T22:30:00.000Z",
-    "lastSeen": "2026-11-28T08:47:00.000Z",
-    "count": 2,
-    "sources": 2,
-    "topics": [
-     "politics"
-    ],
-    "critical": [
-     "war",
-     "politics"
-    ],
-    "links": [
-     {
-      "title": "국힘, 대전서 대규모 규탄 집회…\"조희대 전에 李 먼저 탄핵\"(종합)",
-      "link": "https://www.newsis.com/view/NISX20261128_0003887219",
-      "host": "newsis.com",
-      "at": "2026-11-28T08:47:00.000Z"
-     },
-     {
-      "title": "‘계엄 2년’ 앞두고 조희대 탄핵 정국…국힘, ‘사법부 독립’ 여론전",
-      "link": "https://www.etoday.co.kr/news/view/2654017",
-      "host": "etoday.co.kr",
-      "at": "2026-11-27T21:02:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "caution",
-     "label": "주의",
-     "score": 45,
-     "spike": 0,
-     "news": true,
-     "reaction": {
-      "symbol": "GC=F",
-      "label": "금",
-      "change": 2.94,
-      "unit": "%",
-      "z": 1.9,
-      "date": "2026-11-27"
-     },
-     "why": [
-      "큰 사건 단어 '계엄'",
-      "금 +2.94%"
-     ]
-    },
-    "delivered": false
-   },
-   {
-    "id": "4klakp",
-    "title": "호르무즈 해협 다시 전운…美 봉쇄 돌파 상선 타격, 이란 강경 맞불",
-    "firstSeen": "2026-11-27T21:58:00.000Z",
-    "lastSeen": "2026-11-27T21:58:00.000Z",
-    "count": 1,
-    "sources": 1,
-    "topics": [
-     "war"
-    ],
-    "critical": [
-     "energy"
-    ],
-    "links": [
-     {
-      "title": "호르무즈 해협 다시 전운…美 봉쇄 돌파 상선 타격, 이란 강경 맞불",
-      "link": "https://www.mt.co.kr/world/2026/11/28/2026112806415235963",
-      "host": "mt.co.kr",
-      "at": "2026-11-27T21:58:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 42,
-     "spike": 0,
-     "news": false,
-     "reaction": {
-      "symbol": "GC=F",
-      "label": "금",
-      "change": 2.94,
-      "unit": "%",
-      "z": 1.9,
-      "date": "2026-11-27"
-     },
-     "why": [
-      "큰 사건 단어 '호르무즈'",
-      "금 +2.94%"
-     ]
-    }
-   },
-   {
-    "id": "11cvt05",
+    "id": "1dpem47",
     "title": "여야, 뒤흔든 '계파 갈등'...'징계' 공방 속 전면전",
-    "firstSeen": "2026-11-27T01:11:00.000Z",
+    "firstSeen": "2026-11-28T03:44:00.000Z",
     "lastSeen": "2026-11-28T03:44:00.000Z",
     "count": 1,
     "sources": 1,
@@ -1476,10 +1382,52 @@
     }
    },
    {
-    "id": "532f6a",
-    "title": "“4% 급등에도 고점 대비 반토막”…코스피 구할 증안펀드 언제 투입되...",
-    "firstSeen": "2026-11-28T02:12:00.000Z",
-    "lastSeen": "2026-11-28T11:04:00.000Z",
+    "id": "hyr3r8",
+    "title": "[12·3 계엄 2년] 성장률 1%→4% 반등…반도체가 살린 韓경제, 'K자 양극...",
+    "firstSeen": "2026-11-28T21:10:00.000Z",
+    "lastSeen": "2026-11-28T21:10:00.000Z",
+    "count": 1,
+    "sources": 1,
+    "topics": [
+     "politics"
+    ],
+    "critical": [
+     "war",
+     "politics"
+    ],
+    "links": [
+     {
+      "title": "[12·3 계엄 2년] 성장률 1%→4% 반등…반도체가 살린 韓경제, 'K자 양극...",
+      "link": "https://www.news1.kr/economy/trend/6368760",
+      "host": "news1.kr",
+      "at": "2026-11-28T21:10:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "watch",
+     "label": "참고",
+     "score": 42,
+     "spike": 0,
+     "news": false,
+     "reaction": {
+      "symbol": "GC=F",
+      "label": "금",
+      "change": 2.94,
+      "unit": "%",
+      "z": 1.9,
+      "date": "2026-11-27"
+     },
+     "why": [
+      "큰 사건 단어 '계엄'",
+      "금 +2.94%"
+     ]
+    }
+   },
+   {
+    "id": "z56q90",
+    "title": "개미들이 원하는 건 공매도 금지...당국이 꺼낸 카드는 '증안펀드' [자막...",
+    "firstSeen": "2026-11-28T08:31:00.000Z",
+    "lastSeen": "2026-11-28T21:02:00.000Z",
     "count": 3,
     "sources": 3,
     "topics": [
@@ -1491,29 +1439,82 @@
     ],
     "links": [
      {
-      "title": "코스피 고점서 47.6% 하락…개인투자자 서울역 촛불집회",
-      "link": "https://www.kbmaeil.com/article/20261128500138",
-      "host": "kbmaeil.com",
-      "at": "2026-11-28T11:04:00.000Z"
+      "title": "'오락가락' 국내 증시에 '공매도 금지' 요구...개미들 \"대만처럼 대응해...",
+      "link": "http://www.joseilbo.com/news/news_read.php?uid=580658&class=53&grp=",
+      "host": "joseilbo.com",
+      "at": "2026-11-28T21:02:00.000Z"
      },
      {
-      "title": "‘고점 대비 반토막’ 코스피에 촛불 든 개미들…“공매도 금지해야”",
-      "link": "https://biz.heraldcorp.com/article/10952582?ref=naver",
-      "host": "biz.heraldcorp.com",
-      "at": "2026-11-28T11:02:00.000Z"
+      "title": "증시 급락 막을 정부의 정책 카드는…증안펀드·자사주 매입·공매도 감...",
+      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000086797",
+      "host": "jnilbo.com",
+      "at": "2026-11-28T18:00:00.000Z"
      },
      {
-      "title": "“4% 급등에도 고점 대비 반토막”…코스피 구할 증안펀드 언제 투입되...",
-      "link": "https://www.ddaily.co.kr/page/view/2026112809201727871",
-      "host": "ddaily.co.kr",
-      "at": "2026-11-28T02:12:00.000Z"
+      "title": "개미들이 원하는 건 공매도 금지...당국이 꺼낸 카드는 '증안펀드' [자막...",
+      "link": "https://www.ytn.co.kr/_ln/0134_202611281731118547",
+      "host": "ytn.co.kr",
+      "at": "2026-11-28T08:31:00.000Z"
      }
     ],
     "assess": {
      "level": "caution",
      "label": "주의",
-     "score": 40,
-     "spike": 0,
+     "score": 41,
+     "spike": 0.1,
+     "news": true,
+     "reaction": {
+      "symbol": "^KS11",
+      "label": "코스피",
+      "change": 4.34,
+      "unit": "%",
+      "z": 1.4,
+      "date": "2026-11-27"
+     },
+     "why": [
+      "큰 사건 단어 '공매도 금지'",
+      "코스피 +4.34%"
+     ]
+    }
+   },
+   {
+    "id": "w02vih",
+    "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+    "firstSeen": "2026-11-27T21:02:00.000Z",
+    "lastSeen": "2026-11-28T23:30:00.000Z",
+    "count": 3,
+    "sources": 3,
+    "topics": [
+     "policy"
+    ],
+    "critical": [
+     "policy"
+    ],
+    "links": [
+     {
+      "title": "\"10조원으로 증시 안정? 100조원은 있어야\", 증안펀드 가동 채비",
+      "link": "http://www.metroseoul.co.kr/article/20261129500003",
+      "host": "metroseoul.co.kr",
+      "at": "2026-11-28T23:30:00.000Z"
+     },
+     {
+      "title": "10조 7,600억 원 증안펀드 가동 채비…공매도 금지엔 신중",
+      "link": "https://www.ikbc.co.kr/article/view/kbc202611290005",
+      "host": "ikbc.co.kr",
+      "at": "2026-11-28T23:26:00.000Z"
+     },
+     {
+      "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+      "link": "https://www.hankyung.com/article/2026112964327",
+      "host": "hankyung.com",
+      "at": "2026-11-28T22:36:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 41,
+     "spike": 0.1,
      "news": true,
      "reaction": {
       "symbol": "^KS11",
@@ -1591,59 +1592,10 @@
     }
    },
    {
-    "id": "16ibryt",
-    "title": "‘계엄 2년’ 앞두고 조희대 탄핵 정국…국힘, ‘사법부 독립’ 여론전",
-    "firstSeen": "2026-11-26T22:30:00.000Z",
-    "lastSeen": "2026-11-28T08:47:00.000Z",
-    "count": 2,
-    "sources": 2,
-    "topics": [
-     "politics"
-    ],
-    "critical": [
-     "war",
-     "politics"
-    ],
-    "links": [
-     {
-      "title": "국힘, 대전서 대규모 규탄 집회…\"조희대 전에 李 먼저 탄핵\"(종합)",
-      "link": "https://www.newsis.com/view/NISX20261128_0003887219",
-      "host": "newsis.com",
-      "at": "2026-11-28T08:47:00.000Z"
-     },
-     {
-      "title": "‘계엄 2년’ 앞두고 조희대 탄핵 정국…국힘, ‘사법부 독립’ 여론전",
-      "link": "https://www.etoday.co.kr/news/view/2654017",
-      "host": "etoday.co.kr",
-      "at": "2026-11-27T21:02:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "caution",
-     "label": "주의",
-     "score": 45,
-     "spike": 0,
-     "news": true,
-     "reaction": {
-      "symbol": "GC=F",
-      "label": "금",
-      "change": 2.94,
-      "unit": "%",
-      "z": 1.9,
-      "date": "2026-11-27"
-     },
-     "why": [
-      "큰 사건 단어 '계엄'",
-      "금 +2.94%"
-     ]
-    },
-    "delivered": false
-   },
-   {
-    "id": "532f6a",
-    "title": "“4% 급등에도 고점 대비 반토막”…코스피 구할 증안펀드 언제 투입되...",
-    "firstSeen": "2026-11-28T02:12:00.000Z",
-    "lastSeen": "2026-11-28T11:04:00.000Z",
+    "id": "z56q90",
+    "title": "개미들이 원하는 건 공매도 금지...당국이 꺼낸 카드는 '증안펀드' [자막...",
+    "firstSeen": "2026-11-28T08:31:00.000Z",
+    "lastSeen": "2026-11-28T21:02:00.000Z",
     "count": 3,
     "sources": 3,
     "topics": [
@@ -1655,29 +1607,82 @@
     ],
     "links": [
      {
-      "title": "코스피 고점서 47.6% 하락…개인투자자 서울역 촛불집회",
-      "link": "https://www.kbmaeil.com/article/20261128500138",
-      "host": "kbmaeil.com",
-      "at": "2026-11-28T11:04:00.000Z"
+      "title": "'오락가락' 국내 증시에 '공매도 금지' 요구...개미들 \"대만처럼 대응해...",
+      "link": "http://www.joseilbo.com/news/news_read.php?uid=580658&class=53&grp=",
+      "host": "joseilbo.com",
+      "at": "2026-11-28T21:02:00.000Z"
      },
      {
-      "title": "‘고점 대비 반토막’ 코스피에 촛불 든 개미들…“공매도 금지해야”",
-      "link": "https://biz.heraldcorp.com/article/10952582?ref=naver",
-      "host": "biz.heraldcorp.com",
-      "at": "2026-11-28T11:02:00.000Z"
+      "title": "증시 급락 막을 정부의 정책 카드는…증안펀드·자사주 매입·공매도 감...",
+      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000086797",
+      "host": "jnilbo.com",
+      "at": "2026-11-28T18:00:00.000Z"
      },
      {
-      "title": "“4% 급등에도 고점 대비 반토막”…코스피 구할 증안펀드 언제 투입되...",
-      "link": "https://www.ddaily.co.kr/page/view/2026112809201727871",
-      "host": "ddaily.co.kr",
-      "at": "2026-11-28T02:12:00.000Z"
+      "title": "개미들이 원하는 건 공매도 금지...당국이 꺼낸 카드는 '증안펀드' [자막...",
+      "link": "https://www.ytn.co.kr/_ln/0134_202611281731118547",
+      "host": "ytn.co.kr",
+      "at": "2026-11-28T08:31:00.000Z"
      }
     ],
     "assess": {
      "level": "caution",
      "label": "주의",
-     "score": 40,
-     "spike": 0,
+     "score": 41,
+     "spike": 0.1,
+     "news": true,
+     "reaction": {
+      "symbol": "^KS11",
+      "label": "코스피",
+      "change": 4.34,
+      "unit": "%",
+      "z": 1.4,
+      "date": "2026-11-27"
+     },
+     "why": [
+      "큰 사건 단어 '공매도 금지'",
+      "코스피 +4.34%"
+     ]
+    }
+   },
+   {
+    "id": "w02vih",
+    "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+    "firstSeen": "2026-11-27T21:02:00.000Z",
+    "lastSeen": "2026-11-28T23:30:00.000Z",
+    "count": 3,
+    "sources": 3,
+    "topics": [
+     "policy"
+    ],
+    "critical": [
+     "policy"
+    ],
+    "links": [
+     {
+      "title": "\"10조원으로 증시 안정? 100조원은 있어야\", 증안펀드 가동 채비",
+      "link": "http://www.metroseoul.co.kr/article/20261129500003",
+      "host": "metroseoul.co.kr",
+      "at": "2026-11-28T23:30:00.000Z"
+     },
+     {
+      "title": "10조 7,600억 원 증안펀드 가동 채비…공매도 금지엔 신중",
+      "link": "https://www.ikbc.co.kr/article/view/kbc202611290005",
+      "host": "ikbc.co.kr",
+      "at": "2026-11-28T23:26:00.000Z"
+     },
+     {
+      "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+      "link": "https://www.hankyung.com/article/2026112964327",
+      "host": "hankyung.com",
+      "at": "2026-11-28T22:36:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 41,
+     "spike": 0.1,
      "news": true,
      "reaction": {
       "symbol": "^KS11",
@@ -1694,7 +1699,7 @@
     }
    }
   ],
-  "text": "[미국 장 브리핑] 11-28 22:05\n요약: 알림 이슈 주의 3건\n평소보다 크게 움직인 지표: 코스닥\n\n시장 · 전 거래일 대비\nS&P500 +1.6% · 11-27 기준\n나스닥 +2.31% · 11-27 기준\n달러 환율 −0.72%\n유가(WTI) −0.72% · 11-27 기준\n공포지수(VIX) −11.16% · 11-27 기준\n미국 10년 금리 +0.09%p · 11-27 기준\n코스닥 +8.13% · 평소의 2.8배 · 11-27 기준\n(평소의 n배 = 최근 3개월 보통 하루 움직임의 n배)\n\n주요 이슈 · 긴급·주의 먼저\n1. [주의] 하마스 소식통 \"이스라엘, 지도자 아들 살해 시도했으나 실패\"\n   언론사 6곳 · 전쟁·지정학\n   https://www.dailian.co.kr/news/view/1720826/?sc=Naver\n2. [주의] ‘계엄 2년’ 앞두고 조희대 탄핵 정국…국힘, ‘사법부 독립’ 여론전\n   언론사 2곳 · 선거·정치\n   https://www.newsis.com/view/NISX20261128_0003887219\n3. 호르무즈 해협 다시 전운…美 봉쇄 돌파 상선 타격, 이란 강경 맞불\n   언론사 1곳 · 전쟁·지정학\n   https://www.mt.co.kr/world/2026/11/28/2026112806415235963\n4. 여야, 뒤흔든 '계파 갈등'...'징계' 공방 속 전면전\n   언론사 1곳 · 선거·정치\n   https://www.ytn.co.kr/_ln/0101_202611281244126877\n5. 하마스 수장 아들 5명 중 유일한 생존자 노린 공습…“본인과 가족 모두...\n   언론사 1곳 · 전쟁·지정학\n   https://www.wikitree.co.kr/articles/1178618\n\n기사 제목과 시세를 정해진 규칙으로 모았습니다. 원인을 단정하지 않으며 매수·매도 권유가 아닙니다.",
+  "text": "[장 전 브리핑] 11-29 08:31\n요약: 알림 이슈 주의 3건\n평소보다 크게 움직인 지표: 코스닥\n\n시장 · 전 거래일 대비\nS&P500 +1.6% · 11-27 기준\n나스닥 +2.31% · 11-27 기준\n달러 환율 −0.72%\n유가(WTI) −0.72% · 11-27 기준\n공포지수(VIX) −11.16% · 11-27 기준\n미국 10년 금리 +0.09%p · 11-27 기준\n코스닥 +8.13% · 평소의 2.8배 · 11-27 기준\n(평소의 n배 = 최근 3개월 보통 하루 움직임의 n배)\n\n주요 이슈 · 긴급·주의 먼저\n1. [주의] 하마스 소식통 \"이스라엘, 지도자 아들 살해 시도했으나 실패\"\n   언론사 6곳 · 전쟁·지정학\n   https://www.dailian.co.kr/news/view/1720826/?sc=Naver\n2. [주의] 개미들이 원하는 건 공매도 금지...당국이 꺼낸 카드는 '증안펀드' [자막...\n   언론사 3곳 · 증시 급변, 규제·정책\n   http://www.joseilbo.com/news/news_read.php?uid=580658&class=53&grp=\n3. 여야, 뒤흔든 '계파 갈등'...'징계' 공방 속 전면전\n   언론사 1곳 · 선거·정치\n   https://www.ytn.co.kr/_ln/0101_202611281244126877\n4. 하마스 수장 아들 5명 중 유일한 생존자 노린 공습…“본인과 가족 모두...\n   언론사 1곳 · 전쟁·지정학\n   https://www.wikitree.co.kr/articles/1178618\n5. [12·3 계엄 2년] 성장률 1%→4% 반등…반도체가 살린 韓경제, 'K자 양극...\n   언론사 1곳 · 선거·정치\n   https://www.news1.kr/economy/trend/6368760\n\n기사 제목과 시세를 정해진 규칙으로 모았습니다. 원인을 단정하지 않으며 매수·매도 권유가 아닙니다.",
   "delivered": false
  },
  "problems": []
