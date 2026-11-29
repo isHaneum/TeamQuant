@@ -1,7 +1,7 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-11-29T23:27:40.106Z",
- "mode": "watch",
+ "updatedAt": "2026-11-29T23:32:00.457Z",
+ "mode": "briefing",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
   {
@@ -64,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-29",
-   "last": 1333.1300048828125,
-   "change": -0.77,
-   "z": -1.3,
+   "last": 1333.3800048828125,
+   "change": -0.76,
+   "z": -1.2,
    "sd": 0.615336549969265,
    "source": "Yahoo"
   },
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-29",
-   "last": 83.23999786376953,
-   "change": 0.19,
+   "last": 83.30999755859375,
+   "change": 0.28,
    "z": 0.1,
    "sd": 2.8687688848100676,
    "source": "Yahoo"
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-29",
-   "last": 3697.300048828125,
-   "change": 1.59,
-   "z": 1,
+   "last": 3704.800048828125,
+   "change": 1.79,
+   "z": 1.1,
    "sd": 1.6050143102350918,
    "source": "Yahoo"
   },
@@ -121,8 +121,8 @@
   }
  ],
  "spikes": {
-  "war": -0.1,
-  "politics": 2.3,
+  "war": 0,
+  "politics": 2.4,
   "rates": 1.1,
   "trade": 0.1,
   "fx": -0.2,
@@ -130,16 +130,16 @@
   "market": 0.4,
   "credit": -0.3,
   "disaster": 0,
-  "policy": 0.2
+  "policy": 0.4
  },
  "rates": {
   "war": {
-   "rate": 1.3,
+   "rate": 1.4,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 4.6,
+   "rate": 4.7,
    "saturated": 2,
    "queries": 3
   },
@@ -179,12 +179,72 @@
    "queries": 1
   },
   "policy": {
-   "rate": 2,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
+  {
+   "id": "6qp2gk",
+   "title": "증안펀드 가동 채비 ‘20조원’ 규모로 부상",
+   "firstSeen": "2026-11-29T05:25:00.000Z",
+   "lastSeen": "2026-11-29T23:28:00.000Z",
+   "count": 5,
+   "sources": 4,
+   "topics": [
+    "politics",
+    "policy"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "금융위 30일 금융권 긴급 회의...10조원대 증안펀드 가동 시점·증액 여...",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207034",
+     "host": "livebiz.today",
+     "at": "2026-11-29T23:28:00.000Z"
+    },
+    {
+     "title": "10조원대 증안펀드 가동 채비…코스피 반등 이어갈까",
+     "link": "https://www.kbmaeil.com/article/20261130500025",
+     "host": "kbmaeil.com",
+     "at": "2026-11-29T23:16:00.000Z"
+    },
+    {
+     "title": "10조원대 증안펀드 가동 채비…증액 힘 실은 李대통령",
+     "link": "https://biz.sbs.co.kr/article_hub/20000349579?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-11-29T22:03:00.000Z"
+    },
+    {
+     "title": "증안펀드 가동 채비… ‘20조원’ 규모로 부상",
+     "link": "https://www.seoul.co.kr/news/economy/2026/11/30/20261130001005?wlog_tag3=naver",
+     "host": "seoul.co.kr",
+     "at": "2026-11-29T20:03:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 65,
+    "spike": 2.4,
+    "news": true,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 8.8,
+     "unit": "bp",
+     "z": 1.5,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "큰 사건 단어 '긴급 회의'",
+     "미국 10년 금리 +0.09%p"
+    ]
+   }
+  },
   {
    "id": "1f5aiut",
    "title": "[글로벌 비즈 브리핑] 트럼프 일가 가상자산 '월드리버티' 하루 새 반토...",
@@ -217,8 +277,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 54,
-    "spike": 2.3,
+    "score": 55,
+    "spike": 2.4,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
@@ -235,27 +295,84 @@
    }
   },
   {
-   "id": "1egik4h",
-   "title": "민주당, 5년 만에 ‘최저 지지율’ 31.8% 찍었다…이 대통령 36.3%",
-   "firstSeen": "2026-11-29T22:44:00.000Z",
-   "lastSeen": "2026-11-29T23:22:00.000Z",
+   "id": "195jtei",
+   "title": "[증시전망대] 증안펀드에 4900선 되찾은 코스피…젠슨 황 청문회·美 고...",
+   "firstSeen": "2026-11-28T23:48:00.000Z",
+   "lastSeen": "2026-11-29T23:12:00.000Z",
    "count": 10,
    "sources": 10,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美 의회, '불륜·스파이 연루 의혹' 젠슨 황 정조준…이번 주 청문회",
+     "link": "https://www.sentv.co.kr/article/view/sentv202611300004",
+     "host": "sentv.co.kr",
+     "at": "2026-11-29T23:12:00.000Z"
+    },
+    {
+     "title": "“코스피 5000선 다시 뚫을까”…젠슨 황 청문회·증안펀드에 쏠린 눈",
+     "link": "https://www.mk.co.kr/article/12221277",
+     "host": "mk.co.kr",
+     "at": "2026-11-29T23:06:00.000Z"
+    },
+    {
+     "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725574&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-11-29T21:53:00.000Z"
+    },
+    {
+     "title": "‘증안펀드·젠슨 황 청문회’ 변수…코스피 5000선 탈환 갈림길 [주간 ...",
+     "link": "https://www.sedaily.com/article/20120302?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-11-29T21:01:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 47,
+    "spike": 2.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 8.8,
+     "unit": "bp",
+     "z": 1.5,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "미국 10년 금리 +0.09%p"
+    ]
+   }
+  },
+  {
+   "id": "h2e99h",
+   "title": "李대통령 3주만에 지지율 36.3%로 하락…민주당 31.8%, 4년 10개월 만에 ...",
+   "firstSeen": "2026-11-29T21:00:00.000Z",
+   "lastSeen": "2026-11-29T23:22:00.000Z",
+   "count": 12,
+   "sources": 12,
    "topics": [
     "politics"
    ],
    "critical": [],
    "links": [
     {
-     "title": "李대통령 지지율 36.3%…민주 4년 10개월 만에 최저 [리얼미터]",
-     "link": "https://www.news1.kr/politics/assembly/6369761",
-     "host": "news1.kr",
-     "at": "2026-11-29T23:22:00.000Z"
-    },
-    {
      "title": "민주당 지지율 '뚝'…4년반 만에 국힘과 10%p 차 [리얼미터]",
      "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233614",
      "host": "mbn.mk.co.kr",
+     "at": "2026-11-29T23:22:00.000Z"
+    },
+    {
+     "title": "李대통령 지지율 36.3%…민주 31.8% 4년 10개월 만에 최저 [리얼미터]",
+     "link": "https://www.news1.kr/politics/assembly/6369761",
+     "host": "news1.kr",
      "at": "2026-11-29T23:22:00.000Z"
     },
     {
@@ -274,8 +391,64 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 43,
-    "spike": 2.3,
+    "score": 44,
+    "spike": 2.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.6,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "S&P500 +1.6%"
+    ]
+   }
+  },
+  {
+   "id": "1vublgz",
+   "title": "거래소 이사장 고사한 김용범…李대통령 \"증안펀드도 하자는 대로\"",
+   "firstSeen": "2026-11-29T08:36:00.000Z",
+   "lastSeen": "2026-11-29T20:05:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "李 “김용범, 거래소 이사장 고사… 아예 자본시장 개혁 전권 맡겨”",
+     "link": "https://www.seoul.co.kr/news/economy/2026/11/30/20261130031006?wlog_tag3=naver",
+     "host": "seoul.co.kr",
+     "at": "2026-11-29T20:05:00.000Z"
+    },
+    {
+     "title": "거래소 이사장 고사하자 더 큰 역할…李, 김용범에 자본시장 개혁 전권",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430081",
+     "host": "daily.hankooki.com",
+     "at": "2026-11-29T09:50:00.000Z"
+    },
+    {
+     "title": "李대통령 \"김용범, 거래소 이사장 고사해 대전환위 전권 주겠다 해\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000349557?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-11-29T09:40:00.000Z"
+    },
+    {
+     "title": "거래소 이사장 고사한 김용범…李대통령 \"증안펀드도 하자는 대로\"",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447102",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-11-29T08:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 36,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -332,234 +505,10 @@
    }
   },
   {
-   "id": "195jtei",
-   "title": "[증시전망대] 증안펀드에 4900선 되찾은 코스피…젠슨 황 청문회·美 고...",
-   "firstSeen": "2026-11-28T23:48:00.000Z",
-   "lastSeen": "2026-11-29T23:06:00.000Z",
-   "count": 9,
-   "sources": 9,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "“코스피 5000선 다시 뚫을까”…젠슨 황 청문회·증안펀드에 쏠린 눈",
-     "link": "https://www.mk.co.kr/article/12221277",
-     "host": "mk.co.kr",
-     "at": "2026-11-29T23:06:00.000Z"
-    },
-    {
-     "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목...",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725574&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-11-29T21:53:00.000Z"
-    },
-    {
-     "title": "‘증안펀드·젠슨 황 청문회’ 변수…코스피 5000선 탈환 갈림길 [주간 ...",
-     "link": "https://www.sedaily.com/article/20120302?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-11-29T21:01:00.000Z"
-    },
-    {
-     "title": "[주간증시전망] '5천피' 재탈환 시도···증안펀드·젠슨 황 청문회 '변...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644269",
-     "host": "seoulfn.com",
-     "at": "2026-11-29T09:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 35,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 8.8,
-     "unit": "bp",
-     "z": 1.5,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "미국 10년 금리 +0.09%p"
-    ]
-   }
-  },
-  {
-   "id": "1vublgz",
-   "title": "거래소 이사장 고사한 김용범…李대통령 \"증안펀드도 하자는 대로\"",
-   "firstSeen": "2026-11-29T08:36:00.000Z",
-   "lastSeen": "2026-11-29T20:05:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "李 “김용범, 거래소 이사장 고사… 아예 자본시장 개혁 전권 맡겨”",
-     "link": "https://www.seoul.co.kr/news/economy/2026/11/30/20261130031006?wlog_tag3=naver",
-     "host": "seoul.co.kr",
-     "at": "2026-11-29T20:05:00.000Z"
-    },
-    {
-     "title": "거래소 이사장 고사하자 더 큰 역할…李, 김용범에 자본시장 개혁 전권",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430081",
-     "host": "daily.hankooki.com",
-     "at": "2026-11-29T09:50:00.000Z"
-    },
-    {
-     "title": "李대통령 \"김용범, 거래소 이사장 고사해 대전환위 전권 주겠다 해\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000349557?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-11-29T09:40:00.000Z"
-    },
-    {
-     "title": "거래소 이사장 고사한 김용범…李대통령 \"증안펀드도 하자는 대로\"",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447102",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-11-29T08:36:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 35,
-    "spike": 2.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.6,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "S&P500 +1.6%"
-    ]
-   }
-  },
-  {
    "id": "7bidtc",
-   "title": "[속보]민주,국힘에 10%p뒤져…尹당선직후 이후 처음-리얼미터",
+   "title": "[속보] 민주 31.8% 4년10개월만 최저치, 국힘 42.6%…李지지율 36.3%로 3주...",
    "firstSeen": "2026-11-29T22:08:00.000Z",
-   "lastSeen": "2026-11-29T23:08:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "李대통령 지지율 36.3%·1%p↓…민주 31.8%·국힘 42.6%[리얼미터]",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447132",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-11-29T23:08:00.000Z"
-    },
-    {
-     "title": "[속보] 민주당 지지율 와르르…국힘, 尹정부 이후 4년 반만에 민주 10%포...",
-     "link": "https://www.pressian.com/pages/articles/2026113007363809092?utm_source=naver&utm_medium=search",
-     "host": "pressian.com",
-     "at": "2026-11-29T22:36:00.000Z"
-    },
-    {
-     "title": "[속보] 민주 31.8% 4년10개월만 최저치, 국힘 42.6%…李지지율 36.3%로 3주...",
-     "link": "https://www.dt.co.kr/article/12097899?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-11-29T22:14:00.000Z"
-    },
-    {
-     "title": "[속보]민주,국힘에 10%p뒤져…尹당선직후 이후 처음-리얼미터",
-     "link": "https://www.munhwa.com/article/11634946?ref=naver",
-     "host": "munhwa.com",
-     "at": "2026-11-29T22:08:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 35,
-    "spike": 2.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.6,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "S&P500 +1.6%"
-    ]
-   }
-  },
-  {
-   "id": "6qp2gk",
-   "title": "증안펀드 가동 채비 ‘20조원’ 규모로 부상",
-   "firstSeen": "2026-11-29T05:25:00.000Z",
-   "lastSeen": "2026-11-29T23:16:00.000Z",
-   "count": 4,
-   "sources": 3,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "10조원대 증안펀드 가동 채비…코스피 반등 이어갈까",
-     "link": "https://www.kbmaeil.com/article/20261130500025",
-     "host": "kbmaeil.com",
-     "at": "2026-11-29T23:16:00.000Z"
-    },
-    {
-     "title": "10조원대 증안펀드 가동 채비…증액 힘 실은 李대통령",
-     "link": "https://biz.sbs.co.kr/article_hub/20000349579?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-11-29T22:03:00.000Z"
-    },
-    {
-     "title": "증안펀드 가동 채비… ‘20조원’ 규모로 부상",
-     "link": "https://www.seoul.co.kr/news/economy/2026/11/30/20261130001005?wlog_tag3=naver",
-     "host": "seoul.co.kr",
-     "at": "2026-11-29T20:03:00.000Z"
-    },
-    {
-     "title": "증안펀드 가동 채비 ‘20조원’ 규모로 부상",
-     "link": "https://www.seoul.co.kr/news/economy/2026/11/29/20261129500098?wlog_tag3=naver",
-     "host": "seoul.co.kr",
-     "at": "2026-11-29T11:08:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 2.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.6,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "S&P500 +1.6%"
-    ]
-   }
-  },
-  {
-   "id": "h2e99h",
-   "title": "李대통령 국정수행 지지율 36.3%…3주만에 하락[아경-리얼미터 여론조사...",
-   "firstSeen": "2026-11-29T21:00:00.000Z",
-   "lastSeen": "2026-11-29T22:47:00.000Z",
+   "lastSeen": "2026-11-29T23:30:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
@@ -568,29 +517,29 @@
    "critical": [],
    "links": [
     {
-     "title": "李대통령 \"지지율 하락 두렵다…북핵은 최후 방어용\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/11/30/2026113090012.html",
-     "host": "news.tvchosun.com",
-     "at": "2026-11-29T22:47:00.000Z"
+     "title": "李대통령 지지율 36.3%...민주 31.8%·국힘 42.6%",
+     "link": "https://www.m-economynews.com/news/article.html?no=73737",
+     "host": "m-economynews.com",
+     "at": "2026-11-29T23:30:00.000Z"
     },
     {
-     "title": "李대통령 3주만에 지지율 36.3%로 하락…민주당 31.8%, 4년 10개월 만에 ...",
-     "link": "https://www.jasm.co.kr/news/view/326836/?sc=Naver",
-     "host": "jasm.co.kr",
-     "at": "2026-11-29T22:20:00.000Z"
+     "title": "李대통령 지지율 36.3%·1%p↓…민주 31.8%·국힘 42.6%[리얼미터]",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447132",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-11-29T23:08:00.000Z"
     },
     {
-     "title": "李대통령 국정수행 지지율 36.3%…3주만에 하락[아경-리얼미터 여론조사...",
-     "link": "https://view.asiae.co.kr/article/2026112908314582228",
-     "host": "view.asiae.co.kr",
-     "at": "2026-11-29T21:00:00.000Z"
+     "title": "[속보] 민주 31.8% 4년10개월만 최저치, 국힘 42.6%…李지지율 36.3%로 3주...",
+     "link": "https://www.dt.co.kr/article/12097899?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-11-29T22:14:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 2.3,
+    "score": 33,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -607,61 +556,11 @@
   },
   {
    "id": "yf6v2c",
-   "title": "젠슨 황, 이번 주 美 의회 출석…여야 대중 매파 '안보·불륜·칩 유출'...",
+   "title": "\"젠슨 황 美 의회 출석, AI 투자 향방 가를 핵심 변수\"",
    "firstSeen": "2026-11-29T23:00:00.000Z",
-   "lastSeen": "2026-11-29T23:12:00.000Z",
+   "lastSeen": "2026-11-29T23:19:00.000Z",
    "count": 3,
    "sources": 3,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "\"젠슨 황 美 의회 출석, AI 투자 향방 가를 핵심 변수\"",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447134",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-11-29T23:12:00.000Z"
-    },
-    {
-     "title": "美 의회, '불륜·스파이 연루 의혹' 젠슨 황 정조준…이번 주 청문회",
-     "link": "https://www.sentv.co.kr/article/view/sentv202611300004",
-     "host": "sentv.co.kr",
-     "at": "2026-11-29T23:12:00.000Z"
-    },
-    {
-     "title": "젠슨 황, 이번 주 美 의회 출석…여야 대중 매파 '안보·불륜·칩 유출'...",
-     "link": "https://www.etnews.com/20261130000019",
-     "host": "etnews.com",
-     "at": "2026-11-29T23:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 32,
-    "spike": 2.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.6,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "S&P500 +1.6%"
-    ]
-   }
-  },
-  {
-   "id": "cj6sbu",
-   "title": "트럼프·밴스, 이례적 주말 골프 회동 … 젠슨 황 의회 출석 앞두고 주...",
-   "firstSeen": "2026-11-29T22:06:00.000Z",
-   "lastSeen": "2026-11-29T23:19:00.000Z",
-   "count": 2,
-   "sources": 2,
    "topics": [
     "politics"
    ],
@@ -678,13 +577,19 @@
      "link": "https://www.newdaily.co.kr/site/data/html/2026/11/30/2026113050019.html",
      "host": "newdaily.co.kr",
      "at": "2026-11-29T23:12:00.000Z"
+    },
+    {
+     "title": "\"젠슨 황 美 의회 출석, AI 투자 향방 가를 핵심 변수\"",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447134",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-11-29T23:12:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
-    "spike": 2.3,
+    "score": 33,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -696,45 +601,6 @@
     },
     "why": [
      "S&P500 +1.6%"
-    ]
-   }
-  },
-  {
-   "id": "jdtkxe",
-   "title": "[마켓 브리핑] '블프' 맞은 뉴욕증시, 투자자들 기술주 저가 매수",
-   "firstSeen": "2026-11-29T22:36:00.000Z",
-   "lastSeen": "2026-11-29T22:36:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[마켓 브리핑] '블프' 맞은 뉴욕증시, 투자자들 기술주 저가 매수",
-     "link": "https://biz.sbs.co.kr/article_hub/20000349593?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-11-29T22:36:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 29,
-    "spike": 2.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 8.8,
-     "unit": "bp",
-     "z": 1.5,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "미국 10년 금리 +0.09%p"
     ]
    }
   },
@@ -774,63 +640,6 @@
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718998",
      "host": "digitaltoday.co.kr",
      "at": "2026-11-28T23:58:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 8.8,
-     "unit": "bp",
-     "z": 1.5,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "미국 10년 금리 +0.09%p"
-    ]
-   }
-  },
-  {
-   "id": "1jt2c9d",
-   "title": "증안펀드 20조 확대 기대감…코스피 5000선 재탈환 나설까",
-   "firstSeen": "2026-11-29T11:05:00.000Z",
-   "lastSeen": "2026-11-29T23:09:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[마켓뷰] 증안펀드 가동 기대감…코스피, 상승세 이어갈까",
-     "link": "https://www.yna.co.kr/view/AKR20261130017300008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-11-29T23:09:00.000Z"
-    },
-    {
-     "title": "10.7조원 증안펀드 '실탄 장전'…5대 금융지주, 최대 20조 확대 검토",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68654",
-     "host": "newsroad.co.kr",
-     "at": "2026-11-29T22:38:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 급반등에 증안펀드 20조 실탄…코스피 반등 기대감",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733354",
-     "host": "ebn.co.kr",
-     "at": "2026-11-29T21:46:00.000Z"
-    },
-    {
-     "title": "증안펀드 20조 확대 기대감…코스피 5000선 재탈환 나설까",
-     "link": "https://www.dt.co.kr/article/12097893?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-11-29T20:30:00.000Z"
     }
    ],
    "assess": {
@@ -930,8 +739,164 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 26,
-    "spike": 2.3,
+    "score": 27,
+    "spike": 2.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.6,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "S&P500 +1.6%"
+    ]
+   }
+  },
+  {
+   "id": "1q17h4k",
+   "title": "한미동맹 안전판 헐거워지는데, 브레이크 풀린 북핵 기관차 … 안보, '진...",
+   "firstSeen": "2026-11-29T01:00:00.000Z",
+   "lastSeen": "2026-11-29T01:00:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한미동맹 안전판 헐거워지는데, 브레이크 풀린 북핵 기관차 … 안보, '진...",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/28/2026112850064.html",
+     "host": "newdaily.co.kr",
+     "at": "2026-11-29T01:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 2.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.6,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "S&P500 +1.6%"
+    ]
+   }
+  },
+  {
+   "id": "1t62jo8",
+   "title": "美의회 불려가는 젠슨황…바닥 다졌나 더 밀리나 '운명의 일주일'",
+   "firstSeen": "2026-11-29T04:09:00.000Z",
+   "lastSeen": "2026-11-29T04:09:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美의회 불려가는 젠슨황…바닥 다졌나 더 밀리나 '운명의 일주일'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611290012&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-11-29T04:09:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 2.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.6,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "S&P500 +1.6%"
+    ]
+   }
+  },
+  {
+   "id": "1cdhn54",
+   "title": "조정장에도 주식 사는 미국인⋯가계자산 증시 쏠림 역대 최대",
+   "firstSeen": "2026-11-28T21:03:00.000Z",
+   "lastSeen": "2026-11-29T05:56:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "조정장에도 주식 사는 미국인⋯가계자산 증시 쏠림 역대 최대",
+     "link": "https://www.etoday.co.kr/news/view/2654327",
+     "host": "etoday.co.kr",
+     "at": "2026-11-29T05:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 2.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.6,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "S&P500 +1.6%"
+    ]
+   }
+  },
+  {
+   "id": "evgzr3",
+   "title": "[매경시평] 하이닉스와 대우차, 엇갈린 운명",
+   "firstSeen": "2026-11-29T08:18:00.000Z",
+   "lastSeen": "2026-11-29T08:18:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "politics",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[매경시평] 하이닉스와 대우차, 엇갈린 운명",
+     "link": "https://www.mk.co.kr/article/12221108",
+     "host": "mk.co.kr",
+     "at": "2026-11-29T08:18:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -948,6 +913,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-11-29T23:32:00.457Z",
+   "id": "6qp2gk",
+   "level": "caution",
+   "title": "증안펀드 가동 채비 ‘20조원’ 규모로 부상",
+   "why": [
+    "큰 사건 단어 '긴급 회의'",
+    "미국 10년 금리 +0.09%p"
+   ],
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=207034",
+   "delivered": false
+  },
   {
    "at": "2026-11-29T23:11:56.344Z",
    "id": "1f5aiut",
@@ -1175,27 +1152,15 @@
    ],
    "link": "http://www.joseilbo.com/news/news_read.php?uid=580658&class=53&grp=",
    "delivered": false
-  },
-  {
-   "at": "2026-11-28T22:11:44.966Z",
-   "id": "1nflm7t",
-   "level": "caution",
-   "title": "하마스 소식통 \"이스라엘, 지도자 아들 살해 시도했으나 실패\"",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "금 +2.94%"
-   ],
-   "link": "https://www.dailian.co.kr/news/view/1720826/?sc=Naver",
-   "delivered": false
   }
  ],
  "briefing": {
-  "id": "2026-11-29-us",
+  "id": "2026-11-30-pre",
   "version": "I1-2026-11-06",
-  "slot": "us",
-  "title": "미국 장 브리핑",
-  "at": "2026-11-29T13:05:52.190Z",
-  "headline": "S&P500 +1.6% · 나스닥 +2.31% · 달러 환율 −0.72% · 긴급·주의 이슈 없음 · 많이 나온 주제: 유가·원자재, 재난·사고, 증시 급변",
+  "slot": "pre",
+  "title": "장 전 브리핑",
+  "at": "2026-11-29T23:32:00.457Z",
+  "headline": "S&P500 +1.6% · 나스닥 +2.31% · 달러 환율 −0.76% · 주의 2건: 증안펀드 가동 채비 ‘20조원’ 규모로 부상",
   "markets": [
    {
     "symbol": "^GSPC",
@@ -1229,8 +1194,8 @@
     "unit": "%",
     "available": true,
     "date": "2026-11-29",
-    "last": 1333.9000244140625,
-    "change": -0.72,
+    "last": 1333.3800048828125,
+    "change": -0.76,
     "z": -1.2,
     "sd": 0.615336549969265,
     "source": "Yahoo"
@@ -1240,11 +1205,11 @@
     "label": "유가(WTI)",
     "unit": "%",
     "available": true,
-    "date": "2026-11-27",
-    "last": 83.08000183105469,
-    "change": -0.72,
-    "z": -0.2,
-    "sd": 2.870433546363806,
+    "date": "2026-11-29",
+    "last": 83.30999755859375,
+    "change": 0.28,
+    "z": 0.1,
+    "sd": 2.8687688848100676,
     "source": "Yahoo"
    },
    {
@@ -1273,58 +1238,292 @@
     "source": "Yahoo"
    }
   ],
-  "unusual": [
-   "코스닥 +8.13% · 평소 하루 움직임의 2.8배",
-   "금 +3.75% · 평소 하루 움직임의 2.4배"
-  ],
+  "unusual": [],
   "issues": [
    {
-    "id": "qu10dx",
-    "title": "[속보] OPEC+ 동결 합의했는데…호르무즈 유조선 2척 폭발",
-    "firstSeen": "2026-11-29T11:28:00.000Z",
-    "lastSeen": "2026-11-29T11:28:00.000Z",
-    "count": 1,
-    "sources": 1,
+    "id": "6qp2gk",
+    "title": "증안펀드 가동 채비 ‘20조원’ 규모로 부상",
+    "firstSeen": "2026-11-29T05:25:00.000Z",
+    "lastSeen": "2026-11-29T23:28:00.000Z",
+    "count": 5,
+    "sources": 4,
     "topics": [
-     "energy",
-     "disaster"
+     "politics",
+     "policy"
     ],
     "critical": [
-     "energy"
+     "rates"
     ],
     "links": [
      {
-      "title": "[속보] OPEC+ 동결 합의했는데…호르무즈 유조선 2척 폭발",
-      "link": "http://coinreaders.com/274351",
-      "host": "coinreaders.com",
-      "at": "2026-11-29T11:28:00.000Z"
+      "title": "금융위 30일 금융권 긴급 회의...10조원대 증안펀드 가동 시점·증액 여...",
+      "link": "https://www.livebiz.today/news/articleView.html?idxno=207034",
+      "host": "livebiz.today",
+      "at": "2026-11-29T23:28:00.000Z"
+     },
+     {
+      "title": "10조원대 증안펀드 가동 채비…코스피 반등 이어갈까",
+      "link": "https://www.kbmaeil.com/article/20261130500025",
+      "host": "kbmaeil.com",
+      "at": "2026-11-29T23:16:00.000Z"
+     },
+     {
+      "title": "10조원대 증안펀드 가동 채비…증액 힘 실은 李대통령",
+      "link": "https://biz.sbs.co.kr/article_hub/20000349579?division=NAVER",
+      "host": "biz.sbs.co.kr",
+      "at": "2026-11-29T22:03:00.000Z"
+     },
+     {
+      "title": "증안펀드 가동 채비… ‘20조원’ 규모로 부상",
+      "link": "https://www.seoul.co.kr/news/economy/2026/11/30/20261130001005?wlog_tag3=naver",
+      "host": "seoul.co.kr",
+      "at": "2026-11-29T20:03:00.000Z"
      }
     ],
     "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 49,
-     "spike": 0,
-     "news": false,
+     "level": "caution",
+     "label": "주의",
+     "score": 65,
+     "spike": 2.4,
+     "news": true,
      "reaction": {
-      "symbol": "GC=F",
-      "label": "금",
-      "change": 3.75,
-      "unit": "%",
-      "z": 2.4,
+      "symbol": "^TNX",
+      "label": "미국 10년 금리",
+      "change": 8.8,
+      "unit": "bp",
+      "z": 1.5,
       "date": "2026-11-27"
      },
      "why": [
-      "큰 사건 단어 '호르무즈'",
-      "금 +3.75%(평소의 2.4배)"
+      "큰 사건 단어 '긴급 회의'",
+      "미국 10년 금리 +0.09%p"
+     ]
+    },
+    "delivered": false
+   },
+   {
+    "id": "1f5aiut",
+    "title": "[글로벌 비즈 브리핑] 트럼프 일가 가상자산 '월드리버티' 하루 새 반토...",
+    "firstSeen": "2026-11-29T19:47:00.000Z",
+    "lastSeen": "2026-11-29T22:20:00.000Z",
+    "count": 2,
+    "sources": 2,
+    "topics": [
+     "politics",
+     "fx",
+     "market"
+    ],
+    "critical": [
+     "market"
+    ],
+    "links": [
+     {
+      "title": "'1달러 붕괴' USD1 페그 깨지자 WLFI 50% 대폭락… 트럼프 일가 가상자산...",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509379",
+      "host": "pinpointnews.co.kr",
+      "at": "2026-11-29T22:20:00.000Z"
+     },
+     {
+      "title": "[글로벌 비즈 브리핑] 트럼프 일가 가상자산 '월드리버티' 하루 새 반토...",
+      "link": "https://biz.sbs.co.kr/article_hub/20000349566?division=NAVER",
+      "host": "biz.sbs.co.kr",
+      "at": "2026-11-29T19:47:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 55,
+     "spike": 2.4,
+     "news": true,
+     "reaction": {
+      "symbol": "^GSPC",
+      "label": "S&P500",
+      "change": 1.6,
+      "unit": "%",
+      "z": 1.3,
+      "date": "2026-11-27"
+     },
+     "why": [
+      "큰 사건 단어 '대폭락'",
+      "S&P500 +1.6%"
      ]
     }
    },
    {
-    "id": "vaw6bb",
-    "title": "매도→매수→매도 사이드카...'롤러코스피' 5000 회복 갈림길",
-    "firstSeen": "2026-11-29T07:01:00.000Z",
-    "lastSeen": "2026-11-29T07:01:00.000Z",
+    "id": "195jtei",
+    "title": "[증시전망대] 증안펀드에 4900선 되찾은 코스피…젠슨 황 청문회·美 고...",
+    "firstSeen": "2026-11-28T23:48:00.000Z",
+    "lastSeen": "2026-11-29T23:12:00.000Z",
+    "count": 10,
+    "sources": 10,
+    "topics": [
+     "politics",
+     "rates"
+    ],
+    "critical": [],
+    "links": [
+     {
+      "title": "美 의회, '불륜·스파이 연루 의혹' 젠슨 황 정조준…이번 주 청문회",
+      "link": "https://www.sentv.co.kr/article/view/sentv202611300004",
+      "host": "sentv.co.kr",
+      "at": "2026-11-29T23:12:00.000Z"
+     },
+     {
+      "title": "“코스피 5000선 다시 뚫을까”…젠슨 황 청문회·증안펀드에 쏠린 눈",
+      "link": "https://www.mk.co.kr/article/12221277",
+      "host": "mk.co.kr",
+      "at": "2026-11-29T23:06:00.000Z"
+     },
+     {
+      "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목...",
+      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725574&ref=A",
+      "host": "news.kbs.co.kr",
+      "at": "2026-11-29T21:53:00.000Z"
+     },
+     {
+      "title": "‘증안펀드·젠슨 황 청문회’ 변수…코스피 5000선 탈환 갈림길 [주간 ...",
+      "link": "https://www.sedaily.com/article/20120302?ref=naver",
+      "host": "sedaily.com",
+      "at": "2026-11-29T21:01:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "watch",
+     "label": "참고",
+     "score": 47,
+     "spike": 2.4,
+     "news": false,
+     "reaction": {
+      "symbol": "^TNX",
+      "label": "미국 10년 금리",
+      "change": 8.8,
+      "unit": "bp",
+      "z": 1.5,
+      "date": "2026-11-27"
+     },
+     "why": [
+      "미국 10년 금리 +0.09%p"
+     ]
+    }
+   },
+   {
+    "id": "h2e99h",
+    "title": "李대통령 3주만에 지지율 36.3%로 하락…민주당 31.8%, 4년 10개월 만에 ...",
+    "firstSeen": "2026-11-29T21:00:00.000Z",
+    "lastSeen": "2026-11-29T23:22:00.000Z",
+    "count": 12,
+    "sources": 12,
+    "topics": [
+     "politics"
+    ],
+    "critical": [],
+    "links": [
+     {
+      "title": "민주당 지지율 '뚝'…4년반 만에 국힘과 10%p 차 [리얼미터]",
+      "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233614",
+      "host": "mbn.mk.co.kr",
+      "at": "2026-11-29T23:22:00.000Z"
+     },
+     {
+      "title": "李대통령 지지율 36.3%…민주 31.8% 4년 10개월 만에 최저 [리얼미터]",
+      "link": "https://www.news1.kr/politics/assembly/6369761",
+      "host": "news1.kr",
+      "at": "2026-11-29T23:22:00.000Z"
+     },
+     {
+      "title": "李대통령 지지율 36.3%로 하락…민주당 4년 10개월 만에 최저",
+      "link": "https://www.ajunews.com/view/20261130081419562",
+      "host": "ajunews.com",
+      "at": "2026-11-29T23:20:00.000Z"
+     },
+     {
+      "title": "[리얼미터] 민주당 지지율 4년 10개월래 최저",
+      "link": "https://www.viewsnnews.com/article?q=240007",
+      "host": "viewsnnews.com",
+      "at": "2026-11-29T23:18:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "watch",
+     "label": "참고",
+     "score": 44,
+     "spike": 2.4,
+     "news": false,
+     "reaction": {
+      "symbol": "^GSPC",
+      "label": "S&P500",
+      "change": 1.6,
+      "unit": "%",
+      "z": 1.3,
+      "date": "2026-11-27"
+     },
+     "why": [
+      "S&P500 +1.6%"
+     ]
+    }
+   },
+   {
+    "id": "1vublgz",
+    "title": "거래소 이사장 고사한 김용범…李대통령 \"증안펀드도 하자는 대로\"",
+    "firstSeen": "2026-11-29T08:36:00.000Z",
+    "lastSeen": "2026-11-29T20:05:00.000Z",
+    "count": 4,
+    "sources": 4,
+    "topics": [
+     "politics"
+    ],
+    "critical": [],
+    "links": [
+     {
+      "title": "李 “김용범, 거래소 이사장 고사… 아예 자본시장 개혁 전권 맡겨”",
+      "link": "https://www.seoul.co.kr/news/economy/2026/11/30/20261130031006?wlog_tag3=naver",
+      "host": "seoul.co.kr",
+      "at": "2026-11-29T20:05:00.000Z"
+     },
+     {
+      "title": "거래소 이사장 고사하자 더 큰 역할…李, 김용범에 자본시장 개혁 전권",
+      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430081",
+      "host": "daily.hankooki.com",
+      "at": "2026-11-29T09:50:00.000Z"
+     },
+     {
+      "title": "李대통령 \"김용범, 거래소 이사장 고사해 대전환위 전권 주겠다 해\"",
+      "link": "https://biz.sbs.co.kr/article_hub/20000349557?division=NAVER",
+      "host": "biz.sbs.co.kr",
+      "at": "2026-11-29T09:40:00.000Z"
+     },
+     {
+      "title": "거래소 이사장 고사한 김용범…李대통령 \"증안펀드도 하자는 대로\"",
+      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447102",
+      "host": "news.einfomax.co.kr",
+      "at": "2026-11-29T08:36:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "watch",
+     "label": "참고",
+     "score": 36,
+     "spike": 2.4,
+     "news": false,
+     "reaction": {
+      "symbol": "^GSPC",
+      "label": "S&P500",
+      "change": 1.6,
+      "unit": "%",
+      "z": 1.3,
+      "date": "2026-11-27"
+     },
+     "why": [
+      "S&P500 +1.6%"
+     ]
+    }
+   },
+   {
+    "id": "mu9bdn",
+    "title": "[마켓 프리뷰] '변동성 고조' 사이드카 수시 발동…코스닥 8%대 급등",
+    "firstSeen": "2026-11-28T01:34:00.000Z",
+    "lastSeen": "2026-11-29T22:36:00.000Z",
     "count": 1,
     "sources": 1,
     "topics": [
@@ -1335,233 +1534,146 @@
     ],
     "links": [
      {
-      "title": "매도→매수→매도 사이드카...'롤러코스피' 5000 회복 갈림길",
-      "link": "https://www.mt.co.kr/stock/2026/11/29/2026112915314665524",
-      "host": "mt.co.kr",
-      "at": "2026-11-29T07:01:00.000Z"
+      "title": "[마켓 프리뷰] '변동성 고조' 사이드카 수시 발동…코스닥 8%대 급등",
+      "link": "https://biz.sbs.co.kr/article_hub/20000349594?division=NAVER",
+      "host": "biz.sbs.co.kr",
+      "at": "2026-11-29T22:36:00.000Z"
      }
     ],
     "assess": {
      "level": "watch",
      "label": "참고",
-     "score": 34,
-     "spike": 0,
+     "score": 36,
+     "spike": 0.4,
      "news": false,
      "reaction": {
-      "symbol": "^KS11",
-      "label": "코스피",
-      "change": 4.34,
+      "symbol": "^GSPC",
+      "label": "S&P500",
+      "change": 1.6,
       "unit": "%",
-      "z": 1.4,
+      "z": 1.3,
       "date": "2026-11-27"
      },
      "why": [
       "큰 사건 단어 '사이드카'",
-      "코스피 +4.34%"
-     ]
-    }
-   },
-   {
-    "id": "1cdhn54",
-    "title": "미국 가계 금융 자산 중 주식 '역대 최대'...하락 장기화 시 소비 위축 ...",
-    "firstSeen": "2026-11-28T21:03:00.000Z",
-    "lastSeen": "2026-11-29T10:48:00.000Z",
-    "count": 4,
-    "sources": 3,
-    "topics": [
-     "war",
-     "trade",
-     "energy",
-     "market"
-    ],
-    "critical": [],
-    "links": [
-     {
-      "title": "美 주식형 펀드 올해 601조원 순유입…가계 자산 '증시 쏠림'에 소비 위...",
-      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733346",
-      "host": "ebn.co.kr",
-      "at": "2026-11-29T10:48:00.000Z"
-     },
-     {
-      "title": "조정장에도 주식 사는 미국인⋯가계자산 증시 쏠림 역대 최대",
-      "link": "https://www.etoday.co.kr/news/view/2654327",
-      "host": "etoday.co.kr",
-      "at": "2026-11-29T05:56:00.000Z"
-     },
-     {
-      "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 ...",
-      "link": "https://www.ytn.co.kr/_ln/0104_202611290801482147",
-      "host": "ytn.co.kr",
-      "at": "2026-11-28T23:01:00.000Z"
-     },
-     {
-      "title": "미국 가계 금융 자산 중 주식 '역대 최대'...하락 장기화 시 소비 위축 ...",
-      "link": "https://www.ytn.co.kr/_ln/0104_202611290603334715",
-      "host": "ytn.co.kr",
-      "at": "2026-11-28T21:03:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 31,
-     "spike": 0,
-     "news": false,
-     "reaction": {
-      "symbol": "GC=F",
-      "label": "금",
-      "change": 3.75,
-      "unit": "%",
-      "z": 2.4,
-      "date": "2026-11-27"
-     },
-     "why": [
-      "금 +3.75%(평소의 2.4배)"
-     ]
-    }
-   },
-   {
-    "id": "iporkw",
-    "title": "사우디-후티, 홍해 항구 타격전…'제다 보복' 위협에 긴장",
-    "firstSeen": "2026-11-29T11:19:00.000Z",
-    "lastSeen": "2026-11-29T12:11:00.000Z",
-    "count": 3,
-    "sources": 3,
-    "topics": [
-     "energy"
-    ],
-    "critical": [],
-    "links": [
-     {
-      "title": "사우디-후티, 홍해 항구 타격전...'제다 보복' 위협에 긴장",
-      "link": "https://www.ytn.co.kr/_ln/0104_202611292111070973",
-      "host": "ytn.co.kr",
-      "at": "2026-11-29T12:11:00.000Z"
-     },
-     {
-      "title": "\"제다 항구 때리겠다\"…사우디·후티, 서로의 핵심 항구 정조준",
-      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000087837",
-      "host": "jnilbo.com",
-      "at": "2026-11-29T11:45:00.000Z"
-     },
-     {
-      "title": "사우디-후티, 홍해 항구 타격전…'제다 보복' 위협에 긴장",
-      "link": "https://www.yna.co.kr/view/AKR20261129054700079?input=1195m",
-      "host": "yna.co.kr",
-      "at": "2026-11-29T11:19:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 30,
-     "spike": 0,
-     "news": false,
-     "reaction": {
-      "symbol": "GC=F",
-      "label": "금",
-      "change": 3.75,
-      "unit": "%",
-      "z": 2.4,
-      "date": "2026-11-27"
-     },
-     "why": [
-      "금 +3.75%(평소의 2.4배)"
-     ]
-    }
-   },
-   {
-    "id": "1pfbv14",
-    "title": "국민연금 적립금 3개월 만에 202조원 사라지고, 수익률 '반토막'...어쩌...",
-    "firstSeen": "2026-11-28T21:04:00.000Z",
-    "lastSeen": "2026-11-29T02:40:00.000Z",
-    "count": 2,
-    "sources": 2,
-    "topics": [
-     "war",
-     "market"
-    ],
-    "critical": [],
-    "links": [
-     {
-      "title": "국민연금 적립금 석달 만에 202조 증발…1663조7000억원",
-      "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451275",
-      "host": "jeonmin.co.kr",
-      "at": "2026-11-29T02:40:00.000Z"
-     },
-     {
-      "title": "국민연금 적립금 3개월 만에 202조원 사라지고, 수익률 '반토막'...어쩌...",
-      "link": "http://www.jbsori.com/news/articleView.html?idxno=18271",
-      "host": "jbsori.com",
-      "at": "2026-11-28T21:04:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 27,
-     "spike": 0,
-     "news": false,
-     "reaction": {
-      "symbol": "GC=F",
-      "label": "금",
-      "change": 3.75,
-      "unit": "%",
-      "z": 2.4,
-      "date": "2026-11-27"
-     },
-     "why": [
-      "금 +3.75%(평소의 2.4배)"
-     ]
-    }
-   },
-   {
-    "id": "3zzo5e",
-    "title": "삼전닉스 주춤하자 중소형주 '선전'…헬스케어·소비재 수익률↑",
-    "firstSeen": "2026-11-28T21:30:00.000Z",
-    "lastSeen": "2026-11-29T01:48:00.000Z",
-    "count": 2,
-    "sources": 2,
-    "topics": [
-     "war"
-    ],
-    "critical": [],
-    "links": [
-     {
-      "title": "삼전닉스 '주춤' 중소형주 '선전'…헬스케어 12%대 수익률",
-      "link": "https://biz.sbs.co.kr/article_hub/20000349527?division=NAVER",
-      "host": "biz.sbs.co.kr",
-      "at": "2026-11-29T01:48:00.000Z"
-     },
-     {
-      "title": "삼전닉스 주춤하자 중소형주 '선전'…헬스케어·소비재 수익률↑",
-      "link": "https://www.yna.co.kr/view/AKR20261128021300008?input=1195m",
-      "host": "yna.co.kr",
-      "at": "2026-11-28T21:30:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 27,
-     "spike": 0,
-     "news": false,
-     "reaction": {
-      "symbol": "GC=F",
-      "label": "금",
-      "change": 3.75,
-      "unit": "%",
-      "z": 2.4,
-      "date": "2026-11-27"
-     },
-     "why": [
-      "금 +3.75%(평소의 2.4배)"
+      "S&P500 +1.6%"
      ]
     }
    }
   ],
-  "alerts": [],
-  "text": "[미국 장 브리핑] 11-29 22:05\n요약: 긴급·주의 이슈 없음 · 많이 나온 주제 유가·원자재, 재난·사고, 증시 급변\n평소보다 크게 움직인 지표: 코스닥, 금\n\n시장 · 전 거래일 대비\nS&P500 +1.6% · 11-27 기준\n나스닥 +2.31% · 11-27 기준\n달러 환율 −0.72%\n유가(WTI) −0.72% · 11-27 기준\n공포지수(VIX) −11.16% · 11-27 기준\n미국 10년 금리 +0.09%p · 11-27 기준\n코스닥 +8.13% · 평소의 2.8배 · 11-27 기준\n금 +3.75% · 평소의 2.4배 · 11-27 기준\n(평소의 n배 = 최근 3개월 보통 하루 움직임의 n배)\n\n주요 이슈 · 긴급·주의 먼저\n1. [속보] OPEC+ 동결 합의했는데…호르무즈 유조선 2척 폭발\n   언론사 1곳 · 유가·원자재, 재난·사고\n   http://coinreaders.com/274351\n2. 매도→매수→매도 사이드카...'롤러코스피' 5000 회복 갈림길\n   언론사 1곳 · 증시 급변\n   https://www.mt.co.kr/stock/2026/11/29/2026112915314665524\n3. 미국 가계 금융 자산 중 주식 '역대 최대'...하락 장기화 시 소비 위축 ...\n   언론사 3곳 · 전쟁·지정학, 관세·무역, 유가·원자재, 증시 급변\n   https://www.ebn.co.kr/news/articleView.html?idxno=1733346\n4. 사우디-후티, 홍해 항구 타격전…'제다 보복' 위협에 긴장\n   언론사 3곳 · 유가·원자재\n   https://www.ytn.co.kr/_ln/0104_202611292111070973\n5. 국민연금 적립금 3개월 만에 202조원 사라지고, 수익률 '반토막'...어쩌...\n   언론사 2곳 · 전쟁·지정학, 증시 급변\n   http://www.jeonmin.co.kr/news/articleView.html?idxno=451275\n\n기사 제목과 시세를 정해진 규칙으로 모았습니다. 원인을 단정하지 않으며 매수·매도 권유가 아닙니다.",
+  "alerts": [
+   {
+    "id": "6qp2gk",
+    "title": "증안펀드 가동 채비 ‘20조원’ 규모로 부상",
+    "firstSeen": "2026-11-29T05:25:00.000Z",
+    "lastSeen": "2026-11-29T23:28:00.000Z",
+    "count": 5,
+    "sources": 4,
+    "topics": [
+     "politics",
+     "policy"
+    ],
+    "critical": [
+     "rates"
+    ],
+    "links": [
+     {
+      "title": "금융위 30일 금융권 긴급 회의...10조원대 증안펀드 가동 시점·증액 여...",
+      "link": "https://www.livebiz.today/news/articleView.html?idxno=207034",
+      "host": "livebiz.today",
+      "at": "2026-11-29T23:28:00.000Z"
+     },
+     {
+      "title": "10조원대 증안펀드 가동 채비…코스피 반등 이어갈까",
+      "link": "https://www.kbmaeil.com/article/20261130500025",
+      "host": "kbmaeil.com",
+      "at": "2026-11-29T23:16:00.000Z"
+     },
+     {
+      "title": "10조원대 증안펀드 가동 채비…증액 힘 실은 李대통령",
+      "link": "https://biz.sbs.co.kr/article_hub/20000349579?division=NAVER",
+      "host": "biz.sbs.co.kr",
+      "at": "2026-11-29T22:03:00.000Z"
+     },
+     {
+      "title": "증안펀드 가동 채비… ‘20조원’ 규모로 부상",
+      "link": "https://www.seoul.co.kr/news/economy/2026/11/30/20261130001005?wlog_tag3=naver",
+      "host": "seoul.co.kr",
+      "at": "2026-11-29T20:03:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 65,
+     "spike": 2.4,
+     "news": true,
+     "reaction": {
+      "symbol": "^TNX",
+      "label": "미국 10년 금리",
+      "change": 8.8,
+      "unit": "bp",
+      "z": 1.5,
+      "date": "2026-11-27"
+     },
+     "why": [
+      "큰 사건 단어 '긴급 회의'",
+      "미국 10년 금리 +0.09%p"
+     ]
+    },
+    "delivered": false
+   },
+   {
+    "id": "1f5aiut",
+    "title": "[글로벌 비즈 브리핑] 트럼프 일가 가상자산 '월드리버티' 하루 새 반토...",
+    "firstSeen": "2026-11-29T19:47:00.000Z",
+    "lastSeen": "2026-11-29T22:20:00.000Z",
+    "count": 2,
+    "sources": 2,
+    "topics": [
+     "politics",
+     "fx",
+     "market"
+    ],
+    "critical": [
+     "market"
+    ],
+    "links": [
+     {
+      "title": "'1달러 붕괴' USD1 페그 깨지자 WLFI 50% 대폭락… 트럼프 일가 가상자산...",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509379",
+      "host": "pinpointnews.co.kr",
+      "at": "2026-11-29T22:20:00.000Z"
+     },
+     {
+      "title": "[글로벌 비즈 브리핑] 트럼프 일가 가상자산 '월드리버티' 하루 새 반토...",
+      "link": "https://biz.sbs.co.kr/article_hub/20000349566?division=NAVER",
+      "host": "biz.sbs.co.kr",
+      "at": "2026-11-29T19:47:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 55,
+     "spike": 2.4,
+     "news": true,
+     "reaction": {
+      "symbol": "^GSPC",
+      "label": "S&P500",
+      "change": 1.6,
+      "unit": "%",
+      "z": 1.3,
+      "date": "2026-11-27"
+     },
+     "why": [
+      "큰 사건 단어 '대폭락'",
+      "S&P500 +1.6%"
+     ]
+    }
+   }
+  ],
+  "text": "[장 전 브리핑] 11-30 08:32\n요약: 알림 이슈 주의 2건\n평소보다 크게 움직인 지표 없음\n\n시장 · 전 거래일 대비\nS&P500 +1.6% · 11-27 기준\n나스닥 +2.31% · 11-27 기준\n달러 환율 −0.76% · 11-29 기준\n유가(WTI) +0.28% · 11-29 기준\n공포지수(VIX) −11.16% · 11-27 기준\n미국 10년 금리 +0.09%p · 11-27 기준\n\n주요 이슈 · 긴급·주의 먼저\n1. [주의] 증안펀드 가동 채비 ‘20조원’ 규모로 부상\n   언론사 4곳 · 선거·정치, 규제·정책\n   https://www.livebiz.today/news/articleView.html?idxno=207034\n2. [주의] [글로벌 비즈 브리핑] 트럼프 일가 가상자산 '월드리버티' 하루 새 반토...\n   언론사 2곳 · 선거·정치, 환율·달러, 증시 급변\n   https://www.pinpointnews.co.kr/news/articleView.html?idxno=509379\n3. [증시전망대] 증안펀드에 4900선 되찾은 코스피…젠슨 황 청문회·美 고...\n   언론사 10곳 · 선거·정치, 금리·통화\n   https://www.sentv.co.kr/article/view/sentv202611300004\n4. 李대통령 3주만에 지지율 36.3%로 하락…민주당 31.8%, 4년 10개월 만에 ...\n   언론사 12곳 · 선거·정치\n   http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233614\n5. 거래소 이사장 고사한 김용범…李대통령 \"증안펀드도 하자는 대로\"\n   언론사 4곳 · 선거·정치\n   https://www.seoul.co.kr/news/economy/2026/11/30/20261130031006?wlog_tag3=naver\n\n기사 제목과 시세를 정해진 규칙으로 모았습니다. 원인을 단정하지 않으며 매수·매도 권유가 아닙니다.",
   "delivered": false
  },
  "problems": []
