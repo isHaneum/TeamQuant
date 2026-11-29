@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-11-29T00:37:18.741Z",
+ "updatedAt": "2026-11-29T00:56:12.406Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -120,15 +120,15 @@
  ],
  "spikes": {
   "war": -0.5,
-  "politics": -1,
-  "rates": -0.3,
+  "politics": -0.9,
+  "rates": -0.2,
   "trade": 0,
   "fx": -0.2,
   "energy": -0.4,
   "market": -0.2,
   "credit": -0.3,
   "disaster": 0.4,
-  "policy": 0
+  "policy": 0.1
  },
  "rates": {
   "war": {
@@ -137,12 +137,12 @@
    "queries": 3
   },
   "politics": {
-   "rate": 0.3,
+   "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.2,
+   "rate": 2.4,
    "saturated": 0,
    "queries": 3
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 3.2,
+   "rate": 3.3,
    "saturated": 1,
    "queries": 3
   },
@@ -177,7 +177,7 @@
    "queries": 1
   },
   "policy": {
-   "rate": 1.7,
+   "rate": 2,
    "saturated": 0,
    "queries": 1
   }
@@ -185,11 +185,11 @@
  "issues": [
   {
    "id": "1nflm7t",
-   "title": "하마스 \"이스라엘, 최고지도자 마지막 생존 아들 암살 시도\"",
+   "title": "하마스 \"이스라엘, 지도자 아들 살해 시도했으나 실패\"…보복 예고?",
    "firstSeen": "2026-11-27T23:33:00.000Z",
    "lastSeen": "2026-11-28T08:38:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "count": 4,
+   "sources": 4,
    "topics": [
     "war"
    ],
@@ -225,7 +225,7 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 54,
+    "score": 51,
     "spike": 0,
     "news": true,
     "reaction": {
@@ -244,9 +244,9 @@
   },
   {
    "id": "5wm0gc",
-   "title": "10조 7,600억 원 증안펀드 가동 채비…공매도 금지엔 신중",
+   "title": "\"10조원으로 증시 안정? 100조원은 있어야\", 증안펀드 가동 채비",
    "firstSeen": "2026-11-28T23:26:00.000Z",
-   "lastSeen": "2026-11-29T00:20:00.000Z",
+   "lastSeen": "2026-11-29T00:46:00.000Z",
    "count": 4,
    "sources": 4,
    "topics": [
@@ -257,35 +257,35 @@
    ],
    "links": [
     {
+     "title": "당국, 증안펀드 확대 채비…공매도 금지엔 '신중'",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316478",
+     "host": "straightnews.co.kr",
+     "at": "2026-11-29T00:46:00.000Z"
+    },
+    {
      "title": "10조 원대 증안펀드 가동 채비…공매도 금지엔 당국 난색",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868403&plink=ORI&cooper=NAVER",
      "host": "news.sbs.co.kr",
      "at": "2026-11-29T00:20:00.000Z"
     },
     {
-     "title": "10조 증안펀드 가동 채비…“공매도 막아달라” 요구엔 당국 신중",
-     "link": "https://www.joongang.co.kr/article/25482823",
-     "host": "joongang.co.kr",
-     "at": "2026-11-28T23:41:00.000Z"
+     "title": "증시 안정 위해 10조원대 증안펀드 가동 논의…금융지주 증액 검토",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202611290910337298de3f0aa1be_7",
+     "host": "thepowernews.co.kr",
+     "at": "2026-11-29T00:14:00.000Z"
     },
     {
      "title": "\"10조원으로 증시 안정? 100조원은 있어야\", 증안펀드 가동 채비",
      "link": "http://www.metroseoul.co.kr/article/20261129500003",
      "host": "metroseoul.co.kr",
      "at": "2026-11-28T23:30:00.000Z"
-    },
-    {
-     "title": "10조 7,600억 원 증안펀드 가동 채비…공매도 금지엔 신중",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202611290005",
-     "host": "ikbc.co.kr",
-     "at": "2026-11-28T23:26:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 43,
-    "spike": 0,
+    "score": 44,
+    "spike": 0.1,
     "news": true,
     "reaction": {
      "symbol": "^KS11",
@@ -426,8 +426,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 0,
+    "score": 39,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -474,8 +474,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 37,
-    "spike": 0,
+    "score": 38,
+    "spike": 0.1,
     "news": true,
     "reaction": {
      "symbol": "^KS11",
@@ -516,7 +516,7 @@
     "level": "watch",
     "label": "참고",
     "score": 36,
-    "spike": 0,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -556,8 +556,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 34,
-    "spike": 0,
+    "score": 35,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -597,8 +597,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 34,
-    "spike": 0,
+    "score": 35,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -758,7 +758,7 @@
     "level": "watch",
     "label": "참고",
     "score": 20,
-    "spike": 0,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
@@ -770,62 +770,6 @@
     },
     "why": [
      "금 +2.94%"
-    ]
-   }
-  },
-  {
-   "id": "2igl3g",
-   "title": "10조원대 증안펀드 약정사 오늘 회동…출자 여력 점검",
-   "firstSeen": "2026-11-28T20:33:00.000Z",
-   "lastSeen": "2026-11-29T00:08:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "10조 원대 증안펀드 약정사 오늘 회동…출자 여력 점검",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868391&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-11-29T00:08:00.000Z"
-    },
-    {
-     "title": "증시 안전판 10조원대…증안펀드 실행력 시험대",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733323",
-     "host": "ebn.co.kr",
-     "at": "2026-11-28T23:16:00.000Z"
-    },
-    {
-     "title": "10조원대 증안펀드 약정사 오늘 회동…\"자금조달 방안 논의\"",
-     "link": "http://www.segyebiz.com/newsView/20261129501989?OutUrl=naver",
-     "host": "segyebiz.com",
-     "at": "2026-11-28T22:34:00.000Z"
-    },
-    {
-     "title": "10조원대 증안펀드 약정사 오늘 회동…출자 여력 점검",
-     "link": "https://www.yna.co.kr/view/AKR20261128037400002?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-11-28T20:33:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 18,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 4.34,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "코스피 +4.34%"
     ]
    }
   },
@@ -923,6 +867,44 @@
     },
     "why": [
      "미국 10년 금리 +0.09%p"
+    ]
+   }
+  },
+  {
+   "id": "cb7bc9",
+   "title": "이란 혁명수비대 “봉쇄 돌파는 되돌릴 수 없는 임무”…작전 개시 시점...",
+   "firstSeen": "2026-11-28T04:44:00.000Z",
+   "lastSeen": "2026-11-28T04:44:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "이란 혁명수비대 “봉쇄 돌파는 되돌릴 수 없는 임무”…작전 개시 시점...",
+     "link": "https://www.wikitree.co.kr/articles/1178585",
+     "host": "wikitree.co.kr",
+     "at": "2026-11-28T04:44:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 17,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 2.94,
+     "unit": "%",
+     "z": 1.9,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "금 +2.94%"
     ]
    }
   }
