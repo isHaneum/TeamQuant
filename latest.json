@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-11-29T08:47:43.734Z",
+ "updatedAt": "2026-11-29T09:13:44.163Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -86,9 +86,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-27",
-   "last": 3639.60009765625,
-   "change": 2.94,
-   "z": 1.9,
+   "last": 3668.5,
+   "change": 3.75,
+   "z": 2.4,
    "sd": 1.5507206150509518,
    "source": "Yahoo"
   },
@@ -119,35 +119,35 @@
   }
  ],
  "spikes": {
-  "war": -0.8,
-  "politics": -0.5,
-  "rates": -0.2,
-  "trade": -0.3,
+  "war": -0.9,
+  "politics": -0.4,
+  "rates": -0.1,
+  "trade": -0.2,
   "fx": -0.2,
   "energy": -0.7,
   "market": -0.6,
   "credit": -0.3,
   "disaster": 0,
-  "policy": 0
+  "policy": 0.1
  },
  "rates": {
   "war": {
-   "rate": 0.4,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.9,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.4,
+   "rate": 2.6,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3.7,
+   "rate": 3.8,
    "saturated": 1,
    "queries": 2
   },
@@ -177,7 +177,7 @@
    "queries": 1
   },
   "policy": {
-   "rate": 1.7,
+   "rate": 2,
    "saturated": 0,
    "queries": 1
   }
@@ -208,7 +208,7 @@
     "level": "watch",
     "label": "참고",
     "score": 36,
-    "spike": 0,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -248,8 +248,49 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 34,
-    "spike": 0,
+    "score": 35,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 4.34,
+     "unit": "%",
+     "z": 1.4,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "큰 사건 단어 '공매도 금지'",
+     "코스피 +4.34%"
+    ]
+   }
+  },
+  {
+   "id": "5wm0gc",
+   "title": "증안펀드 규모 20조원대로 커지나…공매도 금지엔 당국 난색",
+   "firstSeen": "2026-11-28T23:26:00.000Z",
+   "lastSeen": "2026-11-29T08:56:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "policy"
+   ],
+   "critical": [
+    "policy"
+   ],
+   "links": [
+    {
+     "title": "증안펀드 규모 20조원대로 커지나…공매도 금지엔 당국 난색",
+     "link": "https://www.donga.com/news/Economy/article/all/20261129/135110176/1",
+     "host": "donga.com",
+     "at": "2026-11-29T08:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 35,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -310,25 +351,26 @@
    "id": "w02vih",
    "title": "[투자전략]코스피 바닥 다지기…젠슨 황 청문회·증안펀드 주목",
    "firstSeen": "2026-11-27T21:02:00.000Z",
-   "lastSeen": "2026-11-29T08:00:00.000Z",
-   "count": 10,
-   "sources": 10,
+   "lastSeen": "2026-11-29T09:00:00.000Z",
+   "count": 13,
+   "sources": 13,
    "topics": [
-    "politics"
+    "politics",
+    "rates"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "[주간증시전망] '5천피' 재탈환 시도···증안펀드·젠슨 황 청문회 '변...",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644269",
+     "host": "seoulfn.com",
+     "at": "2026-11-29T09:00:00.000Z"
+    },
     {
      "title": "[주간 증시 전망대] 코스피 저점 탐색 구간 진입하나… 젠슨 황 청문회...",
      "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732303",
      "host": "the-biz.co.kr",
      "at": "2026-11-29T08:00:00.000Z"
-    },
-    {
-     "title": "[이번주 증시] 코스피 5000선 재도전…증안펀드·젠슨 황 '변수'",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102215",
-     "host": "newsian.co.kr",
-     "at": "2026-11-29T06:44:00.000Z"
     },
     {
      "title": "\"젠슨 황 美의회 청문회, 시장에 중대 시험대\"",
@@ -337,73 +379,16 @@
      "at": "2026-11-29T05:48:00.000Z"
     },
     {
-     "title": "이번 주 국내 증시, 젠슨 황 청문회에 촉각",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315355",
-     "host": "m.skyedaily.com",
-     "at": "2026-11-29T03:58:00.000Z"
+     "title": "美 증시, 12월 고용지표에 긴장…연준 금리 인상·젠슨 황 청문회 분수...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=848825",
+     "host": "jemin.com",
+     "at": "2026-11-29T05:08:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 26,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 4.34,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "코스피 +4.34%"
-    ]
-   }
-  },
-  {
-   "id": "1em3c08",
-   "title": "금융당국, 10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
-   "firstSeen": "2026-11-28T21:23:00.000Z",
-   "lastSeen": "2026-11-29T07:10:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "rates",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "변동금리 주담대 60% 넘는데… 당국, 10년 고정금리 키운다",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315378",
-     "host": "m.skyedaily.com",
-     "at": "2026-11-29T07:10:00.000Z"
-    },
-    {
-     "title": "‘10년 고정금리’ 주담대 확산되나…금융당국, 총량규제 제외 검토",
-     "link": "https://www.donga.com/news/Economy/article/all/20261129/135109383/1",
-     "host": "donga.com",
-     "at": "2026-11-29T06:59:00.000Z"
-    },
-    {
-     "title": "10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888362",
-     "host": "hansbiz.co.kr",
-     "at": "2026-11-29T06:54:00.000Z"
-    },
-    {
-     "title": "변동금리에 쏠린 주담대…금융위, '10년 고정금리' 늘리나",
-     "link": "https://news.tf.co.kr/read/economy/2394646.htm",
-     "host": "news.tf.co.kr",
-     "at": "2026-11-29T05:42:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
+    "score": 28,
     "spike": 0,
     "news": false,
     "reaction": {
@@ -416,118 +401,6 @@
     },
     "why": [
      "미국 10년 금리 +0.09%p"
-    ]
-   }
-  },
-  {
-   "id": "1fjbxnr",
-   "title": "\"폭락에도 美는 투자 열풍 여전…가계 금융자산 주식 비중 최대\"",
-   "firstSeen": "2026-11-28T16:26:00.000Z",
-   "lastSeen": "2026-11-29T08:40:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "AI 기술주 하락장에도 美 개미 '사자'…주식 비중 40% 돌파",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436072",
-     "host": "dailysportshankook.co.kr",
-     "at": "2026-11-29T08:40:00.000Z"
-    },
-    {
-     "title": "미국 증시 급락에도 가계 주식 비중 사상 최고…경제 전반에 자산가격 ...",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011128",
-     "host": "asiatoday.co.kr",
-     "at": "2026-11-29T05:02:00.000Z"
-    },
-    {
-     "title": "AI 기술주 급락에도 美증시로 돈 몰린다…가계 주식 비중 역대 최고",
-     "link": "https://view.asiae.co.kr/article/2026112909312860247",
-     "host": "view.asiae.co.kr",
-     "at": "2026-11-29T00:31:00.000Z"
-    },
-    {
-     "title": "가계 금융자산 중 美주식 40%…이달 주식형펀드 188조원 유입",
-     "link": "https://biz.sbs.co.kr/article_hub/20000349515?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-11-28T23:09:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 23,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 4.34,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "코스피 +4.34%"
-    ]
-   }
-  },
-  {
-   "id": "1yfjyn0",
-   "title": "상반기 14개였던 ‘황제주’ 4개로…하이닉스도 100만원선 ‘아슬’",
-   "firstSeen": "2026-11-28T21:10:00.000Z",
-   "lastSeen": "2026-11-29T08:34:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피 황제주 14개에서 4개로 급감…SK하이닉스마저 왕좌에서 내려오나...",
-     "link": "http://coinreaders.com/274336",
-     "host": "coinreaders.com",
-     "at": "2026-11-29T08:34:00.000Z"
-    },
-    {
-     "title": "급락장에 속속 내려놓는 왕관…황제주, 14개→4개 급감",
-     "link": "https://www.segye.com/newsView/20261129508815?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-11-29T07:42:00.000Z"
-    },
-    {
-     "title": "황제주 14개서 4개로 급감…불장 끝나자 100만원 고지도 흔들",
-     "link": "https://www.ajunews.com/view/20261129111608379",
-     "host": "ajunews.com",
-     "at": "2026-11-29T05:44:00.000Z"
-    },
-    {
-     "title": "황제주, 상반기 14개→4개…SK하이닉스도 위태",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261129131554Dtd",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-11-29T04:16:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 4.34,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "코스피 +4.34%"
     ]
    }
   },
@@ -568,210 +441,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 21,
+    "score": 28,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.94,
+     "change": 3.75,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.4,
      "date": "2026-11-27"
     },
     "why": [
-     "금 +2.94%"
-    ]
-   }
-  },
-  {
-   "id": "72j6uh",
-   "title": "증안펀드 가동 논의에 채권시장도 촉각…추가 출자 규모가 변수",
-   "firstSeen": "2026-11-28T21:20:00.000Z",
-   "lastSeen": "2026-11-29T08:06:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "증안펀드 꺼내든 금융당국… 이번 주 가동 여부 촉각",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315379",
-     "host": "m.skyedaily.com",
-     "at": "2026-11-29T08:06:00.000Z"
-    },
-    {
-     "title": "증안펀드로 돈 빨리나?...채권시장도 촉각",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/11/29/Z3VWZ4XKW5FW7DRAEAOBRP55PA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "host": "chosun.com",
-     "at": "2026-11-29T02:47:00.000Z"
-    },
-    {
-     "title": "[증안펀드 긴급 투입] 채권시장 촉각…추가 출자 규모 변수",
-     "link": "https://biz.sbs.co.kr/article_hub/20000349524?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-11-29T01:05:00.000Z"
-    },
-    {
-     "title": "증안펀드 가동 논의에 채권시장도 촉각…추가 출자 규모가 변수",
-     "link": "https://www.yna.co.kr/view/AKR20261128018400008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-11-28T21:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 8.8,
-     "unit": "bp",
-     "z": 1.5,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "미국 10년 금리 +0.09%p"
-    ]
-   }
-  },
-  {
-   "id": "1pfbv14",
-   "title": "국민연금 적립금 3개월 만에 202조원 사라지고, 수익률 '반토막'...어쩌...",
-   "firstSeen": "2026-11-28T21:04:00.000Z",
-   "lastSeen": "2026-11-29T02:40:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "국민연금 적립금 석달 만에 202조 증발…1663조7000억원",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451275",
-     "host": "jeonmin.co.kr",
-     "at": "2026-11-29T02:40:00.000Z"
-    },
-    {
-     "title": "국민연금 적립금 3개월 만에 202조원 사라지고, 수익률 '반토막'...어쩌...",
-     "link": "http://www.jbsori.com/news/articleView.html?idxno=18271",
-     "host": "jbsori.com",
-     "at": "2026-11-28T21:04:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 2.94,
-     "unit": "%",
-     "z": 1.9,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "금 +2.94%"
-    ]
-   }
-  },
-  {
-   "id": "3zzo5e",
-   "title": "삼전닉스 주춤하자 중소형주 '선전'…헬스케어·소비재 수익률↑",
-   "firstSeen": "2026-11-28T21:30:00.000Z",
-   "lastSeen": "2026-11-29T01:48:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "삼전닉스 '주춤' 중소형주 '선전'…헬스케어 12%대 수익률",
-     "link": "https://biz.sbs.co.kr/article_hub/20000349527?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-11-29T01:48:00.000Z"
-    },
-    {
-     "title": "삼전닉스 주춤하자 중소형주 '선전'…헬스케어·소비재 수익률↑",
-     "link": "https://www.yna.co.kr/view/AKR20261128021300008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-11-28T21:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 2.94,
-     "unit": "%",
-     "z": 1.9,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "금 +2.94%"
-    ]
-   }
-  },
-  {
-   "id": "53k90t",
-   "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대",
-   "firstSeen": "2026-11-28T22:02:00.000Z",
-   "lastSeen": "2026-11-29T07:56:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "trade",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "젠슨 황의 복귀, 미국의 권력과 자본을 묻다",
-     "link": "http://www.samdailbo.com/news/articleView.html?idxno=273306",
-     "host": "samdailbo.com",
-     "at": "2026-11-29T07:56:00.000Z"
-    },
-    {
-     "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447065",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-11-28T22:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 2.94,
-     "unit": "%",
-     "z": 1.9,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "금 +2.94%"
+     "금 +3.75%(평소의 2.4배)"
     ]
    }
   },
@@ -804,19 +486,153 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 20,
+    "score": 28,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 3.75,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "금 +3.75%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "1pfbv14",
+   "title": "국민연금 적립금 3개월 만에 202조원 사라지고, 수익률 '반토막'...어쩌...",
+   "firstSeen": "2026-11-28T21:04:00.000Z",
+   "lastSeen": "2026-11-29T02:40:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "국민연금 적립금 석달 만에 202조 증발…1663조7000억원",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451275",
+     "host": "jeonmin.co.kr",
+     "at": "2026-11-29T02:40:00.000Z"
+    },
+    {
+     "title": "국민연금 적립금 3개월 만에 202조원 사라지고, 수익률 '반토막'...어쩌...",
+     "link": "http://www.jbsori.com/news/articleView.html?idxno=18271",
+     "host": "jbsori.com",
+     "at": "2026-11-28T21:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.94,
+     "change": 3.75,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.4,
      "date": "2026-11-27"
     },
     "why": [
-     "금 +2.94%"
+     "금 +3.75%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "3zzo5e",
+   "title": "삼전닉스 주춤하자 중소형주 '선전'…헬스케어·소비재 수익률↑",
+   "firstSeen": "2026-11-28T21:30:00.000Z",
+   "lastSeen": "2026-11-29T01:48:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "삼전닉스 '주춤' 중소형주 '선전'…헬스케어 12%대 수익률",
+     "link": "https://biz.sbs.co.kr/article_hub/20000349527?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-11-29T01:48:00.000Z"
+    },
+    {
+     "title": "삼전닉스 주춤하자 중소형주 '선전'…헬스케어·소비재 수익률↑",
+     "link": "https://www.yna.co.kr/view/AKR20261128021300008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-11-28T21:30:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 3.75,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "금 +3.75%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "53k90t",
+   "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대",
+   "firstSeen": "2026-11-28T22:02:00.000Z",
+   "lastSeen": "2026-11-29T07:56:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "trade",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "젠슨 황의 복귀, 미국의 권력과 자본을 묻다",
+     "link": "http://www.samdailbo.com/news/articleView.html?idxno=273306",
+     "host": "samdailbo.com",
+     "at": "2026-11-29T07:56:00.000Z"
+    },
+    {
+     "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447065",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-11-28T22:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 3.75,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "금 +3.75%(평소의 2.4배)"
     ]
    }
   },
@@ -848,75 +664,176 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 20,
+    "score": 27,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.94,
+     "change": 3.75,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.4,
      "date": "2026-11-27"
     },
     "why": [
-     "금 +2.94%"
+     "금 +3.75%(평소의 2.4배)"
     ]
    }
   },
   {
-   "id": "191rjjq",
-   "title": "개미 투자자 10명 중 7명 물렸는데…\"그래도 오르겠지\" 힘받는 바닥론",
-   "firstSeen": "2026-11-28T12:37:00.000Z",
-   "lastSeen": "2026-11-29T08:00:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "id": "48qo3r",
+   "title": "[글로벌 주간 브리핑] AI 거품론에 흔들린 증시…반도체 규제·유가 불안...",
+   "firstSeen": "2026-11-28T05:02:00.000Z",
+   "lastSeen": "2026-11-28T23:28:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "politics"
+    "energy",
+    "policy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "韓 개미 10명 중 7명 돈 잃고도…“1년 뒤엔 오른다” 반등 기대감 여전",
-     "link": "https://www.etnews.com/20261129000086",
-     "host": "etnews.com",
-     "at": "2026-11-29T08:00:00.000Z"
-    },
-    {
-     "title": "그렇게 돈 잃고도?…개미 10명 중 7명 손실, 1년 뒤 주가 전망 물었더니",
-     "link": "https://view.asiae.co.kr/article/2026112914180630613",
-     "host": "view.asiae.co.kr",
-     "at": "2026-11-29T05:22:00.000Z"
-    },
-    {
-     "title": "개미 10명 중 7명 '피눈물'…코스피 전망 물었더니 '의외의 결과'",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01784326645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-11-28T14:12:00.000Z"
-    },
-    {
-     "title": "개미 투자자 10명 중 7명 물렸는데…\"그래도 오르겠지\" 힘받는 바닥론",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611280048&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-11-28T13:35:00.000Z"
+     "title": "[글로벌 주간 브리핑] AI 거품론에 흔들린 증시…반도체 규제·유가 불안...",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321183",
+     "host": "wolyo.co.kr",
+     "at": "2026-11-28T23:28:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 0,
+    "score": 25,
+    "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 4.34,
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 3.75,
      "unit": "%",
-     "z": 1.4,
+     "z": 2.4,
      "date": "2026-11-27"
     },
     "why": [
-     "코스피 +4.34%"
+     "금 +3.75%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "18k87y9",
+   "title": "IEA 사무총장 \"유럽 혹한 땐 에너지값 더 뛴다\"…英 요금 26%↑",
+   "firstSeen": "2026-11-29T07:17:00.000Z",
+   "lastSeen": "2026-11-29T07:17:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "fx",
+    "energy",
+    "market",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "IEA 사무총장 \"유럽 혹한 땐 에너지값 더 뛴다\"…英 요금 26%↑",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01840086645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-11-29T07:17:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 25,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 3.75,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "금 +3.75%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "meunca",
+   "title": "\"원유 공급 전망 지나치게 낙관적\" 경고 잇따라",
+   "firstSeen": "2026-11-28T17:56:00.000Z",
+   "lastSeen": "2026-11-28T17:56:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"원유 공급 전망 지나치게 낙관적\" 경고 잇따라",
+     "link": "https://www.fnnews.com/news/202611290216391181",
+     "host": "fnnews.com",
+     "at": "2026-11-28T17:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 24,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 3.75,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "금 +3.75%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "5nl8l0",
+   "title": "젠슨 황 사태로 中 AI 개발 느려지나[차이나는 중국]",
+   "firstSeen": "2026-11-28T19:02:00.000Z",
+   "lastSeen": "2026-11-28T21:00:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "젠슨 황 사태로 中 AI 개발 느려지나[차이나는 중국]",
+     "link": "https://www.mt.co.kr/opinion/2026/11/29/2026112616234550020",
+     "host": "mt.co.kr",
+     "at": "2026-11-28T21:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 24,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 3.75,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "금 +3.75%(평소의 2.4배)"
     ]
    }
   }
