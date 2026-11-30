@@ -1,7 +1,7 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-11-30T13:07:58.591Z",
- "mode": "briefing",
+ "updatedAt": "2026-11-30T13:16:00.275Z",
+ "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
   {
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 1330.97998046875,
-   "change": -0.93,
-   "z": -1.5,
+   "last": 1329.8499755859375,
+   "change": -1.02,
+   "z": -1.7,
    "sd": 0.615336549969265,
    "source": "Yahoo"
   },
@@ -74,8 +74,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 83.80999755859375,
-   "change": 0.88,
+   "last": 83.91000366210938,
+   "change": 1,
    "z": 0.3,
    "sd": 2.8687688848100676,
    "source": "Yahoo"
@@ -86,8 +86,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 3676.5,
-   "change": 1.01,
+   "last": 3672.5,
+   "change": 0.9,
    "z": 0.6,
    "sd": 1.6050143102350918,
    "source": "Yahoo"
@@ -98,8 +98,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 23.489999771118164,
-   "change": -1.34,
+   "last": 23.530000686645508,
+   "change": -1.18,
    "z": -0.1,
    "sd": 13.098389823983515,
    "source": "Yahoo",
@@ -121,14 +121,14 @@
  "spikes": {
   "war": -0.4,
   "politics": -0.3,
-  "rates": -1,
-  "trade": -0.2,
+  "rates": -1.2,
+  "trade": -0.4,
   "fx": -0.1,
   "energy": -0.5,
   "market": -0.7,
   "credit": -0.3,
   "disaster": 0,
-  "policy": -0.1
+  "policy": -0.3
  },
  "rates": {
   "war": {
@@ -142,12 +142,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 0.8,
+   "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3.7,
+   "rate": 3.5,
    "saturated": 1,
    "queries": 2
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 2.2,
+   "rate": 2.1,
    "saturated": 0,
    "queries": 3
   },
@@ -177,12 +177,71 @@
    "queries": 1
   },
   "policy": {
-   "rate": 1.3,
+   "rate": 1,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
+  {
+   "id": "1ja7pip",
+   "title": "아덴 코앞까지 밀고 온 후티 반군, 사우디가 꺼낸 '내일 종전' 카드",
+   "firstSeen": "2026-11-29T21:10:00.000Z",
+   "lastSeen": "2026-11-30T06:06:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "파키스탄, 사우디에 파병...후티 반군 공격에 '공동방위조약' 가동",
+     "link": "https://www.hankookilbo.com/news/article/A2026113009450002320?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-11-30T06:06:00.000Z"
+    },
+    {
+     "title": "후티, 사우디 제다 등 5곳 타격…사우디는 24곳 공격",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888746",
+     "host": "newsis.com",
+     "at": "2026-11-30T04:45:00.000Z"
+    },
+    {
+     "title": "후티 반군 \"사우디 제다항·가스 시설 공격\"…사우디도 보복 공습",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=580695&class=42&grp=",
+     "host": "joseilbo.com",
+     "at": "2026-11-30T01:22:00.000Z"
+    },
+    {
+     "title": "아덴 코앞까지 밀고 온 후티 반군, 사우디가 꺼낸 '내일 종전' 카드",
+     "link": "https://www.g-enews.com/view.php?ud=202611300549193685fda4f5ab74_1",
+     "host": "g-enews.com",
+     "at": "2026-11-29T21:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 48,
+    "spike": 0,
+    "news": true,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -1.02,
+     "unit": "%",
+     "z": -1.7,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "달러 환율 −1.02%"
+    ]
+   }
+  },
   {
    "id": "1mp3zoo",
    "title": "한국거래소, 코스피 매수 사이드카 발동...올해 30번째",
@@ -275,65 +334,6 @@
     "why": [
      "큰 사건 단어 '공매도 금지'",
      "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "1ja7pip",
-   "title": "아덴 코앞까지 밀고 온 후티 반군, 사우디가 꺼낸 '내일 종전' 카드",
-   "firstSeen": "2026-11-29T21:10:00.000Z",
-   "lastSeen": "2026-11-30T06:06:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "파키스탄, 사우디에 파병...후티 반군 공격에 '공동방위조약' 가동",
-     "link": "https://www.hankookilbo.com/news/article/A2026113009450002320?did=NA",
-     "host": "hankookilbo.com",
-     "at": "2026-11-30T06:06:00.000Z"
-    },
-    {
-     "title": "후티, 사우디 제다 등 5곳 타격…사우디는 24곳 공격",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888746",
-     "host": "newsis.com",
-     "at": "2026-11-30T04:45:00.000Z"
-    },
-    {
-     "title": "후티 반군 \"사우디 제다항·가스 시설 공격\"…사우디도 보복 공습",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=580695&class=42&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-11-30T01:22:00.000Z"
-    },
-    {
-     "title": "아덴 코앞까지 밀고 온 후티 반군, 사우디가 꺼낸 '내일 종전' 카드",
-     "link": "https://www.g-enews.com/view.php?ud=202611300549193685fda4f5ab74_1",
-     "host": "g-enews.com",
-     "at": "2026-11-29T21:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 45,
-    "spike": 0,
-    "news": true,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.93,
-     "unit": "%",
-     "z": -1.5,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "달러 환율 −0.93%"
     ]
    }
   },
@@ -853,6 +853,62 @@
    }
   },
   {
+   "id": "124djoc",
+   "title": "코스피, 6.21% 급등하며 5200선 회복...증안펀드 확대·외국인 2조8000억원...",
+   "firstSeen": "2026-11-30T05:00:00.000Z",
+   "lastSeen": "2026-11-30T13:10:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[마감시황] 코스피, 외국인 매수에 6.21% 급등…5200선 회복",
+     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80045",
+     "host": "hanyangeconomy.com",
+     "at": "2026-11-30T13:10:00.000Z"
+    },
+    {
+     "title": "[증시 인싸잇] 코스피 6.21% 폭등... 외국인 2.9조 원 순매수에 5200선 탈...",
+     "link": "https://www.mediawatch.kr/news/article.html?no=261938",
+     "host": "mediawatch.kr",
+     "at": "2026-11-30T09:10:00.000Z"
+    },
+    {
+     "title": "코스피 6.21% 급등해 5221선…외국인 2조8791억원 순매수",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294022",
+     "host": "goodkyung.com",
+     "at": "2026-11-30T08:52:00.000Z"
+    },
+    {
+     "title": "[마감시황] 코스피, 외국인 2.9조원 순매수에 6.21% 급등... 5200선 회복",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204320",
+     "host": "meconomynews.com",
+     "at": "2026-11-30T08:06:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 6.21,
+     "unit": "%",
+     "z": 2,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "코스피 +6.21%(평소의 2배)"
+    ]
+   }
+  },
+  {
    "id": "11izjyd",
    "title": "23개월 만에 꺾인 낸드값...D램 상승폭도 둔화",
    "firstSeen": "2026-11-30T10:26:00.000Z",
@@ -893,63 +949,6 @@
     "level": "watch",
     "label": "참고",
     "score": 30,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "67sp2t",
-   "title": "이란 안보수장 \"전쟁 재개하면 중동 美 데이터센터 겨냥\"",
-   "firstSeen": "2026-11-30T06:30:00.000Z",
-   "lastSeen": "2026-11-30T12:31:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프, 전쟁 재개하면 美 대공황 온다?…이란이 새로 겨냥한 곳은 [핫...",
-     "link": "https://nownews.seoul.co.kr/news/newsView.php?id=20261130601024&wlog_tag3=naver",
-     "host": "nownews.seoul.co.kr",
-     "at": "2026-11-30T12:31:00.000Z"
-    },
-    {
-     "title": "이란 \"美 경제 심장 타격할 것\"…AI 데이터센터 공격 위협",
-     "link": "https://www.ajunews.com/view/20261130172049941",
-     "host": "ajunews.com",
-     "at": "2026-11-30T08:26:00.000Z"
-    },
-    {
-     "title": "이란 안보수장 \"美 전쟁 땐 AI 데이터센터 공격…대공황보다 큰 위기\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003889055",
-     "host": "newsis.com",
-     "at": "2026-11-30T07:21:00.000Z"
-    },
-    {
-     "title": "이란 안보수장 \"전쟁 재개하면 중동 美 데이터센터 겨냥\"",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904961",
-     "host": "newsworks.co.kr",
-     "at": "2026-11-30T06:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 27,
     "spike": 0,
     "news": false,
     "reaction": {
