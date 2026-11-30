@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-11-30T22:47:48.978Z",
+ "updatedAt": "2026-11-30T23:13:01.521Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -9,10 +9,10 @@
    "label": "코스피",
    "unit": "%",
    "available": true,
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "last": 5221.17,
-   "change": 6.21,
-   "z": 2,
+   "change": 0,
+   "z": 0,
    "sd": 3.0493584024647196,
    "source": "네이버 현재가",
    "live": false,
@@ -23,10 +23,10 @@
    "label": "코스닥",
    "unit": "%",
    "available": true,
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "last": 736.55,
-   "change": 3.89,
-   "z": 1.3,
+   "change": 0,
+   "z": 0,
    "sd": 2.8996843406782933,
    "source": "네이버 현재가",
    "live": false,
@@ -64,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 1325.18994140625,
-   "change": -1.37,
-   "z": -2.2,
+   "last": 1324.719970703125,
+   "change": -1.4,
+   "z": -2.3,
    "sd": 0.615336549969265,
    "source": "Yahoo"
   },
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 82.51000213623047,
-   "change": -0.69,
+   "last": 82.54000091552734,
+   "change": -0.65,
    "z": -0.2,
    "sd": 2.8687688848100676,
    "source": "Yahoo"
@@ -88,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 3653.199951171875,
-   "change": 0.37,
+   "last": 3653.800048828125,
+   "change": 0.39,
    "z": 0.2,
    "sd": 1.6050143102350918,
    "source": "Yahoo"
@@ -121,35 +121,35 @@
   }
  ],
  "spikes": {
-  "war": 0.3,
-  "politics": 0.8,
-  "rates": 1.1,
-  "trade": 0.2,
+  "war": 0.4,
+  "politics": 1.2,
+  "rates": 1.3,
+  "trade": 0.3,
   "fx": -0.1,
   "energy": 2.2,
   "market": 0.9,
   "credit": 0,
   "disaster": 0,
-  "policy": 0.5
+  "policy": 0.8
  },
  "rates": {
   "war": {
-   "rate": 1.6,
+   "rate": 1.7,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 2.4,
+   "rate": 2.9,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 4.8,
+   "rate": 5.1,
    "saturated": 1,
    "queries": 3
   },
   "trade": {
-   "rate": 4.3,
+   "rate": 4.5,
    "saturated": 1,
    "queries": 2
   },
@@ -179,7 +179,7 @@
    "queries": 1
   },
   "policy": {
-   "rate": 2.3,
+   "rate": 2.7,
    "saturated": 0,
    "queries": 1
   }
@@ -221,201 +221,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 54,
-    "spike": 0.3,
+    "score": 57,
+    "spike": 0.4,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -1.37,
+     "change": -1.4,
      "unit": "%",
-     "z": -2.2,
+     "z": -2.3,
      "date": "2026-11-30"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "달러 환율 −1.37%(평소의 2.2배)"
-    ]
-   }
-  },
-  {
-   "id": "1tmh7bn",
-   "title": "한국거래소, 코스피 매수 사이드카 발동...올해 30번째",
-   "firstSeen": "2026-11-30T04:28:00.000Z",
-   "lastSeen": "2026-11-30T04:28:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "한국거래소, 코스피 매수 사이드카 발동...올해 30번째",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509549",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-11-30T04:28:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 50,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "큰 사건 단어 '사이드카'",
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "11crogq",
-   "title": "[기획] 증시 급락에 공매도 금지론 부상",
-   "firstSeen": "2026-11-30T13:20:00.000Z",
-   "lastSeen": "2026-11-30T13:20:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market",
-    "policy"
-   ],
-   "critical": [
-    "policy"
-   ],
-   "links": [
-    {
-     "title": "[기획] 증시 급락에 공매도 금지론 부상",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669084",
-     "host": "kfenews.co.kr",
-     "at": "2026-11-30T13:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 50,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "큰 사건 단어 '공매도 금지'",
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "1e6ggsi",
-   "title": "AI주, 저가매수세에 강세...앤트로픽 16% 급등 [데일리국제금융]",
-   "firstSeen": "2026-11-30T11:15:00.000Z",
-   "lastSeen": "2026-11-30T22:41:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시, AI주 강세 지속에 상승…앤트로픽 15%대 '급등'",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=580774&class=53&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-11-30T22:41:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, AI주 강세 앤트로픽 급등·나스닥 1.45%↑...국제유가 하락 W...",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59401",
-     "host": "public25.com",
-     "at": "2026-11-30T22:30:00.000Z"
-    },
-    {
-     "title": "[뉴욕증시] AI주 반등 지속, '속슬' 8%↑·앤트로픽 16%↑···황의 입 '...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644411",
-     "host": "seoulfn.com",
-     "at": "2026-11-30T21:58:00.000Z"
-    },
-    {
-     "title": "[美 시황] 앤트로픽 16% 급등…AI주 랠리에 나스닥 1.45%↑",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304126",
-     "host": "financialpost.co.kr",
-     "at": "2026-11-30T21:50:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 48,
-    "spike": 2.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "4sh9ro",
-   "title": "[집중진단] 공매도 금지 빠진 채 '증안펀드' 납입 시작…2.9조 매수한 외...",
-   "firstSeen": "2026-11-30T10:14:00.000Z",
-   "lastSeen": "2026-11-30T10:14:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "policy"
-   ],
-   "critical": [
-    "policy"
-   ],
-   "links": [
-    {
-     "title": "[집중진단] 공매도 금지 빠진 채 '증안펀드' 납입 시작…2.9조 매수한 외...",
-     "link": "https://biz.sbs.co.kr/article_hub/20000349731?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-11-30T10:14:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 47,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "큰 사건 단어 '공매도 금지'",
-     "코스피 +6.21%(평소의 2배)"
+     "달러 환율 −1.4%(평소의 2.3배)"
     ]
    }
   },
@@ -454,172 +273,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 45,
+    "score": 46,
     "spike": 2.2,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -1.37,
+     "change": -1.4,
      "unit": "%",
-     "z": -2.2,
+     "z": -2.3,
      "date": "2026-11-30"
     },
     "why": [
-     "달러 환율 −1.37%(평소의 2.2배)"
-    ]
-   }
-  },
-  {
-   "id": "10ngny5",
-   "title": "디지털뱅크런 대비 금융당국 합동훈련…위기 대응체계 점검",
-   "firstSeen": "2026-11-30T07:39:00.000Z",
-   "lastSeen": "2026-11-30T07:39:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "credit"
-   ],
-   "critical": [
-    "credit"
-   ],
-   "links": [
-    {
-     "title": "디지털뱅크런 대비 금융당국 합동훈련…위기 대응체계 점검",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1732958",
-     "host": "ebn.co.kr",
-     "at": "2026-11-30T07:39:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 43,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "큰 사건 단어 '뱅크런'",
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "15bamgj",
-   "title": "[도쿄증시-마감] AI·반도체주 강세에 닛케이 6만선 회복",
-   "firstSeen": "2026-11-30T07:32:00.000Z",
-   "lastSeen": "2026-11-30T22:46:00.000Z",
-   "count": 21,
-   "sources": 20,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시, AI주 강세 지속에 상승…나스닥 1.45%↑",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871067&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-11-30T22:46:00.000Z"
-    },
-    {
-     "title": "[속보]뉴욕증시 3대 지수 동반 상승…앤트로픽 15.86% 급등, AI 기술주 반...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632111",
-     "host": "cbci.co.kr",
-     "at": "2026-11-30T22:44:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, AI 기술주 강세에 일제히 상승...앤트로픽 16% 급등",
-     "link": "https://www.m-economynews.com/news/article.html?no=73777",
-     "host": "m-economynews.com",
-     "at": "2026-11-30T22:44:00.000Z"
-    },
-    {
-     "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 관련주 강세 지속...나스닥 1.5%↑",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147706",
-     "host": "opinionnews.co.kr",
-     "at": "2026-11-30T22:42:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 42,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "w18np5",
-   "title": "블룸버그 \"코스피 폭등락, 닷컴버블 보다 커…韓 시장 외국인에 외면\"",
-   "firstSeen": "2026-11-30T00:02:00.000Z",
-   "lastSeen": "2026-11-30T04:36:00.000Z",
-   "count": 11,
-   "sources": 11,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "\"닷컴버블 때보다 더 출렁였다\"…블룸버그가 주목한 코스피 폭등락",
-     "link": "https://view.asiae.co.kr/article/2026113011172271692",
-     "host": "view.asiae.co.kr",
-     "at": "2026-11-30T04:36:00.000Z"
-    },
-    {
-     "title": "블룸버그 \"올해 코스피 변동성, 닷컴버블 붕괴 때보다 커\"",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269293",
-     "host": "whitepaper.co.kr",
-     "at": "2026-11-30T02:38:00.000Z"
-    },
-    {
-     "title": "“요즘 韓 증시, 美 닷컴버블 붕괴 때보다 변동성 커”...외신도 코스피...",
-     "link": "https://www.sedaily.com/article/20120579?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-11-30T01:47:00.000Z"
-    },
-    {
-     "title": "코스피, 왜 출렁였나 보니…'닷컴버블'보다 변동성 커",
-     "link": "https://www.nocutnews.co.kr/news/6614380?utm_source=naver&utm_medium=article&utm_campaign=20261130103212",
-     "host": "nocutnews.co.kr",
-     "at": "2026-11-30T01:33:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 42,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "코스피 +6.21%(평소의 2배)"
+     "달러 환율 −1.4%(평소의 2.3배)"
     ]
    }
   },
@@ -627,20 +293,25 @@
    "id": "f6e5pp",
    "title": "美, 미중 정상회담 앞두고 자국 기업에 ‘중국 사업 주의보’",
    "firstSeen": "2026-11-30T21:19:00.000Z",
-   "lastSeen": "2026-11-30T22:44:00.000Z",
+   "lastSeen": "2026-11-30T23:03:00.000Z",
    "count": 5,
    "sources": 5,
    "topics": [
-    "war",
     "politics"
    ],
    "critical": [],
    "links": [
     {
-     "title": "미중, 정상외교 속 '기술·통상 전쟁' 격화…美 중국 주의보·中 로봇 수...",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000021",
-     "host": "asiatoday.co.kr",
-     "at": "2026-11-30T22:44:00.000Z"
+     "title": "미·중 정상회담 2주 앞둔 美, \"중국 내 사업 위험 커졌다\"며 주의보 발...",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=580779&class=42&grp=",
+     "host": "joseilbo.com",
+     "at": "2026-11-30T23:03:00.000Z"
+    },
+    {
+     "title": "미, 미중정상회담 2주 앞두고 자국 기업에 '중국 주의보' 발령",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871070&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-11-30T22:50:00.000Z"
     },
     {
      "title": "트럼프 행정부, 자국 기업에 \"중국 사업 위험 커졌다\" 경고",
@@ -653,30 +324,81 @@
      "link": "https://www.fnnews.com/news/202612010720305264",
      "host": "fnnews.com",
      "at": "2026-11-30T22:25:00.000Z"
-    },
-    {
-     "title": "미중 정상회담 2주 앞두고…美, 자국 기업에 ‘중국 경계령’",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562374",
-     "host": "ichannela.com",
-     "at": "2026-11-30T22:14:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
-    "spike": 0.8,
+    "score": 44,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -1.37,
+     "change": -1.4,
      "unit": "%",
-     "z": -2.2,
+     "z": -2.3,
      "date": "2026-11-30"
     },
     "why": [
-     "달러 환율 −1.37%(평소의 2.2배)"
+     "달러 환율 −1.4%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "67sp2t",
+   "title": "이란 안보수장 \"전쟁 재개하면 중동 美 데이터센터 겨냥\"",
+   "firstSeen": "2026-11-30T06:30:00.000Z",
+   "lastSeen": "2026-11-30T12:31:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프, 전쟁 재개하면 美 대공황 온다?…이란이 새로 겨냥한 곳은 [핫...",
+     "link": "https://nownews.seoul.co.kr/news/newsView.php?id=20261130601024&wlog_tag3=naver",
+     "host": "nownews.seoul.co.kr",
+     "at": "2026-11-30T12:31:00.000Z"
+    },
+    {
+     "title": "이란 \"美 경제 심장 타격할 것\"…AI 데이터센터 공격 위협",
+     "link": "https://www.ajunews.com/view/20261130172049941",
+     "host": "ajunews.com",
+     "at": "2026-11-30T08:26:00.000Z"
+    },
+    {
+     "title": "이란 안보수장 \"美 전쟁 땐 AI 데이터센터 공격…대공황보다 큰 위기\"",
+     "link": "https://www.newsis.com/view/NISX20261130_0003889055",
+     "host": "newsis.com",
+     "at": "2026-11-30T07:21:00.000Z"
+    },
+    {
+     "title": "이란 안보수장 \"전쟁 재개하면 중동 美 데이터센터 겨냥\"",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904961",
+     "host": "newsworks.co.kr",
+     "at": "2026-11-30T06:30:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 41,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -1.4,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "달러 환율 −1.4%(평소의 2.3배)"
     ]
    }
   },
@@ -706,19 +428,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
+    "score": 40,
     "spike": 2.2,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -1.37,
+     "change": -1.4,
      "unit": "%",
-     "z": -2.2,
+     "z": -2.3,
      "date": "2026-11-30"
     },
     "why": [
-     "달러 환율 −1.37%(평소의 2.2배)"
+     "달러 환율 −1.4%(평소의 2.3배)"
     ]
    }
   },
@@ -746,19 +468,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
+    "score": 40,
     "spike": 2.2,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -1.37,
+     "change": -1.4,
      "unit": "%",
-     "z": -2.2,
+     "z": -2.3,
      "date": "2026-11-30"
     },
     "why": [
-     "달러 환율 −1.37%(평소의 2.2배)"
+     "달러 환율 −1.4%(평소의 2.3배)"
     ]
    }
   },
@@ -785,19 +507,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
+    "score": 40,
     "spike": 2.2,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -1.37,
+     "change": -1.4,
      "unit": "%",
-     "z": -2.2,
+     "z": -2.3,
      "date": "2026-11-30"
     },
     "why": [
-     "달러 환율 −1.37%(평소의 2.2배)"
+     "달러 환율 −1.4%(평소의 2.3배)"
     ]
    }
   },
@@ -824,31 +546,30 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
+    "score": 40,
     "spike": 2.2,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -1.37,
+     "change": -1.4,
      "unit": "%",
-     "z": -2.2,
+     "z": -2.3,
      "date": "2026-11-30"
     },
     "why": [
-     "달러 환율 −1.37%(평소의 2.2배)"
+     "달러 환율 −1.4%(평소의 2.3배)"
     ]
    }
   },
   {
-   "id": "1g8vyp9",
-   "title": "[서학개미 레이더] 마이크론 주가 4.3%↑…엔비디아만 GB300에 발목",
-   "firstSeen": "2026-11-30T12:28:00.000Z",
-   "lastSeen": "2026-11-30T12:28:00.000Z",
+   "id": "137qiv3",
+   "title": "하이라이스에 고기 뺐다…‘세 끼 5000원’ 日교도소 특단의 대책",
+   "firstSeen": "2026-11-30T21:52:00.000Z",
+   "lastSeen": "2026-11-30T21:52:00.000Z",
    "count": 1,
    "sources": 1,
    "topics": [
-    "rates",
     "fx",
     "energy",
     "market"
@@ -856,28 +577,328 @@
    "critical": [],
    "links": [
     {
-     "title": "[서학개미 레이더] 마이크론 주가 4.3%↑…엔비디아만 GB300에 발목",
-     "link": "http://coinreaders.com/274579",
-     "host": "coinreaders.com",
-     "at": "2026-11-30T12:28:00.000Z"
+     "title": "하이라이스에 고기 뺐다…‘세 끼 5000원’ 日교도소 특단의 대책",
+     "link": "https://www.joongang.co.kr/article/25483438",
+     "host": "joongang.co.kr",
+     "at": "2026-11-30T21:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -1.4,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "달러 환율 −1.4%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "ke7wcr",
+   "title": "달러 절상 속...금값·은값·유가 '하락', 비트코인 & 암호화폐주 '뚝'",
+   "firstSeen": "2026-11-30T22:38:00.000Z",
+   "lastSeen": "2026-11-30T22:38:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "fx",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "달러 절상 속...금값·은값·유가 '하락', 비트코인 & 암호화폐주 '뚝'",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173649",
+     "host": "choicenews.co.kr",
+     "at": "2026-11-30T22:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -1.4,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "달러 환율 −1.4%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "la6xi",
+   "title": "[글로벌 마켓시황] 3대 지수 일제히 상승…추수감사절 연휴 견조한 소비...",
+   "firstSeen": "2026-11-30T23:10:00.000Z",
+   "lastSeen": "2026-11-30T23:10:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "fx",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[글로벌 마켓시황] 3대 지수 일제히 상승…추수감사절 연휴 견조한 소비...",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870914&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-11-30T23:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -1.4,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "달러 환율 −1.4%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "1cjsuhc",
+   "title": "코스피 6% 급등에 환율 13원 ‘뚝’…한 달여 만에 ‘최저’",
+   "firstSeen": "2026-11-30T06:54:00.000Z",
+   "lastSeen": "2026-11-30T10:42:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "‘외인 2.8조 베팅’에 삼전·닉스 급등…코스피 4거래일 만에 ‘5천피’...",
+     "link": "https://www.globalepic.co.kr/view.php?ud=2026113019370991707cc35ccc5c_29",
+     "host": "globalepic.co.kr",
+     "at": "2026-11-30T10:42:00.000Z"
+    },
+    {
+     "title": "[외환-마감] 코스피 급등·네고 물량에 1,320원대로…한 달 만에 최저",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447292",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-11-30T09:20:00.000Z"
+    },
+    {
+     "title": "원·달러 환율, 코스피 급등에 13.1원 급락...원·엔 환율 19년 만에 '최...",
+     "link": "https://www.betanews.net/article/view/beta202611300154",
+     "host": "betanews.net",
+     "at": "2026-11-30T08:56:00.000Z"
+    },
+    {
+     "title": "코스피 6% 급등에 환율 13원 ‘뚝’…한 달여 만에 ‘최저’",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03362006645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-11-30T07:42:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 39,
-    "spike": 2.2,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -1.37,
+     "change": -1.4,
      "unit": "%",
-     "z": -2.2,
+     "z": -2.3,
      "date": "2026-11-30"
     },
     "why": [
-     "달러 환율 −1.37%(평소의 2.2배)"
+     "달러 환율 −1.4%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "1rwsuib",
+   "title": "[천지일보 이슈종합] 전국법관대표회의 조희대 탄핵 반대·사법권 독립...",
+   "firstSeen": "2026-11-30T22:02:00.000Z",
+   "lastSeen": "2026-11-30T22:44:00.000Z",
+   "count": 4,
+   "sources": 3,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[동북아 정세브리핑] 김정은 첫 국빈 방중…G20 앞두고 북중 밀착, 대만...",
+     "link": "http://kor.theasian.asia/archives/423878",
+     "host": "kor.theasian.asia",
+     "at": "2026-11-30T22:44:00.000Z"
+    },
+    {
+     "title": "[오늘의 신문] 법관대표회의 정치적 탄핵 반대·김정은 첫 국빈 방중·코...",
+     "link": "http://kor.theasian.asia/archives/423874",
+     "host": "kor.theasian.asia",
+     "at": "2026-11-30T22:38:00.000Z"
+    },
+    {
+     "title": "김정은 첫 국빈 방중길…법관대표들 “부당한 탄핵 반대” [오늘 뉴스 ...",
+     "link": "https://www.segye.com/newsView/20261201502661?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-11-30T22:26:00.000Z"
+    },
+    {
+     "title": "[천지일보 이슈종합] 전국법관대표회의 조희대 탄핵 반대·사법권 독립...",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453545",
+     "host": "newscj.com",
+     "at": "2026-11-30T22:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 39,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -1.4,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "달러 환율 −1.4%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "3s9l5k",
+   "title": "[N2 모닝 경제 브리핑-12월 1일] 美 증시, AI주 강세에 3대 지수 일제히...",
+   "firstSeen": "2026-11-30T21:26:00.000Z",
+   "lastSeen": "2026-11-30T23:06:00.000Z",
+   "count": 12,
+   "sources": 12,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[뉴욕증시] AI 투자 지속 기대에 반도체株 강세…나스닥 1.45%↑",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089663",
+     "host": "shinailbo.co.kr",
+     "at": "2026-11-30T23:06:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, AI 기술주 강세에 동반 상승…나스닥 1.45%↑",
+     "link": "http://www.kjdaily.com/article.php?aid=1796079776693995276",
+     "host": "kjdaily.com",
+     "at": "2026-11-30T23:06:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, AI 기술주 강세에 일제히 상승...앤트로픽 16% 급등",
+     "link": "https://www.m-economynews.com/news/article.html?no=73777",
+     "host": "m-economynews.com",
+     "at": "2026-11-30T22:44:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, AI주 반등세 이어져",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869902_37012.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-11-30T22:44:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -7.77,
+     "unit": "%",
+     "z": -0.6,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "공포지수(VIX) −7.77%"
+    ]
+   }
+  },
+  {
+   "id": "xpn3gu",
+   "title": "민주당 지지율 30%대 붕괴 위기 … 당 내홍·민생 위기에 2030 '대탈출' [...",
+   "firstSeen": "2026-11-30T06:23:00.000Z",
+   "lastSeen": "2026-11-30T22:52:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "지리멸렬한 명-청 갈등, 민주당 지지율 31.8% 충격: 슬로우레터 12월1일...",
+     "link": "https://slownews.kr/170483",
+     "host": "slownews.kr",
+     "at": "2026-11-30T22:52:00.000Z"
+    },
+    {
+     "title": "'청년주도정당' 되겠다던 민주당, 2030 지지율은 10%대",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395773",
+     "host": "sisajournal.com",
+     "at": "2026-11-30T21:30:00.000Z"
+    },
+    {
+     "title": "민주당 지지율 30%대 붕괴 위기 … 당 내홍·민생 위기에 2030 '대탈출' [...",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/11/30/2026113050355.html",
+     "host": "newdaily.co.kr",
+     "at": "2026-11-30T08:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -1.4,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "달러 환율 −1.4%(평소의 2.3배)"
     ]
    }
   }
