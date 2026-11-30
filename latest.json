@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-11-30T02:31:54.419Z",
+ "updatedAt": "2026-11-30T02:47:40.491Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,8 +10,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 5078.02001953125,
-   "change": 3.3,
+   "last": 5079.14013671875,
+   "change": 3.33,
    "z": 1.1,
    "sd": 3.0893806390686027,
    "source": "Yahoo",
@@ -23,11 +23,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 730.0999755859375,
-   "change": 2.98,
-   "z": 1,
+   "last": 733.04,
+   "change": 3.39,
+   "z": 1.1,
    "sd": 3.0769089090622437,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": true,
    "checked": true
   },
   {
@@ -62,8 +63,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 1335.3800048828125,
-   "change": -0.61,
+   "last": 1335.0799560546875,
+   "change": -0.63,
    "z": -1,
    "sd": 0.615336549969265,
    "source": "Yahoo"
@@ -74,9 +75,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-29",
-   "last": 83.4800033569336,
-   "change": 0.48,
-   "z": 0.2,
+   "last": 83.33000183105469,
+   "change": 0.3,
+   "z": 0.1,
    "sd": 2.8687688848100676,
    "source": "Yahoo"
   },
@@ -86,9 +87,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-29",
-   "last": 3691.800048828125,
-   "change": 1.43,
-   "z": 0.9,
+   "last": 3688,
+   "change": 1.33,
+   "z": 0.8,
    "sd": 1.6050143102350918,
    "source": "Yahoo"
   },
@@ -119,20 +120,20 @@
   }
  ],
  "spikes": {
-  "war": 0.1,
+  "war": -0.4,
   "politics": 2.1,
-  "rates": 1.9,
-  "trade": 0.6,
+  "rates": 1.8,
+  "trade": 0.5,
   "fx": -0.1,
   "energy": 0.1,
   "market": 2,
   "credit": 0,
   "disaster": 0,
-  "policy": 2.8
+  "policy": 2.4
  },
  "rates": {
   "war": {
-   "rate": 1.4,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
@@ -142,12 +143,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 6.4,
+   "rate": 6.1,
    "saturated": 2,
    "queries": 3
   },
   "trade": {
-   "rate": 5,
+   "rate": 4.8,
    "saturated": 1,
    "queries": 2
   },
@@ -162,7 +163,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 6.4,
+   "rate": 6.3,
    "saturated": 2,
    "queries": 3
   },
@@ -177,12 +178,71 @@
    "queries": 1
   },
   "policy": {
-   "rate": 6.3,
+   "rate": 5.7,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
+  {
+   "id": "wmv9ns",
+   "title": "증안펀드, 오늘부터 출자기관 납입 개시…규모 확대도 논의",
+   "firstSeen": "2026-11-30T00:30:00.000Z",
+   "lastSeen": "2026-11-30T02:46:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "policy"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "금융권 시장안정 긴급회의 ... \"증안펀드 규모 확대 …기존 10.7조원 납입...",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134404",
+     "host": "efnews.co.kr",
+     "at": "2026-11-30T02:46:00.000Z"
+    },
+    {
+     "title": "금융사, 증안펀드 출자금 납입 시작…펀드 규모도 코스피 체급 맞춰 확...",
+     "link": "https://www.ajunews.com/view/20261130113139590",
+     "host": "ajunews.com",
+     "at": "2026-11-30T02:44:00.000Z"
+    },
+    {
+     "title": "증안펀드 확대…10.7조 납입 개시",
+     "link": "https://biz.heraldcorp.com/article/10953854?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-11-30T02:41:00.000Z"
+    },
+    {
+     "title": "증안펀드 규모 확대·출자기관 오늘부터 10.7조 납입...코스피, 장중 5천...",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207054",
+     "host": "livebiz.today",
+     "at": "2026-11-30T02:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 69,
+    "spike": 2.4,
+    "news": true,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 8.8,
+     "unit": "bp",
+     "z": 1.5,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "큰 사건 단어 '긴급회의'",
+     "미국 10년 금리 +0.09%p"
+    ]
+   }
+  },
   {
    "id": "ulrxsp",
    "title": "18년 만에 '증안펀드' 가동되나…금융위 오늘 긴급회의 개최",
@@ -207,8 +267,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 58,
-    "spike": 2.8,
+    "score": 55,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -225,58 +285,23 @@
    }
   },
   {
-   "id": "x90eyh",
-   "title": "[국장은 투전판]③ 103번 울린 사이드카…시장 안전장치도 '선수' 편인가...",
-   "firstSeen": "2026-11-30T01:20:00.000Z",
-   "lastSeen": "2026-11-30T01:20:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "[국장은 투전판]③ 103번 울린 사이드카…시장 안전장치도 '선수' 편인가...",
-     "link": "https://www.peoplewatch.co.kr/article/view/ppw202611290004",
-     "host": "peoplewatch.co.kr",
-     "at": "2026-11-30T01:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 49,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.6,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "큰 사건 단어 '사이드카'",
-     "S&P500 +1.6%"
-    ]
-   }
-  },
-  {
    "id": "1mv39cg",
    "title": "블룸버그, 코스피 폭등락 조명…\"닷컴버블 붕괴보다 변동성 커\"",
    "firstSeen": "2026-11-29T23:37:00.000Z",
-   "lastSeen": "2026-11-30T01:50:00.000Z",
-   "count": 15,
-   "sources": 15,
+   "lastSeen": "2026-11-30T02:38:00.000Z",
+   "count": 16,
+   "sources": 16,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "블룸버그 \"올해 코스피 변동성, 닷컴버블 붕괴 때보다 커\"",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269293",
+     "host": "whitepaper.co.kr",
+     "at": "2026-11-30T02:38:00.000Z"
+    },
     {
      "title": "블룸버그“코스피 변동성 닷컴버블 붕괴 때보다 심해”",
      "link": "https://www.munhwa.com/article/11635022?ref=naver",
@@ -294,12 +319,6 @@
      "link": "https://www.nocutnews.co.kr/news/6614380?utm_source=naver&utm_medium=article&utm_campaign=20261130103212",
      "host": "nocutnews.co.kr",
      "at": "2026-11-30T01:33:00.000Z"
-    },
-    {
-     "title": "외신도 주목한 '롤러코스피'…닷컴버블보다 변동성 커",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395652",
-     "host": "sisajournal.com",
-     "at": "2026-11-30T00:58:00.000Z"
     }
    ],
    "assess": {
@@ -322,12 +341,12 @@
    }
   },
   {
-   "id": "1vrw4or",
-   "title": "李대통령 지지율 3주 만에 하락…민주, 31.8%로 2022년 1월 이후 최저",
-   "firstSeen": "2026-11-29T21:22:00.000Z",
+   "id": "1egik4h",
+   "title": "이재명 대통령 지지율 36.3%, 3주 만에 하락…민주당 31.8%로 4년 10개월...",
+   "firstSeen": "2026-11-29T22:44:00.000Z",
    "lastSeen": "2026-11-30T02:14:00.000Z",
-   "count": 13,
-   "sources": 13,
+   "count": 15,
+   "sources": 15,
    "topics": [
     "politics"
    ],
@@ -352,10 +371,10 @@
      "at": "2026-11-30T02:13:00.000Z"
     },
     {
-     "title": "李 지지율 36.3%, 3주 만에 소폭 하락‥\"경제적 취약 계층 지지 이탈\" [리...",
-     "link": "https://imnews.imbc.com/news/2026/politics/article/6869640_36911.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-11-30T02:07:00.000Z"
+     "title": "[사설]4년 10개월 만의 최저 지지율, 민주당은 민심의 경고 새겨야",
+     "link": "https://view.asiae.co.kr/article/2026113009303317261",
+     "host": "view.asiae.co.kr",
+     "at": "2026-11-30T02:00:00.000Z"
     }
    ],
    "assess": {
@@ -381,14 +400,20 @@
    "id": "1rcbi2a",
    "title": "'증안 펀드' 기대, 코스피 3% 급등…4거래일 만에 '오천피' 탈환[개장시...",
    "firstSeen": "2026-11-30T00:36:00.000Z",
-   "lastSeen": "2026-11-30T02:18:00.000Z",
-   "count": 11,
-   "sources": 11,
+   "lastSeen": "2026-11-30T02:37:00.000Z",
+   "count": 13,
+   "sources": 13,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "증안펀드 기대감 코스피 5100 터치…SK하이닉스 7% 급등",
+     "link": "https://biz.sbs.co.kr/article_hub/20000349687?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-11-30T02:37:00.000Z"
+    },
     {
      "title": "[개장] 코스피 '5천피' 탈환...증안펀드 기대감",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888518",
@@ -396,22 +421,16 @@
      "at": "2026-11-30T02:18:00.000Z"
     },
     {
+     "title": "코스피, 증안펀드 기대감에 3%↑…장중 한때 5100선 회복",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888591",
+     "host": "newsis.com",
+     "at": "2026-11-30T02:06:00.000Z"
+    },
+    {
      "title": "코스피 5000선 회복...삼성전자·SK하이닉스 급등에 '오천피' 탈환",
      "link": "https://www.christiantoday.co.kr/news/378966",
      "host": "christiantoday.co.kr",
      "at": "2026-11-30T02:02:00.000Z"
-    },
-    {
-     "title": "코스피, 증안펀드 기대감에 장중 4% 상승…5천선 탈환",
-     "link": "https://www.nocutnews.co.kr/news/6614407?utm_source=naver&utm_medium=article&utm_campaign=20261130112413",
-     "host": "nocutnews.co.kr",
-     "at": "2026-11-30T01:46:00.000Z"
-    },
-    {
-     "title": "코스피, 증안펀드 기대감 등에 4％대 급등…`5천피` 탈환",
-     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=1&idx_800=3538872&seq_800=20531773",
-     "host": "tbs.seoul.kr",
-     "at": "2026-11-30T01:33:00.000Z"
     }
    ],
    "assess": {
@@ -434,23 +453,73 @@
    }
   },
   {
-   "id": "13bnbzg",
-   "title": "삼성전자·SK하이닉스 급락에 코스피 상승률 116%→17%…블룸버그가 짚...",
-   "firstSeen": "2026-11-29T23:47:00.000Z",
-   "lastSeen": "2026-11-30T01:40:00.000Z",
-   "count": 9,
-   "sources": 9,
+   "id": "116vjwz",
+   "title": "[오늘의 증시]美 기술주 강세…코스피 5000선 회복 시도",
+   "firstSeen": "2026-11-29T22:38:00.000Z",
+   "lastSeen": "2026-11-30T01:33:00.000Z",
+   "count": 8,
+   "sources": 8,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "SK하이닉스 주가 장중 7%대 삼성전자 4%대 상승, 미국 반도체주 훈풍 영...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453224",
-     "host": "businesspost.co.kr",
-     "at": "2026-11-30T01:40:00.000Z"
+     "title": "코스피, 美 반도체주 강세·증안펀드 기대에 3%대 급등…5000선 회복",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=355874",
+     "host": "greened.kr",
+     "at": "2026-11-30T01:33:00.000Z"
     },
+    {
+     "title": "코스피, 증안펀드 기대감에 3%대↑···5000선 회복",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=268281",
+     "host": "finomy.com",
+     "at": "2026-11-30T01:04:00.000Z"
+    },
+    {
+     "title": "코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
+     "link": "https://www.mk.co.kr/article/12221336",
+     "host": "mk.co.kr",
+     "at": "2026-11-30T00:45:00.000Z"
+    },
+    {
+     "title": "코스피, 5000선 회복...美 반도체주 반등·증안펀드 기대",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195464",
+     "host": "wikileaks-kr.org",
+     "at": "2026-11-30T00:34:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 39,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.6,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "S&P500 +1.6%"
+    ]
+   }
+  },
+  {
+   "id": "13bnbzg",
+   "title": "삼성전자·SK하이닉스 급락에 코스피 상승률 116%→17%…블룸버그가 짚...",
+   "firstSeen": "2026-11-29T23:47:00.000Z",
+   "lastSeen": "2026-11-30T01:34:00.000Z",
+   "count": 8,
+   "sources": 8,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
     {
      "title": "삼성전자 3%·SK하이닉스 6% 상승…동반 강세",
      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447928",
@@ -468,12 +537,18 @@
      "link": "https://www.g-enews.com/view.php?ud=20261130094753701944093b5d4e_1",
      "host": "g-enews.com",
      "at": "2026-11-30T01:00:00.000Z"
+    },
+    {
+     "title": "코스피 5000선 돌파…반도체주 강세·증시 부양 기대감 [개장시황]",
+     "link": "https://www.ekn.kr/web/view.php?key=20261130024576392",
+     "host": "ekn.kr",
+     "at": "2026-11-30T00:30:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
+    "score": 39,
     "spike": 2,
     "news": false,
     "reaction": {
@@ -529,8 +604,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 1.9,
+    "score": 39,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -542,119 +617,6 @@
     },
     "why": [
      "미국 10년 금리 +0.09%p"
-    ]
-   }
-  },
-  {
-   "id": "116vjwz",
-   "title": "[오늘의 증시]美 기술주 강세…코스피 5000선 회복 시도",
-   "firstSeen": "2026-11-29T22:38:00.000Z",
-   "lastSeen": "2026-11-30T01:51:00.000Z",
-   "count": 8,
-   "sources": 8,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "'120만닉스' 재도전…증안펀드 기대에 코스피 5000선 회복",
-     "link": "https://news.bizwatch.co.kr/article/market/2026/11/30/0012",
-     "host": "news.bizwatch.co.kr",
-     "at": "2026-11-30T01:51:00.000Z"
-    },
-    {
-     "title": "코스피, 美 반도체주 강세·증안펀드 기대에 3%대 급등…5000선 회복",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=355874",
-     "host": "greened.kr",
-     "at": "2026-11-30T01:33:00.000Z"
-    },
-    {
-     "title": "코스피, 증안펀드 기대감에 3%대↑···5000선 회복",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=268281",
-     "host": "finomy.com",
-     "at": "2026-11-30T01:04:00.000Z"
-    },
-    {
-     "title": "코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
-     "link": "https://www.mk.co.kr/article/12221336",
-     "host": "mk.co.kr",
-     "at": "2026-11-30T00:45:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.6,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "S&P500 +1.6%"
-    ]
-   }
-  },
-  {
-   "id": "ko036",
-   "title": "코스피 5012.87 출발…시총 상위주 일제히 상승",
-   "firstSeen": "2026-11-30T00:06:00.000Z",
-   "lastSeen": "2026-11-30T02:18:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미래에셋증권 주가 장중 8%대 상승, 증안펀드 기대감에 증권주 강세",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453235",
-     "host": "businesspost.co.kr",
-     "at": "2026-11-30T02:18:00.000Z"
-    },
-    {
-     "title": "코스피, 장중 5,000선 회복…3%대 강세 출발",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317041",
-     "host": "jeonmae.co.kr",
-     "at": "2026-11-30T00:52:00.000Z"
-    },
-    {
-     "title": "코스피, 반도체주 강세·증안펀드 기대감에 3%대 상승 출발···5000선 회...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644285",
-     "host": "seoulfn.com",
-     "at": "2026-11-30T00:35:00.000Z"
-    },
-    {
-     "title": "[위클리오늘] 코스피 5000선 상승 출발···환율 1330원대",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803949",
-     "host": "weeklytoday.com",
-     "at": "2026-11-30T00:34:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 38,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.6,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "S&P500 +1.6%"
     ]
    }
   },
@@ -715,131 +677,23 @@
    }
   },
   {
-   "id": "7p1r5g",
-   "title": "美증시 훈풍에 증안펀드까지 … 코스피, 단숨에 5000선 돌파",
-   "firstSeen": "2026-11-30T00:46:00.000Z",
-   "lastSeen": "2026-11-30T02:14:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "fx",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 증안펀드 기대에 장중 5100선 돌파",
-     "link": "http://www.segyebiz.com/newsView/20261130507565?OutUrl=naver",
-     "host": "segyebiz.com",
-     "at": "2026-11-30T02:14:00.000Z"
-    },
-    {
-     "title": "코스피, 증안펀드 기대감에 3%↑…장중 한때 5100선 회복",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888591",
-     "host": "newsis.com",
-     "at": "2026-11-30T02:06:00.000Z"
-    },
-    {
-     "title": "[오늘증시] 외국인 '사자'에 반도체株 훈풍…코스피 5100선까지 탈환",
-     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820459",
-     "host": "startuptoday.co.kr",
-     "at": "2026-11-30T01:38:00.000Z"
-    },
-    {
-     "title": "코스피, 외국인 매수에 5100선 돌파…반도체주 강세",
-     "link": "https://www.mediapen.com/news/view/1141020",
-     "host": "mediapen.com",
-     "at": "2026-11-30T01:34:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.6,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "S&P500 +1.6%"
-    ]
-   }
-  },
-  {
-   "id": "h2e99h",
-   "title": "민주당 지지율, 4년10개월만 '최저치'...李대통령도 '하락'",
-   "firstSeen": "2026-11-29T21:00:00.000Z",
-   "lastSeen": "2026-11-30T01:26:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "李대통령 지지율 36.3% …민주당 31.8%·국민의힘 42.6% 오차범위 밖 [리...",
-     "link": "https://www.dailian.co.kr/news/view/1721118/?sc=Naver",
-     "host": "dailian.co.kr",
-     "at": "2026-11-30T01:26:00.000Z"
-    },
-    {
-     "title": "[정당지지율] 민주당, 20~30대서 10%대 지지율… 국민의힘 42.6%",
-     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239255",
-     "host": "sisaweek.com",
-     "at": "2026-11-30T01:12:00.000Z"
-    },
-    {
-     "title": "'김민석 사퇴 당원 집회'도 열린 민주당, 지지율 4년10개월 만에 최저치...",
-     "link": "https://www.huffingtonpost.kr/article/262496",
-     "host": "huffingtonpost.kr",
-     "at": "2026-11-30T01:10:00.000Z"
-    },
-    {
-     "title": "민주당 지지율 하락…4년 반만에 국민의힘과 10%p대 격차",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319237",
-     "host": "mediaus.co.kr",
-     "at": "2026-11-30T00:58:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 36,
-    "spike": 2.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.6,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-11-27"
-    },
-    "why": [
-     "S&P500 +1.6%"
-    ]
-   }
-  },
-  {
    "id": "7bidtc",
    "title": "李대통령 지지율 36.3％…국힘, 민주에 10.8%p 앞서 [리얼미터]",
    "firstSeen": "2026-11-29T22:08:00.000Z",
-   "lastSeen": "2026-11-30T01:50:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "lastSeen": "2026-11-30T02:41:00.000Z",
+   "count": 6,
+   "sources": 6,
    "topics": [
     "politics"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "이 대통령 지지율 36.3%…국힘 42.6%·민주 31.8%, 격차 10.8%p [리얼미터...",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=580709&class=32&grp=",
+     "host": "joseilbo.com",
+     "at": "2026-11-30T02:41:00.000Z"
+    },
     {
      "title": "[리얼미터] 민주 31.8% 국힘 42.6%⋯민주, 20·30·중도층 이탈하며 4년 ...",
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749569",
@@ -857,19 +711,126 @@
      "link": "https://www.goodkyung.com/news/articleView.html?idxno=293994",
      "host": "goodkyung.com",
      "at": "2026-11-30T01:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 37,
+    "spike": 2.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.6,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "S&P500 +1.6%"
+    ]
+   }
+  },
+  {
+   "id": "ko036",
+   "title": "코스피 5012.87 출발…시총 상위주 일제히 상승",
+   "firstSeen": "2026-11-30T00:06:00.000Z",
+   "lastSeen": "2026-11-30T00:35:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피, 반도체주 강세·증안펀드 기대감에 3%대 상승 출발···5000선 회...",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644285",
+     "host": "seoulfn.com",
+     "at": "2026-11-30T00:35:00.000Z"
     },
     {
-     "title": "李대통령 지지율 36.3% '재하락'…민주 31.8%, 국힘에 10.8%p 뒤져",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155107",
-     "host": "ziksir.com",
-     "at": "2026-11-30T01:38:00.000Z"
+     "title": "[위클리오늘] 코스피 5000선 상승 출발···환율 1330원대",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=803949",
+     "host": "weeklytoday.com",
+     "at": "2026-11-30T00:34:00.000Z"
+    },
+    {
+     "title": "[개장 시황] 코스피, 상승 출발…미국 반도체 급등 여파",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33516",
+     "host": "fieldnews.kr",
+     "at": "2026-11-30T00:18:00.000Z"
+    },
+    {
+     "title": "코스피, 美 훈풍·증안펀드 기대감에 2%대 상승 출발…5000선 회복",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888156",
+     "host": "newsis.com",
+     "at": "2026-11-30T00:08:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 36,
-    "spike": 2.1,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.6,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-11-27"
+    },
+    "why": [
+     "S&P500 +1.6%"
+    ]
+   }
+  },
+  {
+   "id": "1cahpxz",
+   "title": "[특징주] 증안펀드 확대·가동 기대감에 증권주 강세…키움증권 10%↑",
+   "firstSeen": "2026-11-30T00:50:00.000Z",
+   "lastSeen": "2026-11-30T02:38:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피, 증안펀드 기대감에 3%대 강세…3거래일 연속 상승",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869789&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-11-30T02:38:00.000Z"
+    },
+    {
+     "title": "[食전食후] 증안펀드 확대 기대감에 코스피 3%대 강세…5070선 회복",
+     "link": "https://www.ajunews.com/view/20261130113243597",
+     "host": "ajunews.com",
+     "at": "2026-11-30T02:36:00.000Z"
+    },
+    {
+     "title": "미래에셋증권 주가 장중 8%대 상승, 증안펀드 기대감에 증권주 강세",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453235",
+     "host": "businesspost.co.kr",
+     "at": "2026-11-30T02:18:00.000Z"
+    },
+    {
+     "title": "[특징주] 증안펀드 확대 기대에 증권株 급등…키움증권 10%↑",
+     "link": "https://www.newspim.com/news/view/20261130000291",
+     "host": "newspim.com",
+     "at": "2026-11-30T01:45:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 36,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -919,8 +880,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 36,
-    "spike": 2.8,
+    "score": 33,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -936,58 +897,116 @@
    }
   },
   {
-   "id": "egba10",
-   "title": "코스피, 반도체 강세에 5000선 탈환…외국인 매수세 유입",
-   "firstSeen": "2026-11-29T23:10:00.000Z",
-   "lastSeen": "2026-11-30T00:30:00.000Z",
+   "id": "iporkw",
+   "title": "사우디 \"항구서 대피하라\" 위협…후티 \"홍해 공격\" 보복 예고",
+   "firstSeen": "2026-11-29T11:19:00.000Z",
+   "lastSeen": "2026-11-30T01:22:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "후티 반군 \"사우디 제다항·가스 시설 공격\"…사우디도 보복 공습",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=580695&class=42&grp=",
+     "host": "joseilbo.com",
+     "at": "2026-11-30T01:22:00.000Z"
+    },
+    {
+     "title": "사우디 \"항구서 대피하라\" 위협…후티 \"홍해 공격\" 보복 예고",
+     "link": "https://www.hankyung.com/article/2026112975207",
+     "host": "hankyung.com",
+     "at": "2026-11-29T13:26:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 31,
+    "spike": 0,
+    "news": true,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.63,
+     "unit": "%",
+     "z": -1,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "달러 환율 −0.63%"
+    ]
+   }
+  },
+  {
+   "id": "1fz9wjw",
+   "title": "젠슨 황 의회 증언·11월 미 고용 ‘운명의 주간’…반등한 뉴욕증시, 4...",
+   "firstSeen": "2026-11-29T21:24:00.000Z",
+   "lastSeen": "2026-11-30T02:41:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
-    "politics",
-    "rates"
+    "politics"
    ],
    "critical": [],
    "links": [
     {
-     "title": "코스피, 5,000선 재탈환…외국인 매수세에 반도체株 급반등",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=848928",
-     "host": "jemin.com",
-     "at": "2026-11-30T00:30:00.000Z"
+     "title": "엔비디아 주가 더 떨어진다?...iM證 “젠슨 황 증언이 변수”",
+     "link": "https://www.mk.co.kr/article/12221542",
+     "host": "mk.co.kr",
+     "at": "2026-11-30T02:41:00.000Z"
     },
     {
-     "title": "[오늘 금시세] 금 한돈 59만4638원…美 긴축 경계 속 저점 매수세 유입",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289418",
-     "host": "topstarnews.net",
-     "at": "2026-11-30T00:28:00.000Z"
+     "title": "[주간 뉴욕증시] 젠슨 황 복귀 후 첫 의회 검증…11월 고용지표도 변수",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888087",
+     "host": "newsis.com",
+     "at": "2026-11-30T00:33:00.000Z"
     },
     {
-     "title": "코스피, 반도체 강세에 5000선 탈환…외국인 매수세 유입",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155076",
-     "host": "ziksir.com",
-     "at": "2026-11-30T00:24:00.000Z"
+     "title": "젠슨 황 의회 증언·11월 미 고용 ‘운명의 주간’…반등한 뉴욕증시, 4...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065561504969590",
+     "host": "megaeconomy.co.kr",
+     "at": "2026-11-29T21:24:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
+    "score": 30,
     "spike": 2.1,
     "news": false,
     "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 8.8,
-     "unit": "bp",
-     "z": 1.5,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.6,
+     "unit": "%",
+     "z": 1.3,
      "date": "2026-11-27"
     },
     "why": [
-     "미국 10년 금리 +0.09%p"
+     "S&P500 +1.6%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-11-30T02:47:40.491Z",
+   "id": "wmv9ns",
+   "level": "caution",
+   "title": "증안펀드, 오늘부터 출자기관 납입 개시…규모 확대도 논의",
+   "why": [
+    "큰 사건 단어 '긴급회의'",
+    "미국 10년 금리 +0.09%p"
+   ],
+   "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134404",
+   "delivered": false
+  },
   {
    "at": "2026-11-30T02:31:54.419Z",
    "id": "iporkw",
@@ -1214,18 +1233,6 @@
     "금 +2.94%"
    ],
    "link": "https://www.wikitree.co.kr/articles/1178618",
-   "delivered": false
-  },
-  {
-   "at": "2026-11-29T00:37:18.741Z",
-   "id": "z56q90",
-   "level": "caution",
-   "title": "개미들이 원하는 건 공매도 금지...당국이 꺼낸 카드는 '증안펀드' [자막...",
-   "why": [
-    "큰 사건 단어 '공매도 금지'",
-    "코스피 +4.34%"
-   ],
-   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000086797",
    "delivered": false
   }
  ],
