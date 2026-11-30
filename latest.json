@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-11-30T14:47:39.074Z",
+ "updatedAt": "2026-11-30T15:14:22.081Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,11 +10,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 5221.169921875,
+   "last": 5221.17,
    "change": 6.21,
    "z": 2,
-   "sd": 3.0893806390686027,
-   "source": "Yahoo",
+   "sd": 3.0493584024647196,
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -23,11 +24,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 736.5499877929688,
+   "last": 736.55,
    "change": 3.89,
    "z": 1.3,
-   "sd": 3.0769089090622437,
-   "source": "Yahoo",
+   "sd": 2.8996843406782933,
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -36,9 +38,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 7342.64013671875,
-   "change": 0.62,
-   "z": 0.5,
+   "last": 7319.3701171875,
+   "change": 0.3,
+   "z": 0.2,
    "sd": 1.2809381004016893,
    "source": "Yahoo",
    "checked": true
@@ -49,9 +51,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 24371.541015625,
-   "change": 1,
-   "z": 0.6,
+   "last": 24270.630859375,
+   "change": 0.58,
+   "z": 0.3,
    "sd": 1.7776152955148354,
    "source": "Yahoo",
    "checked": true
@@ -62,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 1328.7099609375,
-   "change": -1.1,
-   "z": -1.8,
+   "last": 1327.3800048828125,
+   "change": -1.2,
+   "z": -2,
    "sd": 0.615336549969265,
    "source": "Yahoo"
   },
@@ -74,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 84.12000274658203,
-   "change": 1.25,
-   "z": 0.4,
+   "last": 83.9000015258789,
+   "change": 0.99,
+   "z": 0.3,
    "sd": 2.8687688848100676,
    "source": "Yahoo"
   },
@@ -86,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 3643.699951171875,
-   "change": 0.11,
-   "z": 0.1,
+   "last": 3672.39990234375,
+   "change": 0.9,
+   "z": 0.6,
    "sd": 1.6050143102350918,
    "source": "Yahoo"
   },
@@ -98,8 +100,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 23.31999969482422,
-   "change": -2.06,
+   "last": 23.25,
+   "change": -2.35,
    "z": -0.2,
    "sd": 13.098389823983515,
    "source": "Yahoo",
@@ -111,9 +113,9 @@
    "unit": "bp",
    "available": true,
    "date": "2026-11-30",
-   "last": 4.947000026702881,
-   "change": 1.1,
-   "z": 0.2,
+   "last": 4.9720001220703125,
+   "change": 3.6,
+   "z": 0.6,
    "sd": 5.800601024870729,
    "source": "Yahoo"
   }
@@ -121,14 +123,14 @@
  "spikes": {
   "war": -0.5,
   "politics": -0.6,
-  "rates": -0.8,
-  "trade": -0.8,
+  "rates": -0.6,
+  "trade": -0.5,
   "fx": -0.1,
-  "energy": -0.5,
-  "market": -1,
+  "energy": -0.8,
+  "market": -0.9,
   "credit": -0.3,
   "disaster": 0,
-  "policy": -0.1
+  "policy": 0.1
  },
  "rates": {
   "war": {
@@ -137,17 +139,17 @@
    "queries": 3
   },
   "politics": {
-   "rate": 0.7,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 1.1,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 2.8,
+   "rate": 3.3,
    "saturated": 0,
    "queries": 2
   },
@@ -157,12 +159,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 1.7,
+   "rate": 1.9,
    "saturated": 0,
    "queries": 3
   },
@@ -177,7 +179,7 @@
    "queries": 1
   },
   "policy": {
-   "rate": 1.3,
+   "rate": 1.7,
    "saturated": 0,
    "queries": 1
   }
@@ -225,20 +227,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 49,
+    "score": 52,
     "spike": 0,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -1.1,
+     "change": -1.2,
      "unit": "%",
-     "z": -1.8,
+     "z": -2,
      "date": "2026-11-30"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "달러 환율 −1.1%"
+     "달러 환율 −1.2%(평소의 2배)"
     ]
    }
   },
@@ -278,8 +280,8 @@
    "assess": {
     "level": "urgent",
     "label": "긴급",
-    "score": 49,
-    "spike": 0,
+    "score": 50,
+    "spike": 0.1,
     "news": true,
     "reaction": {
      "symbol": "^KS11",
@@ -343,6 +345,90 @@
    }
   },
   {
+   "id": "w2btlr",
+   "title": "공매도 금지와 대법원장 탄핵의 원칙",
+   "firstSeen": "2026-11-30T05:04:00.000Z",
+   "lastSeen": "2026-11-30T07:25:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "politics",
+    "policy"
+   ],
+   "critical": [
+    "policy"
+   ],
+   "links": [
+    {
+     "title": "공매도 금지와 대법원장 탄핵의 원칙",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395747",
+     "host": "sisajournal.com",
+     "at": "2026-11-30T07:25:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 44,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 6.21,
+     "unit": "%",
+     "z": 2,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "큰 사건 단어 '공매도 금지'",
+     "코스피 +6.21%(평소의 2배)"
+    ]
+   }
+  },
+  {
+   "id": "11crogq",
+   "title": "[기획] 증시 급락에 공매도 금지론 부상",
+   "firstSeen": "2026-11-30T13:20:00.000Z",
+   "lastSeen": "2026-11-30T13:20:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "market",
+    "policy"
+   ],
+   "critical": [
+    "policy"
+   ],
+   "links": [
+    {
+     "title": "[기획] 증시 급락에 공매도 금지론 부상",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669084",
+     "host": "kfenews.co.kr",
+     "at": "2026-11-30T13:20:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 44,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 6.21,
+     "unit": "%",
+     "z": 2,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "큰 사건 단어 '공매도 금지'",
+     "코스피 +6.21%(평소의 2배)"
+    ]
+   }
+  },
+  {
    "id": "gkd2k1",
    "title": "호르무즈 위기 속 주목받는 이어도 해양주권",
    "firstSeen": "2026-11-30T04:30:00.000Z",
@@ -380,48 +466,6 @@
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "w2btlr",
-   "title": "공매도 금지와 대법원장 탄핵의 원칙",
-   "firstSeen": "2026-11-30T05:04:00.000Z",
-   "lastSeen": "2026-11-30T07:25:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "politics",
-    "policy"
-   ],
-   "critical": [
-    "policy"
-   ],
-   "links": [
-    {
-     "title": "공매도 금지와 대법원장 탄핵의 원칙",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395747",
-     "host": "sisajournal.com",
-     "at": "2026-11-30T07:25:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 43,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "큰 사건 단어 '공매도 금지'",
      "코스피 +6.21%(평소의 2배)"
     ]
    }
@@ -468,54 +512,12 @@
    }
   },
   {
-   "id": "11crogq",
-   "title": "[기획] 증시 급락에 공매도 금지론 부상",
-   "firstSeen": "2026-11-30T13:20:00.000Z",
-   "lastSeen": "2026-11-30T13:20:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market",
-    "policy"
-   ],
-   "critical": [
-    "policy"
-   ],
-   "links": [
-    {
-     "title": "[기획] 증시 급락에 공매도 금지론 부상",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669084",
-     "host": "kfenews.co.kr",
-     "at": "2026-11-30T13:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 43,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "큰 사건 단어 '공매도 금지'",
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "p4a2b7",
-   "title": "'증안펀드 기대'에 6.21% 폭등...코스피, 5220선 탈환",
-   "firstSeen": "2026-11-30T07:16:00.000Z",
+   "id": "yoiop0",
+   "title": "코스피 5,200선 회복...증안펀드·반도체주 강세에 6% 급등",
+   "firstSeen": "2026-11-30T00:16:00.000Z",
    "lastSeen": "2026-11-30T14:29:00.000Z",
-   "count": 24,
-   "sources": 21,
+   "count": 20,
+   "sources": 17,
    "topics": [
     "market"
    ],
@@ -528,22 +530,22 @@
      "at": "2026-11-30T14:29:00.000Z"
     },
     {
+     "title": "증안펀드 기대에 증시 연일 급등...상승세 이어가나",
+     "link": "https://www.ytn.co.kr/_ln/0102_202611302328249830",
+     "host": "ytn.co.kr",
+     "at": "2026-11-30T14:28:00.000Z"
+    },
+    {
      "title": "코스피 6.21% 급등, 5200선 회복…증안펀드 기대감에 외국인 2.9조원 순매...",
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749655",
      "host": "polinews.co.kr",
      "at": "2026-11-30T14:16:00.000Z"
     },
     {
-     "title": "코스피 6% 넘게 급등…증안펀드 규모 키운다",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726448&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-11-30T12:30:00.000Z"
-    },
-    {
-     "title": "'증안펀드' 더 크게 만든다…코스피 6% 급등",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870644&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-11-30T11:33:00.000Z"
+     "title": "[마감시황] 코스피, 외국인 매수에 6.21% 급등…5200선 회복",
+     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80045",
+     "host": "hanyangeconomy.com",
+     "at": "2026-11-30T13:10:00.000Z"
     }
    ],
    "assess": {
@@ -625,14 +627,26 @@
    "id": "1caazh1",
    "title": "S&P500 선물, 기술주 반등 흐름에 상승…美 국채금리↑",
    "firstSeen": "2026-11-30T02:48:00.000Z",
-   "lastSeen": "2026-11-30T13:22:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "lastSeen": "2026-11-30T15:00:00.000Z",
+   "count": 8,
+   "sources": 8,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "[속보] 미 뉴욕증시 기술주 반등 지속…앤트로픽·메모리주 강세, 엔비...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632066",
+     "host": "cbci.co.kr",
+     "at": "2026-11-30T15:00:00.000Z"
+    },
+    {
+     "title": "[뉴욕증시]기술주 반등에 일제히 상승…앤스로픽 8% ↑",
+     "link": "https://view.asiae.co.kr/article/2026113023532057394",
+     "host": "view.asiae.co.kr",
+     "at": "2026-11-30T14:53:00.000Z"
+    },
     {
      "title": "뉴욕증시 프리뷰, AI株 반등에 주가지수 선물 상승…젠슨 황 청문회·美...",
      "link": "https://www.newspim.com/news/view/20261130001404",
@@ -644,24 +658,12 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96049",
      "host": "thefairnews.co.kr",
      "at": "2026-11-30T12:06:00.000Z"
-    },
-    {
-     "title": "美 기술주 반등 기대 확산…나스닥100 선물 1.2% 상승",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849010",
-     "host": "jemin.com",
-     "at": "2026-11-30T10:04:00.000Z"
-    },
-    {
-     "title": "아시아 증시, 반도체주 주도 급반등…美 선물도 상승",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49407",
-     "host": "newstopkorea.com",
-     "at": "2026-11-30T08:22:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
+    "score": 33,
     "spike": 0,
     "news": false,
     "reaction": {
@@ -674,6 +676,118 @@
     },
     "why": [
      "코스피 +6.21%(평소의 2배)"
+    ]
+   }
+  },
+  {
+   "id": "ophepq",
+   "title": "코스피, 외국인 '폭풍 매수'에 5200선 탈환...삼성전자 7%·SK하이닉스 1...",
+   "firstSeen": "2026-11-30T07:24:00.000Z",
+   "lastSeen": "2026-11-30T08:44:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "삼성전자 7%·SK하이닉스 11% 급등…코스피 '5000피' 탈환",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269321",
+     "host": "whitepaper.co.kr",
+     "at": "2026-11-30T08:44:00.000Z"
+    },
+    {
+     "title": "[마감 시황] 코스피, '증안펀드' 가동에 6.21% 폭등하며 5,220선 탈환…원...",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282528",
+     "host": "businesskorea.co.kr",
+     "at": "2026-11-30T08:42:00.000Z"
+    },
+    {
+     "title": "코스피 6.2% 급등…4거래일 만에 '5천선' 탈환",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55339",
+     "host": "koreareport.co.kr",
+     "at": "2026-11-30T08:36:00.000Z"
+    },
+    {
+     "title": "코스피, 5200선 탈환…18년 만의 증안펀드·반도체 44조 유동성?",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155235",
+     "host": "ziksir.com",
+     "at": "2026-11-30T08:30:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 32,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 6.21,
+     "unit": "%",
+     "z": 2,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "코스피 +6.21%(평소의 2배)"
+    ]
+   }
+  },
+  {
+   "id": "13ks6mo",
+   "title": "[투자 노하우] 현지시간 27일 뉴욕증시 3대지수 일제히 상승",
+   "firstSeen": "2026-11-30T07:57:00.000Z",
+   "lastSeen": "2026-11-30T15:00:00.000Z",
+   "count": 6,
+   "sources": 5,
+   "topics": [
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[속보]미국 뉴욕증시 4대 지수 일제히 상승…나스닥 0.91%↑, 다우 5만10...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632064",
+     "host": "cbci.co.kr",
+     "at": "2026-11-30T15:00:00.000Z"
+    },
+    {
+     "title": "뉴욕증시 11월 마지막 거래일 상승세…AI·반도체주 반등에 투자심리 개...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849044",
+     "host": "jemin.com",
+     "at": "2026-11-30T14:50:00.000Z"
+    },
+    {
+     "title": "미 달러화 강세…돌아온 AI 매수세",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447302",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-11-30T14:50:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 반도체주 반등에 상승…AI 매수세 유입",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96050",
+     "host": "thefairnews.co.kr",
+     "at": "2026-11-30T14:50:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -1.2,
+     "unit": "%",
+     "z": -2,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "달러 환율 −1.2%(평소의 2배)"
     ]
    }
   },
@@ -734,12 +848,68 @@
    }
   },
   {
-   "id": "4kx2yu",
-   "title": "지지율 4년10개월 만에 최저인데…민주당, ‘징계 형평성’ 갈등 장기화...",
-   "firstSeen": "2026-11-30T04:26:00.000Z",
+   "id": "1n8j96j",
+   "title": "12월 산타랠리 '빨간불' … 열쇠는 연준 인상 뒤 '금리 하락'",
+   "firstSeen": "2026-11-30T00:50:00.000Z",
+   "lastSeen": "2026-11-30T15:05:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "빌 애크먼 \"美 증시 연말 랠리·12월 금리 인상 예상\"",
+     "link": "https://view.asiae.co.kr/article/2026120100051261070",
+     "host": "view.asiae.co.kr",
+     "at": "2026-11-30T15:05:00.000Z"
+    },
+    {
+     "title": "[마켓인사이드] 다시 시작된 연준의 시간…12월 FOMC, 금리 인상폭에 촉...",
+     "link": "https://www.news2day.co.kr/article/20261130500333",
+     "host": "news2day.co.kr",
+     "at": "2026-11-30T14:46:00.000Z"
+    },
+    {
+     "title": "[금융 한 입] 반등한 코스피…12월 산타랠리 올까",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121828",
+     "host": "news.bbsi.co.kr",
+     "at": "2026-11-30T10:00:00.000Z"
+    },
+    {
+     "title": "12월 산타랠리 '빨간불' … 열쇠는 연준 인상 뒤 '금리 하락'",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050048.html",
+     "host": "biz.newdaily.co.kr",
+     "at": "2026-11-30T00:50:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 6.21,
+     "unit": "%",
+     "z": 2,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "코스피 +6.21%(평소의 2배)"
+    ]
+   }
+  },
+  {
+   "id": "xpn3gu",
+   "title": "'30% 붕괴 위기' 민주당, 지지율 급락 왜? [여론 뒤집기]",
+   "firstSeen": "2026-11-30T06:23:00.000Z",
    "lastSeen": "2026-11-30T08:52:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "count": 4,
+   "sources": 4,
    "topics": [
     "market"
    ],
@@ -773,176 +943,7 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "w8tsmf",
-   "title": "환율 1320원대로 하락…국내증시 급등·월말 달러 매도",
-   "firstSeen": "2026-11-30T05:35:00.000Z",
-   "lastSeen": "2026-11-30T08:56:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "원·달러 환율, 코스피 급등에 13.1원 급락...원·엔 환율 19년 만에 '최...",
-     "link": "https://www.betanews.net/article/view/beta202611300154",
-     "host": "betanews.net",
-     "at": "2026-11-30T08:56:00.000Z"
-    },
-    {
-     "title": "원·달러 환율 13.1원 급락한 1324.8원 마감...원화 강세 이어가",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=580751&class=18&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-11-30T08:09:00.000Z"
-    },
-    {
-     "title": "달러·원 환율 13.1원 급락, 1324.8원 마감…외인 2,9조 순매수(종합)",
-     "link": "https://www.news1.kr/finance/market-exr/6370762",
-     "host": "news1.kr",
-     "at": "2026-11-30T07:25:00.000Z"
-    },
-    {
-     "title": "[외환+] 외인 주식 매수에 월말 네고 물량···환율, 1320원대 급락 마...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=644367",
-     "host": "seoulfn.com",
-     "at": "2026-11-30T07:16:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "yoiop0",
-   "title": "코스피 5,200선 회복...증안펀드·반도체주 강세에 6% 급등",
-   "firstSeen": "2026-11-30T00:16:00.000Z",
-   "lastSeen": "2026-11-30T11:15:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[올댓차이나] 대만 증시, 美 반도체주 강세에 3일째 급등 마감…4.61%↑",
-     "link": "https://www.newsis.com/view/NISX20261130_0003889586",
-     "host": "newsis.com",
-     "at": "2026-11-30T11:15:00.000Z"
-    },
-    {
-     "title": "증안펀드에 외국인 '사자'…5,200선 회복",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261130185300F7e",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-11-30T09:54:00.000Z"
-    },
-    {
-     "title": "[도쿄증시-마감] AI·반도체주 강세에 닛케이 6만선 회복",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447289",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-11-30T08:52:00.000Z"
-    },
-    {
-     "title": "美 반도체주 강세에 증안펀드 기대까지…코스피, 5200선 탈환",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=288270",
-     "host": "paxetv.com",
-     "at": "2026-11-30T07:58:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "11izjyd",
-   "title": "11월 D램 값 상승률 1.8%로 ‘뚝’… 낸드는 ‘23개월 만 에 하락 전환’",
-   "firstSeen": "2026-11-30T10:26:00.000Z",
-   "lastSeen": "2026-11-30T13:55:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "11월 D램 가격 1.8%↑…낸드는 23개월 만에 하락 전환",
-     "link": "https://www.khan.co.kr/article/202611302255011",
-     "host": "khan.co.kr",
-     "at": "2026-11-30T13:55:00.000Z"
-    },
-    {
-     "title": "23개월 만에 낸드 가격 하락...한미반도체·이오테크닉스 투자심리 촉각",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509778",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-11-30T11:22:00.000Z"
-    },
-    {
-     "title": "11월 D램값 1.8% 찔끔 상승, 낸드 23개월만에 하락",
-     "link": "https://www.viewsnnews.com/article?q=240037",
-     "host": "viewsnnews.com",
-     "at": "2026-11-30T11:18:00.000Z"
-    },
-    {
-     "title": "11월 낸드플래시 가격, 23개월 만에 하락 전환...D램은 상승폭 둔화",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207090",
-     "host": "livebiz.today",
-     "at": "2026-11-30T11:16:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
+    "score": 27,
     "spike": 0,
     "news": false,
     "reaction": {
@@ -960,6 +961,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-11-30T15:14:22.081Z",
+   "id": "1ycva6f",
+   "level": "urgent",
+   "title": "'10조 7천억 원' 증안펀드 납입 시작···규모도 확대",
+   "why": [
+    "큰 사건 단어 '공매도 금지'",
+    "코스피 +6.21%(평소의 2배)"
+   ],
+   "link": "https://www.khan.co.kr/article/202611302124005",
+   "delivered": false
+  },
   {
    "at": "2026-11-30T14:16:03.904Z",
    "id": "1mp3zoo",
@@ -1187,18 +1200,6 @@
     "달러 환율 −1.1%"
    ],
    "link": "https://www.hankookilbo.com/news/article/A2026113009450002320?did=NA",
-   "delivered": false
-  },
-  {
-   "at": "2026-11-30T07:01:02.093Z",
-   "id": "1mp3zoo",
-   "level": "urgent",
-   "title": "한국거래소, 코스피 매수 사이드카 발동...올해 30번째",
-   "why": [
-    "큰 사건 단어 '사이드카'",
-    "코스피 +6.21%(평소의 2배)"
-   ],
-   "link": "https://view.asiae.co.kr/article/2026113015461097381",
    "delivered": false
   }
  ],
