@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-11-30T07:47:41.782Z",
+ "updatedAt": "2026-11-30T08:21:16.501Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,8 +62,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 1327.3800048828125,
-   "change": -1.2,
+   "last": 1326.7099609375,
+   "change": -1.25,
    "z": -2,
    "sd": 0.615336549969265,
    "source": "Yahoo"
@@ -74,9 +74,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 83.79000091552734,
-   "change": 0.85,
-   "z": 0.3,
+   "last": 83.54000091552734,
+   "change": 0.55,
+   "z": 0.2,
    "sd": 2.8687688848100676,
    "source": "Yahoo"
   },
@@ -86,9 +86,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 3685.699951171875,
-   "change": 1.27,
-   "z": 0.8,
+   "last": 3681.89990234375,
+   "change": 1.16,
+   "z": 0.7,
    "sd": 1.6050143102350918,
    "source": "Yahoo"
   },
@@ -119,35 +119,35 @@
   }
  ],
  "spikes": {
-  "war": -0.1,
-  "politics": 0.6,
+  "war": 0,
+  "politics": 1.2,
   "rates": 0.6,
-  "trade": 0.1,
+  "trade": 0.3,
   "fx": 0.9,
-  "energy": 0.3,
-  "market": 0.6,
-  "credit": 0,
+  "energy": 0.6,
+  "market": 0.7,
+  "credit": 0.1,
   "disaster": 0,
-  "policy": 2.8
+  "policy": 2.6
  },
  "rates": {
   "war": {
-   "rate": 1.1,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 2.3,
+   "rate": 3,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.8,
+   "rate": 3.9,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 4.3,
+   "rate": 4.5,
    "saturated": 1,
    "queries": 2
   },
@@ -157,17 +157,17 @@
    "queries": 1
   },
   "energy": {
-   "rate": 2.7,
+   "rate": 3.3,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 4.2,
+   "rate": 4.3,
    "saturated": 1,
    "queries": 3
   },
   "credit": {
-   "rate": 0.2,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 2
   },
@@ -177,12 +177,72 @@
    "queries": 1
   },
   "policy": {
-   "rate": 6,
+   "rate": 5.7,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
+  {
+   "id": "1mp3zoo",
+   "title": "한국거래소, 코스피 매수 사이드카 발동...올해 30번째",
+   "firstSeen": "2026-11-30T03:54:00.000Z",
+   "lastSeen": "2026-11-30T08:01:00.000Z",
+   "count": 12,
+   "sources": 10,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [
+    "market"
+   ],
+   "links": [
+    {
+     "title": "외국인 2.9조 ‘폭풍 매수’에 코스피 6% 급등…SK하이닉스 11%↑ [투자3...",
+     "link": "https://biz.heraldcorp.com/article/10954336?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-11-30T08:01:00.000Z"
+    },
+    {
+     "title": "AI 거품론에 긴장한 주말…월요일엔 외국인 폭풍 매수",
+     "link": "https://www.kukinews.com/article/view/kuk202611300184",
+     "host": "kukinews.com",
+     "at": "2026-11-30T07:52:00.000Z"
+    },
+    {
+     "title": "외국인 2.8조원 폭풍 매수…삼전·하닉 급등에 5200선 탈환",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395743",
+     "host": "sisajournal.com",
+     "at": "2026-11-30T07:37:00.000Z"
+    },
+    {
+     "title": "코스피, 외국인 '폭풍 매수'에 5200선 탈환...삼성전자 7%·SK하이닉스 1...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509654",
+     "host": "pinpointnews.co.kr",
+     "at": "2026-11-30T07:24:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "urgent",
+    "label": "긴급",
+    "score": 67,
+    "spike": 0.9,
+    "news": true,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 6.21,
+     "unit": "%",
+     "z": 2,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "큰 사건 단어 '사이드카'",
+     "코스피 +6.21%(평소의 2배)"
+    ]
+   }
+  },
   {
    "id": "w2btlr",
    "title": "또 다시 '공매도 금지' 여론 고조…정부·당국 입장은?",
@@ -214,8 +274,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 68,
-    "spike": 2.8,
+    "score": 67,
+    "spike": 2.6,
     "news": true,
     "reaction": {
      "symbol": "^KS11",
@@ -227,66 +287,6 @@
     },
     "why": [
      "큰 사건 단어 '공매도 금지'",
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "1mp3zoo",
-   "title": "한국거래소, 코스피 매수 사이드카 발동...올해 30번째",
-   "firstSeen": "2026-11-30T03:54:00.000Z",
-   "lastSeen": "2026-11-30T07:32:00.000Z",
-   "count": 9,
-   "sources": 9,
-   "topics": [
-    "fx",
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "증안펀드 대폭 증액 기대에 외국인 2.8조 매수, 코스피 5,200 돌파",
-     "link": "https://www.viewsnnews.com/article?q=240034",
-     "host": "viewsnnews.com",
-     "at": "2026-11-30T07:32:00.000Z"
-    },
-    {
-     "title": "외국인 2.9조원 매수에 코스피 6.21% 급등…반도체 투톱 질주·환율 급락",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=323886",
-     "host": "ppss.kr",
-     "at": "2026-11-30T07:14:00.000Z"
-    },
-    {
-     "title": "코스피 5221.17 마감…외국인 매수에 반도체 대형주 급등",
-     "link": "https://www.wikitree.co.kr/articles/1179082",
-     "host": "wikitree.co.kr",
-     "at": "2026-11-30T06:38:00.000Z"
-    },
-    {
-     "title": "코스피 4.95% 폭등…매수 사이드카 발동, 5158선 마감",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=108411",
-     "host": "newskr.kr",
-     "at": "2026-11-30T06:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "urgent",
-    "label": "긴급",
-    "score": 66,
-    "spike": 0.9,
-    "news": true,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "큰 사건 단어 '사이드카'",
      "코스피 +6.21%(평소의 2배)"
     ]
    }
@@ -339,14 +339,14 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -1.2,
+     "change": -1.25,
      "unit": "%",
      "z": -2,
      "date": "2026-11-30"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "달러 환율 −1.2%(평소의 2배)"
+     "달러 환율 −1.25%(평소의 2배)"
     ]
    }
   },
@@ -375,8 +375,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 0.6,
+    "score": 49,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -388,6 +388,103 @@
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
+     "코스피 +6.21%(평소의 2배)"
+    ]
+   }
+  },
+  {
+   "id": "osmcvb",
+   "title": "민주 지지율 31.8%…4년 10개월만 최저치",
+   "firstSeen": "2026-11-30T01:08:00.000Z",
+   "lastSeen": "2026-11-30T08:02:00.000Z",
+   "count": 9,
+   "sources": 9,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "李대통령 지지율 36.3％…與 31.8%·국힘 42.6% 오차범위 밖 차이",
+     "link": "https://www.kbsm.net/news/view.php?idx=543810",
+     "host": "kbsm.net",
+     "at": "2026-11-30T08:02:00.000Z"
+    },
+    {
+     "title": "20대, '李민주'에 이별통보?…대통령 지지율 33.1→25.9%, 민주 -13.8%p·국...",
+     "link": "https://www.imaeil.com/page/view/2026113012463555922",
+     "host": "imaeil.com",
+     "at": "2026-11-30T03:48:00.000Z"
+    },
+    {
+     "title": "[이재명 직무평가] 지지율 36.3%...3주 만에 하락",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108447",
+     "host": "00news.co.kr",
+     "at": "2026-11-30T03:32:00.000Z"
+    },
+    {
+     "title": "민주당 지지율 4년10개월 만에 최저…李 대통령도 3주 만에 하락",
+     "link": "https://www.kyeonggi.com/article/20261130580196",
+     "host": "kyeonggi.com",
+     "at": "2026-11-30T03:24:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 44,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 6.21,
+     "unit": "%",
+     "z": 2,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "코스피 +6.21%(평소의 2배)"
+    ]
+   }
+  },
+  {
+   "id": "10ngny5",
+   "title": "디지털뱅크런 대비 금융당국 합동훈련…위기 대응체계 점검",
+   "firstSeen": "2026-11-30T07:39:00.000Z",
+   "lastSeen": "2026-11-30T07:39:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "credit"
+   ],
+   "critical": [
+    "credit"
+   ],
+   "links": [
+    {
+     "title": "디지털뱅크런 대비 금융당국 합동훈련…위기 대응체계 점검",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1732958",
+     "host": "ebn.co.kr",
+     "at": "2026-11-30T07:39:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 44,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 6.21,
+     "unit": "%",
+     "z": 2,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "큰 사건 단어 '뱅크런'",
      "코스피 +6.21%(평소의 2배)"
     ]
    }
@@ -420,8 +517,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 43,
-    "spike": 2.8,
+    "score": 42,
+    "spike": 2.6,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -465,8 +562,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 43,
-    "spike": 2.8,
+    "score": 42,
+    "spike": 2.6,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -477,47 +574,6 @@
      "date": "2026-11-30"
     },
     "why": [
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "10ngny5",
-   "title": "디지털뱅크런 대비 금융당국 합동훈련…위기 대응체계 점검",
-   "firstSeen": "2026-11-30T07:39:00.000Z",
-   "lastSeen": "2026-11-30T07:39:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "credit"
-   ],
-   "critical": [
-    "credit"
-   ],
-   "links": [
-    {
-     "title": "디지털뱅크런 대비 금융당국 합동훈련…위기 대응체계 점검",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1732958",
-     "host": "ebn.co.kr",
-     "at": "2026-11-30T07:39:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 43,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "큰 사건 단어 '뱅크런'",
      "코스피 +6.21%(평소의 2배)"
     ]
    }
@@ -526,44 +582,44 @@
    "id": "1q2psjl",
    "title": "美 반도체 훈풍·증안펀드 기대…코스피 3% 급등",
    "firstSeen": "2026-11-30T00:07:00.000Z",
-   "lastSeen": "2026-11-30T07:44:00.000Z",
-   "count": 17,
-   "sources": 15,
+   "lastSeen": "2026-11-30T08:20:00.000Z",
+   "count": 27,
+   "sources": 27,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "증안펀드 기대·AI 반도체 반등에 6.21% '급등'…코스피, '5천피' 탈환",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230533",
-     "host": "youthdaily.co.kr",
-     "at": "2026-11-30T07:44:00.000Z"
+     "title": "코스피 지수 6.21% 급등",
+     "link": "https://www.hankyung.com/article/202611309766i",
+     "host": "hankyung.com",
+     "at": "2026-11-30T08:20:00.000Z"
     },
     {
-     "title": "[포토] 코스피, 증안펀드 기대에 5200선 마감",
-     "link": "https://www.dt.co.kr/article/12098050?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-11-30T07:43:00.000Z"
+     "title": "[증시 오늘] 코스피 6.21% 급등",
+     "link": "https://www.bigtanews.co.kr/article/view/big202611300022",
+     "host": "bigtanews.co.kr",
+     "at": "2026-11-30T08:16:00.000Z"
     },
     {
-     "title": "[포토] 코스피, 6%대 급등…5200선 돌파 마감",
-     "link": "https://www.dt.co.kr/article/12098046?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-11-30T07:41:00.000Z"
+     "title": "증안펀드 기대에 코스피 6%대 급등...5200선 회복",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719234",
+     "host": "digitaltoday.co.kr",
+     "at": "2026-11-30T08:14:00.000Z"
     },
     {
-     "title": "외국인 2.9조원 순매수에 코스피 6.21% 급등…5000선 탈환",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96266",
-     "host": "mediafine.co.kr",
-     "at": "2026-11-30T07:36:00.000Z"
+     "title": "정부 움직이자, 코스피 5200선 회복했다",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289889&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "host": "ohmynews.com",
+     "at": "2026-11-30T08:11:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 0.6,
+    "score": 41,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -618,8 +674,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 0.6,
+    "score": 41,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -660,8 +716,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 2.8,
+    "score": 39,
+    "spike": 2.6,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -698,46 +754,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 2.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "134vuwz",
-   "title": "산업단지 MRV 플랫폼, 중소·중견기업 탄소 규제 대응 지원 나선다",
-   "firstSeen": "2026-11-30T06:50:00.000Z",
-   "lastSeen": "2026-11-30T06:50:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "산업단지 MRV 플랫폼, 중소·중견기업 탄소 규제 대응 지원 나선다",
-     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=205630",
-     "host": "energydaily.co.kr",
-     "at": "2026-11-30T06:50:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 40,
-    "spike": 2.8,
+    "score": 39,
+    "spike": 2.6,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -775,8 +793,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 2.8,
+    "score": 39,
+    "spike": 2.6,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -813,8 +831,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 2.8,
+    "score": 39,
+    "spike": 2.6,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -852,8 +870,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 2.8,
+    "score": 39,
+    "spike": 2.6,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -870,6 +888,30 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-11-30T08:21:16.501Z",
+   "id": "1n2uwt6",
+   "level": "caution",
+   "title": "사우디 \"항구서 대피하라\" 위협…후티 \"홍해 공격\" 보복 예고",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "달러 환율 −1.25%(평소의 2배)"
+   ],
+   "link": "https://www.hankookilbo.com/news/article/A2026113009450002320?did=NA",
+   "delivered": false
+  },
+  {
+   "at": "2026-11-30T08:21:16.501Z",
+   "id": "1mp3zoo",
+   "level": "urgent",
+   "title": "한국거래소, 코스피 매수 사이드카 발동...올해 30번째",
+   "why": [
+    "큰 사건 단어 '사이드카'",
+    "코스피 +6.21%(평소의 2배)"
+   ],
+   "link": "https://biz.heraldcorp.com/article/10954336?ref=naver",
+   "delivered": false
+  },
   {
    "at": "2026-11-30T07:32:27.343Z",
    "id": "w2btlr",
@@ -1085,30 +1127,6 @@
     "미국 10년 금리 +0.09%p"
    ],
    "link": "https://www.thereport.co.kr/news/articleView.html?idxno=93838",
-   "delivered": false
-  },
-  {
-   "at": "2026-11-30T03:33:39.901Z",
-   "id": "iporkw",
-   "level": "caution",
-   "title": "사우디 \"항구서 대피하라\" 위협…후티 \"홍해 공격\" 보복 예고",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "달러 환율 −0.79%"
-   ],
-   "link": "http://www.joseilbo.com/news/news_read.php?uid=580695&class=42&grp=",
-   "delivered": false
-  },
-  {
-   "at": "2026-11-30T02:47:40.491Z",
-   "id": "wmv9ns",
-   "level": "caution",
-   "title": "증안펀드, 오늘부터 출자기관 납입 개시…규모 확대도 논의",
-   "why": [
-    "큰 사건 단어 '긴급회의'",
-    "미국 10년 금리 +0.09%p"
-   ],
-   "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134404",
    "delivered": false
   }
  ],
