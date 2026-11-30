@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-11-30T13:47:45.400Z",
+ "updatedAt": "2026-11-30T14:16:03.904Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -35,12 +35,13 @@
    "label": "S&P500",
    "unit": "%",
    "available": true,
-   "date": "2026-11-27",
-   "last": 7297.490234375,
-   "change": 1.6,
-   "z": 1.3,
+   "date": "2026-11-30",
+   "last": 7297.49,
+   "change": 0,
+   "z": 0,
    "sd": 1.2640982837193226,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -48,12 +49,13 @@
    "label": "나스닥",
    "unit": "%",
    "available": true,
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "last": 24129.5,
-   "change": 2.31,
-   "z": 1.3,
+   "change": 0,
+   "z": 0,
    "sd": 1.7506120825258182,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -62,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 1329.9300537109375,
-   "change": -1.01,
-   "z": -1.6,
+   "last": 1328.489990234375,
+   "change": -1.12,
+   "z": -1.8,
    "sd": 0.615336549969265,
    "source": "Yahoo"
   },
@@ -74,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 84.30000305175781,
-   "change": 1.47,
-   "z": 0.5,
+   "last": 84.44000244140625,
+   "change": 1.64,
+   "z": 0.6,
    "sd": 2.8687688848100676,
    "source": "Yahoo"
   },
@@ -86,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 3655,
-   "change": 0.42,
-   "z": 0.3,
+   "last": 3645.199951171875,
+   "change": 0.15,
+   "z": 0.1,
    "sd": 1.6050143102350918,
    "source": "Yahoo"
   },
@@ -98,8 +100,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 23.770000457763672,
-   "change": -0.17,
+   "last": 23.84000015258789,
+   "change": 0.13,
    "z": 0,
    "sd": 13.098389823983515,
    "source": "Yahoo",
@@ -119,35 +121,35 @@
   }
  ],
  "spikes": {
-  "war": -0.4,
-  "politics": -0.4,
-  "rates": -1.2,
-  "trade": -0.5,
+  "war": -0.7,
+  "politics": -0.6,
+  "rates": -1.1,
+  "trade": -1,
   "fx": -0.1,
-  "energy": -0.4,
-  "market": -0.7,
+  "energy": -0.5,
+  "market": -0.9,
   "credit": -0.3,
   "disaster": 0,
   "policy": -0.1
  },
  "rates": {
   "war": {
-   "rate": 0.8,
-   "saturated": 0,
-   "queries": 3
-  },
-  "politics": {
-   "rate": 1,
-   "saturated": 0,
-   "queries": 3
-  },
-  "rates": {
    "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
+  "politics": {
+   "rate": 0.8,
+   "saturated": 0,
+   "queries": 3
+  },
+  "rates": {
+   "rate": 0.6,
+   "saturated": 0,
+   "queries": 3
+  },
   "trade": {
-   "rate": 3.3,
+   "rate": 2.5,
    "saturated": 0,
    "queries": 2
   },
@@ -157,12 +159,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1.3,
+   "rate": 1,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 2.2,
+   "rate": 1.9,
    "saturated": 0,
    "queries": 3
   },
@@ -183,6 +185,65 @@
   }
  },
  "issues": [
+  {
+   "id": "1ja7pip",
+   "title": "아덴 코앞까지 밀고 온 후티 반군, 사우디가 꺼낸 '내일 종전' 카드",
+   "firstSeen": "2026-11-29T21:10:00.000Z",
+   "lastSeen": "2026-11-30T06:06:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "파키스탄, 사우디에 파병...후티 반군 공격에 '공동방위조약' 가동",
+     "link": "https://www.hankookilbo.com/news/article/A2026113009450002320?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-11-30T06:06:00.000Z"
+    },
+    {
+     "title": "후티, 사우디 제다 등 5곳 타격…사우디는 24곳 공격",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888746",
+     "host": "newsis.com",
+     "at": "2026-11-30T04:45:00.000Z"
+    },
+    {
+     "title": "후티 반군 \"사우디 제다항·가스 시설 공격\"…사우디도 보복 공습",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=580695&class=42&grp=",
+     "host": "joseilbo.com",
+     "at": "2026-11-30T01:22:00.000Z"
+    },
+    {
+     "title": "아덴 코앞까지 밀고 온 후티 반군, 사우디가 꺼낸 '내일 종전' 카드",
+     "link": "https://www.g-enews.com/view.php?ud=202611300549193685fda4f5ab74_1",
+     "host": "g-enews.com",
+     "at": "2026-11-29T21:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 49,
+    "spike": 0,
+    "news": true,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -1.12,
+     "unit": "%",
+     "z": -1.8,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "달러 환율 −1.12%"
+    ]
+   }
+  },
   {
    "id": "1ycva6f",
    "title": "'10조 7천억 원' 증안펀드 납입 시작···규모도 확대",
@@ -233,65 +294,6 @@
     "why": [
      "큰 사건 단어 '공매도 금지'",
      "코스피 +6.21%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "1ja7pip",
-   "title": "아덴 코앞까지 밀고 온 후티 반군, 사우디가 꺼낸 '내일 종전' 카드",
-   "firstSeen": "2026-11-29T21:10:00.000Z",
-   "lastSeen": "2026-11-30T06:06:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "파키스탄, 사우디에 파병...후티 반군 공격에 '공동방위조약' 가동",
-     "link": "https://www.hankookilbo.com/news/article/A2026113009450002320?did=NA",
-     "host": "hankookilbo.com",
-     "at": "2026-11-30T06:06:00.000Z"
-    },
-    {
-     "title": "후티, 사우디 제다 등 5곳 타격…사우디는 24곳 공격",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888746",
-     "host": "newsis.com",
-     "at": "2026-11-30T04:45:00.000Z"
-    },
-    {
-     "title": "후티 반군 \"사우디 제다항·가스 시설 공격\"…사우디도 보복 공습",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=580695&class=42&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-11-30T01:22:00.000Z"
-    },
-    {
-     "title": "아덴 코앞까지 밀고 온 후티 반군, 사우디가 꺼낸 '내일 종전' 카드",
-     "link": "https://www.g-enews.com/view.php?ud=202611300549193685fda4f5ab74_1",
-     "host": "g-enews.com",
-     "at": "2026-11-29T21:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 46,
-    "spike": 0,
-    "news": true,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -1.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "달러 환율 −1.01%"
     ]
    }
   },
@@ -717,6 +719,62 @@
    }
   },
   {
+   "id": "11izjyd",
+   "title": "11월 D램 값 상승률 1.8%로 ‘뚝’… 낸드는 ‘23개월 만 에 하락 전환’",
+   "firstSeen": "2026-11-30T10:26:00.000Z",
+   "lastSeen": "2026-11-30T13:55:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "11월 D램 가격 1.8%↑…낸드는 23개월 만에 하락 전환",
+     "link": "https://www.khan.co.kr/article/202611302255011",
+     "host": "khan.co.kr",
+     "at": "2026-11-30T13:55:00.000Z"
+    },
+    {
+     "title": "23개월 만에 낸드 가격 하락...한미반도체·이오테크닉스 투자심리 촉각",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509778",
+     "host": "pinpointnews.co.kr",
+     "at": "2026-11-30T11:22:00.000Z"
+    },
+    {
+     "title": "11월 D램값 1.8% 찔끔 상승, 낸드 23개월만에 하락",
+     "link": "https://www.viewsnnews.com/article?q=240037",
+     "host": "viewsnnews.com",
+     "at": "2026-11-30T11:18:00.000Z"
+    },
+    {
+     "title": "11월 낸드플래시 가격, 23개월 만에 하락 전환...D램은 상승폭 둔화",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207090",
+     "host": "livebiz.today",
+     "at": "2026-11-30T11:16:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 6.21,
+     "unit": "%",
+     "z": 2,
+     "date": "2026-11-30"
+    },
+    "why": [
+     "코스피 +6.21%(평소의 2배)"
+    ]
+   }
+  },
+  {
    "id": "19e3w13",
    "title": "한국은행, 기준금리 3.25%로 인상…주담대 이자 부담 커진다",
    "firstSeen": "2026-11-29T22:30:00.000Z",
@@ -884,65 +942,21 @@
      "코스피 +6.21%(평소의 2배)"
     ]
    }
-  },
-  {
-   "id": "11izjyd",
-   "title": "11월 D램 값 상승률 1.8%로 ‘뚝’… 낸드는 ‘23개월 만 에 하락 전환’",
-   "firstSeen": "2026-11-30T10:26:00.000Z",
-   "lastSeen": "2026-11-30T11:22:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "23개월 만에 낸드 가격 하락...한미반도체·이오테크닉스 투자심리 촉각",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509778",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-11-30T11:22:00.000Z"
-    },
-    {
-     "title": "11월 D램값 1.8% 찔끔 상승, 낸드 23개월만에 하락",
-     "link": "https://www.viewsnnews.com/article?q=240037",
-     "host": "viewsnnews.com",
-     "at": "2026-11-30T11:18:00.000Z"
-    },
-    {
-     "title": "11월 낸드플래시 가격, 23개월 만에 하락 전환...D램은 상승폭 둔화",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207090",
-     "host": "livebiz.today",
-     "at": "2026-11-30T11:16:00.000Z"
-    },
-    {
-     "title": "D램 가격 상승세 둔화… 낸드는 23개월 만에 하락 전환",
-     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102505",
-     "host": "weeklytrade.co.kr",
-     "at": "2026-11-30T11:06:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 6.21,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-11-30"
-    },
-    "why": [
-     "코스피 +6.21%(평소의 2배)"
-    ]
-   }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-11-30T14:16:03.904Z",
+   "id": "1mp3zoo",
+   "level": "caution",
+   "title": "한국거래소, 코스피 매수 사이드카 발동...올해 30번째",
+   "why": [
+    "큰 사건 단어 '사이드카'",
+    "코스피 +6.21%(평소의 2배)"
+   ],
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767310",
+   "delivered": false
+  },
   {
    "at": "2026-11-30T13:47:45.400Z",
    "id": "1ja7pip",
@@ -1170,18 +1184,6 @@
     "코스피 +6.21%(평소의 2배)"
    ],
    "link": "https://view.asiae.co.kr/article/2026113015461097381",
-   "delivered": false
-  },
-  {
-   "at": "2026-11-30T06:32:15.343Z",
-   "id": "116vjwz",
-   "level": "caution",
-   "title": "코스피, 美 반도체주 강세에 3%대 급등",
-   "why": [
-    "큰 사건 단어 '사이드카'",
-    "코스피 +4.89%"
-   ],
-   "link": "https://news.tf.co.kr/read/economy/2394987.htm",
    "delivered": false
   }
  ],
