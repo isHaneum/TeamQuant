@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-01T03:23:36.767Z",
+ "updatedAt": "2026-12-01T03:41:34.034Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,11 +10,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 5383.919921875,
-   "change": 3.12,
-   "z": 1,
+   "last": 5328.93,
+   "change": 2.06,
+   "z": 0.6,
    "sd": 3.2075933826700123,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": true,
    "checked": true
   },
   {
@@ -23,11 +24,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 745.1699829101562,
-   "change": 1.17,
-   "z": 0.4,
+   "last": 741.28,
+   "change": 0.64,
+   "z": 0.2,
    "sd": 3.116907846899659,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": true,
    "checked": true
   },
   {
@@ -62,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 1322.8699951171875,
-   "change": -0.65,
-   "z": -1,
+   "last": 1323.6800537109375,
+   "change": -0.59,
+   "z": -0.9,
    "sd": 0.6183443835846721,
    "source": "Yahoo"
   },
@@ -74,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 83.04000091552734,
-   "change": 0.78,
-   "z": 0.3,
+   "last": 83.5,
+   "change": 1.33,
+   "z": 0.5,
    "sd": 2.869638935464781,
    "source": "Yahoo"
   },
@@ -86,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 3644.10009765625,
-   "change": -0.59,
+   "last": 3644.39990234375,
+   "change": -0.58,
    "z": -0.4,
    "sd": 1.5572055044340627,
    "source": "Yahoo"
@@ -120,13 +122,13 @@
  ],
  "spikes": {
   "war": 0.9,
-  "politics": 0.2,
+  "politics": 0,
   "rates": 1.3,
   "trade": 0.6,
-  "fx": 3.1,
-  "energy": 0.3,
-  "market": 0.5,
-  "credit": 0.7,
+  "fx": 2.7,
+  "energy": 0.1,
+  "market": 0.2,
+  "credit": 0.4,
   "disaster": 0.4,
   "policy": 0.1
  },
@@ -137,7 +139,7 @@
    "queries": 3
   },
   "politics": {
-   "rate": 1.7,
+   "rate": 1.4,
    "saturated": 0,
    "queries": 3
   },
@@ -152,22 +154,22 @@
    "queries": 2
   },
   "fx": {
-   "rate": 2.3,
+   "rate": 2,
    "saturated": 0,
    "queries": 1
   },
   "energy": {
-   "rate": 2.7,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 3.8,
+   "rate": 3.4,
    "saturated": 1,
    "queries": 3
   },
   "credit": {
-   "rate": 0.7,
+   "rate": 0.5,
    "saturated": 0,
    "queries": 2
   },
@@ -183,6 +185,55 @@
   }
  },
  "issues": [
+  {
+   "id": "1tucj7i",
+   "title": "비트코인(BTC), 금리 인상·셧다운·관세 폭풍 예고...번스타인 \"내년 신...",
+   "firstSeen": "2026-11-30T06:32:00.000Z",
+   "lastSeen": "2026-11-30T23:40:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "politics",
+    "rates",
+    "trade"
+   ],
+   "critical": [
+    "trade"
+   ],
+   "links": [
+    {
+     "title": "트럼프 관세 폭탄 예고에도 아시아 증시 웃은 까닭",
+     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=54938",
+     "host": "fortunekorea.co.kr",
+     "at": "2026-11-30T23:40:00.000Z"
+    },
+    {
+     "title": "비트코인(BTC), 금리 인상·셧다운·관세 폭풍 예고...번스타인 \"내년 신...",
+     "link": "http://coinreaders.com/274517",
+     "host": "coinreaders.com",
+     "at": "2026-11-30T06:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 41,
+    "spike": 1.3,
+    "news": true,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.59,
+     "unit": "%",
+     "z": -0.9,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "큰 사건 단어 '관세 폭탄'",
+     "달러 환율 −0.59%"
+    ]
+   }
+  },
   {
    "id": "1kzfchh",
    "title": "증안펀드에 외국인 '사자'…5,200선 회복",
@@ -221,71 +272,21 @@
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 41,
-    "spike": 3.1,
-    "news": true,
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 2.7,
+    "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.65,
+     "change": -0.59,
      "unit": "%",
-     "z": -1,
+     "z": -0.9,
      "date": "2026-12-01"
     },
     "why": [
-     "기사 급증",
-     "달러 환율 −0.65%"
-    ]
-   }
-  },
-  {
-   "id": "1tucj7i",
-   "title": "비트코인(BTC), 금리 인상·셧다운·관세 폭풍 예고...번스타인 \"내년 신...",
-   "firstSeen": "2026-11-30T06:32:00.000Z",
-   "lastSeen": "2026-11-30T23:40:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics",
-    "rates",
-    "trade"
-   ],
-   "critical": [
-    "trade"
-   ],
-   "links": [
-    {
-     "title": "트럼프 관세 폭탄 예고에도 아시아 증시 웃은 까닭",
-     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=54938",
-     "host": "fortunekorea.co.kr",
-     "at": "2026-11-30T23:40:00.000Z"
-    },
-    {
-     "title": "비트코인(BTC), 금리 인상·셧다운·관세 폭풍 예고...번스타인 \"내년 신...",
-     "link": "http://coinreaders.com/274517",
-     "host": "coinreaders.com",
-     "at": "2026-11-30T06:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 41,
-    "spike": 1.3,
-    "news": true,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.12,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "큰 사건 단어 '관세 폭탄'",
-     "코스피 +3.12%"
+     "달러 환율 −0.59%"
     ]
    }
   },
@@ -328,22 +329,21 @@
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 37,
-    "spike": 3.1,
-    "news": true,
+    "level": "watch",
+    "label": "참고",
+    "score": 34,
+    "spike": 2.7,
+    "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.12,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.59,
      "unit": "%",
-     "z": 1,
+     "z": -0.9,
      "date": "2026-12-01"
     },
     "why": [
-     "기사 급증",
-     "코스피 +3.12%"
+     "달러 환율 −0.59%"
     ]
    }
   },
@@ -380,22 +380,21 @@
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 34,
-    "spike": 3.1,
-    "news": true,
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 2.7,
+    "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.12,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.59,
      "unit": "%",
-     "z": 1,
+     "z": -0.9,
      "date": "2026-12-01"
     },
     "why": [
-     "기사 급증",
-     "코스피 +3.12%"
+     "달러 환율 −0.59%"
     ]
    }
   },
@@ -431,22 +430,21 @@
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 34,
-    "spike": 3.1,
-    "news": true,
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 2.7,
+    "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.65,
+     "change": -0.59,
      "unit": "%",
-     "z": -1,
+     "z": -0.9,
      "date": "2026-12-01"
     },
     "why": [
-     "기사 급증",
-     "달러 환율 −0.65%"
+     "달러 환율 −0.59%"
     ]
    }
   },
@@ -474,20 +472,61 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 34,
-    "spike": 0.7,
+    "score": 31,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 3.12,
+     "change": 2.06,
      "unit": "%",
-     "z": 1,
+     "z": 0.6,
      "date": "2026-12-01"
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "코스피 +3.12%"
+     "코스피 +2.06%"
+    ]
+   }
+  },
+  {
+   "id": "1tmh7bn",
+   "title": "한국거래소, 코스피 매수 사이드카 발동...올해 30번째",
+   "firstSeen": "2026-11-30T04:28:00.000Z",
+   "lastSeen": "2026-11-30T04:28:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "market"
+   ],
+   "critical": [
+    "market"
+   ],
+   "links": [
+    {
+     "title": "한국거래소, 코스피 매수 사이드카 발동...올해 30번째",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509549",
+     "host": "pinpointnews.co.kr",
+     "at": "2026-11-30T04:28:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2.06,
+     "unit": "%",
+     "z": 0.6,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "큰 사건 단어 '사이드카'",
+     "코스피 +2.06%"
     ]
    }
   },
@@ -525,63 +564,21 @@
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 32,
-    "spike": 3.1,
-    "news": true,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.12,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "기사 급증",
-     "코스피 +3.12%"
-    ]
-   }
-  },
-  {
-   "id": "1tmh7bn",
-   "title": "한국거래소, 코스피 매수 사이드카 발동...올해 30번째",
-   "firstSeen": "2026-11-30T04:28:00.000Z",
-   "lastSeen": "2026-11-30T04:28:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "한국거래소, 코스피 매수 사이드카 발동...올해 30번째",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509549",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-11-30T04:28:00.000Z"
-    }
-   ],
-   "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 0.5,
+    "score": 29,
+    "spike": 2.7,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.12,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.59,
      "unit": "%",
-     "z": 1,
+     "z": -0.9,
      "date": "2026-12-01"
     },
     "why": [
-     "큰 사건 단어 '사이드카'",
-     "코스피 +3.12%"
+     "달러 환율 −0.59%"
     ]
    }
   },
@@ -613,20 +610,135 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
-    "spike": 3.1,
+    "score": 28,
+    "spike": 2.7,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.65,
+     "change": -0.59,
      "unit": "%",
-     "z": -1,
+     "z": -0.9,
      "date": "2026-12-01"
     },
     "why": [
-     "기사 급증",
-     "달러 환율 −0.65%"
+     "달러 환율 −0.59%"
+    ]
+   }
+  },
+  {
+   "id": "4dggk8",
+   "title": "경제심리, 1년 7개월 만에 최저…\"금리 상승·증시 출렁임이 짓눌렀다\"",
+   "firstSeen": "2026-11-30T22:56:00.000Z",
+   "lastSeen": "2026-12-01T01:26:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "rates",
+    "trade",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "주가 출렁이고 금리 오르자…경제심리 1년 7개월 만 최저",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=757206",
+     "host": "newsprime.co.kr",
+     "at": "2026-12-01T01:26:00.000Z"
+    },
+    {
+     "title": "경제심리, 미국 상호관세 충격 이후 최저",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3453603",
+     "host": "newscj.com",
+     "at": "2026-12-01T01:00:00.000Z"
+    },
+    {
+     "title": "[위클리오늘] 경제심리 1년7개월 만에 최저…금리·증시 불안에 '비관론...",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804069",
+     "host": "weeklytoday.com",
+     "at": "2026-12-01T00:50:00.000Z"
+    },
+    {
+     "title": "한은 \"뉴스심리지수, 1년 8개월 만에 최저 수준\"",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316637",
+     "host": "straightnews.co.kr",
+     "at": "2026-12-01T00:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 1.3,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.59,
+     "unit": "%",
+     "z": -0.9,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "달러 환율 −0.59%"
+    ]
+   }
+  },
+  {
+   "id": "1cnqho3",
+   "title": "[오늘의 증시]코스피, 상승세 이어갈까…美 반도체주 강세에도 단기 과...",
+   "firstSeen": "2026-11-30T22:45:00.000Z",
+   "lastSeen": "2026-12-01T01:48:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "상승 출발하는 코스피",
+     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=513871",
+     "host": "ilyo.co.kr",
+     "at": "2026-12-01T01:48:00.000Z"
+    },
+    {
+     "title": "코스피, 4거래일 연속 상승 출발…장 초반 1%대 강세",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732462",
+     "host": "the-biz.co.kr",
+     "at": "2026-12-01T01:40:00.000Z"
+    },
+    {
+     "title": "코스피, 美 기술주 강세에 1%대 상승 출발…코스닥은 약보합",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447359",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-01T00:16:00.000Z"
+    },
+    {
+     "title": "美 반도체주 강세에 삼전닉스 2~3%대 상승 출발…4거래일 연속↑",
+     "link": "https://www.mt.co.kr/stock/2026/12/01/2026120109141722450",
+     "host": "mt.co.kr",
+     "at": "2026-12-01T00:14:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 26,
+    "spike": 1.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2.06,
+     "unit": "%",
+     "z": 0.6,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "코스피 +2.06%"
     ]
    }
   },
@@ -653,20 +765,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 3.1,
+    "score": 25,
+    "spike": 2.7,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.12,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.59,
      "unit": "%",
-     "z": 1,
+     "z": -0.9,
      "date": "2026-12-01"
     },
     "why": [
-     "기사 급증",
-     "코스피 +3.12%"
+     "달러 환율 −0.59%"
     ]
    }
   },
@@ -692,20 +803,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 3.1,
+    "score": 25,
+    "spike": 2.7,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.65,
+     "change": -0.59,
      "unit": "%",
-     "z": -1,
+     "z": -0.9,
      "date": "2026-12-01"
     },
     "why": [
-     "기사 급증",
-     "달러 환율 −0.65%"
+     "달러 환율 −0.59%"
     ]
    }
   },
@@ -732,20 +842,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 3.1,
+    "score": 25,
+    "spike": 2.7,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.12,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.59,
      "unit": "%",
-     "z": 1,
+     "z": -0.9,
      "date": "2026-12-01"
     },
     "why": [
-     "기사 급증",
-     "코스피 +3.12%"
+     "달러 환율 −0.59%"
     ]
    }
   },
@@ -773,98 +882,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 3.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.12,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "기사 급증",
-     "코스피 +3.12%"
-    ]
-   }
-  },
-  {
-   "id": "1gh2lcf",
-   "title": "[오늘의 채권ㆍ외환 메모] (12월01일)",
-   "firstSeen": "2026-12-01T00:24:00.000Z",
-   "lastSeen": "2026-12-01T00:24:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[오늘의 채권ㆍ외환 메모] (12월01일)",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447364",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-01T00:24:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 3.1,
+    "score": 25,
+    "spike": 2.7,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.65,
+     "change": -0.59,
      "unit": "%",
-     "z": -1,
+     "z": -0.9,
      "date": "2026-12-01"
     },
     "why": [
-     "기사 급증",
-     "달러 환율 −0.65%"
-    ]
-   }
-  },
-  {
-   "id": "1wgbyh9",
-   "title": "멈추지 않는 AI 슈퍼사이클…11월 수출 1216억 달러 '역대 최대'",
-   "firstSeen": "2026-12-01T00:38:00.000Z",
-   "lastSeen": "2026-12-01T00:38:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "멈추지 않는 AI 슈퍼사이클…11월 수출 1216억 달러 '역대 최대'",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102346",
-     "host": "newsian.co.kr",
-     "at": "2026-12-01T00:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 3.1,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.65,
-     "unit": "%",
-     "z": -1,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "기사 급증",
-     "달러 환율 −0.65%"
+     "달러 환율 −0.59%"
     ]
    }
   }
