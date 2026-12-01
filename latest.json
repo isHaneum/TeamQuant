@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-01T15:34:47.600Z",
+ "updatedAt": "2026-12-01T15:50:32.712Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -38,9 +38,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 7380.330078125,
-   "change": 0.48,
-   "z": 0.4,
+   "last": 7393.27978515625,
+   "change": 0.66,
+   "z": 0.5,
    "sd": 1.275874061249293,
    "source": "Yahoo",
    "checked": true
@@ -51,9 +51,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 24632.080078125,
-   "change": 0.62,
-   "z": 0.4,
+   "last": 24697.224609375,
+   "change": 0.89,
+   "z": 0.5,
    "sd": 1.7783876960672051,
    "source": "Yahoo",
    "checked": true
@@ -64,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 1327.8800048828125,
-   "change": -0.27,
-   "z": -0.4,
+   "last": 1327.1600341796875,
+   "change": -0.32,
+   "z": -0.5,
    "sd": 0.6183443835846721,
    "source": "Yahoo"
   },
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 86.47000122070312,
-   "change": 4.94,
+   "last": 86.41999816894531,
+   "change": 4.88,
    "z": 1.7,
    "sd": 2.869638935464781,
    "source": "Yahoo"
@@ -88,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 3635.800048828125,
-   "change": -0.82,
+   "last": 3637.60009765625,
+   "change": -0.77,
    "z": -0.5,
    "sd": 1.5572055044340627,
    "source": "Yahoo"
@@ -100,9 +100,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 20.75,
-   "change": -5.51,
-   "z": -0.4,
+   "last": 20.18000030517578,
+   "change": -8.11,
+   "z": -0.6,
    "sd": 13.143747813511366,
    "source": "Yahoo",
    "checked": true
@@ -127,7 +127,7 @@
   "trade": -0.4,
   "fx": -0.2,
   "energy": -0.2,
-  "market": -0.8,
+  "market": -0.9,
   "credit": -0.3,
   "disaster": 0,
   "policy": -1
@@ -144,7 +144,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 0.9,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
@@ -164,7 +164,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 1.7,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
@@ -185,6 +185,63 @@
   }
  },
  "issues": [
+  {
+   "id": "kddax2",
+   "title": "[도쿄증시-마감] 4거래일 연속 상승…AI·반도체주는 혼조",
+   "firstSeen": "2026-12-01T06:54:00.000Z",
+   "lastSeen": "2026-12-01T15:50:00.000Z",
+   "count": 10,
+   "sources": 6,
+   "topics": [
+    "rates",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한미반도체 주가 4거래일 연속 상승…흐름은?",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632381",
+     "host": "cbci.co.kr",
+     "at": "2026-12-01T15:50:00.000Z"
+    },
+    {
+     "title": "SK하이닉스 ETF 7.2%↑…전력 ETN 10.5% 상승",
+     "link": "http://www.kjdaily.com/article.php?aid=1796139229694024276",
+     "host": "kjdaily.com",
+     "at": "2026-12-01T15:36:00.000Z"
+    },
+    {
+     "title": "코스피 1.21% 상승 5,284…SK하이닉스 4.0%·삼성전기 4.7% 상승",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632377",
+     "host": "cbci.co.kr",
+     "at": "2026-12-01T15:26:00.000Z"
+    },
+    {
+     "title": "\"내년 코스피 상단 8,500…삼성전자·SK하이닉스 반등 주도\"",
+     "link": "http://www.kjdaily.com/article.php?aid=1796138671694003276",
+     "host": "kjdaily.com",
+     "at": "2026-12-01T15:26:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 35,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 11.7,
+     "unit": "bp",
+     "z": 2,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.12%p(평소의 2배)"
+    ]
+   }
+  },
   {
    "id": "1hz43b2",
    "title": "코스피 출렁이고 기준금리 3.25%로…뉴스심리지수 1년 7개월 만에 최저",
@@ -300,63 +357,6 @@
    }
   },
   {
-   "id": "kddax2",
-   "title": "[도쿄증시-마감] 4거래일 연속 상승…AI·반도체주는 혼조",
-   "firstSeen": "2026-12-01T06:54:00.000Z",
-   "lastSeen": "2026-12-01T15:26:00.000Z",
-   "count": 8,
-   "sources": 6,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피 1.21% 상승 5,284…SK하이닉스 4.0%·삼성전기 4.7% 상승",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632377",
-     "host": "cbci.co.kr",
-     "at": "2026-12-01T15:26:00.000Z"
-    },
-    {
-     "title": "\"내년 코스피 상단 8,500…삼성전자·SK하이닉스 반등 주도\"",
-     "link": "http://www.kjdaily.com/article.php?aid=1796138671694003276",
-     "host": "kjdaily.com",
-     "at": "2026-12-01T15:26:00.000Z"
-    },
-    {
-     "title": "코스피 상승에도 삼성전자·SK하이닉스 거래대금 25%↓",
-     "link": "http://www.kjdaily.com/article.php?aid=1796125461694110276",
-     "host": "kjdaily.com",
-     "at": "2026-12-01T11:56:00.000Z"
-    },
-    {
-     "title": "코스피, 외인 '사자' 4거래일 연속 상승⋯'5300선' 턱밑 마감",
-     "link": "http://www.inews24.com/view/2032545",
-     "host": "inews24.com",
-     "at": "2026-12-01T07:14:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 11.7,
-     "unit": "bp",
-     "z": 2,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.12%p(평소의 2배)"
-    ]
-   }
-  },
-  {
    "id": "qyond1",
    "title": "‘석유 최고가격제’ 정유사에 1조 보전…그래도 반발하는 이유는",
    "firstSeen": "2026-12-01T08:41:00.000Z",
@@ -403,13 +403,13 @@
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 4.94,
+     "change": 4.88,
      "unit": "%",
      "z": 1.7,
      "date": "2026-12-01"
     },
     "why": [
-     "유가(WTI) +4.94%"
+     "유가(WTI) +4.88%"
     ]
    }
   },
@@ -442,16 +442,16 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 1.21,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.66,
      "unit": "%",
-     "z": 0.4,
+     "z": 0.5,
      "date": "2026-12-01"
     },
     "why": [
      "큰 사건 단어 '관세 폭탄'",
-     "코스피 +1.21%"
+     "S&P500 +0.66%"
     ]
    }
   },
@@ -483,16 +483,16 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 1.21,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -8.11,
      "unit": "%",
-     "z": 0.4,
+     "z": -0.6,
      "date": "2026-12-01"
     },
     "why": [
      "큰 사건 단어 '사이드카'",
-     "코스피 +1.21%"
+     "공포지수(VIX) −8.11%"
     ]
    }
   },
@@ -702,6 +702,51 @@
    }
   },
   {
+   "id": "10pwda",
+   "title": "美국채금리 '혼조'...달러 '절상', 엔화 '보합', 유로 & 파운드 '절하'",
+   "firstSeen": "2026-11-30T22:00:00.000Z",
+   "lastSeen": "2026-12-01T08:36:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "유로·엔화 약세인데 왜 원화 강세?",
+     "link": "https://m.skyedaily.com/news_view.html?ID=315512",
+     "host": "m.skyedaily.com",
+     "at": "2026-12-01T08:36:00.000Z"
+    },
+    {
+     "title": "美국채금리 '혼조'...달러 '절상', 엔화 '보합', 유로 & 파운드 '절하'",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173648",
+     "host": "choicenews.co.kr",
+     "at": "2026-11-30T22:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 21,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 11.7,
+     "unit": "bp",
+     "z": 2,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.12%p(평소의 2배)"
+    ]
+   }
+  },
+  {
    "id": "utvet2",
    "title": "100만원 찍던 금값, 와르르…10년 만에 최대 낙폭, 왜",
    "firstSeen": "2026-12-01T01:16:00.000Z",
@@ -836,55 +881,10 @@
    }
   },
   {
-   "id": "1e8m1wt",
-   "title": "美 연준 금리인상 유력…韓 원화 강세·물가 안정 변수",
-   "firstSeen": "2026-12-01T07:28:00.000Z",
-   "lastSeen": "2026-12-01T08:36:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "유로·엔화 약세인데 왜 원화 강세?",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315512",
-     "host": "m.skyedaily.com",
-     "at": "2026-12-01T08:36:00.000Z"
-    },
-    {
-     "title": "美 연준 금리인상 유력…韓 원화 강세·물가 안정 변수",
-     "link": "http://www.metroseoul.co.kr/article/20261201500387",
-     "host": "metroseoul.co.kr",
-     "at": "2026-12-01T07:28:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 11.7,
-     "unit": "bp",
-     "z": 2,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.12%p(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "19brysu",
-   "title": "모건스탠리, 한은 최종금리 전망 3.75%로 상향",
-   "firstSeen": "2026-12-01T04:54:00.000Z",
-   "lastSeen": "2026-12-01T09:08:00.000Z",
+   "id": "14cofob",
+   "title": "외국인 3거래일째 순매수…장중 5300선 돌파",
+   "firstSeen": "2026-12-01T06:37:00.000Z",
+   "lastSeen": "2026-12-01T15:38:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
@@ -893,16 +893,16 @@
    "critical": [],
    "links": [
     {
-     "title": "“3.25%면 끝이라는데”...모건스탠리는 한은 금리 3.75% 찍었다",
-     "link": "https://www.ekn.kr/web/view.php?key=20261201025077354",
-     "host": "ekn.kr",
-     "at": "2026-12-01T09:08:00.000Z"
+     "title": "미 국채가, 지표 대기·증시 강세에 하락…10년물 장중 5% 돌파",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447513",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-01T15:38:00.000Z"
     },
     {
-     "title": "모건스탠리, 한은 최종금리 전망 3.75%로 상향",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005974571",
-     "host": "mbnmoney.mbn.co.kr",
-     "at": "2026-12-01T08:22:00.000Z"
+     "title": "외국인 3거래일째 순매수…장중 5300선 돌파",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350059?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-01T06:37:00.000Z"
     }
    ],
    "assess": {
