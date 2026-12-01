@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-01T22:32:07.798Z",
+ "updatedAt": "2026-12-01T22:48:13.697Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -64,8 +64,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 1328.0799560546875,
-   "change": -0.25,
+   "last": 1328.3800048828125,
+   "change": -0.23,
    "z": -0.4,
    "sd": 0.6183443835846721,
    "source": "Yahoo"
@@ -121,35 +121,35 @@
   }
  ],
  "spikes": {
-  "war": -0.4,
-  "politics": 0.4,
+  "war": -0.2,
+  "politics": 0.5,
   "rates": 1.6,
-  "trade": -0.1,
+  "trade": 0,
   "fx": 0.3,
   "energy": 2.2,
-  "market": 0.5,
-  "credit": -0.3,
+  "market": 0.6,
+  "credit": 0,
   "disaster": 0,
-  "policy": -0.8
+  "policy": -0.5
  },
  "rates": {
   "war": {
-   "rate": 0.7,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 1.8,
+   "rate": 1.9,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 5.6,
+   "rate": 5.7,
    "saturated": 2,
    "queries": 3
   },
   "trade": {
-   "rate": 3.8,
+   "rate": 4,
    "saturated": 1,
    "queries": 2
   },
@@ -164,12 +164,12 @@
    "queries": 1
   },
   "market": {
-   "rate": 3.6,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 3
   },
   "credit": {
-   "rate": 0,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 2
   },
@@ -179,19 +179,60 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0.3,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
   {
+   "id": "umiqjx",
+   "title": "[뉴욕채권] 연준 압박 재료 총공세에 빅스텝 베팅…10년물 5% 돌파",
+   "firstSeen": "2026-12-01T17:36:00.000Z",
+   "lastSeen": "2026-12-01T22:38:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "[뉴욕채권] 연준 압박 재료 총공세에 빅스텝 베팅…10년물 5% 돌파",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447532",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-01T22:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 60,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
    "id": "pzyy68",
-   "title": "국제유가, 호르무즈해협서 유조선 피격 소식에 5% 가까이 급등...브렌트...",
+   "title": "국제유가, 호르무즈 유조선 잇단 기뢰 피격에 5%가량 급등",
    "firstSeen": "2026-12-01T21:48:00.000Z",
    "lastSeen": "2026-12-01T22:28:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "count": 1,
+   "sources": 1,
    "topics": [
     "energy",
     "market"
@@ -205,20 +246,14 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889149",
      "host": "getnews.co.kr",
      "at": "2026-12-01T22:28:00.000Z"
-    },
-    {
-     "title": "국제유가, 호르무즈해협서 유조선 피격 소식에 5% 가까이 급등...브렌트...",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=2026120206425255882aaae0046f_30",
-     "host": "beyondpost.co.kr",
-     "at": "2026-12-01T21:48:00.000Z"
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 59,
+    "level": "watch",
+    "label": "참고",
+    "score": 56,
     "spike": 2.2,
-    "news": true,
+    "news": false,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
@@ -230,63 +265,6 @@
     "why": [
      "큰 사건 단어 '호르무즈'",
      "유가(WTI) +4.77%"
-    ]
-   }
-  },
-  {
-   "id": "14eenxc",
-   "title": "[속보]AI주 저가매수 몰리며 강세…나스닥 1.3% 상승",
-   "firstSeen": "2026-11-30T23:14:00.000Z",
-   "lastSeen": "2026-12-01T22:31:00.000Z",
-   "count": 14,
-   "sources": 14,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시, AI주 반등에 상승 마감…나스닥 1.31%↑",
-     "link": "https://news.tf.co.kr/read/world/2395774.htm",
-     "host": "news.tf.co.kr",
-     "at": "2026-12-01T22:31:00.000Z"
-    },
-    {
-     "title": "“AI 살아났다!” 뉴욕증시 3거래일 연속 상승…나스닥 1.31%↑[투자360]",
-     "link": "https://biz.heraldcorp.com/article/10956005?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-01T22:31:00.000Z"
-    },
-    {
-     "title": "[뉴욕증시 마감] 반도체주 강세에 3일째 상승…나스닥 1.3%↑",
-     "link": "https://www.ajunews.com/view/20261202071800660",
-     "host": "ajunews.com",
-     "at": "2026-12-01T22:22:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 반도체주 강세에 3대 지수 모두 상승 마감",
-     "link": "https://biz.chosun.com/international/international_general/2026/12/02/2TC3R532V5A7ZHFHSRHSYVE664/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-01T22:19:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 52,
-    "spike": 1.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
     ]
    }
   },
@@ -327,62 +305,6 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3453603",
      "host": "newscj.com",
      "at": "2026-12-01T01:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 49,
-    "spike": 1.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "732u4c",
-   "title": "\"산타 랠리 올까\"…3개월째 하락한 뉴욕증시, '12월 강세' 공식 흔들",
-   "firstSeen": "2026-12-01T02:08:00.000Z",
-   "lastSeen": "2026-12-01T22:24:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "증안펀드 타고 '산타 랠리' 올까…코스피, 12월 4600~6100 전망",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102428",
-     "host": "newsian.co.kr",
-     "at": "2026-12-01T22:24:00.000Z"
-    },
-    {
-     "title": "월가 거물 \"S&P 500, 산타 랠리 시작됐다\"...엔비디아(NVDA) 공포에도 강...",
-     "link": "http://coinreaders.com/274889",
-     "host": "coinreaders.com",
-     "at": "2026-12-01T12:16:00.000Z"
-    },
-    {
-     "title": "끝없는 추락 겪은 코스피…12월 ‘산타 랠리’ 올까",
-     "link": "http://www.kjdaily.com/article.php?aid=1796119688694081004",
-     "host": "kjdaily.com",
-     "at": "2026-12-01T10:10:00.000Z"
-    },
-    {
-     "title": "[T나는 증시] 12월 '산타 랠리' 올까...연준 금리·젠슨황 청문회 변수",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106773",
-     "host": "tjb.co.kr",
-     "at": "2026-12-01T08:32:00.000Z"
     }
    ],
    "assess": {
@@ -448,6 +370,178 @@
     "label": "참고",
     "score": 49,
     "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "1290z03",
+   "title": "미국증시, 금리 5% 돌파에도 반도체주 급등…나스닥 1.31%↑",
+   "firstSeen": "2026-12-01T21:20:00.000Z",
+   "lastSeen": "2026-12-01T22:34:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates",
+    "fx",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "원·달러 NDF 2.3원 상승, 유가·미 금리 급등",
+     "link": "https://www.etoday.co.kr/news/view/2655538",
+     "host": "etoday.co.kr",
+     "at": "2026-12-01T22:34:00.000Z"
+    },
+    {
+     "title": "미 10년물 금리 5%·유가 4% 급등 악재 뚫은 뉴욕증시···반도체 폭등",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=41977",
+     "host": "globale.co.kr",
+     "at": "2026-12-01T22:34:00.000Z"
+    },
+    {
+     "title": "[채권/외환] 美 국채 금리 급등…10년물 5% 돌파, 달러 21개월 만에 최고",
+     "link": "https://www.newspim.com/news/view/20261202000032",
+     "host": "newspim.com",
+     "at": "2026-12-01T22:26:00.000Z"
+    },
+    {
+     "title": "미국증시, 금리 5% 돌파에도 반도체주 급등…나스닥 1.31%↑",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291060",
+     "host": "topstarnews.net",
+     "at": "2026-12-01T21:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 49,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "14eenxc",
+   "title": "[속보]AI주 저가매수 몰리며 강세…나스닥 1.3% 상승",
+   "firstSeen": "2026-11-30T23:14:00.000Z",
+   "lastSeen": "2026-12-01T22:45:00.000Z",
+   "count": 17,
+   "sources": 17,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "뉴욕증시, 3일째 상승…AI 기술주 강세에 나스닥 1.3%↑",
+     "link": "https://www.dt.co.kr/article/12098399?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-01T22:45:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, AI주 저가 매수세에 나스닥 1.45% 상승…앤트로픽 상장 후 최...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155414",
+     "host": "ziksir.com",
+     "at": "2026-12-01T22:44:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, AI 투자심리 회복에 3대 지수 상승...나스닥 1.31%↑",
+     "link": "https://www.m-economynews.com/news/article.html?no=73854",
+     "host": "m-economynews.com",
+     "at": "2026-12-01T22:44:00.000Z"
+    },
+    {
+     "title": "AI주 강세 지속...미국증시 '또 상승', 나스닥 1.3% '껑충'",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173679",
+     "host": "choicenews.co.kr",
+     "at": "2026-12-01T22:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 48,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 4.77,
+     "unit": "%",
+     "z": 1.7,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "유가(WTI) +4.77%"
+    ]
+   }
+  },
+  {
+   "id": "732u4c",
+   "title": "잔인했던 11월 코스피…12월에 '산타 랠리' 올까?(종합)",
+   "firstSeen": "2026-12-01T02:08:00.000Z",
+   "lastSeen": "2026-12-01T22:24:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "증안펀드 타고 '산타 랠리' 올까…코스피, 12월 4600~6100 전망",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102428",
+     "host": "newsian.co.kr",
+     "at": "2026-12-01T22:24:00.000Z"
+    },
+    {
+     "title": "월가 거물 \"S&P 500, 산타 랠리 시작됐다\"...엔비디아(NVDA) 공포에도 강...",
+     "link": "http://coinreaders.com/274889",
+     "host": "coinreaders.com",
+     "at": "2026-12-01T12:16:00.000Z"
+    },
+    {
+     "title": "끝없는 추락 겪은 코스피…12월 ‘산타 랠리’ 올까",
+     "link": "http://www.kjdaily.com/article.php?aid=1796119688694081004",
+     "host": "kjdaily.com",
+     "at": "2026-12-01T10:10:00.000Z"
+    },
+    {
+     "title": "[T나는 증시] 12월 '산타 랠리' 올까...연준 금리·젠슨황 청문회 변수",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106773",
+     "host": "tjb.co.kr",
+     "at": "2026-12-01T08:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 48,
+    "spike": 1.6,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -550,109 +644,6 @@
     "label": "참고",
     "score": 43,
     "spike": 2.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1o7f2ii",
-   "title": "美 증시, AI 반도체 반등에 나스닥 1.3%↑…유가 5% 급등에 금리 부담 재...",
-   "firstSeen": "2026-12-01T18:46:00.000Z",
-   "lastSeen": "2026-12-01T22:05:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美증시 AI 거품론 딛고 기술주 반등…나스닥 1.31%↑",
-     "link": "https://www.dailian.co.kr/news/view/1722191/?sc=Naver",
-     "host": "dailian.co.kr",
-     "at": "2026-12-01T22:05:00.000Z"
-    },
-    {
-     "title": "美 증시, AI 반도체 반등에 나스닥 1.3%↑…유가 5% 급등에 금리 부담 재...",
-     "link": "https://www.ddaily.co.kr/page/view/2026120206414517805",
-     "host": "ddaily.co.kr",
-     "at": "2026-12-01T21:42:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 43,
-    "spike": 2.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "wi46nu",
-   "title": "美 연준 연말 추가 긴축 전망 확산…12월 금리 결정에 쏠린 눈",
-   "firstSeen": "2026-12-01T19:42:00.000Z",
-   "lastSeen": "2026-12-01T21:12:00.000Z",
-   "count": 4,
-   "sources": 3,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미 국채금리 급등…연준 12월 금리 인상 가능성",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612020010",
-     "host": "bntnews.co.kr",
-     "at": "2026-12-01T21:12:00.000Z"
-    },
-    {
-     "title": "미 국채 10년물 금리 5% 재돌파…고용·제조업 호조에 추가 긴축 베팅",
-     "link": "https://www.news1.kr/world/international-economy/6372655",
-     "host": "news1.kr",
-     "at": "2026-12-01T20:35:00.000Z"
-    },
-    {
-     "title": "美 고용보고서 앞두고 국채금리 상승…연준 추가 긴축에 촉각",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849240",
-     "host": "jemin.com",
-     "at": "2026-12-01T20:26:00.000Z"
-    },
-    {
-     "title": "美 연준 연말 추가 긴축 전망 확산…12월 금리 결정에 쏠린 눈",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849223",
-     "host": "jemin.com",
-     "at": "2026-12-01T19:42:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 42,
-    "spike": 1.6,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
