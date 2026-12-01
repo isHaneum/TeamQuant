@@ -1,38 +1,39 @@
 {
  "version": "PUB2-2026-11-10",
  "engine": "L6-2026-11-10",
- "label": "한투 모의계좌 (팀 공용)",
- "asOf": "2026-11-16T04:46:27.920Z",
+ "label": "팀 모의계좌",
+ "asOf": "2026-12-01T08:36:37.167Z",
  "mode": "vps",
  "public": true,
  "since": "2026-11-09",
- "days": 8,
+ "days": 20,
  "startTotal": 99378704,
  "principalKrw": 100000000,
  "prefsCooldownDays": 28,
- "prefsNextChangeAt": null,
- "total": 99541514,
+ "prefsNextChangeAt": "2026-12-21T08:07:30.942Z",
+ "total": 99692878,
  "markets": {
   "KR": {
-   "open": true,
-   "reason": "",
-   "openAt": "2026-11-16T00:00:00.000Z",
-   "closeAt": "2026-11-16T06:30:00.000Z",
+   "open": false,
+   "reason": "장이 끝났습니다(15:30 KST).",
+   "openAt": "2026-12-01T00:00:00.000Z",
+   "closeAt": "2026-12-01T06:30:00.000Z",
    "market": "KR"
   },
   "US": {
    "open": false,
-   "reason": "미국 주말에는 주문하지 않습니다.",
-   "openAt": "2026-11-15T14:30:00.917Z",
-   "closeAt": "2026-11-15T21:00:00.917Z",
-   "market": "US"
+   "reason": "미국 장 시작 전입니다(09:30 ET = 한국 23:30).",
+   "openAt": "2026-12-01T14:30:00.152Z",
+   "closeAt": "2026-12-01T21:00:00.152Z",
+   "market": "US",
+   "earlyClose": false
   }
  },
  "market": {
-  "open": true,
-  "reason": "",
-  "openAt": "2026-11-16T00:00:00.000Z",
-  "closeAt": "2026-11-16T06:30:00.000Z",
+  "open": false,
+  "reason": "장이 끝났습니다(15:30 KST).",
+  "openAt": "2026-12-01T00:00:00.000Z",
+  "closeAt": "2026-12-01T06:30:00.000Z",
   "market": "KR"
  },
  "killSwitch": false,
@@ -46,138 +47,156 @@
   "duplicateWindowMin": 10,
   "allowLive": false
  },
- "fx": 1335.4000244140625,
+ "fx": 1327.02001953125,
  "balance": {
-  "cash": 47756358,
-  "cashRawKrw": 80656692,
-  "usFundingKrw": 32900334,
+  "cash": 27801092,
+  "cashRawKrw": 80095781,
+  "usFundingKrw": 52294689,
   "fundingBasis": "ledger",
   "cashUsd": 0,
-  "total": 99541514,
-  "stock": 51785156,
+  "total": 99692878,
+  "stock": 71891786,
   "positions": [
    {
     "symbol": "000660",
     "name": "SK하이닉스",
     "market": "KR",
     "currency": "KRW",
-    "weightPct": 2.27,
-    "returnPct": -3.91
+    "weightPct": 2.53,
+    "returnPct": 7.14
    },
    {
     "symbol": "047810",
     "name": "한국항공우주",
     "market": "KR",
     "currency": "KRW",
-    "weightPct": 2.69,
-    "returnPct": -0.11
+    "weightPct": 2.5,
+    "returnPct": 1.1
    },
    {
     "symbol": "068270",
     "name": "셀트리온",
     "market": "KR",
     "currency": "KRW",
-    "weightPct": 3.23,
-    "returnPct": 1.96
+    "weightPct": 3.12,
+    "returnPct": 5.77
    },
    {
     "symbol": "069500",
     "name": "KODEX 200",
     "market": "KR",
     "currency": "KRW",
-    "weightPct": 11.11,
-    "returnPct": -0.17
+    "weightPct": 12.59,
+    "returnPct": 4.89
    },
    {
     "symbol": "AMZN",
     "name": "아마존닷컴",
     "market": "US",
     "currency": "USD",
-    "weightPct": 2.86,
-    "returnPct": -1.5
+    "weightPct": 5.17,
+    "returnPct": -2.86
+   },
+   {
+    "symbol": "BWXT",
+    "name": "BWX 테크놀로지스",
+    "market": "US",
+    "currency": "USD",
+    "weightPct": 3.51,
+    "returnPct": 9.98
    },
    {
     "symbol": "GE",
     "name": "GE에어로스페이스",
     "market": "US",
     "currency": "USD",
-    "weightPct": 2.67,
-    "returnPct": -2.52
+    "weightPct": 3.97,
+    "returnPct": -1.75
    },
    {
     "symbol": "LLY",
     "name": "일라이 릴리",
     "market": "US",
     "currency": "USD",
-    "weightPct": 1.94,
-    "returnPct": 0.23
+    "weightPct": 3.71,
+    "returnPct": -0.64
    },
    {
-    "symbol": "LMT",
-    "name": "록히드 마틴",
+    "symbol": "SPXU",
+    "name": "S&P500 3배 반대 ETF (SPXU)",
     "market": "US",
     "currency": "USD",
-    "weightPct": 4,
-    "returnPct": 0.6
+    "weightPct": 2.09,
+    "returnPct": -12.9
    },
    {
     "symbol": "SPY",
     "name": "S&P500 ETF (SPY)",
     "market": "US",
     "currency": "USD",
-    "weightPct": 21.25,
-    "returnPct": 0.03
+    "weightPct": 28.29,
+    "returnPct": -1.54
+   },
+   {
+    "symbol": "UPRO",
+    "name": "S&P500 3배 ETF (UPRO)",
+    "market": "US",
+    "currency": "USD",
+    "weightPct": 4.63,
+    "returnPct": 15.44
    }
   ],
   "usError": null
  },
  "error": null,
  "markStale": false,
- "rulesVersion": null,
+ "rulesVersion": "59c8a95b",
  "orderCounts": {
   "days": 30,
-  "orders": 43,
-  "fills": 38,
-  "blocked": 36,
-  "decisions": 10,
-  "today": 4
+  "orders": 59,
+  "fills": 54,
+  "blocked": 108,
+  "decisions": 16,
+  "today": 0
  },
  "runs": [
   {
-   "at": "2026-11-10T14:36:49.685Z",
+   "at": "2026-11-23T15:26:48.110Z",
    "blockedReasons": {
-    "장이 끝났습니다(15": 4
+    "이슈 대응": 1,
+    "장 시작 전입니다.": 1
    },
-   "actions": 9,
-   "sent": 5,
+   "actions": 3,
+   "sent": 1,
    "rejected": 0,
    "unknown": 0,
-   "blocked": 4,
+   "blocked": 2,
    "planSource": "default",
    "rebalance": true
   },
   {
-   "at": "2026-11-12T14:38:29.324Z",
+   "at": "2026-11-24T00:11:06.376Z",
    "blockedReasons": {
-    "장이 끝났습니다(15": 11,
-    "이슈 대응": 1
+    "미국 장이 끝났습니다.": 1,
+    "1주 미만이라 주문하지 않습니다.": 1
    },
-   "actions": 20,
-   "sent": 8,
+   "actions": 2,
+   "sent": 0,
    "rejected": 0,
    "unknown": 0,
-   "blocked": 12,
+   "blocked": 2,
    "planSource": "default",
    "rebalance": true
   },
   {
-   "at": "2026-11-13T00:08:11.451Z",
+   "at": "2026-11-25T14:40:54.018Z",
    "blockedReasons": {
-    "미국 장이 끝났습니다(16": 5,
+    "장이 끝났습니다.": 4,
+    "팔 수량이 없습니다.": 1,
     "이슈 대응": 1
    },
-   "actions": 15,
-   "sent": 9,
+   "actions": 10,
+   "sent": 4,
    "rejected": 0,
    "unknown": 0,
    "blocked": 6,
@@ -185,102 +204,100 @@
    "rebalance": true
   },
   {
-   "at": "2026-11-13T14:31:52.795Z",
+   "at": "2026-11-26T00:10:23.111Z",
    "blockedReasons": {
-    "장 시작 뒤 5분 안에는 주문하지 않습니다.": 2,
-    "이슈 대응": 1,
-    "1주 미만이라 주문하지 않습니다.": 2,
-    "장이 끝났습니다(15": 2
+    "미국 장이 끝났습니다.": 3,
+    "1주 미만이라 주문하지 않습니다.": 1
    },
    "actions": 7,
-   "sent": 0,
+   "sent": 3,
    "rejected": 0,
    "unknown": 0,
-   "blocked": 7,
+   "blocked": 4,
    "planSource": "default",
    "rebalance": true
   },
   {
-   "at": "2026-11-16T00:06:59.981Z",
+   "at": "2026-11-27T00:07:16.983Z",
    "blockedReasons": {
-    "미국 주말에는 주문하지 않습니다.": 6,
+    "미국 장이 끝났습니다.": 2,
     "1주 미만이라 주문하지 않습니다.": 1
    },
-   "actions": 11,
-   "sent": 4,
+   "actions": 3,
+   "sent": 0,
    "rejected": 0,
    "unknown": 0,
-   "blocked": 7,
+   "blocked": 3,
    "planSource": "default",
-   "rebalance": true
+   "rebalance": false
   }
  ],
  "auto": [
   {
-   "key": "US:2026-11-09",
-   "at": "2026-11-09T14:38:30.225Z",
+   "key": "KR:2026-11-23",
+   "at": "2026-11-23T00:08:08.101Z",
+   "market": "KR",
+   "reason": "공포 1단계(지수 매수만)",
+   "rebalance": true,
+   "sent": 1,
+   "blocked": 1,
+   "items": 2
+  },
+  {
+   "key": "US:2026-11-23",
+   "at": "2026-11-23T14:52:46.390Z",
    "market": "US",
-   "reason": "계획 변경(PP1-2026-11-09)",
+   "reason": "계획 변경(PP4c-2026-11-15-erc+H:Hmwszgfij@5,Hmwszgfio@3+R:59c8a95b+F:1)",
+   "rebalance": true,
+   "sent": 3,
+   "blocked": 1,
+   "items": 4
+  },
+  {
+   "key": "KR:2026-11-24",
+   "at": "2026-11-24T00:11:06.379Z",
+   "market": "KR",
+   "reason": "계획 변경(PP4c-2026-11-15-erc+H:Hmwszgfij@5,Hmwszgfio@3+R:59c8a95b+F:1)",
    "rebalance": true,
    "sent": 0,
-   "blocked": 9,
-   "items": 9
+   "blocked": 1,
+   "items": 1
   },
   {
-   "key": "US:2026-11-10",
-   "at": "2026-11-10T14:36:52.287Z",
+   "key": "US:2026-11-25",
+   "at": "2026-11-25T14:40:56.883Z",
    "market": "US",
-   "reason": "첫 운용",
-   "rebalance": true,
-   "sent": 5,
-   "blocked": 4,
-   "items": 9
-  },
-  {
-   "key": "US:2026-11-12",
-   "at": "2026-11-12T14:38:32.394Z",
-   "market": "US",
-   "reason": "계획 변경(PP3-2026-11-12)",
-   "rebalance": true,
-   "sent": 2,
-   "blocked": 12,
-   "items": 20
-  },
-  {
-   "key": "KR:2026-11-13",
-   "at": "2026-11-13T00:08:16.516Z",
-   "market": "KR",
-   "reason": "계획 변경(PP3-2026-11-12)",
-   "rebalance": true,
-   "sent": 5,
-   "blocked": 6,
-   "items": 15
-  },
-  {
-   "key": "US:2026-11-13",
-   "at": "2026-11-13T14:31:52.797Z",
-   "market": "US",
-   "reason": "전환 잔여(정리 종목 남음)",
-   "rebalance": true,
-   "sent": 0,
-   "blocked": 7,
-   "items": 7
-  },
-  {
-   "key": "KR:2026-11-16",
-   "at": "2026-11-16T00:07:03.530Z",
-   "market": "KR",
-   "reason": "계획 변경(PP4c-2026-11-15-erc)",
+   "reason": "계획 변경(PP4c-2026-11-15-erc+H:Hmwszgfij@5,Hmwszgfio@3,Hmwvst1w1@4+R:)",
    "rebalance": true,
    "sent": 4,
+   "blocked": 2,
+   "items": 6
+  },
+  {
+   "key": "KR:2026-11-26",
+   "at": "2026-11-26T00:10:25.693Z",
+   "market": "KR",
+   "reason": "계획 변경(PP4c-2026-11-15-erc+H:Hmwszgfij@5,Hmwszgfio@3,Hmwvst1w1@4+R:)",
+   "rebalance": true,
+   "sent": 3,
    "blocked": 1,
-   "items": 5
+   "items": 4
+  },
+  {
+   "key": "KR:2026-11-27",
+   "at": "2026-11-27T00:07:16.986Z",
+   "market": "KR",
+   "reason": "주간 점검(금요일)",
+   "rebalance": false,
+   "sent": 0,
+   "blocked": 1,
+   "items": 1
   }
  ],
  "settings": null,
  "planVersion": {
-  "KR": "PP4c-2026-11-15-erc",
-  "US": "PP3-2026-11-12"
+  "KR": "PP4c-2026-11-15-erc+H:Hmwszgfij@5,Hmwszgfio@3,Hmwvst1w1@4+R:59c8a95b+F:1",
+  "US": "PP4c-2026-11-15-erc+H:Hmwszgfij@5,Hmwszgfio@3,Hmwvst1w1@4+R:59c8a95b+F:1"
  },
  "planApplied": {
   "KR": {
@@ -289,22 +306,22 @@
    "version": null
   },
   "US": {
-   "applied": false,
+   "applied": true,
    "at": null,
    "version": null
   }
  },
  "sleeve": {
   "n": 6,
-  "excessPp": 0.93,
+  "excessPp": 2.59,
   "items": [
    {
     "symbol": "000660",
     "name": "SK하이닉스",
     "since": "2026-11-09",
-    "returnPct": -0.03911564625850339,
-    "indexPct": 0.02655148319888201,
-    "excessPct": -0.0656671294573854,
+    "returnPct": 0.0714285714285714,
+    "indexPct": 0.05564377818713084,
+    "excessPct": 0.015784793241440553,
     "step": 1,
     "targetPct": 5.47
    },
@@ -312,9 +329,9 @@
     "symbol": "AMZN",
     "name": "아마존 (AMZN)",
     "since": "2026-11-12",
-    "returnPct": -0.015033428138735982,
-    "indexPct": 0.0005172745411556878,
-    "excessPct": -0.01555070267989167,
+    "returnPct": -0.028572644299300176,
+    "indexPct": -0.027931772864182358,
+    "excessPct": -0.000640871435117818,
     "step": 1,
     "targetPct": 7
    },
@@ -322,9 +339,9 @@
     "symbol": "068270",
     "name": "셀트리온",
     "since": "2026-11-13",
-    "returnPct": 0.019648233243543034,
-    "indexPct": -0.05821678321678325,
-    "excessPct": 0.07786501646032629,
+    "returnPct": 0.05767707177943282,
+    "indexPct": -0.031526806526806506,
+    "excessPct": 0.08920387830623933,
     "step": 1,
     "targetPct": 5.72
    },
@@ -332,9 +349,9 @@
     "symbol": "LLY",
     "name": "일라이릴리 (LLY)",
     "since": "2026-11-12",
-    "returnPct": 0.0022774298371082136,
-    "indexPct": 0.0005172745411556878,
-    "excessPct": 0.0017601552959525257,
+    "returnPct": -0.006388581079395772,
+    "indexPct": -0.027931772864182358,
+    "excessPct": 0.021543191784786586,
     "step": 1,
     "targetPct": 6.53
    },
@@ -342,9 +359,9 @@
     "symbol": "047810",
     "name": "한국항공우주",
     "since": "2026-11-13",
-    "returnPct": -0.0010922635996153396,
-    "indexPct": -0.05821678321678325,
-    "excessPct": 0.05712451961716791,
+    "returnPct": 0.011043998618333273,
+    "indexPct": -0.031526806526806506,
+    "excessPct": 0.04257080514513978,
     "step": 1,
     "targetPct": 4.25
    },
@@ -352,9 +369,9 @@
     "symbol": "GE",
     "name": "GE (GE)",
     "since": "2026-11-12",
-    "returnPct": -0.02520638091600802,
-    "indexPct": 0.0005172745411556878,
-    "excessPct": -0.025723655457163708,
+    "returnPct": -0.017486004285107715,
+    "indexPct": -0.027931772864182358,
+    "excessPct": 0.010445768579074644,
     "step": 1,
     "targetPct": 7
    }
@@ -366,94 +383,584 @@
    "name": "엔비디아 (NVDA)",
    "level": "caution",
    "factor": 1,
-   "reason": "뉴스(경영진): 젠슨 황 사임에도 리벨리온 \"협력 변경無\"…K-NPU '이기종 공존' 무게",
+   "reason": "뉴스(규제·제재): 엔비디아, AI칩 위치 추적키로…美정치권 압박에 수출통제 강화",
    "source": "뉴스",
-   "date": "2026-11-16",
-   "at": "2026-11-16T04:46:15.000Z",
-   "until": "2026-11-30T04:46:15.000Z"
+   "date": "2026-12-01",
+   "at": "2026-12-01T03:44:58.239Z",
+   "until": "2026-12-15T03:44:58.239Z"
   },
   {
    "symbol": "000660",
    "name": "SK하이닉스",
    "level": "caution",
    "factor": 1,
-   "reason": "뉴스(과징금): 삼성·SK하이닉스 HBM 전환이 담합?…美법원도 인정한 '합리적 경영 판단...",
-   "source": "뉴스",
-   "date": "2026-11-16",
-   "at": "2026-11-16T04:16:13.918Z",
-   "until": "2026-11-30T04:16:13.918Z"
+   "reason": "거래소 조회·예고: 조회공시요구(풍문또는보도)에대한답변(부인)",
+   "source": "DART",
+   "date": "2026-12-01",
+   "at": "2026-12-01T07:48:04.142Z",
+   "until": "2026-12-15T07:48:04.142Z"
   }
  ],
+ "fear": {
+  "steps": [
+   30,
+   40,
+   50
+  ],
+  "reservePct": 15,
+  "step": 1,
+  "pp": 5,
+  "vix": 21.959999084472656,
+  "asOf": "2026-11-30",
+  "high": {
+   "date": "2026-10-06",
+   "close": 779.0900268554688
+  },
+  "log": [
+   {
+    "at": "2026-11-20T21:08:23.242Z",
+    "event": "step",
+    "step": 1,
+    "date": "2026-11-20",
+    "vix": 38.779998779296875,
+    "reason": "VIX 2026-11-20 종가 38.… ≥ 30 → 예비 현금 1/3 을 핵심 지수에"
+   }
+  ]
+ },
+ "dipCards": {
+  "NVDA": {
+   "verdict": "hold",
+   "asOf": "2026-12-01",
+   "cause": "company",
+   "reason": "11-30 종가는 +1.37%로 QQQ와 같이 움직였고, 회사 고유 뉴스는 없었습니다. 52주 최고가 대비 -37.32% 누적 하락은 회사 요인입니다. CEO 사임과 복귀, 중국 스파이로 지목된 인물 관련 이사회 조사, SEC·FBI 등의 조사가 원인입니다. 깨짐 조건 두 개(빅테크 설비투자 감소, 중국 밖 클라우드의 중국 칩 채택)는 무너졌다는 근거가 없",
+   "until": "2026-12-07",
+   "expired": false
+  },
+  "000660": {
+   "verdict": "hold",
+   "asOf": "2026-12-01",
+   "cause": "sector",
+   "reason": "11월 하락은 삼성전자와 함께 빠진 업종 전체의 약세입니다. 증권사 목표가 하향, 마이크론 의견 하향, 2027년 초 낸드 가격 하락 경고가 겹쳤고, 사이드카 발동과 외국인 매도 같은 시장 요인도 더해졌습니다. 깨짐 조건 가운데 걸린 것은 없습니다. 다만 CXMT 점유율, CXMT HBM, 하이닉스 HBM 점유율은 이번에 새 수치로 확인하지 못했고, 202",
+   "until": "2026-12-15",
+   "expired": false
+  }
+ },
  "marks": [
   {
    "date": "2026-11-09",
    "total": 99378704,
    "cash": 62669084,
-   "stock": 36709620
+   "stock": 36709620,
+   "at": "2026-11-09T14:38:40.670Z",
+   "fx": 1346.6300048828125
   },
   {
    "date": "2026-11-10",
    "total": 100664042,
    "cash": 42822203,
    "stock": 57841839,
-   "funding": 19846881
+   "funding": 19846881,
+   "at": "2026-11-10T14:37:02.159Z",
+   "fx": 1342.1800537109375
   },
   {
    "date": "2026-11-11",
    "total": 101068446,
    "cash": 34512955,
    "stock": 66555491,
-   "funding": 28156129
+   "funding": 28156129,
+   "at": "2026-11-11T14:36:30.527Z",
+   "fx": 1338.1500244140625
   },
   {
    "date": "2026-11-12",
    "total": 100678200,
    "cash": 32884092,
    "stock": 67794108,
-   "funding": 29784992
+   "funding": 29784992,
+   "at": "2026-11-12T14:47:02.967Z",
+   "fx": 1332.8599853515625
   },
   {
    "date": "2026-11-13",
    "total": 100642929,
    "cash": 42527252,
    "stock": 58115677,
-   "funding": 32574943
+   "funding": 32574943,
+   "at": "2026-11-13T14:32:01.401Z",
+   "fx": 1335.9200439453125
   },
   {
    "date": "2026-11-14",
    "total": 100403118,
    "cash": 42527252,
    "stock": 57875866,
-   "funding": 32574943
+   "funding": 32574943,
+   "at": "2026-11-14T14:31:14.592Z",
+   "fx": 1336.199951171875
   },
   {
    "date": "2026-11-15",
    "total": 100403118,
    "cash": 42527252,
    "stock": 57875866,
-   "funding": 32574943
+   "funding": 32574943,
+   "at": "2026-11-15T14:30:44.066Z",
+   "fx": 1336.199951171875
   },
   {
    "date": "2026-11-16",
-   "total": 99541514,
+   "total": 99357686,
    "cash": 47756358,
-   "stock": 51785156,
-   "funding": 32900334
+   "stock": 51601328,
+   "funding": 32900334,
+   "at": "2026-11-16T14:42:42.089Z",
+   "fx": 1335.5799560546875
+  },
+  {
+   "date": "2026-11-17",
+   "total": 98288671,
+   "cash": 44935944,
+   "stock": 53352727,
+   "funding": 35720748,
+   "at": "2026-11-17T14:37:25.108Z",
+   "fx": 1336.7900390625
+  },
+  {
+   "date": "2026-11-18",
+   "total": 98302821,
+   "cash": 44935944,
+   "stock": 53366877,
+   "funding": 35720748,
+   "at": "2026-11-18T14:38:33.906Z",
+   "fx": 1332.3800048828125,
+   "idx": {
+    "KR": {
+     "date": "2026-11-18",
+     "close": 79400
+    },
+    "US": {
+     "date": "2026-11-18",
+     "close": 731.9899291992188
+    }
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "total": 98986185,
+   "cash": 44935944,
+   "stock": 54050241,
+   "funding": 35720748,
+   "at": "2026-11-19T14:38:35.877Z",
+   "fx": 1327.68994140625,
+   "idx": {
+    "KR": {
+     "date": "2026-11-19",
+     "close": 80630
+    },
+    "US": {
+     "date": "2026-11-19",
+     "close": 737.0358276367188
+    }
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "total": 96977869,
+   "cash": 44935944,
+   "stock": 52041925,
+   "funding": 35720748,
+   "at": "2026-11-20T14:38:56.340Z",
+   "fx": 1338.8800048828125,
+   "idx": {
+    "KR": {
+     "date": "2026-11-20",
+     "close": 76210
+    },
+    "US": {
+     "date": "2026-11-20",
+     "close": 713.5
+    }
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "total": 96217960,
+   "cash": 44935944,
+   "stock": 51282016,
+   "funding": 35720748,
+   "at": "2026-11-22T14:31:30.460Z",
+   "fx": 1346.1300048828125,
+   "idx": {
+    "KR": {
+     "date": "2026-11-20",
+     "close": 76210
+    },
+    "US": {
+     "date": "2026-11-20",
+     "close": 689.8099975585938
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "total": 96433939,
+   "cash": 30318310,
+   "stock": 66115629,
+   "funding": 48109512,
+   "at": "2026-11-23T14:58:56.874Z",
+   "fx": 1341.8800048828125,
+   "idx": {
+    "KR": {
+     "date": "2026-11-23",
+     "close": 73770
+    },
+    "US": {
+     "date": "2026-11-23",
+     "close": 721.0200805664062
+    }
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "total": 97523889,
+   "cash": 33030067,
+   "stock": 64493822,
+   "funding": 45397755,
+   "at": "2026-11-24T14:57:56.022Z",
+   "fx": 1341.280029296875,
+   "idx": {
+    "KR": {
+     "date": "2026-11-24",
+     "close": 78660
+    },
+    "US": {
+     "date": "2026-11-24",
+     "close": 719.5698852539062
+    }
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "total": 95885643,
+   "cash": 33030067,
+   "stock": 62855576,
+   "funding": 45397755,
+   "at": "2026-11-25T14:40:34.762Z",
+   "fx": 1347.010009765625,
+   "idx": {
+    "KR": {
+     "date": "2026-11-25",
+     "close": 73140
+    },
+    "US": {
+     "date": "2026-11-25",
+     "close": 698.3300170898438
+    }
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "total": 96691381,
+   "cash": 27801092,
+   "stock": 68890289,
+   "funding": 52294689,
+   "at": "2026-11-26T14:36:53.195Z",
+   "fx": 1343.22998046875,
+   "idx": {
+    "KR": {
+     "date": "2026-11-26",
+     "close": 73395
+    },
+    "US": {
+     "date": "2026-11-25",
+     "close": 716.7000122070312
+    }
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "total": 97201234,
+   "cash": 27801092,
+   "stock": 69400142,
+   "funding": 52294689,
+   "at": "2026-11-27T07:10:11.296Z",
+   "fx": 1335.1600341796875,
+   "idx": {
+    "KR": {
+     "date": "2026-11-27",
+     "close": 76705
+    },
+    "US": {
+     "date": "2026-11-25",
+     "close": 716.7000122070312
+    }
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "total": 99193692,
+   "cash": 27801092,
+   "stock": 71392600,
+   "funding": 52294689,
+   "at": "2026-11-30T14:45:04.301Z",
+   "fx": 1328.800048828125,
+   "idx": {
+    "KR": {
+     "date": "2026-11-30",
+     "close": 81665
+    },
+    "US": {
+     "date": "2026-11-30",
+     "close": 732.5
+    }
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "total": 99692878,
+   "cash": 27801092,
+   "stock": 71891786,
+   "funding": 52294689,
+   "at": "2026-12-01T08:36:35.663Z",
+   "fx": 1327.02001953125,
+   "idx": {
+    "KR": {
+     "date": "2026-12-01",
+     "close": 83095
+    },
+    "US": {
+     "date": "2026-11-30",
+     "close": 732.9199829101562
+    }
+   }
   }
  ],
- "prefs": null,
- "hypotheses": [],
+ "prefs": {
+  "rules": {
+   "maxSingle": 25,
+   "minCash": 10,
+   "dailyLoss": 2.5,
+   "volTarget": 15,
+   "perAssetVol": false,
+   "trendUS": true,
+   "letWinnersRun": true,
+   "noLeverage": false,
+   "maxTrades30": 8
+  },
+  "cadence": "weekly",
+  "sectorCap": 0,
+  "prefs": null,
+  "savedAt": "2026-11-23T08:07:30.942Z"
+ },
+ "hypotheses": [
+  {
+   "id": "Hmwszgfij",
+   "public": true,
+   "approvedAt": "2026-11-23T08:07:30.955Z",
+   "symbol": "UPRO",
+   "name": "ProShares UltraPro S&P500 (3배)",
+   "currency": "USD",
+   "market": "US",
+   "capPct": 5,
+   "horizonMonths": 6,
+   "thesis": "공포 구간(VIX 종가 35.89 · 2026-11-20, S&P500 ETF 10-06 고점 779.09 대비 −11.5%) 뒤 반등의 3배 베타를 잡는 가설. 자체 연구(결정 55)는 VIX 가 다음 분기 변동성만 예측하고 방향은 예측 못 한다고 봤으므로, 이 가설은 방향 베팅 + 일별 리셋 변동성 깎임의 순효과를 재는 시험이다. 상한 5% · 6개월.",
+   "breakIf": "S&P500 ETF 종가가 623 아래(고점 779.09 대비 −20%) 또는 가설 자체 수익 −35% 또는 VIX 종가 50 이상(공포 3단계)에서 추가 −10%",
+   "evidence": [
+    "VIX 2026-11-20 종가 35.89 (Yahoo ^VIX)",
+    "SPY 2026-11-20 종가 689.81 · 2026-10-06 고점 779.09 (Yahoo)",
+    "결정 55(2026-11-23): VIX 는 분기 실현변동성 예측력만 확인, 방향 예측 기각",
+    "3배 일별 리셋: +10%/−10% 왕복에 지수 −1% · 3배 −9% (산술)"
+   ],
+   "openedAt": "2026-11-23T08:07:30.955Z",
+   "closesAt": "2027-05-22T15:00:00.000Z",
+   "closedAt": null,
+   "status": "open",
+   "closeNote": "",
+   "verdict": null,
+   "entryPrice": 107.64,
+   "price": 124.26,
+   "qty": 28,
+   "returnPct": 0.15440356744704564,
+   "indexPct": 0.011859187963553675,
+   "excessPct": 0.14254437948349197,
+   "daysOpen": 8,
+   "expired": false,
+   "heldQty": 28,
+   "boughtQty": 28,
+   "soldQty": 0,
+   "exitPrice": null,
+   "realizedPct": null,
+   "state": "holding",
+   "lastSellWhy": null,
+   "stops": [
+    {
+     "kind": "selfReturn",
+     "symbol": null,
+     "le": -35,
+     "below": null,
+     "atOrAbove": null,
+     "days": null
+    },
+    {
+     "kind": "close",
+     "symbol": "SPY",
+     "le": null,
+     "below": 623,
+     "atOrAbove": null,
+     "days": null
+    }
+   ],
+   "stopLabels": [
+    "이 종목 수익 -35% 이하",
+    "SPY 종가 623 아래"
+   ],
+   "autoBroken": null
+  },
+  {
+   "id": "Hmwszgfio",
+   "public": true,
+   "approvedAt": "2026-11-23T08:07:30.960Z",
+   "symbol": "SPXU",
+   "name": "ProShares UltraPro Short S&P500 (−3배)",
+   "currency": "USD",
+   "market": "US",
+   "capPct": 3,
+   "horizonMonths": 3,
+   "thesis": "타이밍 가설: VIX 30 이상 공포 구간이 추가 하락으로 이어진다는 베팅. 자체 검정에서 추세·VIX 트리거 규칙은 전부 기각됐으므로(PREREG-B · 결정 55) 기대는 낮고, 깨짐 조건이 작동하는지와 타이밍 베팅의 실제 손익을 기록하는 것이 목적. UPRO 가설과 동시에 열려 순 노출은 +3배×2% 수준으로 상쇄됨을 안다. 상한 3% · 3개월.",
+   "breakIf": "VIX 종가 20 아래 또는 S&P500 ETF 가 직전 20거래일 고점을 회복 또는 가설 자체 수익 −30%",
+   "evidence": [
+    "VIX 2026-11-20 종가 35.89 (Yahoo ^VIX)",
+    "결정 47(PREREG-B): 추세 변형 전부 미달",
+    "결정 55: VIX AND 신용 조건 트리거 기각(10년 창 10% 에서만 우위)",
+    "인버스 −3배 일별 리셋 깎임은 3배와 같은 산술"
+   ],
+   "openedAt": "2026-11-23T08:07:30.960Z",
+   "closesAt": "2027-02-22T15:00:00.000Z",
+   "closedAt": null,
+   "status": "open",
+   "closeNote": "",
+   "verdict": null,
+   "entryPrice": 42.236666666666665,
+   "price": 38.3,
+   "qty": 41,
+   "returnPct": -0.08540966041328812,
+   "indexPct": 0.011859187963553675,
+   "excessPct": -0.0972688483768418,
+   "daysOpen": 8,
+   "expired": false,
+   "heldQty": 41,
+   "boughtQty": 93,
+   "soldQty": 52,
+   "exitPrice": 38.88884615,
+   "realizedPct": -0.07926336950516921,
+   "state": "partial",
+   "lastSellWhy": "200일선 아래(미국 규칙)",
+   "stops": [
+    {
+     "kind": "close",
+     "symbol": "^VIX",
+     "le": null,
+     "below": 20,
+     "atOrAbove": null,
+     "days": null
+    },
+    {
+     "kind": "recoverHigh",
+     "symbol": "SPY",
+     "le": null,
+     "below": null,
+     "atOrAbove": null,
+     "days": 20
+    },
+    {
+     "kind": "selfReturn",
+     "symbol": null,
+     "le": -30,
+     "below": null,
+     "atOrAbove": null,
+     "days": null
+    }
+   ],
+   "stopLabels": [
+    "^VIX 종가 20 아래",
+    "SPY 종가가 직전 20거래일 고점 회복",
+    "이 종목 수익 -30% 이하"
+   ],
+   "autoBroken": null
+  },
+  {
+   "id": "Hmwvst1w1",
+   "public": true,
+   "approvedAt": "2026-11-25T07:24:41.052Z",
+   "symbol": "BWXT",
+   "name": "BWX Technologies (BWXT)",
+   "currency": "USD",
+   "market": "US",
+   "capPct": 4,
+   "horizonMonths": 6,
+   "thesis": "미 해군 원자로·원자력 부품의 단독 공급자. 잠수함 건조 부족(버지니아급 연 1.1~1.2척 대 목표 2척)과 컬럼비아급 우선순위가 다년 수요를 받친다는 '국방 병목' 가설. 2026년 고점 대비 약 −53%로 희소성 프리미엄이 빠진 뒤에도 실적은 유지(3분기 매출 $953M +10%, 순이익 $102M, 수주잔고 $8.56B). 약점: 3분기 수주 $538M(1년 전 $2.25B), 신규 건조 발주 지연. 구매자가 정부 하나라 가격결정력이 약하다는 점도 함께 시험한다. 상한 4% · 6개월.",
+   "breakIf": "매출 2개 분기 연속 전년 대비 감소, 또는 수주잔고 1년 새 15% 넘게 감소, 또는 해군 잠수함 조달 예산 삭감 확정, 또는 가설 자체 수익 −30%",
+   "evidence": [
+    "BWXT 10-Q 2026-09-30: 수주잔고 $8,556.2M(미집행 정부 $1.97B 포함)",
+    "3분기 매출 $953.0M(+10%) · 순이익 $102.0M · 수주 $538M(1년 전 $2.25B) — 2026-11 실적 보도",
+    "HII 10-Q 2026-09-30: 수주잔고 $86.2B(버지니아 Block VI·컬럼비아 2호 수주 반영)",
+    "버지니아급 건조 연 1.1~1.2척 대 목표 2척",
+    "52주 고점 대비 −53.2% · P/E 27.8(자기 5년 중앙값 31.8, 30번째 백분위) — 2026-11-24"
+   ],
+   "openedAt": "2026-11-25T07:24:41.052Z",
+   "closesAt": "2027-05-24T15:00:00.000Z",
+   "closedAt": null,
+   "status": "open",
+   "closeNote": "",
+   "verdict": null,
+   "entryPrice": 109,
+   "price": 119.88,
+   "qty": 22,
+   "returnPct": 0.09981651376146772,
+   "indexPct": 0.04226389389534746,
+   "excessPct": 0.05755261986612026,
+   "daysOpen": 6,
+   "expired": false,
+   "heldQty": 22,
+   "boughtQty": 22,
+   "soldQty": 0,
+   "exitPrice": null,
+   "realizedPct": null,
+   "state": "holding",
+   "lastSellWhy": null,
+   "stops": [
+    {
+     "kind": "selfReturn",
+     "symbol": null,
+     "le": -30,
+     "below": null,
+     "atOrAbove": null,
+     "days": null
+    }
+   ],
+   "stopLabels": [
+    "이 종목 수익 -30% 이하"
+   ],
+   "autoBroken": null
+  }
+ ],
  "hiddenHypotheses": 0,
  "activity30": {
-  "decisions": 10,
-  "orders": 43,
-  "submitted": 43,
-  "fills": 38,
+  "decisions": 16,
+  "orders": 59,
+  "submitted": 59,
+  "fills": 54,
+  "slipBp": 4.6,
+  "slipN": 11,
+  "fillRatePct": 91.5,
   "rejected": 0,
   "notFound": 0,
-  "batches": 5,
-  "tradedKrw": 186655650,
-  "turnoverPct": 186
+  "batches": 11,
+  "capExceptions": 0,
+  "blocked": 108,
+  "tradedKrw": 228920142,
+  "turnoverPct": 231.9
  },
  "integrity": {
   "ok": true,
@@ -466,7 +973,7 @@
    },
    {
     "key": "resentAfterNotFound",
-    "label": "미확인 주문 뒤 같은 날 재전송",
+    "label": "확인 안 된 주문 뒤 같은 날 다시 보냄",
     "count": 0,
     "target": 0
    },
@@ -478,19 +985,19 @@
    },
    {
     "key": "staleUnknown",
-    "label": "1시간 넘게 미확인",
+    "label": "1시간 넘게 확인 안 됨",
     "count": 0,
     "target": 0
    },
    {
     "key": "leftOpen",
-    "label": "마감 뒤 남은 미체결",
+    "label": "장 마감 뒤 남은 미체결",
     "count": 0,
     "target": 0
    },
    {
     "key": "chain",
-    "label": "기록 변경 감지",
+    "label": "기록을 고친 흔적",
     "count": 0,
     "target": 0
    }
@@ -499,9 +1006,35 @@
   "rejected": 0,
   "pending": 0,
   "leftOpen": 0,
-  "orders": 43
+  "orders": 59
  },
- "prefsHistory": [],
+ "prefsHistory": [
+  {
+   "at": "2026-11-23T08:07:30.942Z",
+   "changed": [
+    "init"
+   ],
+   "before": null,
+   "after": {
+    "rules": {
+     "maxSingle": 25,
+     "minCash": 10,
+     "dailyLoss": 2.5,
+     "volTarget": 15,
+     "perAssetVol": false,
+     "trendUS": true,
+     "letWinnersRun": true,
+     "noLeverage": false,
+     "maxTrades30": 8
+    },
+    "cadence": "weekly",
+    "sectorCap": 0
+   },
+   "reason": "2026-11-23 사용자 결정: 모의계좌는 가설 슬롯으로 3배·인버스 지수 ETF 를 시험한다(규칙 전체 완화가 아니라 가설 상한 안에서). 기본값 저장이라 첫 저장.",
+   "expected": "가설 2건(UPRO 5% · SPXU 3%)을 지수와 따로 채점. 변동성 깎임이 타이밍 효과를 넘는지 90일·180일 뒤 판정.",
+   "planVersion": "PP4c-2026-11-15-erc+R:59c8a95b+F:1"
+  }
+ ],
  "baseline": {
   "at": "2026-11-09T08:56:21.860Z",
   "from": "2026-11-09",
@@ -952,17 +1485,720 @@
     ],
     "fills": []
    }
+  },
+  {
+   "date": "2026-11-16",
+   "prevHash": "4ed536bb0cdb97a5b5c9a7a51618140f47551b90e38542d5c03b17c7e747c230",
+   "hash": "5661be0dced7994a7b5f8f2b57f8bd782cd00f91c1d2ccd209201e4233e0a54d",
+   "payload": {
+    "date": "2026-11-16",
+    "total": 99357686,
+    "cash": 47756358,
+    "stock": 51601328,
+    "funding": 32900334,
+    "fx": 1335.5799560546875,
+    "positions": [
+     {
+      "symbol": "000660",
+      "qty": 2
+     },
+     {
+      "symbol": "047810",
+      "qty": 25
+     },
+     {
+      "symbol": "068270",
+      "qty": 15
+     },
+     {
+      "symbol": "069500",
+      "qty": 138
+     },
+     {
+      "symbol": "AMZN",
+      "qty": 8
+     },
+     {
+      "symbol": "GE",
+      "qty": 6
+     },
+     {
+      "symbol": "LLY",
+      "qty": 1
+     },
+     {
+      "symbol": "LMT",
+      "qty": 5
+     },
+     {
+      "symbol": "SPY",
+      "qty": 21
+     }
+    ],
+    "fills": [
+     {
+      "symbol": "005930",
+      "side": "SELL",
+      "qty": 13,
+      "avgPrice": 206307
+     },
+     {
+      "symbol": "047810",
+      "side": "SELL",
+      "qty": 3,
+      "avgPrice": 106466
+     },
+     {
+      "symbol": "068270",
+      "side": "BUY",
+      "qty": 1,
+      "avgPrice": 215500
+     },
+     {
+      "symbol": "128940",
+      "side": "SELL",
+      "qty": 6,
+      "avgPrice": 463500
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "prevHash": "5661be0dced7994a7b5f8f2b57f8bd782cd00f91c1d2ccd209201e4233e0a54d",
+   "hash": "bf8a5dd7ec2107c86f500c07ac6a409dcf1537832f26670dc1493afc09f180bb",
+   "payload": {
+    "date": "2026-11-17",
+    "total": 98288671,
+    "cash": 44935944,
+    "stock": 53352727,
+    "funding": 35720748,
+    "fx": 1336.7900390625,
+    "positions": [
+     {
+      "symbol": "000660",
+      "qty": 2
+     },
+     {
+      "symbol": "047810",
+      "qty": 25
+     },
+     {
+      "symbol": "068270",
+      "qty": 15
+     },
+     {
+      "symbol": "069500",
+      "qty": 138
+     },
+     {
+      "symbol": "AMZN",
+      "qty": 15
+     },
+     {
+      "symbol": "GE",
+      "qty": 9
+     },
+     {
+      "symbol": "LLY",
+      "qty": 1
+     },
+     {
+      "symbol": "SPY",
+      "qty": 24
+     }
+    ],
+    "fills": []
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "prevHash": "bf8a5dd7ec2107c86f500c07ac6a409dcf1537832f26670dc1493afc09f180bb",
+   "hash": "e5e5248a0700268307663ea7ac5a30ef8900d065f0f4068c0ba7cd7198dc90f0",
+   "payload": {
+    "date": "2026-11-18",
+    "total": 98302821,
+    "cash": 44935944,
+    "stock": 53366877,
+    "funding": 35720748,
+    "fx": 1332.3800048828125,
+    "positions": [
+     {
+      "symbol": "000660",
+      "qty": 2
+     },
+     {
+      "symbol": "047810",
+      "qty": 25
+     },
+     {
+      "symbol": "068270",
+      "qty": 15
+     },
+     {
+      "symbol": "069500",
+      "qty": 138
+     },
+     {
+      "symbol": "AMZN",
+      "qty": 15
+     },
+     {
+      "symbol": "GE",
+      "qty": 9
+     },
+     {
+      "symbol": "LLY",
+      "qty": 1
+     },
+     {
+      "symbol": "SPY",
+      "qty": 24
+     }
+    ],
+    "fills": []
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "prevHash": "e5e5248a0700268307663ea7ac5a30ef8900d065f0f4068c0ba7cd7198dc90f0",
+   "hash": "40308525bce0bc7545949b315bac156e0b1d5f6559faa41eef17c9afe03d0595",
+   "payload": {
+    "date": "2026-11-19",
+    "total": 98986185,
+    "cash": 44935944,
+    "stock": 54050241,
+    "funding": 35720748,
+    "fx": 1327.68994140625,
+    "positions": [
+     {
+      "symbol": "000660",
+      "qty": 2
+     },
+     {
+      "symbol": "047810",
+      "qty": 25
+     },
+     {
+      "symbol": "068270",
+      "qty": 15
+     },
+     {
+      "symbol": "069500",
+      "qty": 138
+     },
+     {
+      "symbol": "AMZN",
+      "qty": 15
+     },
+     {
+      "symbol": "GE",
+      "qty": 9
+     },
+     {
+      "symbol": "LLY",
+      "qty": 1
+     },
+     {
+      "symbol": "SPY",
+      "qty": 24
+     }
+    ],
+    "fills": []
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "prevHash": "40308525bce0bc7545949b315bac156e0b1d5f6559faa41eef17c9afe03d0595",
+   "hash": "cca48997070a37142a113f68857ed7306fe9d5034c5a8b652aef01eca60b5382",
+   "payload": {
+    "date": "2026-11-20",
+    "total": 96977869,
+    "cash": 44935944,
+    "stock": 52041925,
+    "funding": 35720748,
+    "fx": 1338.8800048828125,
+    "positions": [
+     {
+      "symbol": "000660",
+      "qty": 2
+     },
+     {
+      "symbol": "047810",
+      "qty": 25
+     },
+     {
+      "symbol": "068270",
+      "qty": 15
+     },
+     {
+      "symbol": "069500",
+      "qty": 138
+     },
+     {
+      "symbol": "AMZN",
+      "qty": 15
+     },
+     {
+      "symbol": "GE",
+      "qty": 9
+     },
+     {
+      "symbol": "LLY",
+      "qty": 1
+     },
+     {
+      "symbol": "SPY",
+      "qty": 24
+     }
+    ],
+    "fills": []
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "prevHash": "cca48997070a37142a113f68857ed7306fe9d5034c5a8b652aef01eca60b5382",
+   "hash": "366de0245f92da77f58fac356c34490f5b28bb9ed88e5e8c109dcdc5349033d7",
+   "payload": {
+    "date": "2026-11-22",
+    "total": 96217960,
+    "cash": 44935944,
+    "stock": 51282016,
+    "funding": 35720748,
+    "fx": 1346.1300048828125,
+    "positions": [
+     {
+      "symbol": "000660",
+      "qty": 2
+     },
+     {
+      "symbol": "047810",
+      "qty": 25
+     },
+     {
+      "symbol": "068270",
+      "qty": 15
+     },
+     {
+      "symbol": "069500",
+      "qty": 138
+     },
+     {
+      "symbol": "AMZN",
+      "qty": 15
+     },
+     {
+      "symbol": "GE",
+      "qty": 9
+     },
+     {
+      "symbol": "LLY",
+      "qty": 1
+     },
+     {
+      "symbol": "SPY",
+      "qty": 24
+     }
+    ],
+    "fills": []
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "prevHash": "366de0245f92da77f58fac356c34490f5b28bb9ed88e5e8c109dcdc5349033d7",
+   "hash": "0bb881e23fa35da48b94943fbe51a2d84f49c9c6f970ed4721f40f2801b0d7c6",
+   "payload": {
+    "date": "2026-11-23",
+    "total": 96433939,
+    "cash": 30318310,
+    "stock": 66115629,
+    "funding": 48109512,
+    "fx": 1341.8800048828125,
+    "positions": [
+     {
+      "symbol": "000660",
+      "qty": 2
+     },
+     {
+      "symbol": "047810",
+      "qty": 25
+     },
+     {
+      "symbol": "068270",
+      "qty": 15
+     },
+     {
+      "symbol": "069500",
+      "qty": 168
+     },
+     {
+      "symbol": "AMZN",
+      "qty": 15
+     },
+     {
+      "symbol": "GE",
+      "qty": 9
+     },
+     {
+      "symbol": "LLY",
+      "qty": 2
+     },
+     {
+      "symbol": "SPXU",
+      "qty": 52
+     },
+     {
+      "symbol": "SPY",
+      "qty": 32
+     }
+    ],
+    "fills": [
+     {
+      "symbol": "069500",
+      "side": "BUY",
+      "qty": 30,
+      "avgPrice": 74285
+     },
+     {
+      "symbol": "LLY",
+      "side": "BUY",
+      "qty": 1,
+      "avgPrice": 1366.35
+     },
+     {
+      "symbol": "SPXU",
+      "side": "BUY",
+      "qty": 52,
+      "avgPrice": 40.87
+     },
+     {
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 8,
+      "avgPrice": 716.93
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "prevHash": "0bb881e23fa35da48b94943fbe51a2d84f49c9c6f970ed4721f40f2801b0d7c6",
+   "hash": "24d65a990552f2d16b10c2ad663c6f827841b78e9019304fab168c86659f47d8",
+   "payload": {
+    "date": "2026-11-24",
+    "total": 97523889,
+    "cash": 33030067,
+    "stock": 64493822,
+    "funding": 45397755,
+    "fx": 1341.280029296875,
+    "positions": [
+     {
+      "symbol": "000660",
+      "qty": 2
+     },
+     {
+      "symbol": "047810",
+      "qty": 25
+     },
+     {
+      "symbol": "068270",
+      "qty": 15
+     },
+     {
+      "symbol": "069500",
+      "qty": 168
+     },
+     {
+      "symbol": "AMZN",
+      "qty": 15
+     },
+     {
+      "symbol": "GE",
+      "qty": 9
+     },
+     {
+      "symbol": "LLY",
+      "qty": 2
+     },
+     {
+      "symbol": "SPY",
+      "qty": 32
+     }
+    ],
+    "fills": [
+     {
+      "symbol": "SPXU",
+      "side": "SELL",
+      "qty": 52,
+      "avgPrice": 38.88884615
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "prevHash": "24d65a990552f2d16b10c2ad663c6f827841b78e9019304fab168c86659f47d8",
+   "hash": "6a08ff4201c22f840b697a74a83df344eb510ccb149f0d14093689b6526bff44",
+   "payload": {
+    "date": "2026-11-25",
+    "total": 95885643,
+    "cash": 33030067,
+    "stock": 62855576,
+    "funding": 45397755,
+    "fx": 1347.010009765625,
+    "positions": [
+     {
+      "symbol": "000660",
+      "qty": 2
+     },
+     {
+      "symbol": "047810",
+      "qty": 25
+     },
+     {
+      "symbol": "068270",
+      "qty": 15
+     },
+     {
+      "symbol": "069500",
+      "qty": 168
+     },
+     {
+      "symbol": "AMZN",
+      "qty": 15
+     },
+     {
+      "symbol": "GE",
+      "qty": 9
+     },
+     {
+      "symbol": "LLY",
+      "qty": 2
+     },
+     {
+      "symbol": "SPY",
+      "qty": 32
+     }
+    ],
+    "fills": []
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "prevHash": "6a08ff4201c22f840b697a74a83df344eb510ccb149f0d14093689b6526bff44",
+   "hash": "4cf3fa653df31c2ffaebe08e55898bf219f69c1befee9416bcea4bdc87277d94",
+   "payload": {
+    "date": "2026-11-26",
+    "total": 96691381,
+    "cash": 27801092,
+    "stock": 68890289,
+    "funding": 52294689,
+    "fx": 1343.22998046875,
+    "positions": [
+     {
+      "symbol": "000660",
+      "qty": 2
+     },
+     {
+      "symbol": "047810",
+      "qty": 23
+     },
+     {
+      "symbol": "068270",
+      "qty": 14
+     },
+     {
+      "symbol": "069500",
+      "qty": 151
+     },
+     {
+      "symbol": "AMZN",
+      "qty": 15
+     },
+     {
+      "symbol": "BWXT",
+      "qty": 22
+     },
+     {
+      "symbol": "GE",
+      "qty": 9
+     },
+     {
+      "symbol": "LLY",
+      "qty": 2
+     },
+     {
+      "symbol": "SPXU",
+      "qty": 41
+     },
+     {
+      "symbol": "SPY",
+      "qty": 29
+     },
+     {
+      "symbol": "UPRO",
+      "qty": 28
+     }
+    ],
+    "fills": [
+     {
+      "symbol": "047810",
+      "side": "SELL",
+      "qty": 2,
+      "avgPrice": 99900
+     },
+     {
+      "symbol": "068270",
+      "side": "SELL",
+      "qty": 1,
+      "avgPrice": 217000
+     },
+     {
+      "symbol": "069500",
+      "side": "SELL",
+      "qty": 17,
+      "avgPrice": 73660
+     },
+     {
+      "symbol": "BWXT",
+      "side": "BUY",
+      "qty": 22,
+      "avgPrice": 109
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "prevHash": "4cf3fa653df31c2ffaebe08e55898bf219f69c1befee9416bcea4bdc87277d94",
+   "hash": "1bea5160e1cce761224a20603ffe0be901fa3a1096fb1a9f9a5c5d596f5f752b",
+   "payload": {
+    "date": "2026-11-27",
+    "total": 97201234,
+    "cash": 27801092,
+    "stock": 69400142,
+    "funding": 52294689,
+    "fx": 1335.1600341796875,
+    "positions": [
+     {
+      "symbol": "000660",
+      "qty": 2
+     },
+     {
+      "symbol": "047810",
+      "qty": 23
+     },
+     {
+      "symbol": "068270",
+      "qty": 14
+     },
+     {
+      "symbol": "069500",
+      "qty": 151
+     },
+     {
+      "symbol": "AMZN",
+      "qty": 15
+     },
+     {
+      "symbol": "BWXT",
+      "qty": 22
+     },
+     {
+      "symbol": "GE",
+      "qty": 9
+     },
+     {
+      "symbol": "LLY",
+      "qty": 2
+     },
+     {
+      "symbol": "SPXU",
+      "qty": 41
+     },
+     {
+      "symbol": "SPY",
+      "qty": 29
+     },
+     {
+      "symbol": "UPRO",
+      "qty": 28
+     }
+    ],
+    "fills": []
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "prevHash": "1bea5160e1cce761224a20603ffe0be901fa3a1096fb1a9f9a5c5d596f5f752b",
+   "hash": "b2d6664398b5c10ca24a10fec25ffa2b86e026df7252991ad7467ccdcca63055",
+   "payload": {
+    "date": "2026-11-30",
+    "total": 99193692,
+    "cash": 27801092,
+    "stock": 71392600,
+    "funding": 52294689,
+    "fx": 1328.800048828125,
+    "positions": [
+     {
+      "symbol": "000660",
+      "qty": 2
+     },
+     {
+      "symbol": "047810",
+      "qty": 23
+     },
+     {
+      "symbol": "068270",
+      "qty": 14
+     },
+     {
+      "symbol": "069500",
+      "qty": 151
+     },
+     {
+      "symbol": "AMZN",
+      "qty": 15
+     },
+     {
+      "symbol": "BWXT",
+      "qty": 22
+     },
+     {
+      "symbol": "GE",
+      "qty": 9
+     },
+     {
+      "symbol": "LLY",
+      "qty": 2
+     },
+     {
+      "symbol": "SPXU",
+      "qty": 41
+     },
+     {
+      "symbol": "SPY",
+      "qty": 29
+     },
+     {
+      "symbol": "UPRO",
+      "qty": 28
+     }
+    ],
+    "fills": []
+   }
   }
  ],
  "chainCheck": {
   "ok": true,
-  "days": 4,
+  "days": 16,
   "brokenAt": null,
   "reason": null
  },
  "chainBreaks": [],
  "benchmark": {
   "version": "BM1-2026-11-12",
+  "method": "BM4-2026-11-18",
   "label": "국가 비중·현금 일치 지수 투자",
   "weights": {
    "KR": 31,
@@ -981,15 +2217,15 @@
     "currency": "USD"
    }
   },
-  "ownRetPct": 0.16,
-  "benchRetPct": -0.05,
-  "diffPp": 0.21,
-  "days": 8,
+  "ownRetPct": 0.32,
+  "benchRetPct": 0.38,
+  "diffPp": -0.07,
+  "days": 20,
   "from": "2026-11-09",
-  "asOf": "2026-11-16",
+  "asOf": "2026-12-01",
   "error": null
  },
- "planVersionNow": "PP4c-2026-11-15-erc",
+ "planVersionNow": "PP4c-2026-11-15-erc+H:Hmwszgfij@5,Hmwszgfio@3,Hmwvst1w1@4+R:59c8a95b+F:1",
  "defaultPlanVersion": "PP4c-2026-11-15-erc",
  "hasDefaultPlan": true,
  "planChange": {
