@@ -65,6 +65,9 @@ test('차단 이유 요약과 공개 스냅샷에 주문 번호·계좌번호 �
   assert.ok(!text.includes(sell.odno) && !text.includes('2787') && !text.includes('91252') && !/odno|orgno|tq-review3|완료 되었습니다/.test(text), text.slice(0, 400));
   // 옛 장부의 요약 키·증권사 오류문·메모에 섞인 번호도 공개 스냅샷에서 지워진다. 금액(쉼표)은 남는다.
   const pub = publicSnapshot({ recentOrders: [{ at: 'x', symbol: '005930', status: 'rejected', error: '주문번호 0001234567 계좌 50123456-01 거부', note: '증권사 주문 목록에 없음(성공한 조회 2회, 11분 간격)' }], runs: [{ at: 'x', blockedReasons: { '삼성전자에 끝나지 않은 주문이 있습니다(sent · 0001234567)': 1, '오늘 주문 합계가 한도 60,000,000원을 넘습니다': 9 } }] });
-  assert.equal(pub.recentOrders[0].error, '주문번호 … 계좌 …-01 거부'); assert.equal(pub.recentOrders[0].note, '증권사 주문 목록에 없음(성공한 조회 2회, 11분 간격)');
+  // 2026-11-29(legal-5): 주문 목록은 PC 본인 모양(detail)에만 실린다 — 공개 모양에는 목록·번호가 없고, detail 에서도 번호는 지워진다.
+  assert.equal(pub.recentOrders, undefined); assert.ok(!JSON.stringify(pub).includes('0001234567'));
+  const detOrders = publicSnapshot({ recentOrders: [{ at: 'x', symbol: '005930', status: 'rejected', error: '주문번호 0001234567 계좌 50123456-01 거부', note: '증권사 주문 목록에 없음(성공한 조회 2회, 11분 간격)' }] }, { detail: true }).recentOrders;
+  assert.equal(detOrders[0].error, '주문번호 … 계좌 …-01 거부'); assert.equal(detOrders[0].note, '증권사 주문 목록에 없음(성공한 조회 2회, 11분 간격)');
   assert.deepEqual(pub.runs[0].blockedReasons, { '삼성전자에 끝나지 않은 주문이 있습니다(sent)': 1, '오늘 주문 합계가 한도 60,000,000원을 넘습니다': 9 });
 });

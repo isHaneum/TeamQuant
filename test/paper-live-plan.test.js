@@ -28,11 +28,11 @@ const base = { '005930': { pct: 20, name: '삼성전자' }, '069500': { pct: 20,
 
 test('PC 저장 규칙: setPrefs 가 검증해 저장하고, 요청에 규칙이 없으면 그것을 쓴다 · 잘못된 값은 거부', async () => {
   const b = fakeBroker(); const pl = createPaperLive({ client: b.client, store: createLedgerStore(tmp()), readMarket, now: monday, defaultPlan: () => base });
-  assert.throws(() => pl.setPrefs({ rules: { dailyLoss: 99 } }), /사이여야/);
+  assert.throws(() => pl.setPrefs({ rules: { dailyLoss: 99 } }), /사이여야|사이로/); // 2026-11-29: core-rules 오류 문구가 '사이로 넣어 주세요'로 바뀜(뜻 같음)
   const p = pl.setPrefs({ rules: { maxSingle: 15, minCash: 20, dailyLoss: 1.1, maxTrades30: 4 }, cadence: 'monthly', sectorCap: 20, prefs: { lossMonthly: 5, sectors: 8, cadence: 'monthly' } });
   assert.equal(p.cadence, 'monthly'); assert.equal(p.rules.minCash, 20);
   const pv = await pl.preview({});
-  assert.ok(pv.evaluation.checks.find(c => c.id === 'minCash').detail.includes('기준 20%'), '저장된 규칙이 쓰임');
+  assert.ok(pv.evaluation.checks.find(c => c.id === 'minCash').detail.match(/(기준|최소) 20%/), '저장된 규칙이 쓰임'); // 2026-11-29: 점검 문구 '기준' → '최소'(초보 문구 정리)
   const st = await pl.status(); assert.equal(st.prefs.cadence, 'monthly'); assert.ok(st.planVersionNow.includes('+R:'));
 });
 

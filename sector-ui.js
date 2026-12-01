@@ -1,7 +1,7 @@
-// 섹터 화면 + 홈 '내 섹터 비중' 카드.
-//   맨 위: 내 보유의 섹터 비중(상한 초과·줄일 금액·내 종목 이슈) → 섹터 타일(기간 수익률·오늘·52주 경로·이슈 수)
-//   → 고른 섹터의 대표 회사 수익률, 정책·정치 이슈(날짜·출처, 한 줄씩 접힘), 나라별 정책, 지켜볼 일정. 옆 칸: 시장 전체 이슈.
-// 수익률은 data/sectors.json(빌드 때 계산)을 먼저 보여 주고, 고른 섹터만 /api/market으로 오늘 기준을 다시 계산한다. '오늘'은 섹터 ETF 현재가(/api/quote).
+// 업종 화면 + 홈 '내 업종 비중' 카드.
+//   맨 위: 내 보유의 업종 비중(상한 초과·줄일 금액·내 종목 이슈) → 업종 타일(기간 수익률·오늘·52주 경로·이슈 수)
+//   → 고른 업종의 대표 회사 수익률, 정책·정치 이슈(날짜·출처, 한 줄씩 접힘), 나라별 정책, 지켜볼 일정. 옆 칸: 시장 전체 이슈.
+// 수익률은 data/sectors.json(빌드 때 계산)을 먼저 보여 주고, 고른 업종만 /api/market으로 오늘 기준을 다시 계산한다. '오늘'은 업종 ETF 현재가(/api/quote).
 // 이슈는 사람이 적은 자료(lib/sectors.js)다. 오를지 내릴지는 적지 않는다 — 거시·정책 변수로 방향을 맞힌 근거가 없기 때문이다.
 import { SECTORS, COMMON_ISSUES, ACTOR_NAME, SECTOR_ASOF, classify, sectorById, sectorExposure, issuesFor, returnsFrom } from '/lib/sectors.js';
 import { candles as fetchCandles, getStyle, fundamentals, getJson } from '/lib/client-data.js';
@@ -67,14 +67,14 @@ const S = { data: null, positions: [], cash: null, fx: null, hints: new Map(), s
 
 // ── 화면 ────────────────────────────────────────────────────
 const navHost = document.querySelector('.overview-nav nav') || document.querySelector('.sidebar nav');
-const nav = document.createElement('button'); nav.className = 'nav-button'; nav.dataset.view = 'sectors'; nav.textContent = '섹터'; navHost?.append(nav);
+const nav = document.createElement('button'); nav.className = 'nav-button'; nav.dataset.view = 'sectors'; nav.textContent = '업종'; navHost?.append(nav);
 const page = document.createElement('section'); page.className = 'view ck'; page.dataset.page = 'sectors'; page.id = 'core-sectors';
-page.innerHTML = `<div class="page-head"><div><h1>섹터 ${tip('섹터별 수익률 · 대표 회사 · 정책·정치 이슈입니다. 수익률은 섹터 ETF와 대표 회사의 공개 시세로 계산하고, 이슈는 날짜·출처를 붙여 직접 정리합니다. 어느 섹터가 오를지는 적지 않습니다(금리·정책 같은 큰 흐름으로 수익률 방향을 맞힌 근거가 없음). 내 돈이 어떤 이슈에 걸려 있는지 보는 화면입니다.')}</h1><p>섹터별 수익률 · 대표 회사 · 정책·정치 이슈 · 내 섹터 비중</p></div></div>
-<article class="cr-card sc-minecard" id="sc-mine"><header><h3>내 섹터 비중 ${tip('보유 주식의 섹터별 비중입니다. 가장 큰 섹터가 상한(균형 40% · 성장 50% · 배당 35%)을 넘으면 상한까지 줄일 금액을 보여 줍니다. 줄인 돈은 현금으로 두는 계산이며 다른 섹터를 사라는 뜻이 아닙니다. 지수 ETF는 그 자체로 분산이라 상한에서 뺍니다.')}</h3></header><div id="sc-mine-body"></div></article>
+page.innerHTML = `<div class="page-head"><div><h1>업종 ${tip('업종별 수익률 · 대표 회사 · 정책·정치 이슈입니다. 수익률은 업종 ETF와 대표 회사의 공개 시세로 계산하고, 이슈는 날짜·출처를 붙여 직접 정리합니다. 어느 업종이 오를지는 적지 않습니다.')}</h1><p>업종별 수익률 · 대표 회사 · 정책·정치 이슈 · 내 업종 비중</p></div></div>
+<article class="cr-card sc-minecard" id="sc-mine"><header><h3>내 업종 비율 ${tip('가진 주식이 업종별로 얼마씩인지입니다. 가장 큰 업종이 최대(균형 40% · 성장 50% · 배당 35%)를 넘으면 그만큼 줄일 금액을 보여 줍니다. 예: 주식 1,000만 원 중 반도체 500만 원(50%)이고 최대 40%면 약 100만 원. 지수 ETF는 여러 업종을 담고 있어 빼고 봅니다.')}</h3></header><div id="sc-mine-body"></div></article>
 <div class="sc-top"><div class="cp-seg" role="radiogroup" id="sc-h" aria-label="수익률 기간">${TILE_HORIZONS.map(([k, l]) => `<label><input type="radio" name="sc-h" value="${k}" ${k === 'm1' ? 'checked' : ''}><span>${l}</span></label>`).join('')}</div><span class="sc-asof" id="sc-asof"></span></div>
-<div class="sc-tiles" id="sc-tiles" role="group" aria-label="섹터"></div>
+<div class="sc-tiles" id="sc-tiles" role="group" aria-label="업종"></div>
 <div class="cr-grid"><div class="cr-main" id="sc-detail"></div>
-<aside class="cr-side"><article class="cr-card" id="sc-common"><header><h3>시장 전체 이슈 ${tip('섹터를 가리지 않고 시장 전체에 걸리는 정치·무역·시장 이슈입니다. 날짜와 출처를 함께 둡니다.')}</h3></header><ul class="sc-issues" id="sc-common-body"></ul><p class="cr-muted sc-src">${esc(md(SECTOR_ASOF))} 기준 · 직접 정리 ${tip('이슈는 사람이 직접 고칩니다. 출처를 눌러 원문을 확인하세요.')}</p></article></aside></div>`;
+<aside class="cr-side"><article class="cr-card" id="sc-common"><header><h3>시장 전체 이슈 ${tip('업종을 가리지 않고 시장 전체에 걸리는 정치·무역·시장 이슈입니다. 날짜와 출처를 함께 둡니다.')}</h3></header><ul class="sc-issues" id="sc-common-body"></ul><p class="cr-muted sc-src">${esc(md(SECTOR_ASOF))} 기준 · 직접 정리 ${tip('이슈는 사람이 직접 고칩니다. 출처를 눌러 원문을 확인하세요.')}</p></article></aside></div>`;
 document.querySelector('main').append(page);
 
 function sparkSvg(arr, cls = '') { if (!arr || arr.length < 3) return ''; const min = Math.min(...arr), max = Math.max(...arr), w = 100, h = 28, pts = arr.map((v, i) => `${(i / (arr.length - 1) * w).toFixed(1)},${(h - 2 - (max === min ? h / 2 : (v - min) / (max - min) * (h - 4))).toFixed(1)}`).join(' '); const last = arr.at(-1) >= arr[0]; return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}" stroke="${last ? '#d32f2f' : '#2563eb'}" class="${cls}"/></svg>`; }
@@ -82,7 +82,7 @@ const retOf = (id) => { const o = S.data?.sectors?.[id]; return o?.etf?.KR?.ret 
 const mySymbols = () => new Set(S.positions.map(p => String(p.symbol).toUpperCase().split('.')[0]));
 const isMine = sym => mySymbols().has(String(sym).toUpperCase().split('.')[0]);
 
-// '오늘': 섹터마다 국내 섹터 ETF의 오늘 등락(현재가 한 번에 받기). 5분 안에는 다시 받지 않는다.
+// '오늘': 업종마다 국내 업종 ETF의 오늘 등락(현재가 한 번에 받기). 5분 안에는 다시 받지 않는다.
 async function loadToday() {
   const T = S.today; if (T.loading || (T.at && Date.now() - Date.parse(T.at) < 5 * 60000)) return;
   T.loading = true; T.failed = false; renderTiles();
@@ -92,10 +92,10 @@ async function loadToday() {
   finally { T.loading = false; renderTiles(); }
 }
 function asofHtml() {
-  if (S.horizon === 'today') { const T = S.today; return T.at ? `<b>오늘 ${esc(hm(T.at))} 기준</b> · 국내 섹터 ETF 현재가` : T.failed ? '오늘 시세를 받지 못했습니다' : '오늘 시세를 받는 중…'; }
+  if (S.horizon === 'today') { const T = S.today; return T.at ? `<b>오늘 ${esc(hm(T.at))} 기준</b> · 국내 업종 ETF 현재가` : T.failed ? '오늘 시세를 받지 못했습니다' : '오늘 시세를 받는 중…'; }
   if (!S.data) return '수익률 자료를 불러오는 중';
   const days = daysSince(S.data.asOf);
-  return `<b>${esc(md(S.data.asOf))} 기준</b>${days > 0 ? ` · ${days}일 전` : ''} ${tip("국내 섹터 ETF(없으면 국내 대표 회사 평균)의 수익률입니다. 고른 섹터의 표는 '오늘 시세로 다시 계산'으로 새로 받습니다.")}`;
+  return `<b>${esc(md(S.data.asOf))} 기준</b>${days > 0 ? ` · ${days}일 전` : ''} ${tip("국내 업종 ETF(없으면 국내 대표 회사 평균)의 수익률입니다. 고른 업종의 표는 '오늘 시세로 다시 계산'으로 새로 받습니다.")}`;
 }
 function renderTiles() {
   const host = $('#sc-tiles'); if (!host) return;
@@ -116,16 +116,16 @@ function renderDetail() {
   const etfRet = m => live[d.etf?.[m]?.symbol] || d.etf?.[m]?.ret || null;
   const krCos = s.companies.filter(c => c.market === 'KR'), usCos = s.companies.filter(c => c.market === 'US');
   const issues = [...s.issues].sort((a, b) => b.date.localeCompare(a.date));
-  // 2026-11-27 보완 2: 섹터 소개 문장은 이름 옆 ⓘ, 나라별 정책 문장은 닫힌 접힘 안(누르면 보임).
+  // 2026-11-27 보완 2: 업종 소개 문장은 이름 옆 ⓘ, 나라별 정책 문장은 닫힌 접힘 안(누르면 보임).
   host.innerHTML = `<article class="cr-card"><div class="sc-head"><div><h3>${esc(s.name)} ${tip(s.desc, `${s.name} 설명`)}</h3></div><div class="cr-actions" style="margin:0"><button type="button" class="secondary" id="sc-live">오늘 시세로 다시 계산</button></div></div><p class="sc-state" id="sc-live-state"${S.liveState ? '' : ' hidden'}>${esc(S.liveState)}</p>
-    <h4>수익률 ${tip('섹터 ETF, 대표 회사 단순 평균, 회사별 수익률입니다. 미국 종목은 달러 기준(환율 제외)입니다. 고점 대비 = 최근 1년 최고 종가에서 얼마나 내려왔는지.')}</h4>
+    <h4>수익률 ${tip('업종 ETF, 대표 회사 단순 평균, 회사별 수익률입니다. 미국 종목은 달러 기준(환율 제외)입니다. 고점 대비 = 최근 1년 최고 종가에서 얼마나 내려왔는지.')}</h4>
     <div class="sc-scroll"><table class="sc-table"><thead><tr><th>구분</th>${HORIZONS.map(([, l]) => `<th>${l}</th>`).join('')}<th>1년 고점 대비</th></tr></thead><tbody>
     ${d.etf?.KR ? rowHtml(d.etf.KR.name, etfRet('KR'), { sub: 'ETF', grp: true, mine: isMine(d.etf.KR.symbol) }) : ''}${d.etf?.US ? rowHtml(d.etf.US.name, etfRet('US'), { sub: 'ETF', grp: true, mine: isMine(d.etf.US.symbol) }) : ''}
     ${d.basket?.KR ? rowHtml(`국내 대표 ${d.basket.KR.n}개 평균`, d.basket.KR, { grp: true }) : ''}${krCos.map(c => rowHtml(c.name, ret(c.symbol), { sub: c.symbol.split('.')[0], mine: isMine(c.symbol) })).join('')}
     ${d.basket?.US ? rowHtml(`미국 대표 ${d.basket.US.n}개 평균`, d.basket.US, { grp: true }) : ''}${usCos.map(c => rowHtml(c.name, ret(c.symbol), { sub: c.symbol, mine: isMine(c.symbol) })).join('')}</tbody></table></div></article>
-  <article class="cr-card"><header><h3>주요 이슈 ${tip(Object.entries(KIND_TIP).map(([k, v]) => `${k}(${v})`).join(' · ') + '으로 나눕니다.\n점: 초록 = 이 섹터 회사에 유리 · 주황 = 불리 · 회색 = 둘 다.\n주가가 오른다·내린다는 뜻은 아닙니다.')}</h3><span class="cr-muted">이슈 ${issues.length}건 · 최신순</span></header>
+  <article class="cr-card"><header><h3>주요 이슈 ${tip(Object.entries(KIND_TIP).map(([k, v]) => `${k}(${v})`).join(' · ') + '으로 나눕니다.\n점: 초록 = 이 업종 회사에 유리 · 주황 = 불리 · 회색 = 둘 다.\n주가가 오른다·내린다는 뜻은 아닙니다.')}</h3><span class="cr-muted">이슈 ${issues.length}건 · 최신순</span></header>
     <ul class="sc-issues">${issues.map(i => issueHtml(i)).join('')}</ul></article>
-  <article class="cr-card"><header><h3>나라별 정책 ${tip('각 나라·기구가 이 섹터에서 지금 무엇을 하고 있는지 사실 위주로 적었습니다. 출처가 없는 일반론은 "출처 없음"으로 표시했습니다.')}</h3></header>
+  <article class="cr-card"><header><h3>나라별 정책 ${tip('각 나라·기구가 이 업종에서 지금 무엇을 하고 있는지 사실 위주로 적었습니다. 출처가 없는 일반론은 "출처 없음"으로 표시했습니다.')}</h3></header>
     <details class="sc-stance-fold"><summary>${['US', 'EU', 'KR', 'CN', 'JP'].map(k => ACTOR_NAME[k]).join(' · ')}</summary><table class="sc-stance">${['US', 'EU', 'KR', 'CN', 'JP'].map(k => `<tr><th><span class="sc-actor ${k}">${ACTOR_NAME[k]}</span></th><td>${esc(s.stances[k])}</td></tr>`).join('')}</table></details></article>
   <article class="cr-card"><header><h3>지켜볼 일정</h3></header><ul class="sc-watch">${s.watch.map(w => `<li><b>${esc(w.when)}</b>${esc(w.what)}</li>`).join('')}</ul></article>`;
   $('#sc-live').onclick = () => void recomputeLive(s);
@@ -145,7 +145,7 @@ async function recomputeLive(s) {
   if (S.sel === s.id) renderDetail();
 }
 
-// ── 내 섹터 비중(홈·섹터 화면 공용) ─────────────────────────
+// ── 내 업종 비중(홈·업종 화면 공용) ─────────────────────────
 function prefCap() { try { const ses = sessionStorage.getItem('teamQuantSession') || 'guest'; const suf = S.kind === 'paper' ? ':paper' : S.kind === 'demo' ? ':demo' : ''; for (const k of [`teamQuantRules:${ses}${suf}`, `teamQuantRules:${ses}`]) { const v = JSON.parse(localStorage.getItem(k) || 'null'); if (v?.prefs?.sectorCap > 0) return v.prefs.sectorCap; } } catch { } return null; }
 function exposure() { return sectorExposure(S.positions.map(p => ({ ...p, hint: S.hints.get(p.symbol) || '' })), { cashKrw: S.cash, style: getStyle(), cap: prefCap() }); }
 function exposureHtml(exp) {
@@ -155,15 +155,15 @@ function exposureHtml(exp) {
   const bars = exp.rows.map(r => { const ret = retOf(r.id)?.m1; const over = r.pct > exp.cap && r.id !== 'index' && r.id !== 'bond'; return `<li><span class="n">${esc(r.name)}${tip(r.symbols.map(x => x.name).join(', '), `${r.name} 종목`)}</span><i class="${over ? 'over' : r.id === 'index' || r.id === 'bond' ? 'idx' : ''}" style="--w:${Math.min(100, r.pct).toFixed(1)}%"></i><b>${r.pct.toFixed(0)}%</b><small class="${tone(ret)}">${Number.isFinite(ret) ? `1개월 ${pct(ret, 0)}` : ''}</small></li>`; }).join('');
   const single = exp.rows.filter(r => r.id !== 'index' && r.id !== 'bond').length <= 1;
   // 2026-11-27 보완 2: 계산 기준·줄인 돈의 행방·주의는 제목 ⓘ 안(줄은 숫자만). 이름표는 R1 숫자 + 짧은 라벨.
-  const plan = exp.over.length ? `<div class="sc-plan"><b>상한 ${exp.cap}%까지 줄이면 ${tip(`${capFrom} 섹터 상한 ${exp.cap}% 기준입니다. 줄인 돈(전체의 ${exp.cutPctOfTotal.toFixed(0)}%)은 현금으로 둡니다. 다시 살 때는 종목·주문 점검을 거칩니다. 어느 섹터를 사라는 뜻이 아닙니다.`)}</b><ul>${exp.over.map(o => `<li>${esc(o.name)} <b>${o.pct.toFixed(0)}% → ${exp.cap}%</b> · 약 <b>${manwon(o.cutKrw)}</b> 줄이기</li>`).join('')}</ul></div>`
-    : `<div class="sc-plan"><span class="cr-muted">모든 섹터 상한 ${exp.cap}% 안 (${capFrom})${single ? ` ${tip('섹터가 하나뿐이라 그 섹터 이슈에 전부 걸려 있습니다.')}` : ''}</span></div>`;
+  const plan = exp.over.length ? `<div class="sc-plan"><b>최대 ${exp.cap}%까지 줄이면 ${tip(`${capFrom} 한 업종 최대 ${exp.cap}% 기준입니다. 줄인 돈(전체의 ${exp.cutPctOfTotal.toFixed(0)}%)은 현금으로 둡니다. 다시 살 때는 사기 전 규칙 확인을 거칩니다.`)}</b><ul>${exp.over.map(o => `<li>${esc(o.name)} <b>${o.pct.toFixed(0)}% → ${exp.cap}%</b> · 약 <b>${manwon(o.cutKrw)}</b> 줄이기</li>`).join('')}</ul></div>`
+    : `<div class="sc-plan"><span class="cr-muted">모든 업종 최대 ${exp.cap}% 안 (${capFrom})${single ? ` ${tip('업종이 하나뿐이라 그 업종 이슈에 전부 걸려 있습니다.')}` : ''}</span></div>`;
   const issues = mine.length ? `<div class="sc-mine-issues"><span>내 종목에 직접 걸린 이슈 ${mine.length}건 · 최근</span>${mine.slice(0, 3).map(i => `<br>${esc(md(i.date))} ${esc(i.sectorName)} · ${esc(i.title)}`).join('')}</div>` : '';
-  return `<div class="sc-sum"><div><span>가장 큰 섹터</span><b class="${topOver ? 'bad' : ''}">${top ? `${esc(top.name)} ${top.pct.toFixed(0)}%` : '—'}</b><small>상한 ${exp.cap}% (${capFrom})</small></div><div><span>사실상 섹터 수 ${tip('고르게 나눴다면 섹터 몇 개에 나눈 셈인지입니다. 두 섹터에 반반이면 2, 한 섹터에 몰리면 1에 가깝습니다.')}</span><b>${exp.effective ? exp.effective.toFixed(1) : '—'}개</b></div><div><span>섹터 이슈</span><b>${mine.length}건</b><small>내 종목에 직접</small></div></div><ul class="sc-bars">${bars}</ul>${plan}${issues}`;
+  return `<div class="sc-sum"><div><span>가장 큰 업종</span><b class="${topOver ? 'bad' : ''}">${top ? `${esc(top.name)} ${top.pct.toFixed(0)}%` : '—'}</b><small>최대 ${exp.cap}% (${capFrom})</small></div><div><span>사실상 업종 수 ${tip('고르게 나눴다면 업종 몇 개에 나눈 셈인지입니다. 두 업종에 반반이면 2, 한 업종에 몰리면 1에 가깝습니다.')}</span><b>${exp.effective ? exp.effective.toFixed(1) : '—'}개</b></div><div><span>업종 이슈</span><b>${mine.length}건</b><small>내 종목에 직접</small></div></div><ul class="sc-bars">${bars}</ul>${plan}${issues}`;
 }
 function renderMine() { const b = $('#sc-mine-body'); if (b) b.innerHTML = exposureHtml(exposure()); renderHome(); }
 function renderCommon() { const b = $('#sc-common-body'); if (b) b.innerHTML = [...COMMON_ISSUES].sort((a, b) => b.date.localeCompare(a.date)).map(i => issueHtml(i)).join(''); }
 
-// 홈 카드: 상한을 넘은 섹터가 있을 때만 한 줄(2026-11-26 홈 설계: 섹터 비중 막대는 시장 › 섹터에만 둔다). 자리는 brief-ui.js placeCards가 정한다.
+// 홈 카드: 상한을 넘은 업종이 있을 때만 한 줄(2026-11-26 홈 설계: 업종 비중 막대는 시장 › 업종에만 둔다). 자리는 brief-ui.js placeCards가 정한다.
 function renderHome() {
   const host = document.querySelector('#overview .hm-main'); if (!host) return;
   let card = document.getElementById('home-sectors');
@@ -171,8 +171,8 @@ function renderHome() {
   const exp = S.positions.length ? exposure() : null;
   if (!exp?.over?.length) { card.hidden = true; card.replaceChildren(); return; } card.hidden = false;
   const o = exp.over[0], extra = exp.over.length > 1 ? ` 외 ${exp.over.length - 1}개` : '';
-  card.innerHTML = `<p class="sc-oneline"><b class="bad">섹터 상한 넘음</b> · ${esc(o.name)} ${o.pct.toFixed(0)}% · 상한 ${exp.cap}%${extra} · 줄일 금액 약 ${manwon(o.cutKrw)} ${tip('섹터 상한은 규칙 화면의 섹터 상한(없으면 투자 성향 기본값)입니다. 줄일 금액은 상한까지 낮출 때의 금액이며 어느 섹터를 사라는 뜻이 아닙니다.')} <button type="button" class="text-button" id="home-sectors-go">섹터 자세히 ›</button></p>`;
-  $('#home-sectors-go').onclick = () => { if (exp.top && sectorById(exp.top.id)) { S.sel = exp.top.id; renderTiles(); renderDetail(); } $('[data-view="sectors"]')?.click(); }; // 홈에서 오면 내 가장 큰 섹터를 먼저 보여 준다
+  card.innerHTML = `<p class="sc-oneline"><b class="bad">한 업종 최대 넘음</b> · ${esc(o.name)} ${o.pct.toFixed(0)}% · 최대 ${exp.cap}%${extra} · 줄일 금액 약 ${manwon(o.cutKrw)} ${tip('한 업종 최대는 규칙 화면의 값(없으면 투자 성향 기본값)입니다. 줄일 금액은 그 최대까지 낮출 때의 금액입니다.')} <button type="button" class="text-button" id="home-sectors-go">업종 자세히 ›</button></p>`;
+  $('#home-sectors-go').onclick = () => { if (exp.top && sectorById(exp.top.id)) { S.sel = exp.top.id; renderTiles(); renderDetail(); } $('[data-view="sectors"]')?.click(); }; // 홈에서 오면 내 가장 큰 업종을 먼저 보여 준다
 }
 
 // ── 자료·이벤트 ──────────────────────────────────────────────

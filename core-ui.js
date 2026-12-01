@@ -1,7 +1,7 @@
 // 핵심 기능 화면: ① 규칙 ② 오늘 점검(홈) ③ 주문 점검 ④ 성적표.
 // 계산은 모두 이 브라우저에서 한다. 보유 금액·현금·규칙은 서버로 보내지 않고, 서버에는 종목 코드로 시세만 묻는다.
 // 규칙·계획은 브라우저(프로필별)에 저장한다. 같은 엔진(lib/core-rules·core-risk·report-card)을 scripts/validate-core.mjs가 2012년부터 검증했다.
-import { RULE_DEFS, DEFAULT_RULES, BAND, normalizeRules, initialPlan, planPctOf, evaluate, preTradeCheck, maxBuyAmount, allocateCash, isLeveraged, RULES_VERSION } from '/lib/core-rules.js';
+import { RULE_DEFS, DEFAULT_RULES, BAND, normalizeRules, initialPlan, planPctOf, evaluate, preTradeCheck, maxBuyAmount, allocateCash, isLeveraged, RULES_VERSION, trendExemptOf, checkName } from '/lib/core-rules.js';
 import { assetRisk, krwReturns, riskGrid, portfolioRiskAt, buildEngine } from '/lib/core-risk.js';
 import { simulateGarch } from '/lib/risk-models.js';
 import { reportCard } from '/lib/report-card.js';
@@ -19,6 +19,9 @@ const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const won = v => Number.isFinite(v) ? `${Math.round(v).toLocaleString('ko-KR')}원` : '—';
 const swon = v => Number.isFinite(v) ? `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.round(Math.abs(v)).toLocaleString('ko-KR')}원` : '—';
+// 2026-11-29 초보 표기: 금액은 홈과 같은 '133만 원'(원 단위는 ⓘ 안) · 과거 숫자의 빼기는 '−'.
+const manWon = v => (Number.isFinite(v) ? (Math.abs(v) >= 1e4 ? `${Math.round(v / 1e4).toLocaleString('ko-KR')}만 원` : `${Math.round(v).toLocaleString('ko-KR')}원`) : '—');
+const neg = v => String(v ?? '—').replace(/^-/, '−');
 const pct = (v, d = 1) => Number.isFinite(v) ? `${v > 0 ? '+' : ''}${(v * 100).toFixed(d)}%` : '—';
 const tone = v => v > 0 ? 'up' : v < 0 ? 'down' : 'flat';
 const today = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' }).format(new Date());
@@ -28,9 +31,10 @@ const md = d => { const s = String(d || '').slice(0, 10); return s && s.slice(0,
 const kdt = t => { const ms = Date.parse(t); if (!Number.isFinite(ms)) return ''; const s = new Date(ms + 9 * 3600e3).toISOString(); return `${md(s.slice(0, 10))} ${s.slice(11, 16)}`; };
 const marketOf = p => p.currency === 'USD' ? 'US' : 'KR';
 // 200일선 규칙은 지수 ETF 에만(결정 28·47): 실계좌·예시 홈 점검이 개별 종목(알파벳·엔비디아)에 "0%로 줄이기"를 띄우던 것을 고침(2026-11-18). 모의계좌는 paper-live 가 계획 역할로 같은 판단을 한다.
+// 2026-11-29(design-2 · feature-3 · maker-2): 홈 점검도 팀 계획의 핵심·위성 역할(또는 핵심 지수) 종목에는 200일선을 쓰지 않는다(lib/core-rules trendExemptOf · virtual-account decide 와 같음). 그동안 SPY 가 '규칙 비중 0%'로 ✕ 였다.
 const isIndexEtf = p => classify(p.symbol, p.name) === 'index';
 
-const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/core.css?v=20261126a'; document.head.append(css);
+const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/core.css?v=20261129a'; document.head.append(css);
 const navHost = document.querySelector('.overview-nav nav') || document.querySelector('.sidebar nav');
 function addView(id, label, html) {
   const nav = document.createElement('button'); nav.className = 'nav-button'; nav.dataset.view = id; nav.textContent = label; navHost.append(nav);
@@ -43,7 +47,7 @@ const profileKey = () => `teamQuantRules:${sessionStorage.getItem('teamQuantSess
 function loadSaved() { try { const v = JSON.parse(localStorage.getItem(profileKey()) || 'null'); if (v?.rules) return v; } catch {} return null; }
 function save(v) { try { localStorage.setItem(profileKey(), JSON.stringify({ ...v, version: RULES_VERSION, savedAt: new Date().toISOString() })); return true; } catch { return false; } }
 function current() {
-  if (S.snap?.paper) { const rules = normalizeRules(S.mock?.prefs?.rules || {}).rules, w = S.mock?.planDoc?.weights; const plan = w ? Object.fromEntries(Object.entries(w).filter(([, v]) => v.pct > 0).map(([k, v]) => [k, { pct: v.pct, name: v.name, currency: v.currency }])) : Object.fromEntries(Object.entries(initialPlan(S.positions, S.cash, rules)).map(([k, v]) => [k, { pct: v, name: S.positions.find(p => p.symbol === k)?.name, currency: S.positions.find(p => p.symbol === k)?.currency }])); return { rules, plan, planSaved: !!w, savedAt: S.mock?.prefs?.savedAt || null }; }
+  if (S.snap?.paper) { const rules = normalizeRules(S.mock?.prefs?.rules || {}).rules, w = S.mock?.planDoc?.weights; const plan = w ? Object.fromEntries(Object.entries(w).filter(([, v]) => v.pct > 0).map(([k, v]) => [k, { pct: v.pct, name: v.name, currency: v.currency, ...(v.role ? { role: v.role } : {}), ...(v.capExempt || (v.role === 'core' && v.sector === 'index') ? { capExempt: true } : {}) }])) : Object.fromEntries(Object.entries(initialPlan(S.positions, S.cash, rules)).map(([k, v]) => [k, { pct: v, name: S.positions.find(p => p.symbol === k)?.name, currency: S.positions.find(p => p.symbol === k)?.currency }])); return { rules, plan, planSaved: !!w, savedAt: S.mock?.prefs?.savedAt || null }; }
   const saved = loadSaved(), rules = normalizeRules(saved?.rules || {}).rules;
   const plan = saved?.plan || Object.fromEntries(Object.entries(initialPlan(S.positions, S.cash, rules)).map(([k, v]) => [k, { pct: v, name: S.positions.find(p => p.symbol === k)?.name, currency: S.positions.find(p => p.symbol === k)?.currency }]));
   return { rules, plan, planSaved: !!saved?.plan, savedAt: saved?.savedAt || null };
@@ -66,7 +70,7 @@ async function loadAll() {
   const cashP = (async () => { if (S.snap?.demo) { S.cash = S.snap.demoCash; S.cashSource = S.snap.paper ? '모의계좌 예수금' : '예시'; return; } if (Number.isFinite(S.cash)) return; try { const c = await privateRead('cash-get'); if (Number.isFinite(c?.latest?.amount)) { S.cash = c.latest.amount; S.cashSource = 'PC 기록 ' + String(c.latest.recordedAt || '').slice(0, 10); } } catch {} })();
   await fxP;
   await Promise.all([...want.values()].map(async p => {
-    try { const d = await fetchCandles(p.symbol, p.currency, '2y'); S.candles[p.symbol] = d.candles; S.risk[p.symbol] = assetRisk(d.candles, { market: marketOf(p), trendUS: isIndexEtf(p) }); S.series[p.symbol] = krwReturns(d.candles, p.currency, S.fxCandles); }
+    try { const d = await fetchCandles(p.symbol, p.currency, '2y'); S.candles[p.symbol] = d.candles; S.risk[p.symbol] = assetRisk(d.candles, { market: marketOf(p), trendUS: isIndexEtf(p) && !trendExemptOf(plan[p.symbol]) }); S.series[p.symbol] = krwReturns(d.candles, p.currency, S.fxCandles); }
     catch (e) { S.risk[p.symbol] = { ok: false, reason: e.message }; }
   }));
   await Promise.all([ordersP, cashP]);
@@ -88,20 +92,33 @@ window.addEventListener('teamquant:asset-clear', () => { Object.assign(S, { snap
 window.addEventListener('teamquant:cash', e => { if (Number.isFinite(e.detail?.amount)) { S.cash = e.detail.amount; S.cashSource = e.detail.note || 'PC 기록'; renderToday(); renderRules(); } });
 
 // ── ② 오늘 점검(홈) ──────────────────────────────────────────
-// 2026-11-26 쉬운 말 정리: 칩마다 있던 ⓘ 대신 칩 글자에 숫자를 바로 쓴다(어긴 규칙은 ✕ 목록에만). '계좌 하루 95% 손실' 띠는 '나쁜 날 하루 손실' 칩으로 합쳤다.
+// 2026-11-26 쉬운 말 정리: 칩마다 있던 ⓘ 대신 칩 글자에 숫자를 바로 쓴다(어긴 규칙은 ✕ 목록에만). '계좌 하루 95% 손실' 띠는 '나쁜 날 예상 손실' 칩으로 합쳤다.
 // 위쪽 메뉴와 같은 곳으로 가는 '규칙'·'모의투자' 버튼은 지웠고, '새로 넣을 돈'은 규칙 › 종목별 목표 비중으로 옮겼다.
-const CHECK_TIP = '할 일 금액은 내가 정한 규칙으로 계산한 결과이며, 실행 여부는 내가 정합니다.\n내 규칙과 목표 비중으로 지금 계좌를 점검합니다.\n목표 비중은 내가 종목마다 정한 비율입니다(없으면 지금 비중). 규칙 비중은 여기에 한 종목 최대 비중·변동성·현금 최소 비중·하루 손실 한도를 적용한 값이고, 할 일 금액은 규칙 비중으로 계산합니다.\n비중 맞추기: 매주 마지막 거래일 종가에 1번. 하루 손실이 한도의 1.25배를 넘거나, 레버리지 상품이 있거나, 한 종목이 상한의 1.2배를 넘으면 바로.\n목표 금액과 10% 넘게 차이 날 때만 맞춥니다.\n과거에 적용한 결과는 규칙 화면에 있습니다(덜 잃는 대신 덜 벌었음).';
-const VAR_TIP = '20거래일에 하루쯤은 이보다 더 잃을 수 있는 금액입니다. 지금 보유에 최근 500거래일의 하루 움직임을 요즘 변동성에 맞춰 넣어 계산했습니다.\n과거에 이 값을 넘은 날 비율은 규칙 › 근거 자료에 있습니다(목표 5%).';
-const PAPER_TIP = '이 점검은 이 화면에서 팀 모의계좌의 규칙·목표 비중으로 다시 계산한 값입니다. 실제 주문은 팀 모의계좌 자동 매매가 정하고(뉴스·공시 주의, 분할 매수 단계 포함), 결과는 모의투자 화면에 있습니다.';
-const CASH_IN_TIP = '새로 들어온 돈을 목표보다 모자란 종목부터 나눕니다. 떨어졌거나 덜 산 종목에 자연히 더 들어갑니다. 한 종목 최대 비중·현금 최소 비중·하루 손실 한도를 지키고 남는 돈은 현금으로 둡니다.\n무작위 6종목 포트폴리오 120개로 2016~2026년을 돌려 보니 매달 같은 비중으로 나눠 살 때와 수익·손실은 비슷하고 매매는 약 40% 적었습니다.';
+// 2026-11-29 초보 문구: ⓘ 는 1~2문장 + 숫자 예 1개. 맞춤 시점·1.25배 같은 세부 조건은 규칙 › 근거 자료와 DECISIONS 에 있다.
+const CHECK_TIP = '내가 정한 규칙을 지금 계좌에 대 본 결과입니다. ✕는 오늘 어긴 규칙이고, 규칙 화면 표의 ✓·✕ 줄과 종목별 목표 비율이 여기서 세는 규칙입니다.\n예: 30일에 8회까지 사고팔기로 했는데 10회면 ✕.';
+// 2026-11-29(최종 검증): 한 종목 최대 칩 바로 아래 S&P500 ETF 21%가 보여 '지금 4.0%'와 어긋나 보였다 → 지수 ETF를 빼고 센다는 것을 칩 ⓘ 로.
+const SINGLE_TIP = '여러 회사를 한꺼번에 담은 지수 ETF(S&P500 ETF · KODEX 200 등)는 빼고 셉니다.\n예: S&P500 ETF가 21%여도 세지 않고, 가장 큰 개별 종목(예: 4%)으로 봅니다.';
+const VAR_TIP = '운 나쁜 날(한 달에 하루쯤) 잃을 수 있는 돈을 추정한 값입니다. 넘으면 다음 주문 때 주식을 줄이는 기준이고, 손실을 바로 멈추는 장치는 아닙니다.\n예: 1억 원 계좌에서 1.3%면 그런 날 약 130만 원이 줄 수 있습니다.';
+const PAPER_TIP = '팀 모의계좌의 규칙·목표로 이 화면에서 다시 계산한 점검입니다. 실제 주문은 팀 PC가 하루 1번 정하고, 결과는 모의투자 화면에 있습니다.';
+const CASH_IN_TIP = '새로 들어온 돈을 목표보다 모자란 종목부터 나누고, 규칙을 지키고 남는 돈은 현금으로 둡니다.\n예: 목표 20%인데 15%인 종목에 먼저 넣음.';
+// 홈 ✕ 줄마다 붙는 한 문장 ⓘ(디자인 5 · 2026-11-29).
+const BROKEN_TIP = {
+  maxSingle: r => `한 종목이 계좌에서 차지하는 몫이 최대 ${r.maxSingle}%를 넘었습니다.`,
+  minCash: r => `현금이 최소 ${r.minCash}%보다 적습니다.`,
+  dailyLoss: () => VAR_TIP,
+  volTarget: () => '내 규칙으로 계산한 목표 비율보다 많이 가진 종목이 있습니다.\n예: 목표 20%인데 25%를 가졌으면 ✕.',
+  noLeverage: () => '2~3배로 움직이거나 반대로 움직이는 상품(레버리지·인버스)을 가지고 있습니다.',
+  maxTrades30: (r, t) => `30일 동안 ${r.maxTrades30}회까지만 사고팔기로 했는데 ${t}회 했습니다.`
+};
 // 2026-11-27 보완 2: 맞춤 시점 줄('내 규칙: 이번 주 금요일 종가 기준')은 제목 ⓘ(CHECK_TIP '매주 마지막 거래일 종가에 1번')와 같은 말이라 뺐다.
 // 즉시 점검 조건일 때만 짧은 상태 라벨 '즉시 점검'을 보인다(조건은 같은 ⓘ 에 있음).
 // 칩 글자: 규칙 이름(또는 짧은 이름) + 숫자. 지킨 규칙·확인 못 한 규칙만 칩으로 보인다.
 function chipText(c, e, rules, t30) {
-  if (c.id === 'maxSingle') { const xs = e.rows.filter(r => !r.capExempt); return xs.length ? `가장 큰 종목 ${Math.max(...xs.map(r => r.currentPct)).toFixed(1)}% · 한도 ${rules.maxSingle}%` : `${c.label} · 지수 ETF는 예외`; }
-  if (c.id === 'minCash') return e.cashKnown ? `현금 ${e.cashPct.toFixed(1)}% · 기준 ${rules.minCash}%` : `${c.label} · 현금 입력 전`;
-  if (c.id === 'dailyLoss') return e.varNow?.ok && e.total > 0 ? `나쁜 날 하루 손실 −${won(e.varNow.var95)}(${(e.varNow.var95 / e.total * 100).toFixed(2)}%) · 한도 ${rules.dailyLoss}%` : `${c.label} · 시세 부족`;
-  if (c.id === 'maxTrades30') return Number.isFinite(t30) ? `30일 매매 ${t30}번 · 상한 ${rules.maxTrades30}번` : `${c.label} · 체결 내역 못 읽음`;
+  // 2026-11-29(디자인 6·8): 홈 칩과 규칙 표가 같은 이름표 · 형식 '규칙 · 지금' · 한도 말은 최대·최소·까지만 · 매매는 '회'.
+  if (c.id === 'maxSingle') { const xs = e.rows.filter(r => !r.capExempt); return xs.length ? `한 종목 최대 ${rules.maxSingle}% · 지금 ${Math.max(...xs.map(r => r.currentPct)).toFixed(1)}%` : `${c.label} · 지수 상품은 빼고 셈`; }
+  if (c.id === 'minCash') return e.cashKnown ? `현금 최소 ${rules.minCash}% · 지금 ${e.cashPct.toFixed(1)}%` : `${c.label} · 현금 입력 전`;
+  if (c.id === 'dailyLoss') return e.varNow?.ok && e.total > 0 ? `나쁜 날 예상 손실 ${rules.dailyLoss}%까지 · 지금 ${(e.varNow.var95 / e.total * 100).toFixed(1)}%(${manWon(e.varNow.var95)})` : `${c.label} · 시세 부족`;
+  if (c.id === 'maxTrades30') return Number.isFinite(t30) ? `30일 매매 ${rules.maxTrades30}회까지 · 지금 ${t30}회` : `${c.label} · 체결 내역 못 읽음`;
   return c.label;
 }
 function renderToday() {
@@ -115,12 +132,12 @@ function renderToday() {
   const s = state(), e = evaluate(s), paper = !!S.snap?.paper, la = paper ? (S.mock?.auto || []).at(-1) : null;
   const bad = e.checks.filter(c => c.ok === false), rest = e.checks.filter(c => c.ok !== false); card.classList.toggle('ct-has-bad', bad.length > 0);
   card.innerHTML = `<header class="ct-hero"><h2>규칙 ${e.known}개 중 ${e.okCount}개 지킴 ${tip(CHECK_TIP)}</h2>${e.urgent ? '<span class="ct-when urgent">즉시 점검</span>' : ''}</header>
-    ${bad.length ? `<ul class="ct-broken">${bad.map(c => `<li><b>${esc(c.label)}</b><span>${esc(String(c.detail || '').split(String.fromCharCode(10))[0].slice(0, 140))}${c.id === 'dailyLoss' ? tip(VAR_TIP) : ''}</span></li>`).join('')}</ul>` : '<p class="ct-allgood">오늘 어긴 규칙이 없습니다.</p>'}
-    ${planSaved ? '' : `<p class="ct-note">목표 비중 없음 · 지금 비중으로 점검 ${tip(`한 종목 ${rules.maxSingle}%를 넘는 몫은 잘라 목표로 봤습니다.`)} <button type="button" class="text-button" data-core-go="rules" data-core-open="rl-plan">목표 비중 정하기</button></p>`}
-    ${rest.length ? `<div class="ct-checks">${rest.map(c => `<span class="ct-chip ${c.ok === true ? 'ok' : 'na'}">${c.ok === true ? '✓' : '?'} ${esc(chipText(c, e, rules, s.trades30))}${c.id === 'dailyLoss' ? tip(VAR_TIP) : ''}</span>`).join('')}</div>` : ''}
+    ${bad.length ? `<ul class="ct-broken">${bad.map(c => `<li><b>${esc(c.label)}</b><span>${esc(String(c.detail || '').split(String.fromCharCode(10))[0].slice(0, 140))}${BROKEN_TIP[c.id] ? tip(BROKEN_TIP[c.id](rules, s.trades30)) : ''}</span><button type="button" class="text-button ct-go" data-core-go="rules">규칙 보기 ›</button></li>`).join('')}</ul>` : '<p class="ct-allgood">오늘 어긴 규칙이 없습니다.</p>'}
+    ${planSaved ? '' : `<p class="ct-note">목표 비율 없음 · 지금 비율로 점검 ${tip(`한 종목 ${rules.maxSingle}%를 넘는 몫은 잘라 목표로 봤습니다.`)} <button type="button" class="text-button" data-core-go="rules" data-core-open="rl-plan">목표 비율 정하기</button></p>`}
+    ${rest.length ? `<div class="ct-checks">${rest.map(c => `<span class="ct-chip ${c.ok === true ? 'ok' : 'na'}">${c.ok === true ? '✓' : '?'} ${esc(chipText(c, e, rules, s.trades30))}${c.id === 'dailyLoss' ? tip(VAR_TIP) : c.id === 'maxSingle' ? tip(SINGLE_TIP) : ''}</span>`).join('')}</div>` : ''}
     ${e.known < e.checks.length ? `<p class="ct-unknown">${e.checks.length - e.known}개는 자료가 없어 확인 못 함</p>` : ''}
-    ${paper ? `<p class="ct-none ct-auto">자동 주문${la ? ` · 마지막 ${esc(la.at ? md(kday(la.at)) : '')} · 주문 ${la.sent ?? 0}건 · 막힘 ${la.blocked ?? 0}건` : ' · 기록 없음'} ${tip(PAPER_TIP)}</p>` : e.actions.length ? `<p class="ct-acts-title">규칙 계산 결과</p><ol class="ct-actions">${e.actions.slice(0, 6).map(a => `<li class="${a.kind}"><b>${esc(a.text)}</b>${a.why?.length ? `<small>${esc(a.why.join(' · '))}</small>` : ''}</li>`).join('')}</ol>` : '<p class="ct-none">할 일 없음 · 목표 비중대로 유지</p>'}
-    <div class="ct-links"><button type="button" class="secondary" data-core-go="precheck">종목·주문 점검</button></div>`;
+    ${paper ? `<p class="ct-none ct-auto">자동 주문${la ? ` · 마지막 ${esc(la.at ? md(kday(la.at)) : '')} · 주문 ${la.sent ?? 0}건 · 막힘 ${la.blocked ?? 0}건` : ' · 기록 없음'} ${tip(PAPER_TIP)}</p>` : e.actions.length ? `<p class="ct-acts-title">규칙 계산 결과</p><ol class="ct-actions">${e.actions.slice(0, 6).map(a => `<li class="${a.kind}"><b>${esc(a.text)}</b>${a.why?.length ? `<small>${esc(a.why.join(' · '))}</small>` : ''}</li>`).join('')}</ol>` : '<p class="ct-none">할 일 없음 · 목표 비율대로 유지</p>'}
+    <div class="ct-links"><button type="button" class="secondary" data-core-go="precheck">사기 전 규칙 확인</button>${tip('살 종목과 금액을 넣으면 내 규칙에 맞는지 먼저 봅니다(사기 전 규칙 확인 화면).\n예: 한 종목 최대 25%인데 사고 나면 30%가 되면 ✕.')}</div>`;
 }
 // '새로 넣을 돈'(규칙 › 종목별 목표 비중 안 · 예시·실계좌만): 들어온 돈을 목표보다 모자란 종목부터 나눈 목록만 보여 준다(주문 없음).
 document.addEventListener('submit', e => {
@@ -160,20 +177,23 @@ fetch('/data/paper-rehearsal.json').then(r => r.ok ? r.json() : null).then(d => 
 const PF_BTN = { demo: '6종목', kr: '국내 대형주 5종목', us: '미국 기술주 5종목', etf: '지수·채권 ETF 4종목' };
 const PF_NAMES = { demo: '예시 6종목', kr: '예시 국내 대형주 5종목', us: '예시 미국 기술주 5종목', etf: '예시 지수·채권 ETF 4종목' };
 // 규칙 이름 ⓘ 에 붙이는 '규칙을 둔 이유'(예전 '왜 이 규칙인가' 카드의 이유 열 · '하는 일' 열 중 help 에 없는 것).
-const RULE_WHY = { dailyLoss: '흔들림이 커지면 다음 날 비중을 줄입니다.', maxSingle: '한 종목이 무너져도 계좌가 버팁니다. 넘는 만큼만 줄입니다.', maxTrades30: '자주 맞추면 매매만 늘어납니다. 넘으면 주문 점검에서 막습니다.', trendUS: '긴 하락에서 미국 지수 ETF를 비웁니다.' };
+// 2026-11-29: 이유는 RULE_DEFS help(1~2문장 + 예)에 합쳐서 비운다(ⓘ 가 길어지지 않게).
+const RULE_WHY = {};
+// 규칙 표 줄 → 홈 점검(evaluate checks) id. ✓·✕가 붙는 6줄이 홈 '규칙 N개'가 세는 규칙이다(design-7 · usability-7).
+const ROW_CHECK = (id, rules) => ({ maxSingle: 'maxSingle', minCash: 'minCash', dailyLoss: 'dailyLoss', noLeverage: 'noLeverage', maxTrades30: 'maxTrades30', ...(rules.perAssetVol ? { perAssetVol: 'volTarget' } : {}) })[id] || null; // 2026-11-29: 200일선 줄에 '종목별 목표 비율' ✓를 붙이지 않는다(이름이 맞지 않음)
 const ADV = new Set(['perAssetVol', 'volTarget']);
 const ruleValue = (d, v) => (d.type === 'bool' ? (v ? '켬' : '끔') : `${v}${d.unit || ''}`);
 // 규칙 바꾼 기록의 영어 키 → 화면 이름
 const ruleName = k => RULE_DEFS.find(d => d.id === k)?.label || { cadence: '점검 주기', sectorCap: '섹터 상한', init: '처음 저장', plan: '목표 비중' }[k] || k;
-const RULES_TIP = '오늘 점검과 주문 점검이 이 규칙으로 계산합니다. 손실을 줄이는 한도이지 사고팔라는 지시가 아닙니다. 예시 자산·내 계좌 규칙은 이 브라우저(프로필별)에만, 팀 모의계좌 규칙은 팀 PC에 저장됩니다.';
+const RULES_TIP = '손실을 줄이려고 정한 한도입니다. 홈 점검과 주문 점검이 이 표로 계산하고, ✓·✕가 붙은 줄과 아래 접힘의 종목별 목표 비율이 홈에서 세는 규칙입니다.';
 const dcaSaved = (() => { try { return Number(JSON.parse(localStorage.getItem('teamQuantDcaGuide') || 'null')?.monthly) > 0; } catch { return false; } })();
 
 const rulesPage = addView('rules', '규칙', `<div class="page-head"><div><h1>규칙</h1><p id="rl-sub"></p></div></div>
 <div class="rl">
   <article class="cr-card" id="rl-now"><div class="shimmer ct-skel"></div></article>
-  <details class="cr-card rl-fold rl-dca-fold" id="rl-dca-fold" ${dcaSaved ? '' : 'open'}><summary><b>월급 적립</b></summary><div id="rl-dca"><div class="shimmer ct-skel"></div></div></details>
-  <article class="cr-card" id="rl-risk"><header><h3>내 계좌 위험 ${tip("'나쁜 날 하루 손실'은 20거래일에 하루쯤은 이보다 더 잃을 수 있는 금액입니다. 최근 500거래일 움직임을 요즘 변동성에 맞춰 계산한 값이라 급락장에서는 더 클 수 있습니다.\n한도는 그날 손실을 막지 못하고 다음 날 비중을 줄입니다.\n과거 기록은 '과거에 적용한 결과'에서 고른 예시 포트폴리오에 같은 규칙을 2012년부터 날마다 적용한 결과입니다.")}</h3></header><div id="rl-risk-body"><div class="shimmer ct-skel"></div></div></article>
-  <article class="cr-card" id="rl-past"><header><h3>과거에 적용한 결과 ${tip('오늘 점검과 같은 계산을 2012-01-02부터 날마다 적용한 결과입니다. 1억 원, 종목마다 같은 비중, 남는 돈은 이자 없는 현금, 비용 0.2%.\n기본 규칙은 2012~2019년 자료로 정하고 2020년 이후로 확인했습니다.\n내 종목이 아닌 예시 포트폴리오 4개이고, 지금 살아남은 종목이라 수익률이 실제보다 높게 나옵니다. 과거 결과가 앞으로를 보장하지 않습니다.')}</h3><div class="rl-pfpick"><span class="rl-pf-label">예시 포트폴리오:</span><div class="rl-seg" id="rl-pf" role="group" aria-label="예시 포트폴리오">${Object.entries(PF_BTN).map(([k, l]) => `<button type="button" data-pf="${k}">${l}</button>`).join('')}</div></div></header>
+  <details class="cr-card rl-fold rl-dca-fold" id="rl-dca-fold"><summary><b>월급 적립</b></summary><div id="rl-dca"><div class="shimmer ct-skel"></div></div></details>
+  <article class="cr-card" id="rl-risk"><header><h3>내 계좌 위험 ${tip("운 나쁜 날(한 달에 하루쯤) 잃을 수 있는 돈을 추정한 값이라 급락장에서는 더 클 수 있습니다. 최대를 넘으면 다음 주문 때 주식을 줄이고, 그날 손실을 막지는 못합니다.\n예: 1억 원 계좌에서 1.3%면 약 130만 원.")}</h3></header><div id="rl-risk-body"><div class="shimmer ct-skel"></div></div></article>
+  <article class="cr-card" id="rl-past"><header><h3>과거에 적용한 결과 ${tip('오늘 점검과 같은 계산을 2012년부터 날마다 예시 종목에 적용한 결과입니다(1억 원 · 같은 비율로 시작 · 비용 0.2%).\n예시 종목은 2026년에 고른 것이라 그냥 보유 결과가 그때 실제로 샀을 때보다 좋게 나오고, 과거 결과가 앞으로를 보장하지 않습니다.')}</h3><div class="rl-pfpick"><span class="rl-pf-label">예시 종목 묶음:</span><div class="rl-seg" id="rl-pf" role="group" aria-label="예시 종목 묶음">${Object.entries(PF_BTN).map(([k, l]) => `<button type="button" data-pf="${k}">${l}</button>`).join('')}</div></div></header>
     <div id="rl-past-body"><div class="shimmer ct-skel"></div></div>
     <details class="rl-in" id="rl-recent"><summary>내 계좌 최근 1·3·6개월 ${tip('같은 기간을 세 가지로 비교합니다. 내가 실제로 한 것(체결 기록으로 날마다 보유를 되돌림), 기간 첫날 보유를 그냥 보유했을 때, 오늘 점검을 주 1번 따랐을 때.\n주식 부분만 비교하고 현금 이자는 넣지 않습니다. "규칙대로"의 목표 비중은 기간 첫날 비중입니다.')}</summary><div id="rl-recent-body"></div></details>
   </article>
@@ -187,9 +207,9 @@ const rulesPage = addView('rules', '규칙', `<div class="page-head"><div><h1>�
     <div id="rl-confirm" hidden></div>
     <div id="rl-pc" hidden></div>
   </details>
-  <details class="rl-fold" id="rl-plan"><summary><b>종목별 목표 비중</b><small id="rl-plan-state"></small></summary>
+  <details class="rl-fold" id="rl-plan"><summary><b>종목별 목표 비율</b><small id="rl-plan-state"></small></summary>
     <div id="cr-cash"></div>
-    <div class="rl-planhead"><span class="cr-muted">종목마다 총자산(주식 + 현금)에서 차지할 목표 비중 ${tip('오늘 점검은 이 목표에 규칙(200일선·하루 손실 한도)을 적용해 지금 보유와 비교합니다. 규칙 때문에 줄였어도 조건이 풀리면 다시 목표까지 사도록 알려 줍니다.\n목표 비중은 ' + PLAN_CHANGE_DAYS + '일에 ' + PLAN_CHANGE_MAX + '번까지 바꿀 수 있고(처음 저장은 세지 않음), 바꾸기 전에 사고팔 금액을 보여 주고 이유를 받습니다. 실적 발표나 큰 이슈에는 대응하되 매번 바꾸지는 않게 하는 한도입니다.')}</span><button type="button" class="text-button" id="cr-fill">지금 비중으로 채우기</button></div>
+    <div class="rl-planhead"><span class="cr-muted">종목마다 총자산(주식 + 현금)에서 차지할 목표 비중 ${tip('오늘 점검은 이 목표에 규칙(200일선·나쁜 날 예상 손실 최대)을 적용해 지금 보유와 비교합니다. 규칙 때문에 줄였어도 조건이 풀리면 다시 목표까지 사도록 알려 줍니다.\n목표 비중은 ' + PLAN_CHANGE_DAYS + '일에 ' + PLAN_CHANGE_MAX + '번까지 바꿀 수 있고(처음 저장은 세지 않음), 바꾸기 전에 사고팔 금액을 보여 주고 이유를 받습니다. 실적 발표나 큰 이슈에는 대응하되 매번 바꾸지는 않게 하는 한도입니다.')}</span><button type="button" class="text-button" id="cr-fill">지금 비중으로 채우기</button></div>
     <div id="cr-plan"></div><p class="cr-err" id="rl-plan-err" role="alert"></p>
     <div class="cr-actions" id="rl-plan-actions"><button type="button" class="primary" id="rl-plan-save">목표 비중 저장</button><span class="cr-muted" id="rl-plan-saved"></span></div>
     <div id="rl-plan-confirm" hidden></div><div id="rl-plan-hist"></div>
@@ -200,6 +220,7 @@ const rulesPage = addView('rules', '규칙', `<div class="page-head"><div><h1>�
   </details>
   </div>
 </div>`);
+// 2026-11-29(디자인 11): 월급 적립은 처음 온 사람에게도 접어 둔다(① 규칙 정하기 흐름이 끊기지 않게 · 결과 한 줄은 dca-guide-ui 가 summary 에 쓴다).
 // 월급 적립(결정 41): 따로 불러와서, 실패해도 규칙 화면의 다른 카드는 그대로 둔다. 매달 넣을 돈을 저장해 두었으면 한 줄로 접어 둔다.
 import('/dca-guide-ui.js').then(m => m.mountDcaGuide(document.querySelector('#rl-dca'), { fold: document.querySelector('#rl-dca-fold') })).catch(e => { console.warn('[월급 적립]', e); document.querySelector('#rl-dca-fold')?.remove(); });
 
@@ -218,15 +239,13 @@ const pfData = () => evidence?.portfolios?.[RL.pf] || null;
 function pastNums(c) {
   if (!evidence || !strat) return null;
   const V = variantOf(c.level) || 'C', demo = evidence.portfolios.demo, P = strat.playbook.policies, br = demo.variants[V].dailyLossBreach, lossOf = evidence.variants.find(v => v.id === V)?.rules?.dailyLoss;
-  const fixed = '<span class="cr-muted">정한 값 · 과거 확인 없음</span>';
+  // 2026-11-29(디자인 10): 숫자가 없는 줄(현금 최소·200일선·오른 종목·2·3배 상품·살 때 최대)은 '—'만 보인다(이유는 열 머리 ⓘ).
+  // 숫자 줄은 짧게, 기준·가운데 값·매일 맞출 때 횟수는 그 줄 ⓘ 로 · 빼기는 '−'. 200일선 예전 숫자는 개별 종목에도 걸리던 때 것이라 보이지 않는다.
   return {
-    dailyLoss: variantOf(c.level) ? `하루 ${lossOf}% 넘게 잃은 날: 그냥 보유 ${br.hold}% → 규칙대로 <b>${br.rule}%</b>` : `기본 규칙(2.5%) 기준: 그냥 보유 ${br.hold}% → 규칙대로 <b>${br.rule}%</b>`,
-    maxSingle: `최대 하락폭(중간값) ${P.P1.check.mddMed}% → <b>${P.P2.check.mddMed}%</b> (25% 기준)`,
+    dailyLoss: `${lossOf}% 넘게 잃은 날 ${br.hold}% → <b>${br.rule}%</b> ${tip(`하루에 ${lossOf}% 넘게 잃은 날의 비율입니다. 왼쪽은 그냥 들고 있을 때, 오른쪽은 규칙대로 했을 때입니다(${PF_NAMES.demo}).${variantOf(c.level) ? '' : ' 직접 정한 규칙은 기본 규칙 숫자입니다.'}`)}`,
+    maxSingle: `크게 빠진 폭 ${neg(P.P1.check.mddMed)}% → <b>${neg(P.P2.check.mddMed)}%</b> ${tip('가장 높았던 때부터 가장 낮았던 때까지 줄어든 비율입니다(무작위 종목 묶음 120개의 가운데 값 · 한 종목 최대 25%).\n예: 1억 원이 7,100만 원까지 줄었다면 −29%.')}`,
     // 변형 E = B 를 매일 점검, B = 주 1번(data/core-validation.json variants).
-    maxTrades30: `매일 맞추면 매매 연 ${demo.variants.E.trading.tradesPerYear}회 · 주 1번이면 연 <b>${demo.variants.B.trading.tradesPerYear}회</b>`,
-    // 예전 숫자(미국 기술주 5종목에 켜고 끈 결과)는 이 규칙이 개별 종목에도 걸리던 때의 것이라 지금 규칙(미국 지수 ETF만)과 맞지 않아 보이지 않는다.
-    trendUS: '<span class="cr-muted">지금 규칙으로 다시 계산 전</span>',
-    minCash: fixed, noLeverage: fixed
+    maxTrades30: `매매 연 <b>${Math.round(demo.variants.B.trading.tradesPerYear)}회</b>(주 1회) ${tip(`매일 맞추면 연 ${Math.round(demo.variants.E.trading.tradesPerYear)}회입니다. 값이 오르내려 틀어진 비율을 목표로 되돌리는 매매를 '비중 맞추기'라고 합니다.\n예: 목표 20%인데 25%가 되면 5%만큼 팖.`)}`
   };
 }
 // '쓰지 않기로 한 방법'(예전 '왜 이 규칙인가' 카드 아래 접힘): 지금 규칙 카드 안으로 옮겼다.
@@ -248,20 +267,26 @@ function renderNow() {
     ? `${c.savedAt ? `저장 ${esc(md(kday(c.savedAt)))}` : '기본 규칙'}${c.since ? ` · ${esc(md(c.since))}부터 변경 ${c.changes}회` : ''}`
     : c.confirmedAt ? `확정 ${esc(md(kday(c.confirmedAt)))} · ${c.locked ? `${esc(md(kday(c.lockedUntil)))}부터 바꿀 수 있음` : '지금 바꿀 수 있음'}` : '확정 전 · 기본 규칙';
   const past = guard('past-nums', () => pastNums(c)), pastCell = id => past ? (past[id] || '<span class="cr-muted">—</span>') : '<span class="cr-muted">불러오는 중…</span>';
-  const rows = RULE_DEFS.filter(d => !ADV.has(d.id) || (d.id === 'perAssetVol' && c.rules.perAssetVol) || (d.id === 'volTarget' && c.rules.perAssetVol)).map(d => `<tr><td>${esc(d.label)} ${tip(RULE_WHY[d.id] ? `${d.help}\n${RULE_WHY[d.id]}` : d.help)}</td><td><b>${esc(ruleValue(d, c.rules[d.id]))}</b></td><td>${pastCell(d.id)}</td></tr>`).join('');
+  // 2026-11-29(design-7 · usability-7): 홈 점검이 세는 줄에 오늘 ✓·✕(자료 전이면 '홈')를 붙이고, 배지는 '기본 규칙 · 과거 확인 N/M'(실제 줄 수).
+  const ev = S.positions.length && Object.keys(S.risk).length ? guard('now-eval', () => evaluate(state())) : null;
+  const mark = id => { const k = ROW_CHECK(id, c.rules); if (!k) return ''; const ch = ev?.checks?.find(x => x.id === k); if (!ch) return '<span class="rl-mark na" title="홈 점검이 세는 규칙">홈</span>'; return ch.ok === true ? '<span class="rl-mark ok" title="홈 점검: 지킴">✓</span>' : ch.ok === false ? '<span class="rl-mark bad" title="홈 점검: 어김">✕</span>' : '<span class="rl-mark na" title="홈 점검: 확인 못 함">?</span>'; };
+  const defs = RULE_DEFS.filter(d => !ADV.has(d.id) || (d.id === 'perAssetVol' && c.rules.perAssetVol) || (d.id === 'volTarget' && c.rules.perAssetVol));
+  const rows = defs.map(d => `<tr><td>${mark(d.id)}${esc(d.label)} ${tip(RULE_WHY[d.id] ? `${d.help}\n${RULE_WHY[d.id]}` : d.help)}</td><td><b>${esc(ruleValue(d, c.rules[d.id]))}</b></td><td>${pastCell(d.id)}</td></tr>`).join('');
   const caps = c.kind === 'paper' ? c.mock?.planDoc?.caps : null;
-  const capRow = caps ? `<tr><td>살 때 한도 ${tip('팀 모의계좌가 종목을 살 때 쓰는 한도입니다. 이 한도까지만 사고, 산 뒤 올라서 커진 것은 한 종목 최대 비중까지 둡니다.')}</td><td class="rl-wrap"><b>종목 ${caps.single}% · 섹터 ${caps.sector}% · 개별 합 ${caps.satellite}% · 현금 ${caps.cashMin}% 이상</b></td><td><span class="cr-muted">정한 값 · 과거 확인 없음</span></td></tr>` : '';
+  const capRow = caps ? `<tr><td>살 때 최대 ${tip('팀 모의계좌가 새로 살 때 쓰는 최대입니다. 산 뒤 올라서 커진 것은 한 종목 최대까지 둡니다.')}</td><td class="rl-wrap"><b>한 종목 ${caps.single}% · 한 업종 ${caps.sector}% · 개별 종목 합 ${caps.satellite}% · 현금 ${caps.cashMin}% 남김</b></td><td><span class="cr-muted">—</span></td></tr>` : '';
+  const nRows = defs.length + (caps ? 1 : 0), nPast = past ? defs.filter(d => past[d.id]).length : null;
+  // usability-10: 팀 모의계좌 화면의 유일한 행동 버튼은 카드 머리글 옆(휴대폰에서도 첫 화면 근처) · 색 채운 기본 버튼.
+  const startBtn = c.kind === 'paper' ? `<button type="button" class="primary rl-start" data-demo-start>내 규칙 만들어 보기</button>${tip('팀 규칙은 보기만 되니 예시 종목 6개로 바꿔 내 규칙을 정해 봅니다. 팀 모의계좌 규칙은 그대로이고, 홈의 [예시 끄기]로 돌아갑니다.')}` : '';
   // 확정 뒤 '규칙 바꾸기' 버튼은 아래 '규칙 바꾸기' 접힘과 같은 일이라 지웠다(잠금 날짜는 상태 줄과 접힘 옆 글에 있음).
-  const buttons = c.kind === 'paper'
-    ? `<button type="button" class="secondary" data-demo-start>예시 자산으로 바꿔서 직접 정하기</button>`
-    : c.kind === 'none' || c.confirmedAt ? ''
+  const buttons = c.kind === 'paper' || c.kind === 'none' || c.confirmedAt ? ''
       : `<button type="button" class="primary" id="rl-confirm-now">이 규칙으로 확정</button><button type="button" class="secondary" id="rl-open-change">값 고쳐서 확정</button>`;
   // 2026-11-27: 잠금 사실은 누르기 전에 늘 보이게 확정 버튼 바로 위에 둔다(튜토리얼을 끈 사람도 본다 · .rl-note 는 간결 화면이 가려서 rl-cap).
   // 보완 2(같은 날 · R6): 줄글 3문장 대신 '28일 잠금 ⓘ' 라벨. 날짜·이유 10자·저장 위치는 ⓘ 안, 날짜는 확인 표 '잠금' 줄에도 있다.
-  const lockNote = (c.kind === 'demo' || c.kind === 'real') && !c.confirmedAt ? `<p class="rl-cap">${RULE_LOCK_DAYS}일 잠금 ${tip(`확정하면 ${RULE_LOCK_DAYS}일 동안 바꿀 수 없습니다(${md(kday(Date.now() + RULE_LOCK_DAYS * 864e5))}부터 다시 바꿀 수 있음). 그 뒤에는 이유를 10자 이상 적어야 합니다. 잠금은 이 브라우저에만 저장됩니다.`, '잠금')}</p>` : '';
-  box.innerHTML = `<header><h3>지금 규칙 ${tip(`${RULES_TIP}\n${c.readOnly ? '팀 모의계좌가 실제로 쓰는 규칙입니다. 팀 PC에서만 바꿀 수 있고, 바꾸면 이유와 함께 공개 자료에 남습니다.\n내 규칙은 이 카드 맨 아래 [예시 자산으로 바꿔서 직접 정하기]에서 정합니다(예시 종목 6개).' : `확정하면 ${RULE_LOCK_DAYS}일 동안 못 바꾸고, 그 뒤에는 이유를 적어야 바꿀 수 있습니다. 바꾼 지 20거래일이 안 된 성과로는 새 규칙을 평가할 수 없어서입니다. 스스로 한 약속이라 이 브라우저의 저장 기록을 지우면 풀립니다.`}`)}</h3><span class="rl-badge ${lv ? 'ok' : 'warn'}">${lv ? `${esc(lv.label)} · 과거 자료로 확인함` : '직접 정함 · 과거 확인 없음'}</span></header>
+  // 2026-11-29(feature-9): 잠금은 이 브라우저 저장이라 기록을 지우면 풀린다 — ⓘ 첫 문장에 둔다(라벨은 튜토리얼 시험이 찾는 '28일 잠금 ⓘ' 그대로).
+  const lockNote = (c.kind === 'demo' || c.kind === 'real') && !c.confirmedAt ? `<p class="rl-cap">${RULE_LOCK_DAYS}일 잠금 ${tip(`잠금은 이 브라우저에만 저장돼 기록을 지우면 풀립니다. 확정하면 ${RULE_LOCK_DAYS}일 동안 바꿀 수 없고(${md(kday(Date.now() + RULE_LOCK_DAYS * 864e5))}부터 다시 바꿀 수 있음), 그 뒤에는 이유를 10자 이상 적어야 합니다.`, '잠금')}</p>` : '';
+  box.innerHTML = `<header><h3>지금 규칙 ${tip(`${RULES_TIP}\n${c.readOnly ? '팀 모의계좌 규칙은 팀 PC에서만 바뀌고, 바꾸면 이유와 함께 공개 자료에 남습니다.' : `확정하면 ${RULE_LOCK_DAYS}일 동안 못 바꾸고, 그 뒤에는 이유를 적어야 바꿀 수 있습니다.`}`)}</h3><div class="rl-head-r"><span class="rl-badge ${lv ? 'plain' : 'warn'}">${lv ? `${esc(lv.label)} 규칙${nPast !== null ? ` · 과거 확인 ${nPast}/${nRows}` : ''}` : '직접 정함 · 과거 확인 없음'}</span>${lv ? tip('과거 자료로 숫자를 잰 줄 수입니다. 나머지 줄은 비교 자료 없이 정한 값입니다.') : ''}${startBtn}</div></header>
     <p class="rl-cap">${status}</p>
-    <div class="table-wrap"><table class="cr-table rl-rules"><thead><tr><th>규칙</th><th>값</th><th>과거 숫자 ${tip('같은 계산을 과거 자료에 적용해 잰 숫자입니다. "정한 값"은 비교 자료 없이 정한 것입니다. 지금 살아남은 대형주로 만든 예시 포트폴리오라 실제보다 좋게 나옵니다.')}</th></tr></thead><tbody>${rows}${capRow}</tbody></table></div>
+    <div class="table-wrap"><table class="cr-table rl-rules"><thead><tr><th>규칙</th><th>값</th><th>과거에 썼다면 ${tip('같은 계산을 2012년부터 예시 종목에 적용해 잰 숫자이고, "—"는 비교 자료 없이 정한 값입니다. 예시 종목은 2026년에 고른 것이라 실제보다 좋게 나옵니다.')}</th></tr></thead><tbody>${rows}${capRow}</tbody></table></div>
     ${guard('not-used', notUsedHtml) || ''}
     ${lockNote}${buttons ? `<div class="cr-actions">${buttons}</div>` : ''}`;
 }
@@ -276,15 +301,15 @@ function sizingHtml() {
   const top = syms.slice(0, 3), topSum = top.reduce((a, s) => a + cur.activeSharePct[s], 0), short = s => String(nm[s]?.name || s).replace(/\s*\(.*\)$/, ''), satW = Object.values(cur.weightsPct).reduce((a, b) => a + b, 0);
   const rows = syms.map(s => `<tr><td>${esc(short(s))}</td><td>${Number(S.mock?.planDoc?.weights?.[s]?.pct ?? cur.weightsPct[s]).toFixed(1)}%</td><td><b>${cur.activeSharePct[s].toFixed(0)}%</b></td><td>${alt.weightsPct[s].toFixed(1)}%</td></tr>`).join('');
   const near = Math.abs(eq.volPct - er.volPct) < 1 ? '(거의 같음)' : '';
-  return `<div class="rl-sizing"><h4 class="rl-h4">종목별 위험 몫 ${tip('최근 3년 주간 수익률(원화)로 계산했습니다. "지수와 다르게 움직이는 정도"는 지수로만 담은 경우(국내·미국·현금 비율은 이 계좌와 같게, 국내는 KODEX 200, 미국은 S&P500 ETF로만)와의 차이가 한 해에 흔들리는 폭입니다. 종목별 위험 몫은 그 흔들림에 각 종목이 보탠 비율입니다. 수익을 예측한 값이 아닙니다.')}</h4>
-    <p class="rl-cap">개별 ${syms.length}종목 · 비중 ${satW.toFixed(0)}% · 위험 몫 <b>${cur.satRiskOfTotalPct.toFixed(0)}%</b> · 지수와 차이 연 ${cur.tePct.toFixed(1)}% · ${ercPlan ? `종목당 위험 몫 <b>${(100 / syms.length).toFixed(0)}%</b>` : `그중 <b>${topSum.toFixed(0)}%</b>가 ${top.map(s => esc(short(s))).join(' · ')}`}</p>
+  return `<div class="rl-sizing"><h4 class="rl-h4">종목별 흔들림 몫 ${tip('계좌가 지수와 다르게 흔들리는 정도 가운데 개별 종목이 차지하는 몫입니다(최근 3년 주간 수익률). 수익 예측이 아닙니다.\n예: 46%면 그 흔들림의 절반 가까이가 개별 종목 때문입니다.')}</h4>
+    <p class="rl-cap">개별 ${syms.length}종목 · 계좌의 ${satW.toFixed(0)}% · 흔들림 몫 <b>${cur.satRiskOfTotalPct.toFixed(0)}%</b></p>
     <details class="rl-in"><summary>${ercPlan ? '같은 비중과 비교' : '위험을 같게 나누면'}</summary>
       <div class="table-wrap"><table class="cr-table rl-size"><thead><tr><th>종목</th><th>목표 비중</th><th>위험 몫</th><th>${ercPlan ? '같은 비중이면' : '위험을 같게 나누면'}</th></tr></thead><tbody>${rows}</tbody></table></div>
       <p class="rl-cap">${ercPlan ? '같은 비중과 비교' : '위험을 같게 나누면'}: 지수와 다르게 움직이는 정도 연 ${eq.tePct.toFixed(2)}% → <b>${er.tePct.toFixed(2)}%</b> · 가장 큰 종목 위험 몫 ${eq.maxActiveSharePct.toFixed(0)}% → ${er.maxActiveSharePct.toFixed(0)}% · 계좌 변동성 ${eq.volPct.toFixed(1)}% → ${er.volPct.toFixed(1)}%${near}</p>
       <details class="rl-in"><summary>자세히</summary><ul class="cr-facts">
       ${wk.equal && wk.erc ? `<li>${esc(wk.equal.from.slice(0, 4))}~${esc(wk.equal.to.slice(0, 4))}년에 4주마다 다시 계산해 본 실제 값: ${wk.equal.tePct.toFixed(2)}% → <b>${wk.erc.tePct.toFixed(2)}%</b>. 계산으로 낸 값은 실제의 ${(1 / (ercPlan ? wk.erc : wk.equal).teRealizedOverForecast).toFixed(2)}배로 조금 높게 나왔습니다.</li>` : ''}
       ${wb[0] && wb[1] ? `<li>4주마다 다 맞추면 ${wb[0].rebalances}번 · 한 해 사고판 금액 총자산의 ${wb[0].turnoverPerYearPct.toFixed(0)}%, 25% 넘게 벗어날 때만 맞추면 ${wb[1].rebalances}번 · ${wb[1].turnoverPerYearPct.toFixed(0)}%이고 지수와 다르게 움직이는 정도는 같습니다(${wb[1].tePct.toFixed(2)}%).</li>` : ''}
-      <li>수익은 비교하지 않았습니다. 종목을 2026년에 골랐기 때문에 과거 수익을 보면 답을 알고 본 결과가 됩니다. ${ercPlan ? '목표 비중은 위험을 같게 나눈 비중입니다(2026-11-16 적용).' : '목표 비중은 그대로 같은 비중입니다.'}</li>${S.mock?.planChange?.candidate ? '<li>위험을 같게 나눈 비중은 "종목별 목표 비중"에 다음 계획 후보로 올라와 있습니다(적용 전 · 사고팔 금액 표시).</li>' : ''}</ul></details>
+      <li>수익은 비교하지 않았습니다. 종목을 2026년에 골랐기 때문에 과거 수익을 보면 답을 알고 본 결과가 됩니다. ${ercPlan ? '목표 비중은 위험을 같게 나눈 비중입니다(2026-11-16 적용).' : '목표 비중은 그대로 같은 비중입니다.'}</li>${S.mock?.planChange?.candidate ? '<li>위험을 같게 나눈 비중은 "종목별 목표 비율"에 다음 계획 후보로 올라와 있습니다(적용 전 · 사고팔 금액 표시).</li>' : ''}</ul></details>
     </details></div>`;
 }
 function renderRisk() {
@@ -292,33 +317,35 @@ function renderRisk() {
   let live = '<p class="cr-muted">보유 자료를 불러오면 지금 위험을 계산합니다.</p>', tiles = '';
   if (S.positions.length && Object.keys(S.risk).length) { const e = guard('evaluate', () => evaluate(state()));
     if (e?.varNow?.ok && e.total > 0) { const now = e.varNow.var95 / e.total * 100, over = now > c.rules.dailyLoss * 1.001, after = e.varTarget?.ok ? e.varTarget.var95 : null;
-      live = `<p class="rl-cap">지금 나쁜 날 하루 손실 <b>−${won(e.varNow.var95)}</b> · 총자산의 ${now.toFixed(2)}% · 한도 ${c.rules.dailyLoss}% ${over ? '<b class="rl-bad">어김</b>' : '지킴'}</p>`;
-      tiles = `<div><span>나쁜 날 하루 손실(지금)</span><b>−${won(e.varNow.var95)}</b><small>총자산의 ${now.toFixed(2)}%</small></div><div><span>목표대로 맞추면</span><b>${after === null ? '—' : '−' + won(after)}</b><small>${after === null ? '' : `총자산의 ${(after / e.total * 100).toFixed(2)}% · 한도 ${c.rules.dailyLoss}%`}</small></div>`; } }
-  if (pf) { const r = pf.variants[V], h = pf.hold;
-    tiles += `<div><span>과거 최대 하락폭</span><b>${r.all.mdd}%</b><small>그냥 보유 ${h.all.mdd}%</small></div><div><span>과거 가장 나빴던 1년</span><b>${r.all.worst12}%</b><small>그냥 보유 ${h.all.worst12}%</small></div>`; }
+      // 2026-11-29: 같은 숫자를 줄과 타일에 두 번 쓰던 것을 타일 하나로 · 만 원 표기(원 단위는 ⓘ) · 어겼을 때만 위 줄.
+      live = over ? `<p class="rl-cap"><b class="rl-bad">나쁜 날 예상 손실 최대 ${c.rules.dailyLoss}% 넘음</b></p>` : '';
+      tiles = `<div><span>나쁜 날 예상 손실(지금) ${tip(`원 단위: ${won(e.varNow.var95)}`)}</span><b>${manWon(e.varNow.var95)}</b><small>계좌의 ${now.toFixed(1)}% · 최대 ${c.rules.dailyLoss}%</small></div><div><span>목표 비율로 바꾸면</span><b>${after === null ? '—' : manWon(after)}</b><small>${after === null ? '' : `계좌의 ${(after / e.total * 100).toFixed(1)}%`}</small></div>`; } }
   const br = pf ? pf.variants[V].dailyLossBreach : null, lossOf = evidence?.variants?.find(v => v.id === V)?.rules?.dailyLoss;
+  if (pf) { const r = pf.variants[V], h = pf.hold, src = `${PF_NAMES[RL.pf]} · ${variantOf(c.level) ? '지금 규칙' : '기본 규칙(직접 정한 규칙은 과거 결과 없음)'} · ${evidence.from.slice(0, 4)}~${pf.to.slice(0, 4)}년${br ? ` · 하루 ${lossOf}% 넘게 잃은 날 ${br.hold}% → ${br.rule}%` : ''}`;
+    tiles += `<div><span>과거 가장 크게 빠진 폭 ${tip(src)}</span><b>${neg(r.all.mdd)}%</b><small>그냥 보유 ${neg(h.all.mdd)}%</small></div><div><span>과거 가장 나빴던 1년</span><b>${neg(r.all.worst12)}%</b><small>그냥 보유 ${neg(h.all.worst12)}%</small></div>`; }
   box.innerHTML = `${live}<div class="rl-tiles">${tiles}</div>
-    ${pf ? `<p class="rl-cap">과거 기록: ${esc(PF_NAMES[RL.pf])} · ${variantOf(c.level) ? '지금 규칙' : '기본 규칙(직접 정한 규칙은 과거 결과 없음)'} · ${esc(evidence.from.slice(0, 4))}~${esc(pf.to.slice(0, 4))}년${br ? ` · 하루 ${lossOf}% 넘게 잃은 날 ${br.hold}% → ${br.rule}%` : ''}</p>` : ''}
     ${guard('sizing', sizingHtml) || ''}`;
 }
 
 function renderPast() {
   const box = $('#rl-past-body'); if (!box) return; document.querySelectorAll('#rl-pf [data-pf]').forEach(b => b.classList.toggle('on', b.dataset.pf === RL.pf));
   const pf = pfData(); if (!pf) return; const c = ruleCtx(), V = variantOf(c.level) || 'C', r = pf.variants[V], h = pf.hold, names = Object.keys(h.all.crisis || {});
-  const better = names.filter(n => r.all.crisis?.[n] && r.all.crisis[n].ret > h.all.crisis[n].ret).length;
+  // 2026-11-29(fss-10 · feature-11 · profit-4): 팀이 고른 하락장 3구간 '3번 중 3번 덜 잃음' 제목 줄은 뺐고(구간 표는 접어 둠), 연 수익은 두 절대값 대신 그냥 보유와의 차이(%p)로, 샤프를 같이 보인다.
+  const dCagr = r.all.cagr - h.all.cagr, cagrTxt = dCagr === 0 ? '그냥 보유와 같음' : `그냥 보유보다 ${Math.abs(dCagr).toFixed(1)}%p ${dCagr < 0 ? '낮음' : '높음'}`;
+  const sharpe = Number.isFinite(r.all.sharpe) && Number.isFinite(h.all.sharpe) ? `<div><span>흔들림 대비 수익 ${tip('흔들림 1만큼을 견디며 얻은 수익(샤프 지수)입니다. 높을수록 덜 흔들리며 벌었다는 뜻입니다.\n예: 연 수익 12%, 흔들림 10%면 약 1.2.')}</span><b>${r.all.sharpe.toFixed(2)}</b><small>그냥 보유 ${h.all.sharpe.toFixed(2)}</small></div>` : '';
   // 2026-11-27 보완 2: 문장 대신 숫자 라벨(어떻게 셌는지는 ⓘ).
-  const s = rehearsal?.summary, head = s && V === 'C' ? `<p class="rl-cap">${s.cells}번 중 그냥 보유보다 덜 빠짐 <b>${Math.round(s.shareSmallerMddThanHold * s.cells)}번</b> · 수익 더 높음 <b>${Math.round(s.shareBetterRetThanHold * s.cells)}번</b> ${tip(`기간 ${rehearsal.windows.length}개 × 예시 포트폴리오 ${Object.keys(rehearsal.portfolios).length}개, ${s.cells}번 적용한 결과입니다.\n기간: ${rehearsal.windows.map(w => w.label).join(' · ')}. 기본 규칙 기준이고, 수익 차이의 중간값은 ${s.medianRetDiffVsHoldPct.toFixed(1)}%p, 최대 하락폭 차이의 중간값은 ${s.medianMddDiffVsHoldPct.toFixed(1)}%p입니다.`)}</p>` : '';
+  const s = rehearsal?.summary, head = s && V === 'C' ? `<p class="rl-cap">${s.cells}번 중 그냥 보유보다 덜 빠짐 <b>${Math.round(s.shareSmallerMddThanHold * s.cells)}번</b> · 수익 더 높음 <b>${Math.round(s.shareBetterRetThanHold * s.cells)}번</b> ${tip(`기간 ${rehearsal.windows.length}개 × 예시 포트폴리오 ${Object.keys(rehearsal.portfolios).length}개, ${s.cells}번 적용한 결과입니다.\n기간: ${rehearsal.windows.map(w => w.label).join(' · ')}. 기본 규칙 기준이고, 수익 차이의 중간값은 ${s.medianRetDiffVsHoldPct.toFixed(1)}%p, 크게 빠진 폭 차이의 중간값은 ${s.medianMddDiffVsHoldPct.toFixed(1)}%p입니다.`)}</p>` : '';
   const dates = { '코로나 급락': '2020-02~03', '2022 하락장': '2022-01~10', '2026 하반기': '2026-06~' };
   // '덜 잃는 대신 덜 벌었습니다'는 숫자가 그럴 때만, 전체 기간 제목 옆 ⓘ 에 쓴다(최대 하락폭이 작고 연 수익도 낮을 때 · 숫자는 바로 아래 타일).
   const tradeOff = r.all.mdd > h.all.mdd && r.all.cagr < h.all.cagr ? tip('덜 잃는 대신 덜 벌었습니다.') : '';
   box.innerHTML = `${head}
     ${variantOf(c.level) ? '' : `<p class="cr-note">기본 규칙 결과 ${tip('직접 정한 규칙은 과거 결과가 없어 기본 규칙 결과를 보여 줍니다.')}</p>`}
     <div class="rl-pastgrid"><div>
-      <p class="rl-cap">하락장 ${names.length}번 중 <b>${better}번</b> 덜 잃음 · ${esc(PF_NAMES[RL.pf])}</p>
-      <div class="table-wrap"><table class="cr-table rl-crisis"><thead><tr><th>구간</th><th>그냥 보유</th><th>규칙대로</th></tr></thead><tbody>${names.map(n => `<tr><td>${esc(n)} <small class="cr-muted">${esc(dates[n] || '')}</small></td><td>${h.all.crisis[n].ret}%<small class="cr-muted"> 최대 하락폭 ${h.all.crisis[n].mdd}%</small></td><td><b>${r.all.crisis?.[n]?.ret ?? '—'}%</b><small class="cr-muted"> 최대 하락폭 ${r.all.crisis?.[n]?.mdd ?? '—'}%</small></td></tr>`).join('')}</tbody></table></div>
+      <details class="rl-in"><summary>하락장 구간별 결과 · ${esc(PF_NAMES[RL.pf])}</summary>
+      <div class="table-wrap"><table class="cr-table rl-crisis"><thead><tr><th>구간</th><th>그냥 보유</th><th>규칙대로</th></tr></thead><tbody>${names.map(n => `<tr><td>${esc(n)} <small class="cr-muted">${esc(dates[n] || '')}</small></td><td>${neg(h.all.crisis[n].ret)}%<small class="cr-muted"> 크게 빠진 폭 ${neg(h.all.crisis[n].mdd)}%</small></td><td><b>${neg(r.all.crisis?.[n]?.ret)}%</b><small class="cr-muted"> 크게 빠진 폭 ${neg(r.all.crisis?.[n]?.mdd)}%</small></td></tr>`).join('')}</tbody></table></div></details>
     </div><div>
       <p class="rl-cap">${esc(evidence.from.slice(0, 4))}~${esc(pf.to.slice(0, 4))}년 전체 ${tradeOff}</p>
-      <div class="rl-tiles two"><div><span>최대 하락폭</span><b>${r.all.mdd}%</b><small>그냥 보유 ${h.all.mdd}%</small></div><div><span>연 수익</span><b>${r.all.cagr}%</b><small>그냥 보유 ${h.all.cagr}%</small></div><div><span>매매 ${tip('한 번에 낸 비중 맞추기 주문은 1번으로 셉니다.')}</span><b>연 ${r.trading.tradesPerYear}회</b><small>매매 횟수 상한을 넘긴 기간 ${r.trading.over30DayLimitShare}%</small></div></div>
+      <div class="rl-tiles two"><div><span>가장 크게 빠진 폭</span><b>${neg(r.all.mdd)}%</b><small>그냥 보유 ${neg(h.all.mdd)}%</small></div><div><span>연 수익 ${tip('그냥 들고 있을 때와 비교한 차이입니다. 예시 종목은 2026년에 고른 것이라 그냥 보유 수익이 실제보다 높게 나옵니다.\n예: 그냥 보유 연 12%, 규칙대로 연 8%면 4.0%p 낮음.')}</span><b>${cagrTxt}</b><small>그냥 보유와 비교</small></div>${sharpe}<div><span>매매 ${tip('한 번에 여러 종목을 맞춘 주문은 1회로 셉니다.')}</span><b>연 ${Math.round(r.trading.tradesPerYear)}회</b><small>30일 최대 횟수를 넘긴 기간 ${r.trading.over30DayLimitShare}%</small></div></div>
     </div></div>`;
 }
 
@@ -338,7 +365,8 @@ async function renderReview() {
   if (id !== reviewRun) return;
   const r = reviewRules(st, rules, { indexPct }), hist = (st.prefsHistory || []).filter(x => !(x.changed || []).includes('init'));
   const asOf = st.live ? '실시간' : `하루 1번 공개${st.asOf ? ` · ${kdt(st.asOf)} 기준` : ''}`;
-  const team = `<p class="rl-cap">${own ? '팀 모의계좌 · ' : ''}자동 매매 <b>${r.days}일째</b> · 하루 한도(${rules.dailyLoss}%) 넘은 날 <b>${r.dailyBreaches}일</b> / ${Math.max(0, r.days - 1)}일 · 30일 매매 <b>${r.trades30}번</b>${tip('한 번에 낸 비중 맞추기 주문은 1번으로 셉니다.')} (상한 ${rules.maxTrades30}번) · 규칙 변경 <b>${hist.length}회</b> <small class="cr-muted">${esc(asOf)}</small></p>
+  // 2026-11-29: 첫 줄은 날짜·기준만(손실 최대·30일 매매는 바로 아래 좋음·주의 줄에 같은 숫자가 있음).
+  const team = `<p class="rl-cap">${own ? '팀 모의계좌 · ' : ''}자동 매매 <b>${r.days}일째</b> · 규칙 변경 ${hist.length}회 <small class="cr-muted">${esc(asOf)}</small></p>
     <ul class="cr-find">${r.findings.map(f => `<li><span class="ct-chip ${f.tone > 0 ? 'ok' : f.tone < 0 ? 'bad' : 'na'}">${f.tone > 0 ? '좋음' : f.tone < 0 ? '주의' : '참고'}</span><div><b>${esc(f.text)}</b>${f.tip ? tip(f.key === 'blocked' ? f.tip.replace(/\(\d+(?= \d+건)/g, '') : f.tip) : ''}${f.suggest ? `<small>${esc(f.suggest)}</small>` : ''}</div></li>`).join('')}</ul>
     ${hist.length ? `<details class="rl-in"><summary>규칙을 바꾼 기록 ${hist.length}건</summary><ul class="cr-facts">${hist.slice().reverse().map(x => `<li>${esc(md(kday(x.at)))} · ${esc((x.changed || []).map(ruleName).join(', '))} · 이유: ${esc(x.reason || '(없음)')}</li>`).join('')}</ul></details>` : ''}`;
   box.innerHTML = `${own}${own ? `<details class="rl-in" id="cr-team"><summary>팀 모의계좌 기록 ${tip(`${kind === 'demo' ? '예시 자산' : '내 계좌'}는 날마다 기록이 없어 오늘 시점만 보입니다. 이 기록은 같은 방식으로 자동 매매 중인 팀 모의계좌 것입니다.`)}</summary>${team}</details>` : team}
@@ -357,7 +385,7 @@ function renderChange({ keepForm = false } = {}) {
   if (RL.pick === null) RL.pick = c.level;
   const pf = pfData(), card = (id, title, sub, num) => `<label class="rl-level ${RL.pick === id ? 'on' : ''}"><input type="radio" name="rl-level" value="${id}" ${RL.pick === id ? 'checked' : ''}><b>${esc(title)}</b><span>${esc(sub)}</span><small>${num}</small></label>`;
   // 2026-11-27(F2-16): 수준 카드에는 연 수익 숫자를 두지 않고, 어느 기간·대상·비용의 과거 결과인지 한 줄을 붙인다.
-  $('#rl-levels').innerHTML = RULE_LEVELS.map(l => { const v = pf?.variants?.[l.variant]; return card(l.id, l.label, l.note, v ? `최대 하락폭 ${v.all.mdd}% · 매매 연 ${v.trading.tradesPerYear}회 · 매매 횟수 상한을 넘긴 기간 ${v.trading.over30DayLimitShare}%` : '과거 자료를 불러오는 중'); }).join('') + card('custom', '직접 입력', '숫자를 하나씩 정함', '<span class="rl-badge warn">과거 확인 없음</span>');
+  $('#rl-levels').innerHTML = RULE_LEVELS.map(l => { const v = pf?.variants?.[l.variant]; return card(l.id, l.label, l.note, v ? `크게 빠진 폭 ${neg(v.all.mdd)}% · 매매 연 ${Math.round(v.trading.tradesPerYear)}회 · 30일 최대 횟수를 넘긴 기간 ${v.trading.over30DayLimitShare}%` : '과거 자료를 불러오는 중'); }).join('') + card('custom', '직접 입력', '숫자를 하나씩 정함', '<span class="rl-badge warn">과거 확인 없음</span>');
   // 기간 · 대상 · 비용은 라벨로 보이고, 생존 편향·보장 없음은 ⓘ(LEGAL 5.2 수익률 배지 ⓘ)에 둔다(2026-11-27 보완 2).
   const lvNote = $('#rl-levels-note'); if (lvNote) lvNote.innerHTML = pf && Number.isFinite(evidence?.cost) ? `과거 결과 ${esc(String(pf.from).slice(0, 4))}~${esc(String(pf.to).slice(0, 4))} ${tip(`${pf.label} · ${pf.from}~${pf.to} · 비용 ${+(evidence.cost * 100).toFixed(2)}%\n지금 살아남은 종목이라 실제보다 좋게 나옵니다. 과거 결과는 앞으로의 수익을 보장하지 않습니다.`)}` : '';
   $('#rl-custom').hidden = RL.pick !== 'custom';
@@ -376,7 +404,7 @@ function showConfirm() {
   const diff = g.changed.length ? g.changed.map(k => `${esc(defs[k].label)} ${esc(ruleValue(defs[k], c.rules[k]))} → <b>${esc(ruleValue(defs[k], cand[k]))}</b>`).join(' · ') : '바뀌는 값 없음';
   let today = '보유 자료를 불러온 뒤 계산합니다', risk = '';
   if (S.positions.length && Object.keys(S.risk).length) { const e0 = guard('e0', () => evaluate(state())), e1 = guard('e1', () => evaluate({ ...state(), rules: cand }));
-    if (e0 && e1) { today = `지킴 ${e0.okCount}/${e0.known} → <b>${e1.okCount}/${e1.known}</b> · 할 일 ${e0.actions.length}건 → <b>${e1.actions.length}건</b>`; if (e1.varNow?.ok && e1.total > 0) risk = `<tr><td>나쁜 날 하루 손실</td><td>총자산의 ${(e1.varNow.var95 / e1.total * 100).toFixed(2)}% · 새 한도 ${cand.dailyLoss}%</td></tr>`; } }
+    if (e0 && e1) { today = `지킴 ${e0.okCount}/${e0.known} → <b>${e1.okCount}/${e1.known}</b> · 할 일 ${e0.actions.length}건 → <b>${e1.actions.length}건</b>`; if (e1.varNow?.ok && e1.total > 0) risk = `<tr><td>나쁜 날 예상 손실</td><td>계좌의 ${(e1.varNow.var95 / e1.total * 100).toFixed(1)}% · 새 최대 ${cand.dailyLoss}%</td></tr>`; } }
   const lv = levelOf(cand), until = md(kday(Date.now() + RULE_LOCK_DAYS * 864e5)), blocked = !g.ok && (g.code === 'locked' || g.code === 'same');
   box.hidden = false;
   box.innerHTML = `<div class="rl-confirm"><h4>변경 내용 확인</h4><table class="cr-table"><tbody>
@@ -438,7 +466,7 @@ async function savePc() {
 function renderPlan(plan, saved) {
   const c = ruleCtx(), box = $('#cr-plan'); if (!box) return;
   if (c.kind === 'paper') { const w = Object.entries(c.mock?.planDoc?.weights || {}).filter(([, v]) => v.pct > 0).sort((a, b) => b[1].pct - a[1].pct);
-    $('#rl-plan-state').textContent = w.length ? `${w.length}종목 · 합계 ${w.reduce((a, [, v]) => a + v.pct, 0).toFixed(1)}% · 보기만${c.mock?.planChange ? ` · ${c.mock.planChange.days}일 변경 ${c.mock.planChange.used}/${c.mock.planChange.max}` : ''}` : '';
+    $('#rl-plan-state').textContent = w.length ? `${w.length}종목 · 주식 ${w.reduce((a, [, v]) => a + v.pct, 0).toFixed(1)}% · 현금 ${(100 - w.reduce((a, [, v]) => a + v.pct, 0)).toFixed(1)}% · 보기만${c.mock?.planChange ? ` · ${c.mock.planChange.days}일 변경 ${c.mock.planChange.used}회(최대 ${c.mock.planChange.max}회)` : ''}` : '';
     box.innerHTML = w.length ? `<div class="table-wrap"><table class="cr-table"><thead><tr><th>종목</th><th>목표</th><th>구분</th></tr></thead><tbody>${w.map(([k, v]) => `<tr><td><b>${esc(v.name || k)}</b> <small class="cr-muted">${esc(k)}</small></td><td>${v.pct}%${v.targetPct ? ` <small class="cr-muted">(분할 매수가 끝나면 ${v.targetPct}%)</small>` : ''}</td><td>${v.role === 'core' ? '지수 ETF' : v.role === 'satellite' ? '개별 종목' : esc(v.role || '')}</td></tr>`).join('')}</tbody></table></div><p class="rl-note">팀 모의계좌의 목표 비중입니다. 종목을 고른 기준은 모의투자 화면에 있습니다.</p>${guard('structure', () => structureHtml(c)) || ''}${planChangeHtml(c.mock.planChange)}` : '<p class="cr-muted">팀 모의계좌 목표 비중을 받지 못했습니다.</p>';
     $('#rl-plan-confirm').hidden = true; $('#rl-plan-hist').innerHTML = '';
     $('#cr-fill').hidden = true; $('#rl-plan-actions').hidden = true; return; }
@@ -448,7 +476,7 @@ function renderPlan(plan, saved) {
   const total = S.positions.reduce((a, p) => a + p.valueKrw, 0) + (Number.isFinite(S.cash) ? S.cash : 0);
   box.innerHTML = `${saved ? '' : '<p class="cr-note">저장한 목표가 없어 지금 비중으로 채워 두었습니다. 고친 뒤 저장해 주세요.</p>'}
     <div class="table-wrap"><table class="cr-table"><thead><tr><th>종목</th><th>지금</th><th>목표</th><th></th></tr></thead><tbody>${rows.map(s => { const p = S.positions.find(x => x.symbol === s), v = plan[s], name = p?.name || v?.name || stockName(s), now = p && total ? p.valueKrw / total * 100 : 0;
-      const core = isIndexEtf({ symbol: s, name }); return `<tr data-sym="${esc(s)}" data-name="${esc(name)}" data-cur="${esc(p?.currency || v?.currency || 'KRW')}" data-core="${core ? 1 : 0}"><td><b>${esc(name)}</b>${isLeveraged({ symbol: s, name }) ? '<small class="bad">레버리지·인버스</small>' : core ? ' <small class="cr-muted">지수 ETF · 상한 예외</small>' : ''}</td><td>${now.toFixed(1)}%</td><td><span class="cr-in"><input type="number" class="cr-plan-in" value="${Number.isFinite(planPctOf(v)) ? planPctOf(v) : 0}" min="0" max="100" step="0.5" inputmode="decimal"><em>%</em></span></td><td>${p ? '' : '<button type="button" class="text-button cr-del">빼기</button>'}</td></tr>`; }).join('')}</tbody>
+      const core = isIndexEtf({ symbol: s, name }); return `<tr data-sym="${esc(s)}" data-name="${esc(name)}" data-cur="${esc(p?.currency || v?.currency || 'KRW')}" data-core="${core ? 1 : 0}"><td><b>${esc(name)}</b>${isLeveraged({ symbol: s, name }) ? '<small class="bad">레버리지·인버스</small>' : core ? ' <small class="cr-muted">지수 상품 · 한 종목 최대에서 뺌</small>' : ''}</td><td>${now.toFixed(1)}%</td><td><span class="cr-in"><input type="number" class="cr-plan-in" value="${Number.isFinite(planPctOf(v)) ? planPctOf(v) : 0}" min="0" max="100" step="0.5" inputmode="decimal"><em>%</em></span></td><td>${p ? '' : '<button type="button" class="text-button cr-del">빼기</button>'}</td></tr>`; }).join('')}</tbody>
     <tfoot><tr><td>합계</td><td></td><td id="cr-plan-sum"></td><td></td></tr></tfoot></table></div>
     <form id="cr-add" class="cr-addrow"><input id="cr-add-sym" list="symbols" placeholder="종목 추가 (예: KODEX 200, SPY)" autocomplete="off"><button type="submit" class="secondary">추가</button></form>`;
   const sum = () => { const t = [...document.querySelectorAll('.cr-plan-in')].reduce((a, i) => a + (Number(i.value) || 0), 0); $('#cr-plan-sum').textContent = `${t.toFixed(1)}% · 현금 ${(100 - t).toFixed(1)}%`; $('#rl-plan-state').textContent = `${document.querySelectorAll('.cr-plan-in').length}종목 · 합계 ${t.toFixed(1)}% · 현금 ${(100 - t).toFixed(1)}%${saved ? planGateText(c.saved) : ' · 저장 전'}`; };
@@ -465,7 +493,7 @@ function readPlan(rules) {
 // 계획 변경 한도(결정 36): 처음 저장은 바로 되고, 그 뒤에는 30일 안에 2번까지 · 바꾸기 전에 사고파는 금액을 보이고 이유를 받는다(lib/rule-presets.js planChangeGate).
 // 한도를 넣기 전에 저장한 기록(v 없음)은 세지 않는다. 브라우저 저장소를 지우면 풀리는 자기 약속 장치다(규칙 잠금과 같다).
 const planChangesOf = saved => (saved?.history || []).filter(h => h.kind === 'plan' && h.v === 2 && !h.first);
-const planGateText = saved => { const g = planChangeGate(planChangesOf(saved)); return ` · ${PLAN_CHANGE_DAYS}일 변경 ${g.used}/${g.max}${g.ok ? '' : ` · ${md(kday(g.allowedAt))}부터 가능`}`; };
+const planGateText = saved => { const g = planChangeGate(planChangesOf(saved)); return ` · ${PLAN_CHANGE_DAYS}일 변경 ${g.used}회(최대 ${g.max}회)${g.ok ? '' : ` · ${md(kday(g.allowedAt))}부터 가능`}`; };
 const manwon = v => `${Math.round(v / 1e4).toLocaleString('ko-KR')}만 원`;
 const planEstimate = plan => planTurnover({ positions: S.positions, cashKrw: Number.isFinite(S.cash) ? S.cash : 0, plan });
 const shortName = n => String(n || '').replace(/\s*\(.*\)$/, '');
@@ -550,12 +578,12 @@ function renderCash() {
 function renderEvidence() {
   const box = $('#cr-evidence'); if (!box || !evidence) return;
   const C = 'C', rows = Object.values(evidence.portfolios).map(p => ({ label: p.label, h: p.hold.check, r: p.variants[C].check, t: p.variants[C].trading, v: p.variants[C].var }));
-  box.innerHTML = `<div class="table-wrap"><table class="cr-table cr-ev"><thead><tr><th>예시 포트폴리오</th><th>최대 하락폭</th><th>위험 대비 수익</th><th>연 수익</th></tr></thead><tbody>${rows.map(x => `<tr><td>${esc(x.label)}</td><td>${x.h.mdd}% → <b>${x.r.mdd}%</b></td><td>${x.h.sharpe} → <b>${x.r.sharpe}</b></td><td>${x.h.cagr}% → ${x.r.cagr}%</td></tr>`).join('')}</tbody></table></div>
-    <ul class="cr-facts"><li>나쁜 날 하루 손실을 넘은 날 ${Math.min(...rows.map(x => x.v.rule95.rate))}~${Math.max(...rows.map(x => x.v.rule95.rate))}% (목표 5%)</li><li>비중 맞추기 연 ${Math.min(...rows.map(x => x.t.tradesPerYear))}~${Math.max(...rows.map(x => x.t.tradesPerYear))}번 · 매매 횟수 상한을 넘긴 기간 ${Math.max(...rows.map(x => x.t.over30DayLimitShare))}% 이하</li></ul>`;
+  box.innerHTML = `<div class="table-wrap"><table class="cr-table cr-ev"><thead><tr><th>예시 포트폴리오</th><th>최대 하락폭</th><th>흔들림 대비 수익</th><th>연 수익</th></tr></thead><tbody>${rows.map(x => `<tr><td>${esc(x.label)}</td><td>${x.h.mdd}% → <b>${x.r.mdd}%</b></td><td>${x.h.sharpe} → <b>${x.r.sharpe}</b></td><td>${x.h.cagr}% → ${x.r.cagr}%</td></tr>`).join('')}</tbody></table></div>
+    <ul class="cr-facts"><li>나쁜 날 예상 손실을 넘은 날 ${Math.min(...rows.map(x => x.v.rule95.rate))}~${Math.max(...rows.map(x => x.v.rule95.rate))}% (목표 5%)</li><li>비중 맞추기 연 ${Math.min(...rows.map(x => x.t.tradesPerYear))}~${Math.max(...rows.map(x => x.t.tradesPerYear))}회 · 30일 최대 횟수를 넘긴 기간 ${Math.max(...rows.map(x => x.t.over30DayLimitShare))}% 이하</li></ul>`;
 }
 function renderStrategyEvidence() {
   const box = $('#cr-strategy'); if (!box || !strat) return;
-  const P = strat.playbook.policies, NAME = { P0: '매달 똑같이 나눠 사고 팔지 않기', P1: '새 돈은 모자란 종목부터', P2: '+ 한 종목 25% 넘는 만큼만 덜기', P3: '+ 떨어지면 더 사기', P4: '+ 하루 손실 한도 2.5% (주 1번)' };
+  const P = strat.playbook.policies, NAME = { P0: '매달 똑같이 나눠 사고 팔지 않기', P1: '새 돈은 모자란 종목부터', P2: '+ 한 종목 25% 넘는 만큼만 덜기', P3: '+ 떨어지면 더 사기', P4: '+ 나쁜 날 예상 손실 최대 2.5% (주 1회)' };
   box.innerHTML = `<div class="table-wrap"><table class="cr-table"><thead><tr><th>적립 방식</th><th>연 수익(중간값)</th><th>최대 하락폭(중간값 / 하위 10%)</th><th>단순 적립보다 덜 빠진 비율</th></tr></thead><tbody>${['P0', 'P1', 'P2', 'P3', 'P4'].map(id => `<tr><td>${esc(NAME[id])}</td><td>${P[id].check.cagrMed}%</td><td>${P[id].check.mddMed}% / ${P[id].check.mddWorst10}%</td><td>${P[id].check.beatsP0Mdd}%</td></tr>`).join('')}</tbody></table></div>`;
 }
 
@@ -582,7 +610,7 @@ rulesPage.addEventListener('change', e => { if (e.target.name === 'rl-level') { 
 window.addEventListener('teamquant:page', () => { if (document.querySelector('.view.active')?.dataset.page === 'rules') { renderRules(); void renderReview(); const p = storedPrefill(); if (p) guard('prefill', () => applyPrefill(p)); } });
 
 // ── ③ 주문 점검 ───────────────────────────────────────────
-const preP = addView('precheck', '종목·주문 점검', `<div class="page-head"><div><h1>종목·주문 점검 ${tip('주문을 넣기 전에 내 규칙에 맞는지, 이 돈이 하루에 얼마까지 흔들릴 수 있는지 봅니다. 실제 주문은 하지 않습니다.')}</h1><p>종목을 고르면 시세와 흐름 · 금액을 넣으면 내 규칙으로 점검</p></div></div>
+const preP = addView('precheck', '사기 전 규칙 확인', `<div class="page-head"><div><h1>사기 전 규칙 확인 ${tip('주문을 넣기 전에 내 규칙에 맞는지, 이 돈이 하루에 얼마까지 흔들릴 수 있는지 봅니다. 실제 주문은 하지 않습니다.')}</h1><p>종목을 고르면 시세와 흐름 · 금액을 넣으면 내 규칙으로 점검</p></div></div>
 <div class="cp" id="cp-wrap"><form class="cp-form cr-card" id="cp-form">
   <label class="cp-l">종목</label><div class="cp-chips" id="cp-chips"></div><div class="cp-search"><input id="cp-sym" autocomplete="off" placeholder="이름·종목코드로 찾기 (예: 현대, 005380, NVDA)" aria-autocomplete="list"><div class="cp-sugg" id="cp-sugg" hidden role="listbox"></div></div>
   <div class="cp-seg" role="radiogroup" aria-label="매수·매도"><label><input type="radio" name="cp-side" value="BUY" checked><span>매수</span></label><label><input type="radio" name="cp-side" value="SELL"><span>매도</span></label></div>
@@ -625,18 +653,18 @@ $('#cp-form').onsubmit = async ev => {
     const s = state(extra), r = preTradeCheck(s, { ...o, side, amountKrw: amt }, risk);
     if (r.error) throw new Error(r.error);
     const maxBuy = side === 'BUY' ? maxBuyAmount(s, o, risk) : null;
-    const blockers = maxBuy === 0 ? preTradeCheck(s, { ...o, side: 'BUY', amountKrw: 1000 }, risk).failed.filter(c => c.id !== 'maxTrades30').map(c => c.label) : [];
+    const blockers = maxBuy === 0 ? preTradeCheck(s, { ...o, side: 'BUY', amountKrw: 1000 }, risk).failed.filter(c => c.id !== 'maxTrades30').map(checkName) : [];
     const g = grid(extra), single = portfolioRiskAt(g, [{ symbol: o.symbol, valueKrw: amt }], g.dates.length - 1);
     const mc = risk?.ok ? simulateGarch(risk.garch, 20, { paths: 2000, seed: 5, drift: false }) : null;
     cpPicked();
     // '실제 주문은 하지 않습니다'는 화면 제목 ⓘ 에 있어 결과 카드에서는 되풀이하지 않는다.
     box.innerHTML = `<article class="cr-card cp-out">
-      <div class="cp-verdict ${r.ok ? 'ok' : 'bad'}"><b>${r.ok ? '규칙 지킴' : '규칙 어김'}</b><span>${esc(o.name)} ${side === 'BUY' ? '매수' : '매도'} ${won(amt)}${r.ok ? '' : ` · ${r.failed.map(c => c.label).join(', ')}`}</span></div>
-      ${maxBuy !== null ? `<p class="cp-max">규칙을 지키며 더 살 수 있는 금액 <b>${won(maxBuy)}</b>${tip('현금·한 종목 최대 비중·목표 비중·200일선·현금 최소 비중·하루 손실 한도·레버리지 규칙을 모두 지키는 가장 큰 금액입니다. 30일 매매 횟수는 금액과 상관없어 따로 보여 줍니다.')}${blockers.length ? `<small>${esc(blockers.join('·'))} 때문에 지금은 더 살 수 없음</small>` : ''}</p>` : ''}
-      <div class="table-wrap"><table class="cr-table"><thead><tr><th>규칙</th><th>결과</th><th>내용</th></tr></thead><tbody>${r.checks.map(c => `<tr><td>${esc(c.label)}</td><td><span class="ct-chip ${c.ok === true ? 'ok' : c.ok === false ? 'bad' : 'na'}">${c.ok === true ? '지킴' : c.ok === false ? '어김' : '확인 못 함'}</span></td><td>${esc(c.detail)}</td></tr>`).join('')}</tbody></table></div>
+      <div class="cp-verdict ${r.ok ? 'ok' : 'bad'}"><b>${r.ok ? '규칙 지킴' : '규칙 어김'}</b><span>${esc(o.name)} ${side === 'BUY' ? '매수' : '매도'} ${won(amt)}${r.ok ? '' : ` · ${r.failed.map(checkName).join(', ')}`}</span></div>
+      ${maxBuy !== null ? `<p class="cp-max">규칙을 지키며 더 살 수 있는 금액 <b>${manWon(maxBuy)}</b>${tip('현금·한 종목 최대·종목별 목표 비율·200일선·현금 최소·나쁜 날 예상 손실 최대·2·3배·반대 상품 금지 규칙을 모두 지키는 가장 큰 금액입니다. 30일 매매 횟수는 금액과 상관없어 따로 보여 줍니다.')}${blockers.length ? `<small>${esc(blockers.join('·'))} 때문에 지금은 더 살 수 없음</small>` : ''}</p>` : ''}
+      <div class="table-wrap"><table class="cr-table"><thead><tr><th>규칙</th><th>결과</th><th>내용</th></tr></thead><tbody>${r.checks.map(c => `<tr><td>${esc(checkName(c))}</td><td><span class="ct-chip ${c.ok === true ? 'ok' : c.ok === false ? 'bad' : 'na'}">${c.ok === true ? '지킴' : c.ok === false ? '어김' : '확인 못 함'}</span></td><td>${esc(c.detail)}</td></tr>`).join('')}</tbody></table></div>
       <div class="cp-loss">
-        <div><span>이 금액의 나쁜 날 하루 손실 ${tip('20거래일에 하루쯤은 이보다 더 잃을 수 있는 금액입니다. 이 종목의 최근 500거래일 하루 움직임을 요즘 변동성에 맞춰 계산했습니다(계좌와 같은 방식).')}</span><b>${single.ok ? '−' + won(single.var95) : '—'}</b></div>
-        <div><span>주문 뒤 계좌의 나쁜 날 하루 손실</span><b>${Number.isFinite(r.after.var95) ? '−' + won(r.after.var95) : '—'}</b><small>${Number.isFinite(r.after.var95) ? `총자산의 ${(r.after.var95 / r.after.total * 100).toFixed(2)}% · 한도 ${s.rules.dailyLoss}%` : ''}</small></div>
+        <div><span>이 금액의 나쁜 날 예상 손실 ${tip('운 나쁜 날(한 달에 하루쯤) 이 금액에서 잃을 수 있는 돈을 추정한 값입니다(계좌와 같은 방식).\n예: 1,000만 원에 3%면 그런 날 약 30만 원.')}</span><b>${single.ok ? '−' + won(single.var95) : '—'}</b></div>
+        <div><span>주문 뒤 계좌의 나쁜 날 예상 손실</span><b>${Number.isFinite(r.after.var95) ? '−' + won(r.after.var95) : '—'}</b><small>${Number.isFinite(r.after.var95) ? `계좌의 ${(r.after.var95 / r.after.total * 100).toFixed(2)}% · 최대 ${s.rules.dailyLoss}%` : ''}</small></div>
         <div><span>한 달 뒤 이 금액의 예상 범위 ${tip('과거 하루 움직임으로 20거래일(약 한 달) 뒤를 2,000번 가정한 범위입니다(10번 중 9번은 이 안). 오르거나 내린다고 가정하지 않았습니다(평균 수익 0).')}</span><b>${mc ? `${swon(amt * mc.p05)} ~ ${swon(amt * mc.p95)}` : '—'}</b></div>
       </div>
       ${o.currency === 'USD' && S.fx ? `<p class="cr-muted">달러 환율 ${S.fx.toLocaleString('ko-KR')}원 기준 · 손실 범위에 환율 움직임 포함</p>` : ''}</article>`;
@@ -718,7 +746,7 @@ async function renderReport() {
     <p class="cr-muted">${esc(md(rc.from))} 종가 ~ ${esc(md(rc.to))} · 시작 평가액 ${won(rc.startValue)}</p>
     <h3 class="rp-verdict">${verdict}</h3>
     <div class="rp-tiles">
-      <div class="me"><span>내가 한 것</span><b class="${tone(a.pnl)}">${swon(a.pnl)}</b><small>${pct(a.ret)} · 최대 하락폭 ${pct(a.mdd)}<br>매매 ${a.trades}번 · 수수료·세금 ${won(a.fees)}</small></div>
+      <div class="me"><span>내가 한 것</span><b class="${tone(a.pnl)}">${swon(a.pnl)}</b><small>${pct(a.ret)} · 최대 하락폭 ${pct(a.mdd)}<br>매매 ${a.trades}회 · 수수료·세금 ${won(a.fees)}</small></div>
       <div><span>그냥 보유</span><b class="${tone(h.pnl)}">${swon(h.pnl)}</b><small>${pct(h.ret)} · 최대 하락폭 ${pct(h.mdd)}</small></div>
       <div><span>규칙대로였다면 ${tip('기간 첫날 비중을 목표로 두고, 매주 마지막 거래일 종가에(급하면 바로) 오늘 점검의 할 일대로 맞췄다고 계산했습니다. 비용 0.2%. 실제 현금 기록이 없어 현금 최소 비중은 빼고 주식만 봅니다.')}</span><b class="${tone(r.pnl)}">${swon(r.pnl)}</b><small>${pct(r.ret)} · 최대 하락폭 ${pct(r.mdd)}<br>맞춘 횟수 ${r.rebalances}번</small></div>
     </div>

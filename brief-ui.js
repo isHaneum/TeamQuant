@@ -41,7 +41,7 @@ const fundSource = s => String(s || '').replace(/Yahoo Finance( chart API)?/g, '
 // 2026-11-06 핵심 기능만: 검증하지 않은 판단(종목 점수, 원인 결론, 맞았던 방식, 상황 통계, 점검 문구)은 종목 상세에서 뺀다.
 const CORE_ONLY = true;
 
-const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/brief.css?v=home-20261126b'; document.head.append(css);
+const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/brief.css?v=home-20261129'; document.head.append(css);
 
 const root = document.createElement('section'); root.className = 'hm'; root.id = 'report';
 root.innerHTML = `
@@ -54,15 +54,15 @@ root.innerHTML = `
   <div class="hm-band-id">
     <p class="hm-acct" id="hm-acct">계좌 확인 중…</p>
     <div class="hm-demo" id="hm-demo" hidden><b>${ACCOUNT_LABEL.demo}</b>${tip('공개 시세로 만든 예시 보유 종목입니다.')}<button type="button" class="text-button" data-demo-stop>예시 끄기</button></div>
-    <div class="hm-demo hm-paper" id="hm-paper" hidden><b>${ACCOUNT_LABEL.paper}</b><span id="hm-paper-text"></span><button type="button" class="text-button" data-core-go="settings">내 PC 연결</button></div>
+    <div class="hm-demo hm-paper" id="hm-paper" hidden><b>${ACCOUNT_LABEL.paper}</b><span id="hm-paper-text"></span></div>
     <button type="button" class="text-button hm-refresh" id="hm-refresh" hidden>새로고침</button>
     <span class="hm-band-msg" id="hm-band-msg" role="status"></span>
   </div>
   <div class="hm-kpis" id="hm-kpis" hidden></div>
 </div>
 <div class="hm-left" id="hm-left">
-<section class="ht" id="home-top" aria-label="지수 대비 수익률">
-  <article class="ht-card" id="ht-compare"><header><h3>지수 대비 수익률</h3></header><div class="ht-skel shimmer"></div></article>
+<section class="ht" id="home-top" aria-label="시장 평균과 비교">
+  <article class="ht-card" id="ht-compare"><header><h3>시장 평균과 비교</h3></header><div class="ht-skel shimmer"></div></article>
 </section>
 <section id="hm-tonight" hidden></section>
 <div class="hm-main">
@@ -167,9 +167,9 @@ async function reasonsFor(scope) {
   try {
     const [idx, news] = await Promise.all([indexSeries(sym).catch(() => null), getJson(`/api/news?query=${encodeURIComponent(marketQuery(scope))}&sort=date`)]);
     const c = idx?.candles || [], change = c.length > 1 ? (c.at(-1).close / c.at(-2).close - 1) * 100 : null;
-    let found = marketReasons(news.items, { scope, direction: Math.sign(change || 0) });
+    let found = marketReasons(cleanItems(news.items), { scope, direction: Math.sign(change || 0) });
     // 마감 기사가 최신 20건에 없으면 더 넓은 검색어로 한 번 더 찾는다.
-    if (!found.available) { const wide = await getJson(`/api/news?query=${encodeURIComponent(scope === 'KR' ? '코스피' : '뉴욕증시')}&sort=sim`).catch(() => null); if (wide) found = marketReasons(wide.items, { scope, direction: Math.sign(change || 0) }); }
+    if (!found.available) { const wide = await getJson(`/api/news?query=${encodeURIComponent(scope === 'KR' ? '코스피' : '뉴욕증시')}&sort=sim`).catch(() => null); if (wide) found = marketReasons(cleanItems(wide.items), { scope, direction: Math.sign(change || 0) }); }
     return { name, change, asOf: c.at(-1)?.date, ...found };
   } catch (e) { return { name, error: `기사를 불러오지 못했습니다(${e.message}).`, themes: [], articles: [], available: false }; }
 }
@@ -248,6 +248,8 @@ const cashKrwNow = () => {
   if (snapshot?.demo) return Number.isFinite(snapshot.demoCash) ? snapshot.demoCash : null;
   const b = realFor(snapshot)?.balance;
   if (b && b.cashKnown !== false && Number.isFinite(b.cash) && !realRec.data?.markStale) return b.cash;
+  /* 2026-11-30: 이번 조회에서 잔고를 못 읽었으면(보류 · 조회 실패) 적어 둔 현금보다 기록의 마지막 평가점 현금을 먼저 쓴다 — 옛 메모 금액으로 총자산이 크게 어긋나 보였다 */
+  const lm = realFor(snapshot)?.marks?.at(-1); if (lm && lm.cashKnown === true && Number.isFinite(lm.cash)) return lm.cash;
   return Number.isFinite(cashInfo?.amount) ? cashInfo.amount : null;
 };
 
@@ -272,15 +274,19 @@ function renderKpis(positions) {
     dayPct = done.reduce((s, x) => s + x.p.valueKrw / doneValue * x.b.price.dayReturn, 0);
     dayAmt = done.reduce((s, x) => s + x.p.valueKrw * (x.b.price.dayReturn / 100) / (1 + x.b.price.dayReturn / 100), 0);
     // 2026-11-27 보완 2: '(MM-DD 보유 기준)' 괄호 메모는 바로 옆 ⓘ 와 같은 말이라 뺐다(그 날짜는 ⓘ 안에 그대로 있다).
-    dayNote = `${done.length < positions.length ? ` <small>(${done.length}/${positions.length}종목)</small>` : ''}${tip(`종목별 최근 거래일 등락(전날 종가 대비)을 보유 비중대로 합친 값입니다.${heldOn ? ` 보유 종목·수량은 ${day(heldOn)}에 공개된 팀 기록 기준이라 지금 팀 모의계좌와 다를 수 있습니다.` : ''}`)}`;
+    // 2026-11-29(초보자 검토): '(N/M종목)'은 화면에서 빼고 ⓘ 안에 적는다.
+    dayNote = tip(`가진 종목들이 전날 장 마감보다 얼마나 올랐는지 계좌 비율대로 합친 값입니다.${done.length < positions.length ? ` 오늘 가격을 받은 ${done.length}종목(${positions.length}개 중)만 셌습니다.` : ''}${heldOn ? ` 보유 종목은 ${day(heldOn)}에 공개된 팀 기록 기준입니다.` : ''}`);
   }
+  // 2026-11-29(design-3·maker-11): 팀 공개 기록이 1거래일보다 오래됐으면, 그 보유에 오늘 등락을 곱한 값은 오늘 손익이 아니다 → '—'.
+  const weekdaysBetween = (a, b) => { let n = 0; for (let t = Date.parse(`${a}T00:00:00Z`) + 864e5, end = Date.parse(`${b}T00:00:00Z`); t < end; t += 864e5) { const w = new Date(t).getUTCDay(); if (w > 0 && w < 6) n++; } return n; };
+  const staleHeld = Boolean(heldOn) && weekdaysBetween(heldOn, today()) >= 1;
   const item = (cls, label, text, t = '', sub = '') => `<div class="hm-kpi ${cls}"><span class="hm-kpi-l">${label}</span><span class="hm-kpi-v"><b class="${t}">${esc(text)}</b>${sub}</span></div>`;
   const small = v => Number.isFinite(v) ? ` <small class="${toneClass(v)}">${pct(v)}</small>` : '';
   const P = S.principal, A = S.assets, src = real?.label || '증권사';
   const range = (since, asOf) => [since ? `${day(since)}부터` : '', asOf ? `${day(asOf)} 기준` : ''].filter(Boolean).join(' · ');
   // 거래내역 원금이 덜 세졌거나(다른 증권사에서 옮겨 온 주식 금액 모름 등) 마지막 읽기가 실패했으면 그대로 말한다(2026-11-26 검토).
   const readAt = P?.method === 'transactions' && P.asOf && Number.isFinite(Date.parse(P.asOf)) ? stamp(P.asOf) : '';
-  const pGap = P?.method !== 'transactions' ? '' : `${P.complete === false ? ` 금액을 모르는 거래${P.unknownCount ? ` ${P.unknownCount}건` : ''}(다른 증권사에서 옮겨 온 주식 등)이 빠져 실제 넣은 돈과 다를 수 있고, 그만큼 총 손익도 틀릴 수 있습니다.` : ''}${P.fetchError ? ' 최근 거래내역 읽기에 실패해 마지막으로 읽은 내역 기준입니다.' : ''}${readAt ? ` 거래내역을 읽은 때: ${readAt}.` : ''}`;
+  const pGap = P?.method !== 'transactions' ? '' : `${P.advances > 0 ? ` 주식 판 돈을 결제 전에 미리 받은 ${won(P.advances)}${P.advanceCount ? `(${P.advanceCount}번)` : ''}은 넣은 돈이 아니라 입금에서 뺐습니다.` : ''}${P.advanceUnconfirmed > 0 ? ` 미리 받은 것처럼 보이지만 확인하지 못한 입금 ${won(P.advanceUnconfirmed)}은 넣은 돈으로 두었습니다.` : ''}${Number.isFinite(P.cashGapKrw) ? ` 거래내역으로 계산한 현금이 실제 현금과 ${won(Math.abs(P.cashGapKrw))} 달라 원금과 총 손익이 그만큼 틀릴 수 있습니다(걸어 둔 매수 주문이 있으면 그 금액은 정상입니다).` : P.complete === false ? ` 금액을 모르는 거래${P.unknownCount ? ` ${P.unknownCount}건` : ''}(다른 증권사에서 옮겨 온 주식 등)이 빠져 실제 넣은 돈과 다를 수 있고, 그만큼 총 손익도 틀릴 수 있습니다.` : ''}${P.fetchError ? ' 최근 거래내역 읽기에 실패해 마지막으로 읽은 내역 기준입니다.' : ''}${readAt ? ` 거래내역을 읽은 때: ${readAt}.` : ''}`;
   const pTip = !P ? '' : P.method === 'transactions' ? `${src} 입출금 내역으로 센 넣은 돈 − 뺀 돈입니다${Number.isFinite(P.deposits) ? `(입금 ${won(P.deposits)}${Number.isFinite(P.withdrawals) ? ` · 출금 ${won(P.withdrawals)}` : ''})` : ''}.${P.since ? ` ${day(P.since)}부터.` : ''}${pGap}`
     : P.method === 'estimated' ? `입출금 내역이 아니라 날마다 기록한 총자산의 변화로 넣고 뺀 돈을 추정했습니다. 실제로 넣은 돈과 다를 수 있습니다.${range(P.since, P.asOf) ? ` ${range(P.since, P.asOf)}.` : ''}`
     : P.method === 'paper' ? '모의계좌를 열 때 받은 예수금입니다.' : P.method === 'paper-start' ? '처음 기록한 총자산입니다.' : '예시 현금과 예시 종목을 산 금액을 더한 값입니다.';
@@ -291,10 +297,11 @@ function renderKpis(positions) {
   else items.push(item('k-cost', `매입 원가 ${tip(costTip)}`, won(S.costKrw)));
   items.push(item('k-assets', `${A.cashKnown ? '총자산' : '주식 평가액'} ${tip(aTip)}`, won(A.krw)));
   if (S.totalPnl) items.push(item('k-total', `총 손익 ${tip(`총자산 − ${pLabel}입니다. 판 종목에서 확정된 손익(실현)과 지금 가진 종목의 손익(평가)이 모두 들어 있습니다.${S.totalPnl.from === 'record' && real?.returns?.asOf ? ` ${day(real.returns.asOf)} 기록 기준.` : ''}`)}`, signedWon(S.totalPnl.krw), toneClass(S.totalPnl.krw), small(S.totalPnl.pct)));
-  else items.push(item('k-gain', `평가 손익(보유 중) ${tip(retTip)}`, signedWon(gain), toneClass(gain), small(R.returnPct)));
+  else items.push(item('k-gain', `가진 종목 손익 ${tip(retTip)}`, signedWon(gain), toneClass(gain), small(R.returnPct)));
   if (S.realized) items.push(item('k-realized', `실현 손익${S.realized.unknownSells ? ' <small>(일부 매도 제외)</small>' : ''} ${tip(`판 종목에서 확정된 손익입니다.${S.realized.unknownSells ? ` 산 값을 몰라 매도 ${S.realized.unknownSells}건은 넣지 않았습니다.` : ''}${range(S.realized.since, S.realized.asOf) ? ` ${range(S.realized.since, S.realized.asOf)}.` : ''}`)}`, `이번 달 ${signedWon(S.realized.month)}`, toneClass(S.realized.month), ` <small class="${toneClass(S.realized.year)}">올해 ${esc(signedWon(S.realized.year))}</small>`));
-  items.push(dayAmt === null ? item('k-day', '오늘 손익', positions.length ? '계산 중…' : '—') : item('k-day', '오늘 손익', signedWon(dayAmt), toneClass(dayAmt), `${small(dayPct)}${dayNote}`));
-  if (S.totalPnl) items.push(item('k-gain hm-kpi-minor', `평가 손익(보유 중) ${tip(retTip)}`, signedWon(gain), toneClass(gain), small(R.returnPct)));
+  items.push(staleHeld ? item('k-day', `오늘 손익 ${tip(`팀 기록이 ${day(heldOn)} 기준이라 오늘 손익은 계산하지 않습니다.`)}`, '—')
+    : dayAmt === null ? item('k-day', '오늘 손익', positions.length ? '계산 중…' : '—') : item('k-day', '오늘 손익', signedWon(dayAmt), toneClass(dayAmt), `${small(dayPct)}${dayNote}`));
+  // 2026-11-29(usability-7): 총 손익 옆의 작은 '평가 손익(보유 중)'은 뺐다(종목별 수익률 카드 합계 줄에 같은 값이 있다).
   $('#hm-kpis').innerHTML = items.join('');
 }
 
@@ -358,7 +365,7 @@ function detailHtml(b, p) {
   const link = (url, title) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer">${esc(title)}</a>` : esc(title);
   return `<div class="hm-detail">
     ${CORE_ONLY ? '' : j ? `<section class="hm-verdict-box ${({ buy: 's-buy', hold: 's-hold', trim: 's-trim', unknown: 's-unknown' })[j.stance]}"><span class="pf-stance ${({ buy: 's-buy', hold: 's-hold', trim: 's-trim', unknown: 's-unknown' })[j.stance]}">${esc(j.label)}</span><p>${esc(j.summary)}${j.notes.length ? ' ' + esc(j.notes.join(' ')) : ''}</p><small>${esc(j.styleLabel)} 성향 기준 ${tip('투자 성향은 내 포트폴리오 화면에서 바꿉니다. 판단 규칙도 그곳의 ⓘ에 있습니다.')}</small></section>` : fund === null && !f ? '<p class="hm-note">투자 지표를 불러오는 중…</p>' : ''}
-    <section><h4>${CORE_ONLY ? `오늘 움직임 ${tip("오늘 등락을 '시장 따라 움직인 만큼'과 '이 종목만의 움직임'으로 나눴습니다. 최근 6개월(120거래일) 동안 이 종목이 지수의 몇 배로 움직였는지로 계산했고, 원인을 판단한 것은 아닙니다. 관련 기사·공시는 '최근 공시·기사'에 있습니다.")}` : `오늘 움직인 이유 ${tip(b.caveat + ' 매수·매도 권유가 아닙니다.')}`}</h4>${CORE_ONLY ? '' : `<p class="hm-conclusion">${esc(e.conclusion)}</p>`}${decompositionBar(b.move)}
+    <section><h4>${CORE_ONLY ? `오늘 움직임 ${tip("오늘 등락을 '시장 따라 움직인 만큼'과 '이 종목만의 움직임'으로 나눴습니다. 최근 6개월(120거래일) 동안 이 종목이 지수의 몇 배로 움직였는지로 계산했고, 원인을 판단한 것은 아닙니다. 관련 기사·공시는 '최근 공시·기사'에 있습니다.")}` : `오늘 움직인 이유 ${tip(b.caveat)}`}</h4>${CORE_ONLY ? '' : `<p class="hm-conclusion">${esc(e.conclusion)}</p>`}${decompositionBar(b.move)}
       ${!CORE_ONLY && [...marketArticles, ...e.evidence].length ? `<ul class="hm-evidence">${[...marketArticles, ...e.evidence].map(x => `<li><span class="hm-fit ${FIT[x.fit][1]}">${FIT[x.fit][0]}</span><div><small>${esc(x.label)}</small>${safeUrl(x.link) ? `<a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>` : `<b>${esc(x.title)}</b>`}</div></li>`).join('')}</ul>` : ''}</section>
     <section><h4>투자 지표 ${fund ? tip('출처: ' + fundSource(fund.source)) : ''} ${fund ? `<small>${esc(fund.sector || '')}${fund.annual?.year ? ` · ${esc(fund.annual.year)} 실적` : ''}</small>` : ''}</h4>
       ${fund ? `${fund.business ? `<details class="hm-bizbox"><summary>회사 설명</summary><p class="hm-biz">${esc(fund.business)}</p></details>` : ''}<h5 class="hm-h5">재무·가격 ${tip('증권사 지표 기준. PER은 이익 대비 가격, ROE·ROA는 돈 버는 힘, 성장은 최근 연간 매출 변화입니다.')}</h5><div class="hm-kvs">${(j?.factors || []).filter(x => x.key !== 'news').map(x => ROW(esc(x.label), esc(x.value), CORE_ONLY ? '' : esc(x.text), CORE_ONLY ? 0 : x.tone)).join('')}${Number.isFinite(fund.pbr) ? ROW('PBR', `${fund.pbr}배`, fund.pbr < 1 ? '회사 순자산(가진 재산 − 빚)보다 주가가 싼 상태입니다.' : '회사 순자산(가진 재산 − 빚) 대비 주가 수준입니다.', 0) : ''}</div><h5 class="hm-h5">주가 흐름(지수와 비교) ${tip('지금까지의 주가 흐름입니다(같은 기간 지수와 비교). 앞으로의 방향을 뜻하지 않습니다.')}</h5><div class="hm-kvs">${momentumRows(b).join('') || '<p class="hm-note">시세가 짧아 계산하지 못했습니다.</p>'}</div>${fund.peers?.length ? `<p class="hm-note">비슷한 회사: ${esc(fund.peers.join(', '))}</p>` : ''}` : f?.error ? `<p class="hm-note">투자 지표를 불러오지 못했습니다(${esc(f.error)}).</p>` : '<div class="shimmer rp-line"></div>'}</section>
@@ -441,6 +448,8 @@ async function loadHistory(positions, run, signal) {
     return;
   }
   if (run !== epoch) return;
+  // 2026-11-29(legal-5): 공개 팀 기록에는 주문 목록이 없고 건수만 있다 → 거래별 성적·월별 추이는 그리지 않는다(건수는 모의투자 › 팀 모의계좌).
+  if (snapshot?.paper && !report?.orders?.length) { history = { run, orders: [], paginationComplete: false, candlesBySymbol: {}, fxCandles: [], from, to }; announceHistory(); for (const id of ['#hm-trend', '#hm-grade']) $(id).hidden = true; return; }
   const currencies = new Map(positions.map(p => [p.symbol, p.currency]));
   for (const o of report.orders) if (!currencies.has(o.symbol) && o.execution?.filledQuantity > 0) currencies.set(o.symbol, o.currency);
   const candlesBySymbol = {}, indexes = new Map();
@@ -475,7 +484,7 @@ async function loadBriefs(positions, run, signal) {
         news: news?.items || [], disclosures: Array.isArray(dart?.disclosures) ? dart.disclosures : [], financials: dart?.financials && !dart.financials.error ? dart.financials : null,
         holding: { weightPct: p.weightPct, returnPct: p.returnPct, avgCost: p.avgCost, quantity: p.quantity } });
       // 뉴스 종합: 제목에 회사 이름이 있는 최근 기사 전체의 분위기(좋은 소식/나쁜 소식)를 센다.
-      const allNews = (news?.items || []).filter(n => n?.title && n.publishedAt && relevantTo(p.name, n.title)).map(n => ({ ...n, date: n.publishedAt.slice(0, 10), ...classifyHeadline(n.title, n.description) }));
+      const allNews = (news?.items || []).filter(n => n?.title && n.publishedAt && relevantTo(p.name, n.title)).map(n => ({ ...n, title: cleanTitle(n.title), date: n.publishedAt.slice(0, 10), ...classifyHeadline(n.title, n.description) }));
       Object.assign(b, { marketName: data.index[1], candles: data.candles, indexCandles: idx?.candles || [], errors, allNews, newsTone: allNews.map(n => n.tone) });
       briefs.set(p.symbol, b);
       window.dispatchEvent(new CustomEvent('teamquant:brief', { detail: { symbol: p.symbol, brief: b } }));
@@ -507,7 +516,8 @@ async function build() {
   for (const id of ['#hm-trend', '#hm-grade']) $(id).hidden = true; // 자료가 올 때까지 자리를 차지하지 않는다
   for (const id of ['#hm-trend-sum', '#hm-grade-sum', '#hm-trend-note']) $(id).replaceChildren();
   $('#hm-trend-chart').innerHTML = '<div class="shimmer hm-chart-skel"></div>'; $('#hm-grade-body').innerHTML = '<div class="shimmer rp-line"></div><div class="shimmer rp-line short"></div>';
-  void marketReasonsBoth().then(r => { if (run === epoch) reasons = r; });
+  // 2026-11-29(legal-6): 뉴스 검색 결과의 낱말을 세어 '시장 이유'로 보이던 가공은 쓰지 않는다(네이버 검색 API 약관). 종목 상세의 시장 마감 기사·이유 줄도 함께 빠진다.
+  reasons = {};
   if (!positions.length) { history = { run, empty: true }; announceHistory(); return; }
   await Promise.allSettled([loadBriefs(positions, run, controller.signal), loadHistory(positions, run, controller.signal)]);
 }
@@ -568,3 +578,9 @@ window.addEventListener('teamquant:asset-clear', () => { connection = 'error'; s
 
 // 지수 대비 수익률(왼쪽) · 오늘 시장(오른쪽)은 home-top-ui.js 가 id 로 찾아 그린다. 홈 뼈대(.hm)가 생긴 뒤에 붙는다.
 import('/home-top-ui.js').catch(() => { for (const id of ['#ht-compare', '#ht-market']) { const c = $(id); if (c) c.hidden = true; } });
+function cleanTitle(t) { // 2026-11-29(design-11): 제목 끝의 꺾쇠 꼬리('[자막…', '[영상]')를 잘라 낸다. 앞쪽 머리표는 둔다.
+  const o = String(t ?? '').trim(); let s = o;
+  for (let k = 0; k < 2; k++) s = s.replace(/\s*[\[【〔][^\]】〕]*$/, '').replace(/\s*[\[【〔][^\]】〕]{1,12}[\]】〕]\s*$/, '').trim();
+  return s || o;
+}
+function cleanItems(items) { return (items || []).map(n => ({ ...n, title: cleanTitle(n.title) })); }

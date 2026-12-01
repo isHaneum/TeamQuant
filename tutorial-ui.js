@@ -10,7 +10,7 @@ import { TOUR_COPY as T, COPY_VER, STORE_KEY, SESSION_KEY, parse, reduce, progre
 import { tip } from '/tooltip-ui.js';
 import { mockCached } from '/paper-account-ui.js';
 
-const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/tutorial.css?v=tour-20261127b'; document.head.append(css);
+const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/tutorial.css?v=tour-20261129'; document.head.append(css);
 
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -74,21 +74,25 @@ function visible(el) {
 const active = () => R.on && account() !== 'real' && (S.view === 'open' || S.view === 'mini');
 
 // ── 시작 카드 (#report 의 첫 자식)
-// 단계 줄: 이름 + [하러 가기](끝난 단계는 결과 낱말). 설명 글은 두지 않는다(보완 2).
+// 단계 줄: 이름 + 하러 가기(끝난 단계는 결과 낱말). 설명 글은 두지 않는다(보완 2).
+// 2026-11-29(design-6 · usability-10): 다음 단계 하나만 채운 버튼(primary), 나머지 안 끝난 단계는 글자 링크(goLink). 순서·판정은 그대로.
 function stepRow(p, key) {
-  const done = p.steps[key], st = T.steps[key], state = key === 'rule' ? (T.ruleDone[S.rule] || T.stepDone) : T.stepDone;
-  return `<li class="tq-tour-step${done ? ' is-done' : ''}">`
+  const done = p.steps[key], next = !done && p.next === key, st = T.steps[key], state = key === 'rule' ? (T.ruleDone[S.rule] || T.stepDone) : T.stepDone;
+  const go = next ? `<button type="button" class="primary" data-tq-act="go" data-tq-step="${key}">${esc(T.btn.go)}</button>`
+    : `<button type="button" class="text-button tq-tour-link" data-tq-act="go" data-tq-step="${key}">${esc(T.btn.goLink)}</button>`;
+  return `<li class="tq-tour-step${done ? ' is-done' : next ? ' is-next' : ''}">`
     + `<span class="tq-tour-step-text">${done ? '<span class="tq-tour-mark" aria-hidden="true">✓</span>' : ''}<b>${esc(st.name)}</b><span class="tq-vh"> · ${esc(done ? T.vh.done : T.vh.left)}</span></span>`
-    + (done ? `<span class="tq-tour-state">${esc(state)}</span>` : `<button type="button" class="secondary" data-tq-act="go" data-tq-step="${key}">${esc(T.btn.go)}</button>`) + '</li>';
+    + (done ? `<span class="tq-tour-state">${esc(state)}</span>` : go) + '</li>';
 }
-// 펼친 카드: 제목 '투자 규칙 확인 도구' 바로 옆에 진행 숫자(0/3), 그 밑은 단계 셋과 버튼뿐이다.
+// 펼친 카드: 제목 줄 = 제목 · 진행 숫자(0/3) · ⓘ · [나중에](오른쪽). 그 밑은 단계 셋뿐이다.
+// 2026-11-29: 닫는 버튼은 [나중에] 하나(그만 보기는 접은 줄 · 띠에 남김). 버튼 줄을 제목 줄로 올려 390px 에서 카드 높이를 줄였다.
 function openHtml(p) {
-  return `<div class="tq-tour-head"><h2 id="tq-tour-title" tabindex="-1">${esc(T.title)}</h2><span class="tq-tour-n">${esc(T.listTitle(p.n))}</span></div>`
-    + `<ol class="tq-tour-steps">${['rule', 'today', 'team'].map(k => stepRow(p, k)).join('')}</ol>`
+  return `<div class="tq-tour-head"><h2 id="tq-tour-title" tabindex="-1">${esc(T.title)}</h2><span class="tq-tour-n">${esc(T.listTitle(p.n))}</span>${tip(T.titleTip)}`
     // 2026-11-27: [시작]은 ① [하러 가기]와 같은 일이라 뺐다(버튼 수 줄임 · 'start' 처리는 다시 보기 호환으로 남김).
-    + `<div class="tq-tour-actions"><button type="button" class="secondary" data-tq-act="later">${esc(T.btn.later)}</button><button type="button" class="text-button" data-tq-act="off">${esc(T.btn.off)}</button></div>`;
+    + `<button type="button" class="secondary tq-tour-later" data-tq-act="later">${esc(T.btn.later)}</button></div>`
+    + `<ol class="tq-tour-steps">${['rule', 'today', 'team'].map(k => stepRow(p, k)).join('')}</ol>`;
 }
-const miniHtml = p => `<p id="tq-tour-title" class="tq-tour-mini-text">${esc(T.mini(p.n))}</p><button type="button" class="secondary" data-tq-act="expand">${esc(T.btn.expand)}</button>`;
+const miniHtml = p => `<p id="tq-tour-title" class="tq-tour-mini-text">${esc(T.mini(p.n))}</p><button type="button" class="secondary" data-tq-act="expand">${esc(T.btn.expand)}</button><button type="button" class="text-button" data-tq-act="off">${esc(T.btn.off)}</button>`;
 // 끝 카드: 제목 + ⓘ + [닫기]. 결과 요약·예시 끄는 법·다시 보는 곳은 ⓘ 안에만.
 function endHtml() {
   const t = [T.end.summary(T.ruleDone[S.rule] || T.stepDone), account() === 'demo' ? T.end.demo : '', T.end.again].filter(Boolean).join('\n');
@@ -341,7 +345,7 @@ function ensureTimer() {
 // ① 결과: 확인 표가 보였을 때(core-ui.js showConfirm) · 저장이 된 뒤(commitChange). 실계좌 화면은 세지 않는다.
 window.addEventListener('teamquant:rules-preview', () => { if (account() === 'real') return; update({ type: 'preview' }); render(); });
 window.addEventListener('teamquant:rules-confirmed', () => { if (account() === 'real') return; update({ type: 'confirm' }); render(); });
-// ① 실패: [예시 자산으로 둘러보기]·[예시 자산으로 바꿔서 직접 정하기] 누름을 듣기만 한다(가로채지 않음). 10초 안에 예시 자산이 오지 않으면 실패 띠.
+// ① 실패: [예시 자산으로 둘러보기]·[내 규칙 만들어 보기] 누름을 듣기만 한다(가로채지 않음). 10초 안에 예시 자산이 오지 않으면 실패 띠.
 document.addEventListener('click', e => {
   if (!e.target.closest?.('[data-demo-start]')) return;
   clearTimeout(R.demoTimer); R.demoTimer = setTimeout(() => { if (account() !== 'demo') { R.demoFailed = true; render(); } }, 10000);

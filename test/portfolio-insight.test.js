@@ -72,9 +72,10 @@ test('현금·집중·업종 기준으로 방향을 제안한다', () => {
   assert.match(a.checks.find(c => c.key === 'single').title, /A 60%/);
   assert.match(a.checks.find(c => c.key === 'sector').title, /반도체 업종 90%/);
   // 2026-11-27 보완 2(사용자 지시 "줄글 설명 제거"): 비중 점검 목록은 문장이 아니라 상태 줄('✕ 규칙 · 지금 값 · 한도 (기준)')이다. 뜻·숫자·기준 이름은 그대로.
-  assert.ok(a.actions.includes('✕ 한 종목 최대 비중 · A 60%, B 30% · 한도 25% (성향 기준)'), a.actions.join(' | '));
-  assert.ok(a.actions.includes('✕ 현금 최소 비중 · 현금 5% · 최소 10% (성향 기준)')); // 내 규칙이 없으면 '내 규칙'이라고 쓰지 않는다
-  assert.ok(a.actions.includes('✕ 섹터 상한 · 반도체 90% · 상한 40%'), a.actions.join(' | '));
+  // 2026-11-29: 초보 문구 — '규칙 · 지금' 형식, 한도 말은 '최대·최소'만, '섹터' 대신 '업종'(홈 칩·규칙 표와 같은 이름). 숫자·기준 이름은 그대로.
+  assert.ok(a.actions.includes('✕ 한 종목 최대 25% · 지금 A 60%, B 30% (성향 기준)'), a.actions.join(' | '));
+  assert.ok(a.actions.includes('✕ 현금 최소 10% · 지금 5% (성향 기준)')); // 내 규칙이 없으면 '내 규칙'이라고 쓰지 않는다
+  assert.ok(a.actions.includes('✕ 한 업종 최대 40% · 지금 반도체 90%'), a.actions.join(' | '));
   assert.ok(!a.actions.some(x => /[.]$|니다$/.test(x)), '문장으로 끝나지 않음');
   // 2026-11-27(LEGAL 2.1): 종목 이름별 매수 후보·매도 검토 줄을 내지 않는다(지표 요약은 표의 열에만).
   assert.ok(!a.actions.some(x => /지표 상위|지표가 약한|더 살지/.test(x)));
@@ -82,7 +83,22 @@ test('현금·집중·업종 기준으로 방향을 제안한다', () => {
   assert.equal(advisePortfolio(holdings, {}).cashPct, null);
   // 내 규칙이 있으면 그 한도·문구를 쓴다
   const m = advisePortfolio(holdings, { cash: 50, rules: { maxSingle: 20, minCash: 10 } });
-  assert.ok(m.actions.some(x => /한도 20% \(내 규칙\)/.test(x))); assert.ok(m.actions.some(x => /현금 최소 비중 · 현금 \d+% · 최소 10% \(내 규칙\)/.test(x)));
+  assert.ok(m.actions.some(x => /^✕ 한 종목 최대 20% · 지금 .+ \(내 규칙\)$/.test(x))); assert.ok(m.actions.some(x => /^✕ 현금 최소 10% · 지금 \d+% \(내 규칙\)$/.test(x)));
+});
+
+test('팀 모의계좌 비중 점검: 총자산 기준 · 핵심 지수 ETF 는 한 종목 최대에서 뺌 · 지수 ETF 업종 제외 · 규칙에 없는 현금 최대는 상태 줄에 안 올림 (2026-11-29 usability-5 · design-8)', () => {
+  // 홈과 같은 상황: 현금 48% · SPY 가 주식의 41%(총자산의 약 21%) · 아마존 등 위성 종목
+  const hs = [{ name: 'S&P500 ETF (SPY)', valueKrw: 213, sector: '지수 ETF', capExempt: true }, { name: 'B', valueKrw: 120, sector: '반도체' }, { name: 'C', valueKrw: 100, sector: '온라인 소매' }, { name: 'D', valueKrw: 87, sector: '방산' }];
+  const a = advisePortfolio(hs, { cash: 480, rules: { maxSingle: 25, minCash: 10 }, rulesName: '팀 규칙' });
+  assert.ok(!a.actions.some(x => /한 종목 최대/.test(x)), a.actions.join(' | '));
+  assert.ok(!a.actions.some(x => /현금 최대/.test(x)), '팀 규칙에는 현금 최대가 없다');
+  assert.ok(!a.actions.some(x => /지수 ETF/.test(x)), '지수 ETF 는 업종 집중으로 보지 않는다');
+  assert.deepEqual(a.actions, ['✓ 팀 규칙·기준 안']);
+  // capExempt 가 없으면 같은 SPY 도 한도를 넘는다(주식 합계 대비가 아니라 총자산 대비라 21%로 넘지 않음을 확인)
+  const b = advisePortfolio([{ ...hs[0], capExempt: false }, ...hs.slice(1)], { cash: 480, rules: { maxSingle: 25, minCash: 10 } });
+  assert.ok(!b.actions.some(x => /한 종목 최대/.test(x)), '총자산 1000 중 213 = 21% → 25% 안');
+  const c = advisePortfolio([{ ...hs[0], capExempt: false }, ...hs.slice(1)], { cash: 480, rules: { maxSingle: 20, minCash: 10 } });
+  assert.ok(c.actions.includes('✕ 한 종목 최대 20% · 지금 S&P500 ETF (SPY) 21% (내 규칙)'), c.actions.join(' | '));
 });
 
 test('비중 기준: 비중 점검과 종목 점검 표가 같은 한도·분모를 쓴다', () => {

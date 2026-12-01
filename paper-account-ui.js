@@ -6,8 +6,9 @@ import { publicSnapshot, assetSnapshotFrom } from '/lib/paper-public.js';
 
 const $ = s => document.querySelector(s);
 /** 상단 띠 계좌 표시(2026-11-26 용어 정리). 다른 화면(toss-ui · connected-workspace-ui)도 이 값을 쓴다 — 한곳에서만 정의한다.
- *  2026-11-27 보완 2(사용자 지시 "모의계좌라면 가상 돈인 건 당연히 안다"): '· 가상 돈'·'· 실제 아님' 꼬리를 뺐다. 이름 자체(모의·가상·예시)가 구분한다. */
-export const ACCOUNT_LABEL = { real: '실계좌 · 조회만', paper: '팀 모의계좌', mine: '내 가상계좌', demo: '예시 자산', lab: '가상 투자', none: '계좌 연결 전' };
+ *  2026-11-27 보완 2(사용자 지시 "모의계좌라면 가상 돈인 건 당연히 안다"): '· 가상 돈'·'· 실제 아님' 꼬리를 뺐다. 이름 자체(모의·연습·예시)가 구분한다.
+ *  2026-11-29(초보 문구): '내 가상계좌' → '내 연습 계좌'(가상·모의가 초보에게 같은 뜻이라 두 탭을 구분하지 못함). */
+export const ACCOUNT_LABEL = { real: '실계좌 · 조회만', paper: '팀 모의계좌', mine: '내 연습 계좌', demo: '예시 자산', lab: '가상 투자', none: '계좌 연결 전' };
 export const kindOf = snap => !snap ? 'none' : snap.paper ? 'paper' : snap.demo ? 'demo' : 'real';
 const state = { kind: 'none', loading: null, timer: null, cache: null, cacheAt: 0 };
 
@@ -15,7 +16,7 @@ const state = { kind: 'none', loading: null, timer: null, cache: null, cacheAt: 
 export async function loadMockAccount({ fresh = true, maxAge = 60_000 } = {}) {
   if (state.cache && Date.now() - state.cacheAt < maxAge && (!fresh || state.cache.live)) return state.cache;
   let pub = null;
-  if (fresh) { try { const s = await privateRead('paper-live-status'); pub = publicSnapshot(s, { asOf: new Date().toISOString() }); pub.live = true; } catch { /* PC 없음·키 없음 → 공개 파일 */ } }
+  if (fresh) { try { const s = await privateRead('paper-live-status'); pub = publicSnapshot(s, { asOf: new Date().toISOString(), detail: true }); pub.live = true; /* 2026-11-29: 팀 PC 본인 화면만 종목 가격·주문 목록(detail) — 공개 파일은 비율·수익률·건수만 */ } catch { /* PC 없음·키 없음 → 공개 파일 */ } }
   if (!pub) { const r = await fetch('/data/paper-live-public.json', { cache: 'no-store' }); if (!r.ok) throw new Error('팀 모의계좌 자료가 아직 없습니다.'); pub = await r.json(); pub.live = false; }
   state.cache = pub; state.cacheAt = Date.now(); return pub;
 }

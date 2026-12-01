@@ -11,11 +11,15 @@ const pct = (v, d = 2) => { if (!Number.isFinite(v)) return '—'; const r = Num
 const weight = v => !Number.isFinite(v) ? '—' : v > 0 && v < 0.5 ? '1% 미만' : `${v < 10 ? v.toFixed(1) : v.toFixed(0)}%`;
 const scaleText = v => `${Number.isInteger(v) ? v : Number(v.toPrecision(3))}%`;
 const SORT_KEY = 'tq:home-holdings:sort', LIMIT = 10;
-const SORTS = [['weight', '비중순'], ['return', '수익률순']];
+// 2026-11-29 초보용: '비중' → '계좌의 %', '비중순' → '많이 가진 순'(정렬 키 'weight'·저장 키는 그대로).
+const SORTS = [['weight', '많이 가진 순'], ['return', '수익률순']];
 let sort = (() => { try { return localStorage.getItem(SORT_KEY) === 'return' ? 'return' : 'weight'; } catch { return 'weight'; } })();
 let expanded = false, last = null;
 
-const TIP = '수익률: 매입 평균가 대비 · 손익: 원화(미국 주식은 오늘 환율로 바꾼 값이고, 수익률은 달러 기준이라 환율 변화가 빠져 있음) · 오늘: 전날 종가 대비 등락 · 비중: 현금을 아는 경우 현금 포함 총자산 대비.\n막대: 가운데 세로선이 0%, 오른쪽(빨강) 이익 · 왼쪽(파랑) 손실. 막대 끝 눈금은 보이는 종목 중 가장 큰 수익률에 맞춘 값입니다.';
+// 2026-11-29 초보용: ⓘ는 1~2문장 + 예 하나. 비중·오늘 뜻은 표 머리 ⓘ로 나눴다.
+const TIP = '산 값의 평균보다 지금 얼마나 올랐는지입니다(미국 주식은 달러 기준). 오른쪽 빨강은 이익, 왼쪽 파랑은 손실입니다. 예: 10만 원에 사서 11만 원이면 +10%.';
+const TIP_WEIGHT = '전체 돈(현금 포함)에서 이 종목이 차지하는 몫입니다(현금을 모르면 주식끼리 나눈 몫). 예: 1억 원 중 2,100만 원이면 21%.';
+const TIP_DAY = '어제 장이 끝날 때보다 오늘 얼마나 올랐는지입니다.';
 const head = (body = '') => `<header><h3 id="hh-title">종목별 수익률 ${tip(TIP)}</h3>${body}</header>`;
 
 /**
@@ -37,23 +41,23 @@ export function renderHoldings(host, state, data = null) {
   const meta = [asOf ? `${asOf} 기준` : '', `${n}종목${v.cash ? ' + 현금' : ''}`].filter(Boolean).join(' · ');
   const row = r => {
     const bar = v.bars.get(r.symbol), w = bar ? bar.widthPct.toFixed(1) : '0';
-    return `<tr><th scope="row"><button type="button" class="ht-name hh-name" data-open-stock="${esc(r.symbol)}" title="${esc(r.name)}">${esc(r.name)}</button><small>비중 ${weight(r.weightPct)}</small></th>
+    return `<tr><th scope="row"><button type="button" class="ht-name hh-name" data-open-stock="${esc(r.symbol)}" title="${esc(r.name)}">${esc(r.name)}</button><small>계좌의 ${weight(r.weightPct)}</small></th>
       <td class="hh-bar" aria-hidden="true"><span class="hh-track">${bar && bar.side !== 'flat' ? `<i class="${bar.side}" style="--w:${w}%"></i>` : ''}</span></td>
-      <td class="num"><b class="${tone(r.returnPct)}">${pct(r.returnPct)}</b><small class="${tone(r.pnlKrw)}">${Number.isFinite(r.pnlKrw) ? esc(signedWon(r.pnlKrw)) : '원가 모름'}</small></td>
+      <td class="num"><b class="${tone(r.returnPct)}">${pct(r.returnPct, 1)}</b><small class="${tone(r.pnlKrw)}">${Number.isFinite(r.pnlKrw) ? esc(signedWon(r.pnlKrw)) : '산 값 모름'}</small></td>
       <td class="num hh-day ${tone(r.dayPct)}">${pct(r.dayPct, 1)}</td></tr>`;
   };
-  const cashRow = v.cash ? `<tr class="hh-cash"><th scope="row">현금<small>비중 ${weight(v.cash.weightPct)}</small></th><td class="hh-bar" aria-hidden="true"></td><td class="num" colspan="2"><small>${esc(won(v.cash.valueKrw))}</small></td></tr>` : '';
-  // 합계: 계좌 띠의 '평가 손익(보유 중)'과 같은 값(holdingsReturn)을 먼저 쓴다. 없으면 줄 손익의 합.
+  const cashRow = v.cash ? `<tr class="hh-cash"><th scope="row">현금<small>계좌의 ${weight(v.cash.weightPct)}</small></th><td class="hh-bar" aria-hidden="true"></td><td class="num" colspan="2"><small>${esc(won(v.cash.valueKrw))}</small></td></tr>` : '';
+  // 합계: 예전 계좌 띠 '평가 손익(보유 중)'과 같은 값(holdingsReturn)을 먼저 쓴다(2026-11-29 띠에서는 빼기로 함 · usability-7). 없으면 줄 손익의 합.
   const useR = total && Number.isFinite(total.pnl), tPnl = useR ? total.pnl : v.total.pnlKrw, tPct = useR ? total.returnPct : v.total.returnPct;
-  const tTip = useR && total.basis === 'purchase_fx' ? '토스 계좌 합계와 같은 계산입니다(미국 주식 원금은 산 날 환율). 그래서 위 줄 손익의 합과 조금 다를 수 있습니다.' : `지금 가진 종목의 손익 합계입니다(판 종목·현금 제외)${v.total.counted < v.total.of ? ` · 원가를 아는 ${v.total.counted}/${v.total.of}종목만` : ''}.`;
+  const tTip = useR && total.basis === 'purchase_fx' ? '지금 가진 종목의 손익을 더한 값입니다(판 종목·현금 제외). 토스 앱 합계처럼 미국 주식은 산 날 환율로 계산해 위 줄들의 합과 조금 다를 수 있습니다.' : `지금 가진 종목의 손익을 더한 값입니다(판 종목·현금 제외).${v.total.counted < v.total.of ? ` 산 값을 아는 ${v.total.counted}종목(${v.total.of}종목 중)만 더했습니다.` : ''}`;
   const more = v.hidden > 0 ? `<button type="button" class="text-button hh-more" data-hh-more aria-expanded="false">나머지 ${v.hidden}개 보기</button>` : expanded && n > LIMIT ? `<button type="button" class="text-button hh-more" data-hh-more aria-expanded="true">접기</button>` : '';
   host.innerHTML = head(seg) + `<p class="ht-meta">${esc(meta)}</p>
     <table class="hh">
-      <caption class="tq-vh">종목별 매입 평균가 대비 수익률 · ${sort === 'return' ? '수익률 높은 순' : '비중 큰 순'}</caption>
+      <caption class="tq-vh">종목별 수익률 · ${sort === 'return' ? '수익률 높은 순' : '많이 가진 순'}</caption>
       <colgroup><col><col class="hh-c-bar"><col class="hh-c-ret"><col class="hh-c-day"></colgroup>
-      <thead><tr><th scope="col">종목 · 비중</th><th scope="col" class="hh-axis-h"><span class="tq-vh">수익률 막대(글자 값과 같음)</span><span class="hh-axis" aria-hidden="true"><span>${MINUS}${scaleText(v.scale)}</span><span>0</span><span>+${scaleText(v.scale)}</span></span></th><th scope="col" class="num">수익률 · 손익</th><th scope="col" class="num">오늘</th></tr></thead>
+      <thead><tr><th scope="col">종목 · 계좌의 % ${tip(TIP_WEIGHT)}</th><th scope="col" class="hh-axis-h"><span class="tq-vh">수익률 막대(글자 값과 같음)</span><span class="hh-axis" aria-hidden="true"><span>${MINUS}${scaleText(v.scale)}</span><span>0</span><span>+${scaleText(v.scale)}</span></span></th><th scope="col" class="num">수익률 · 손익</th><th scope="col" class="num">오늘 ${tip(TIP_DAY)}</th></tr></thead>
       <tbody>${v.rows.map(row).join('')}${cashRow}</tbody>
-      <tfoot><tr><th scope="row">보유 전체 평가 손익 ${tip(tTip)}</th><td class="hh-bar" aria-hidden="true"></td><td class="num"><b class="${tone(tPnl)}">${Number.isFinite(tPnl) ? esc(signedWon(tPnl)) : '—'}</b><small class="${tone(tPct)}">${pct(tPct)}</small></td><td></td></tr></tfoot>
+      <tfoot><tr><th scope="row">가진 종목 손익 합계 ${tip(tTip)}</th><td class="hh-bar" aria-hidden="true"></td><td class="num"><b class="${tone(tPnl)}">${Number.isFinite(tPnl) ? esc(signedWon(tPnl)) : '—'}</b><small class="${tone(tPct)}">${pct(tPct, 1)}</small></td><td></td></tr></tfoot>
     </table>${more}`;
 }
 

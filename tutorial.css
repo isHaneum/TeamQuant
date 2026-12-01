@@ -8,14 +8,17 @@
 .tq-tour h2:focus{outline:none}
 .tq-tour h2:focus-visible{outline:2px solid var(--tq-accent);outline-offset:2px}
 .tq-tour p{margin:0 0 var(--tq-sp-2);font-size:var(--tq-fs-2);line-height:1.6;overflow-wrap:anywhere}
-/* 제목 줄: '투자 규칙 확인 도구' + 진행 숫자(0/3) · 끝 카드는 제목 + ⓘ (2026-11-27 보완 2: 제목 밑 설명 줄 없음) */
-.tq-tour .tq-tour-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--tq-sp-1) var(--tq-sp-2);margin:0 0 var(--tq-sp-3)}
+/* 제목 줄: '투자 규칙 확인 도구' + 진행 숫자(0/3) + ⓘ + [나중에](오른쪽 끝) · 끝 카드는 제목 + ⓘ (2026-11-27 보완 2: 제목 밑 설명 줄 없음 · 2026-11-29: [나중에]를 제목 줄로) */
+.tq-tour .tq-tour-head{display:flex;flex-wrap:wrap;align-items:center;gap:var(--tq-sp-1) var(--tq-sp-2);margin:0 0 var(--tq-sp-3)}
 .tq-tour .tq-tour-head h2{margin:0}
 .tq-tour .tq-tour-n{font-size:var(--tq-fs-2);font-weight:700;color:var(--tq-sub);font-variant-numeric:tabular-nums}
-/* 체크 줄: 글 | 버튼(또는 결과) 한 줄 */
-.tq-tour-steps{list-style:none;margin:0 0 var(--tq-sp-3);padding:0;display:grid;gap:var(--tq-sp-2)}
+.tq-tour .tq-tour-head .tq-tour-later{margin-left:auto}
+/* 체크 줄: 글 | 버튼(또는 결과) 한 줄. 다음 단계만 채운 버튼(.primary), 나머지는 글자 링크 '하러 가기 ›'(2026-11-29 design-6) */
+.tq-tour-steps{list-style:none;margin:0;padding:0;display:grid;gap:var(--tq-sp-2)}
 .tq-tour-step{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:var(--tq-sp-2);min-height:44px;padding:var(--tq-sp-1) var(--tq-sp-1) var(--tq-sp-1) var(--tq-sp-3);border:1px solid var(--tq-line);border-radius:var(--tq-r-1);background:var(--tq-soft);font-size:var(--tq-fs-2);line-height:1.45}
+.tq-tour-step.is-next{background:var(--tq-paper);border-color:var(--tq-ink)}
 .tq-tour-step.is-done{background:var(--tq-ok-bg)}
+.tq-tour .tq-tour-link{padding:0 var(--tq-sp-2);color:var(--tq-ink);font-size:var(--tq-fs-2);font-weight:600;white-space:nowrap}
 .tq-tour-step-text{min-width:0}
 .tq-tour-mark{margin-right:var(--tq-sp-1);color:var(--tq-ok);font-weight:800}
 .tq-tour-state{padding-right:var(--tq-sp-2);font-size:var(--tq-fs-1);font-weight:700;color:var(--tq-ok);white-space:nowrap}
@@ -54,6 +57,10 @@ body.tq-tour-band main{padding-bottom:calc(var(--tq-tour-band-h, 160px) + var(--
   .tq-tour{padding:var(--tq-sp-3)}
   .tq-tour h2{font-size:var(--tq-fs-3)}
   .tq-tour p{margin-bottom:var(--tq-sp-1)}
-  .tq-tour .tq-tour-head{margin-bottom:var(--tq-sp-2)}
+  .tq-tour .tq-tour-head{margin-bottom:var(--tq-sp-2);flex-wrap:nowrap}
+  /* 2026-11-29(usability-10): 390px 에서 단계마다 한 줄 · 줄 사이 4px → 카드 높이 약 220px, 홈 규칙 줄이 첫 화면에 보인다 */
+  .tq-tour-steps{gap:var(--tq-sp-1)}
+  .tq-tour-step{padding:0 0 0 var(--tq-sp-2)}
+  .tq-tour-step-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   #tq-tour-band{padding:var(--tq-sp-2) var(--tq-sp-3)}
 }

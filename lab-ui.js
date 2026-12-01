@@ -9,8 +9,8 @@ import { tip } from '/tooltip-ui.js';
 
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const pct = v => Number.isFinite(v) ? `${v > 0 ? '+' : ''}${v.toFixed(2)}%` : '—';
-const pp = v => Number.isFinite(v) ? `${v > 0 ? '+' : ''}${v.toFixed(1)}%p` : '—';
+const pct = v => Number.isFinite(v) ? `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(1)}%` : '—'; // 2026-11-29: 소수 한 자리 · 빼기 '−'(design-10)
+const pp = v => Number.isFinite(v) ? `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(1)}%p` : '—';
 const tone = v => v > 0 ? 'up' : v < 0 ? 'down' : 'flat';
 // 거래 손익: 원화 '+123,456원', 달러 '+$1,234.56'
 const signedMoney = (v, c) => { const s = v > 0 ? '+' : v < 0 ? '−' : '', a = Math.abs(v); return c === 'USD' ? `${s}$${a.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}` : `${s}${Math.round(a).toLocaleString('ko-KR')}원`; };
@@ -25,13 +25,13 @@ const CONCEPTS = [
   ['생존 편향', '지금 살아남은 종목만 골라 연구하면 결과가 실제보다 좋게 나옵니다. 상장폐지·급락 후 사라진 종목이 빠지기 때문입니다.']
 ];
 
-const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/lab.css?v=20261126'; document.head.append(css);
+const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/lab.css?v=20261129'; document.head.append(css);
 const nav = document.createElement('button'); nav.className = 'nav-button'; nav.dataset.view = 'quicktest'; nav.textContent = '전략 테스트'; $('.overview-nav nav').append(nav);
 const page = document.createElement('section'); page.className = 'view'; page.dataset.page = 'quicktest'; page.id = 'quicktest';
 // 방식 카드마다 ⓘ를 붙이지 않고, 고른 방식의 설명만 목록 아래 한 줄(#lt-help)로 보인다.
 const option = (value, title, help, checked) => `<label class="lt-preset"><input type="radio" name="lt-preset" value="${value}" data-help="${esc(help)}" ${checked ? 'checked' : ''}><span><strong>${esc(title)}</strong></span></label>`;
 page.innerHTML = `
-<div class="page-head"><div><h1>전략 테스트 ${tip('무엇을 살지는 내 포트폴리오의 종목 점검으로, 언제 사고팔지는 여기서 봅니다. 종목을 고르면 지금 상황(과열·급락 등)과 그 상황에서 과거에 어떤 방식이 나았는지 먼저 보여 줍니다. 실제 주문은 없습니다.')}</h1><p>과거 시세로 사고팔 때를 테스트합니다(실제 주문 없음)</p></div></div>
+<div class="page-head"><div><h1>전략 테스트 ${tip('무엇을 살지는 내 포트폴리오의 종목 점검으로, 언제 사고팔지는 여기서 봅니다. 종목을 고르면 지금 상황(과열·급락 등)과 그 상황에서 과거에 어떤 방식이 나았는지 먼저 보여 줍니다.')}</h1><p>과거 시세로 사고팔 때를 테스트합니다</p></div></div>
 <div class="lt">
   <form class="lt-form" id="lt-form">
     <fieldset><legend><b>1</b> 매매 방식</legend>
@@ -129,6 +129,8 @@ async function testOne(stock, s) {
 
 // ── 상황 공부 ────────────────────────────────────────────────
 const stLabel = st => STATES[st]?.label || st;
+// 2026-11-29(usability-11): 요약 줄과 표가 같은 말로 — '+'·'−' 부호 대신 '덜 빠짐'·'더 빠짐'.
+const ddText = v => v > 0 ? `${v.toFixed(1)}%p 덜 빠짐` : v < 0 ? `${Math.abs(v).toFixed(1)}%p 더 빠짐` : '같음';
 function strategyTable(stats, group, state) {
   const e = stats.edges?.[group]?.[state], r = stats.risk?.[group]?.[state], st = stats.states?.[group]?.[state];
   if (!e) return '<p class="lt-note">이 상황의 사례가 없습니다.</p>';
@@ -137,10 +139,10 @@ function strategyTable(stats, group, state) {
   const calm = rows.filter(x => x.r && x.r.mean >= 2).sort((a, b) => (b.r.mean + b.e.mean) - (a.r.mean + a.e.mean))[0];
   const lead = ruled
     ? `과거 이 상황에서 나은 방식: <b>${esc(ruled.title)}</b>`
-    : `그냥 보유보다 나은 방식 없음 ${tip('그냥 보유보다 확실히 나은 방식이 없었습니다. 꾸준히 보유·적립이 기본입니다.')}${calm ? `<br>손실 줄인 방식: <b>${esc(calm.s.title)}</b> · 수익 ${pp(calm.e.mean)} · 최대 하락폭(중간값) −${calm.r.mean.toFixed(1)}%p` : ''}`;
+    : `그냥 보유보다 나은 방식 없음 ${tip('그냥 보유보다 확실히 나은 방식이 없었습니다. 꾸준히 보유·적립이 기본입니다.')}${calm ? `<br>손실 줄인 방식: <b>${esc(calm.s.title)}</b> · 수익 ${pp(calm.e.mean)} · 최대 하락 ${calm.r.mean.toFixed(1)}%p 덜 빠짐` : ''}`;
   return `<p class="lt-lead">${lead}</p>
-    <div class="table-wrap"><table class="lt-table lt-edge"><thead><tr><th>방식</th><th>수익 차이 ${tip('이 상황에서 시작해 3개월(60거래일) 동안 이 방식을 썼을 때 수익률 − 그냥 보유 수익률의 평균입니다. 비용 0.2% 포함.')}</th><th>이긴 비율</th><th>최대 하락폭 차이 ${tip('그냥 보유보다 최대 하락폭(중간값)이 몇 %p 작았는지입니다(+면 덜 빠짐). 현금으로 오래 있는 방식은 손실도 수익도 작습니다.')}</th><th></th></tr></thead>
-    <tbody>${rows.map(x => `<tr class="${x.s.id === rule ? 'pick' : ''}"><td>${esc(x.s.title)}${tip(`${x.s.how}\n맞는 때: ${x.s.when}`)}</td><td class="${tone(x.e.mean)}"><b>${pp(x.e.mean)}</b></td><td>${x.e.hit}%</td><td class="${x.r?.mean > 0 ? 'good' : ''}">${x.r ? pp(x.r.mean) : '—'}</td><td><button type="button" class="text-button" data-try="${x.s.id}">이 방식 테스트</button></td></tr>`).join('')}</tbody></table></div>
+    <div class="table-wrap"><table class="lt-table lt-edge"><thead><tr><th>방식</th><th>수익 차이 ${tip('이 상황에서 시작해 3개월(60거래일) 동안 이 방식을 썼을 때 수익률 − 그냥 보유 수익률의 평균입니다. 비용 0.2% 포함.')}</th><th>이긴 비율</th><th>최대 하락 차이 ${tip('가장 크게 빠진 폭이 그냥 들고 있을 때보다 몇 %p 작았는지입니다(사례들의 중간값). 예: 그냥 보유 −20%, 이 방식 −12%면 8%p 덜 빠짐.')}</th><th></th></tr></thead>
+    <tbody>${rows.map(x => `<tr class="${x.s.id === rule ? 'pick' : ''}"><td>${esc(x.s.title)}${tip(`${x.s.how}\n맞는 때: ${x.s.when}`)}</td><td class="${tone(x.e.mean)}"><b>${pp(x.e.mean)}</b></td><td>${x.e.hit}%</td><td class="${x.r?.mean > 0 ? 'good' : ''}">${x.r ? ddText(x.r.mean) : '—'}</td><td><button type="button" class="text-button" data-try="${x.s.id}">이 방식 테스트</button></td></tr>`).join('')}</tbody></table></div>
     <p class="lt-state">${esc(GROUPS[group])} · ${esc(stLabel(state))} 사례 ${st?.n ?? 0}개(종목 ${st?.symbols ?? 0}개) · 3개월(60거래일) · 비용 포함</p>`;
 }
 function distBar(f, base) {
@@ -226,10 +228,10 @@ function renderOne(t, s) {
   $('#lt-result').innerHTML = `<article class="lt-card">
     <p class="lt-eyebrow">${esc(t.stock.name)} · ${esc(s.label)} · ${esc(r.startDate)} ~ ${esc(r.endDate)}</p>
     <h3 class="lt-verdict ${tone(t.edge)}">${esc(t.verdict)}</h3>${t.note ? `<p class="lt-sub">${esc(t.note)}</p>` : ''}
-    <div class="lt-tiles"><div class="main"><span>이 방식대로 했다면</span><b class="${tone(r.totalReturn)}">${pct(r.totalReturn)}</b><small>비용 포함 · 매매 ${r.tradeCount}번${r.positionOpen ? (t.situation ? ` · 지금 비중 ${r.finalWeight}%` : ' · 보유 중') : ''}</small></div>
+    <div class="lt-tiles"><div class="main"><span>이 방식대로 했다면</span><b class="${tone(r.totalReturn)}">${pct(r.totalReturn)}</b><small>비용 포함 · 매매 ${r.tradeCount}회${r.positionOpen ? (t.situation ? ` · 지금 비중 ${r.finalWeight}%` : ' · 보유 중') : ''}</small></div>
       <div><span>그냥 보유</span><b class="${tone(t.hold.return)}">${pct(t.hold.return)}</b><small>첫날 사서 끝까지</small></div>
       <div><span>${esc(t.indexName)}</span><b class="${tone(t.market)}">${pct(t.market)}</b><small>같은 기간 지수</small></div>
-      <div><span>최대 하락폭</span><b>${pct(r.maxDrawdown)}</b><small>그냥 보유 ${pct(t.hold.maxDrawdown)}</small></div></div>
+      <div><span>가장 크게 빠진 폭 ${tip('가장 높았던 때부터 가장 낮았던 때까지 줄어든 비율입니다. 예: 1억 원이 7,100만 원까지 줄었다면 −29%.')}</span><b>${pct(r.maxDrawdown)}</b><small>그냥 보유 ${pct(t.hold.maxDrawdown)}</small></div></div>
     <figure class="lt-chart">${curveSvg(t)}<figcaption><span><i class="strat"></i>이 방식</span><span><i class="hold"></i>그냥 보유</span><span><i class="dot buy"></i>산 날</span><span><i class="dot sell"></i>판 날</span><span>${t.situation ? '평균 주식 비중' : '주식 보유 기간'} ${t.inMarket}%</span></figcaption></figure>
     <p class="lt-assume">${esc(assume)} ${tip('앞으로도 같다는 보장은 없습니다.')}</p>
     ${regimeHtml(t)}

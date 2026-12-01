@@ -22,7 +22,8 @@ const navigation=$('.overview-nav nav'),main=document.createElement('div');main.
 // 2026-11-05: 두 단계(내 자산/Strategy Lab → 세부 탭) 메뉴를 한 줄로 펼친다. 원래 nav 버튼은 숨겨 두고 그대로 눌러 화면을 바꾼다.
 // 2026-11-26: 판단 기록은 더보기에서 빼 고급 전략 실험 묶음(단계 표시) 안으로, 이용 안내는 설정 안에서 더보기로 옮겼다.
 // 모델 연구(PC 전용 5일 수익률 예측)는 메뉴에서 뺐다(2026-11-15 수익률 예측을 쓰지 않기로 함).
-const names={market:'시장',rules:'규칙',precheck:'종목·주문 점검',report:'내 계좌 최근 기간',paper:'모의투자',sectors:'섹터',issues:'이슈',quicktest:'전략 테스트',home:'홈',toss:'내 포트폴리오',performance:'과거 투자 성과',planner:'목표·ETF 적립',evidence:'판단 기록',strategy:'고급 전략 실험',comparison:'3개월 테스트',simulation:'투자금 계산',assets:'가상 투자',news:'뉴스',help:'이용 안내'};
+// 2026-11-29 초보용: '종목·주문 점검' → '사기 전 규칙 확인'(첫 방문 카드 ② '오늘 점검'과 헷갈림), '섹터' → '업종'(시장 화면 안에서 두 말이 섞였음). core-ui.js·market-ui.js 의 같은 이름과 맞춘다.
+const names={market:'시장',rules:'규칙',precheck:'사기 전 규칙 확인',report:'내 계좌 최근 기간',paper:'모의투자',sectors:'업종',issues:'이슈',quicktest:'전략 테스트',home:'홈',toss:'내 포트폴리오',performance:'과거 투자 성과',planner:'목표·ETF 적립',evidence:'판단 기록',strategy:'고급 전략 실험',comparison:'3개월 테스트',simulation:'투자금 계산',assets:'가상 투자',news:'뉴스',help:'이용 안내'};
 const primary=[['home','홈'],['rules','규칙'],['paper','모의투자'],['market','시장']],marketViews=['market','precheck','sectors','issues','news'],moreViews=['quicktest','toss','performance','planner','strategy','help'],labViews=['quicktest'],advancedViews=['strategy','comparison','simulation','assets','evidence'];
 const hiddenNav=document.createElement('div');hiddenNav.hidden=true;hiddenNav.className='workspace-hidden-nav';
 for(const view of Object.keys(names)){const button=document.querySelector(`.sidebar [data-view="${view}"]`);if(button){button.textContent=names[view];hiddenNav.append(button);}}
@@ -39,10 +40,11 @@ const brand=$('.topbar .brand');if(brand){brand.querySelector('.brand-mark').inn
 for(const d of document.querySelectorAll('.sidebar details'))if(!d.querySelector('button'))d.hidden=true; // 버튼을 옮긴 뒤 빈 '고급 도구' 묶음
 // Settings is a separate view so connection forms retain their original handlers.
 // 2026-11-26 설정은 카드 하나짜리 목록: 프로필 · 내 PC 연결 · 동의 관리 · 내 기록. 동의 관리 칸(#tq-consent-manage)은 자리만 만들고 consent-ui.js 가 채운다.
-const TIP_PROFILE='프로필은 이 브라우저 안에서 규칙·가상 투자 기록을 사람별로 나누는 이름표입니다. 잠금 번호는 보안 장치가 아니고, 실계좌는 내 PC 연결로만 봅니다. 회원 가입은 없습니다.';
+const TIP_PROFILE='이 브라우저 안에서 규칙·모의투자 기록을 사람별로 나누는 이름표입니다(회원 가입 없음). 잠금 번호는 보안 장치가 아닙니다.';
 // 2026-11-27 보완 2: 연결 칸 아래 문단 두 개(bridge-client.js installBridgeUi)를 이 ⓘ 로 옮겼다.
-const TIP_PC='실계좌는 내 PC 프로그램과 내 API 키로만 연결됩니다. 공개 사이트는 화면만 보여 줍니다. 조회한 자료는 PC에서 이 창으로 바로 오고, 보유 주식 조회 기록은 PC에만 저장합니다(공개 사이트 서버에는 저장하지 않음).\nPC 프로그램을 켜 두세요. 연결 번호를 넣을 때 \'30일 자동 연결\'을 고르면 30일 동안 번호를 다시 넣지 않습니다. 조회는 5분마다 다시 합니다. 브라우저가 \'로컬 네트워크 접근\'을 물으면 내 연결인지 확인하고 허용하세요.\n토스 API 키는 내 PC에만 있습니다. 공용 PC에서는 자동 연결을 쓰지 마세요. \'연결 끊기\'를 누르면 자동 연결도 지워집니다.';
-const TIP_CLEAR='이 브라우저의 규칙·가상계좌·동의 기록을 지웁니다. PC에 저장된 기록은 그대로입니다.';
+// 2026-11-29 초보용: 1~2문장 + 예 하나로 줄였다. 홈 계좌 띠의 '내 PC 연결' 링크를 빼더라도(usability-6) 실계좌 연결은 이 설정 칸에서 한다.
+const TIP_PC='내 PC 프로그램과 내 토스 API 키로 실계좌를 연결합니다. 키와 조회 기록은 내 PC에만 남고 공개 사이트 서버에는 저장하지 않습니다. 예: 연결 번호를 넣을 때 \'30일 자동 연결\'을 고르면 30일 동안 다시 넣지 않습니다(공용 PC에서는 쓰지 마세요).\n브라우저가 \'로컬 네트워크 접근\'을 물으면 내 연결인지 확인하고 허용하세요. \'연결 끊기\'를 누르면 자동 연결도 지워집니다.';
+const TIP_CLEAR='이 브라우저의 규칙·모의투자·동의 기록을 지웁니다. PC에 저장된 기록은 그대로입니다.';
 const settings=document.createElement('section');settings.className='view';settings.dataset.page='settings';settings.id='workspace-settings';settings.innerHTML='<div class="page-head"><div><h1>설정</h1><p>프로필 · 내 PC 연결 · 동의 관리 · 내 기록</p></div></div><div class="ws-list"><article class="panel ws-row"><h2>프로필 '+tip(TIP_PROFILE)+'</h2><div id="workspace-profile"></div></article><article class="panel ws-row"><h2>내 PC 연결 '+tip(TIP_PC)+'</h2><div id="workspace-connections"></div></article><article class="panel ws-row" id="tq-consent-manage"></article><article class="panel ws-row"><h2>내 기록 '+tip(TIP_CLEAR)+'</h2><div id="workspace-data"><button type="button" class="secondary" id="workspace-clear">내 기록 지우기</button><span id="workspace-clear-state" class="muted" role="status"></span></div></article></div>';
 document.querySelector('main').append(settings);
 const settingButton=document.createElement('button');settingButton.className='nav-button workspace-settings-button';settingButton.dataset.view='settings';settingButton.textContent='설정';$('.top-actions').append(settingButton);
@@ -52,7 +54,7 @@ const connections=$('#workspace-connections'),bridgeBoxes=[...document.querySele
 
 // 내 기록 지우기: 이 브라우저에 Team Quant 가 남긴 것(프로필·규칙·가상계좌·동의 기록·화면 설정)을 모두 지운다. PC 기록·30일 자동 연결은 건드리지 않는다.
 $('#workspace-clear').onclick=async()=>{
-  if(!confirm('이 브라우저에 저장된 Team Quant 기록(프로필·규칙·가상계좌·동의 기록)을 모두 지웁니다. PC에 저장된 기록은 그대로입니다. 지운 기록은 되돌릴 수 없습니다.'))return;
+  if(!confirm('이 브라우저에 저장된 Team Quant 기록(프로필·규칙·모의투자·동의 기록)을 모두 지웁니다. PC에 저장된 기록은 그대로입니다. 지운 기록은 되돌릴 수 없습니다.'))return;
   const state=$('#workspace-clear-state');
   try{for(const k of Object.keys(localStorage))if(k.startsWith('teamQuant'))localStorage.removeItem(k);for(const k of Object.keys(sessionStorage))if(k.startsWith('teamQuant')||k.startsWith('tq:'))sessionStorage.removeItem(k);}
   catch{if(state)state.textContent='이 브라우저의 저장 공간을 열 수 없어 지우지 못했습니다.';return;}

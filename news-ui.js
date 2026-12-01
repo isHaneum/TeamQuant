@@ -33,7 +33,7 @@ async function searchNews() {
       const title = document.createElement('h2'); const link = document.createElement('a');
       const url = new URL(item.link);
       if (!['http:','https:'].includes(url.protocol)) continue;
-      link.href = url.href; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = item.title;
+      link.href = url.href; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = cleanTitle(item.title);
       title.append(link);
       const description = document.createElement('p'); description.textContent = item.description;
       article.append(meta, title, description); list.append(article);
@@ -56,3 +56,8 @@ function setChips(names = []) {
 chips?.addEventListener('click', event => { const b = event.target.closest('[data-news-query]'); if (!b) return; query.value = b.dataset.newsQuery; searchNews(); });
 window.addEventListener('teamquant:asset-snapshot', event => setChips((event.detail?.positions || []).map(p => p.name)));
 window.addEventListener('teamquant:asset-clear', () => setChips());
+function cleanTitle(t) { // 2026-11-29(design-11): 제목 끝의 꺾쇠 꼬리('[자막…', '[영상]')를 잘라 낸다. 앞쪽 머리표는 둔다.
+  const o = String(t ?? '').trim(); let s = o;
+  for (let k = 0; k < 2; k++) s = s.replace(/\s*[\[【〔][^\]】〕]*$/, '').replace(/\s*[\[【〔][^\]】〕]{1,12}[\]】〕]\s*$/, '').trim();
+  return s || o;
+}

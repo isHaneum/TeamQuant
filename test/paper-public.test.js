@@ -32,7 +32,8 @@ test('공개 스냅샷: 계좌번호·장부 경로·주문 번호·증권사 �
   assert.equal(pub.public, true); assert.equal(pub.asOf, '2026-11-09T07:00:00Z'); assert.equal(pub.since, '2026-11-09'); assert.equal(pub.days, 1);
   assert.equal(pub.balance.positions.length, 2); assert.ok(Math.abs(pub.balance.positions[0].weightPct - 7) < 0.01);
   assert.equal(pub.balance.usError, true);
-  assert.equal(pub.recentOrders[0].filledQty, 100); assert.equal(pub.recentOrders[0].odno, undefined);
+  // 2026-11-29(legal-5): 주문 목록은 팀 PC 본인 모양(detail)에만 있다. 공개 모양은 건수만(아래 '공개 모양' 시험).
+  const det = publicSnapshot(status, { asOf: '2026-11-09T07:00:00Z', detail: true }); assert.equal(det.recentOrders[0].filledQty, 100); assert.equal(det.recentOrders[0].odno, undefined); assert.ok(!JSON.stringify(det).includes('0000123'));
   assert.equal(pub.prefs.cadence, 'monthly'); assert.equal(pub.hypotheses[0].thesis, 'HBM'); assert.equal(pub.planDoc.version, 'PP1');
   assert.equal(pub.runs[0].blockedReasons['장 시작 전'], 1); assert.equal(pub.auto[0].reason, '첫 운용');
   // 평가점에 시각·환율이 있으면 함께 싣는다(비교선을 공개 파일만으로 다시 계산 · 2026-11-17 재점검) · 없으면 키도 없다
@@ -70,7 +71,7 @@ test('공개 스냅샷(결정 21): 비교선은 정의(이름·국가 비중·�
 });
 
 test('자산 스냅샷 변환: 토스 모양의 보유·체결(demo+paper 표식) · 현금은 달러 예수금을 환율로 합친다 · paperMeta 에 운용 상태·투자 비중·마지막 자동 실행', () => {
-  const pub = publicSnapshot(status, { asOf: '2026-11-09T07:00:00Z' }), snap = assetSnapshotFrom(pub, { now: Date.parse('2026-11-09T07:00:00Z') });
+  const pub = publicSnapshot(status, { asOf: '2026-11-09T07:00:00Z', detail: true }), snap = assetSnapshotFrom(pub, { now: Date.parse('2026-11-09T07:00:00Z') }); // 2026-11-29: 가격·체결이 있는 PC 본인 모양(공개 모양은 아래 시험)
   assert.equal(snap.demo, true); assert.equal(snap.paper, true); assert.equal(snap.source, '팀 모의계좌', '2026-11-27 보완 2(사용자 지시 "모의계좌면 가상 돈인 건 당연"): 꼬리 "· 가상 돈"을 뺀 이름표');
   assert.equal(snap.positions.length, 2); const s = snap.positions[0];
   assert.deepEqual([s.symbol, s.quantity, s.price, s.cost, s.value], ['005930', 100, 70000, 6_800_000, 7_000_000]); assert.ok(Math.abs(s.returnPct - 2.941) < 0.01);
@@ -121,7 +122,7 @@ test('주문 상태 글자(2026-11-26 증권 앱 말로): expired 는 장 마감
 });
 
 // 2026-11-09 실제 상황: 국내 재조정은 나갔고, 미국은 23:38 KST 자동 실행이 하루 한도 합산 때문에 전부 차단됐다.
-const live = publicSnapshot({
+const liveStatus = {
   balance: { cash: 62_669_084, cashUsd: 0, total: 100_555_484, stock: 37_886_400, positions: [
     { symbol: '069500', name: 'KODEX 200', market: 'KR', currency: 'KRW', qty: 138, price: 50000, valueKrw: 6_900_000 },
     { symbol: '005930', name: '삼성전자', market: 'KR', currency: 'KRW', qty: 13, price: 70000, valueKrw: 910_000 },
@@ -132,7 +133,7 @@ const live = publicSnapshot({
   marks: [{ date: '2026-11-09', total: 99_378_704 }, { date: '2026-11-10', total: 100_555_484 }],
   planVersionNow: 'PP1-2026-11-09', defaultPlanVersion: 'PP1-2026-11-09', hasDefaultPlan: true,
   planDoc: { version: 'PP1-2026-11-09', cashPct: 15, weights: { '069500': { pct: 7, name: 'KODEX 200', currency: 'KRW', why: ['지수'] }, '005930': { pct: 2.5, name: '삼성전자', currency: 'KRW' }, '105560': { pct: 5.5, name: 'KB금융', currency: 'KRW' }, SPY: { pct: 8, name: 'S&P500 ETF', currency: 'USD' }, TLT: { pct: 14.5, name: '미국 장기채 ETF', currency: 'USD' }, NVDA: { pct: 3.5, name: '엔비디아', currency: 'USD' } } }
-});
+}; const live = publicSnapshot(liveStatus, { detail: true }); // 2026-11-29: 주문 목록으로 이유를 다는 PC 본인 모양 · 공개 모양은 '공개 모양' 시험
 
 test('미집행 사유: 시장별 계획·보유 비중 차이가 10%p 넘으면 마지막 자동 실행의 차단 이유를 붙인다 · 계획 중 미보유는 마지막 주문 → 자동 실행 → 아직 집행 전 순으로 설명 · 계획에 없는 보유는 정리 대상', () => {
   const g = planGaps(live), us = g.find(x => x.market === 'US'), kr = g.find(x => x.market === 'KR');
@@ -160,4 +161,18 @@ test('계획 적용 여부: 서버 planApplied 우선, 없으면 planVersion[시
   // 운용 상태: 플래그 없는 공개 파일 → 11-09 자동 실행으로 추정, 평가 11-10 → 진행 중
   assert.deepEqual([runState(live, Date.parse('2026-11-10T06:00:00Z')).state, runState(live, Date.parse('2026-11-10T06:00:00Z')).inferred], ['running', true]);
   assert.ok(Math.abs(invested(live).nowPct - 37.68) < 0.01);
+});
+
+test('공개 모양(2026-11-29 legal-5 · fss-7): 종목은 이름·비중·수익률만(평균단가·현재가·평가액·수량 없음) · 주문은 30일 건수만 · 시장별 차이·미보유·정리 대상·홈 자산 스냅샷은 그대로 계산된다', () => {
+  const pub = publicSnapshot(status, { asOf: '2026-11-09T07:00:00Z' }), p0 = pub.balance.positions[0];
+  assert.deepEqual(Object.keys(p0).sort(), ['currency', 'market', 'name', 'returnPct', 'symbol', 'weightPct']); assert.ok(Math.abs(p0.returnPct - 2.94) < 0.01);
+  assert.equal(pub.recentOrders, undefined); assert.equal(pub.ordersToday, undefined);
+  assert.deepEqual(Object.keys(pub.orderCounts).sort(), ['blocked', 'days', 'decisions', 'fills', 'orders', 'today']);
+  const text = JSON.stringify(pub.balance) + JSON.stringify(pub.orderCounts); assert.ok(!text.includes('70000') && !text.includes('68000') && !text.includes('"qty"') && !text.includes('avgCost'), text);
+  const pl = publicSnapshot(liveStatus, { asOf: '2026-11-10T00:00:00Z' });
+  assert.deepEqual(planGaps(pl).map(g => g.heldPct), planGaps(live).map(g => g.heldPct)); assert.deepEqual(heldNotPlanned(pl), ['999999']); assert.deepEqual(plannedNotHeld(pl).map(n => n.symbol), ['TLT', 'SPY', '105560', 'NVDA']);
+  assert.equal(pl.orderCounts.blocked, 18, '30일 안 실행 기록의 막힘 합'); assert.equal(pl.orderCounts.today, 0);
+  const snap = assetSnapshotFrom(pub, { now: Date.parse('2026-11-09T07:00:00Z') }), s0 = snap.positions[0], s1 = snap.positions[1];
+  assert.deepEqual([s0.quantity, s0.price, s0.avgCost], [null, null, null]); assert.ok(Math.abs(s0.value - 7_000_000) < 1 && Math.abs(s0.returnPct - 2.94) < 0.01, JSON.stringify(s0));
+  assert.equal(s1.currency, 'USD'); assert.ok(Math.abs(s1.value - 5000) < 0.01, '미국 종목 금액은 달러로 되살림'); assert.equal(snap.demoOrders.orders.length, 0);
 });

@@ -2,16 +2,18 @@
 // - 터치·클릭: 누르면 열리고 그대로 남는다. 다시 누르거나, 바깥을 누르거나, Esc·스크롤이면 닫힌다.
 // - 마우스: 올리면 열리고 떠나면 닫힌다(누른 것은 남는다).
 // - 키보드: 포커스가 가면 열리고, 포커스가 다른 곳으로 가거나 Esc 면 닫힌다. Enter·Space 는 누르기와 같다.
-// 보이는 원은 16px, 누르는 면적은 ::after 로 24px. 카드의 overflow 에 잘리지 않도록 body 에 붙인 말풍선 하나를 위치만 옮겨 쓴다.
+// 보이는 원은 20px(2026-11-29: 16px·흐린 테두리라 초보가 누르는 버튼인지 몰랐음), 누르는 면적은 ::after 로 32px · 휴대폰 40px.
+// 글자 12px · 말풍선 14px(--tq-fs-2). 카드의 overflow 에 잘리지 않도록 body 에 붙인 말풍선 하나를 위치만 옮겨 쓴다.
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export const tip = (text, label = '설명') => text ? `<button type="button" class="tip" data-tip="${esc(text)}" aria-label="${esc(label)}: ${esc(text)}" aria-expanded="false">i</button>` : '';
 
 const css = document.createElement('style');
-css.textContent = `.tip{position:relative;display:inline-grid;place-items:center;width:16px;height:16px;margin-left:6px;padding:0;border:1px solid var(--tq-line);border-radius:50%;background:var(--tq-paper);color:var(--tq-faint);font:italic 600 10px/1 Georgia,serif;cursor:help;vertical-align:1px;flex:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-.tip::after{content:'';position:absolute;inset:-4px;border-radius:50%}
+css.textContent = `.tip{position:relative;display:inline-grid;place-items:center;width:20px;height:20px;margin-left:6px;padding:0;border:1px solid var(--tq-faint);border-radius:50%;background:var(--tq-paper);color:var(--tq-sub);font:italic 700 var(--tq-fs-1,12px)/1 Georgia,serif;cursor:help;vertical-align:-2px;flex:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.tip::after{content:'';position:absolute;inset:-6px;border-radius:50%}
+@media (max-width:640px){.tip::after{inset:-10px}}
 .tip:hover,.tip:focus-visible,.tip[aria-expanded="true"]{border-color:var(--tq-ink);color:var(--tq-ink);outline:none}
 .tip:focus-visible{box-shadow:0 0 0 2px var(--tq-accent)}
-.tip-bubble{position:fixed;z-index:1000;max-width:min(320px,calc(100vw - 16px));padding:var(--tq-sp-2) var(--tq-sp-3);border-radius:var(--tq-r-1);background:var(--tq-ink);color:var(--tq-paper);font:400 var(--tq-fs-2)/1.6 var(--font-ui,sans-serif);box-shadow:0 10px 30px rgba(0,0,0,.18);pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s;white-space:pre-line;overflow-wrap:anywhere}
+.tip-bubble{position:fixed;z-index:1000;max-width:min(320px,calc(100vw - 16px));padding:var(--tq-sp-2) var(--tq-sp-3);border-radius:var(--tq-r-1);background:var(--tq-ink);color:var(--tq-paper);font:400 max(14px,var(--tq-fs-2,14px))/1.6 var(--font-ui,sans-serif);box-shadow:0 10px 30px rgba(0,0,0,.18);pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s;white-space:pre-line;overflow-wrap:anywhere}
 .tip-bubble.on{opacity:1;transform:none}`;
 document.head.append(css);
 const bubble = document.createElement('div'); bubble.className = 'tip-bubble'; bubble.setAttribute('role', 'tooltip'); bubble.id = 'tip-bubble';

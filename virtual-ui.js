@@ -2,8 +2,8 @@
 // 팀 모의계좌와 같은 계획·규칙 계산으로 점검하고, 체결만 가상(장중 현재가 · 장 밖이면 다음 장 시가). 기록은 이 브라우저(localStorage)에만 — 파일로 저장·불러오기로 옮긴다.
 // 화면이 열려 있는 동안 30초마다(장이 닫혀 있으면 5분마다) 시세를 다시 읽어 예약 주문을 체결하고 평가한다. 화면을 닫아 둔 동안 열린 장의 주문은 다음에 열 때 그 장 시가로 맞춰진다.
 // 2026-11-26: '지금 점검'은 먼저 살 것·팔 것과 이유를 보여 주고(decide 만 · 주문 없음), '주문하기'를 눌러야 주문한다. 만들기 전에는 따를 계획의 종목·비중을 보여 준다.
-import { createAccount, place, processQueue, valuation, decide, checkDue, recordCheck, planFromDoc, validateAccount, mark, quoteUsable, sessionState, marketOf, COSTS, VA_VERSION } from '/lib/virtual-account.js';
-import { normalizeRules } from '/lib/core-rules.js';
+import { createAccount, place, processQueue, valuation, decide, checkDue, recordCheck, planFromDoc, validateAccount, mark, quoteUsable, sessionState, marketOf, COSTS, VA_VERSION, pickSavedRules } from '/lib/virtual-account.js';
+import { normalizeRules, plainCheckText } from '/lib/core-rules.js';
 import { candles as fetchCandles, getJson } from '/lib/client-data.js';
 import { tip } from '/tooltip-ui.js';
 
@@ -21,13 +21,18 @@ const hm = iso => { const t = Date.parse(iso); return Number.isFinite(t) ? kstIs
 const mdhm = iso => { const t = Date.parse(iso); return Number.isFinite(t) ? `${md(kstIso(t))} ${kstIso(t).slice(11, 16)}` : '—'; };
 // 이 브라우저에 전에 저장된 계좌의 이유·체결 방식 글(옛 말)을 지금 쓰는 말로 읽는다. 저장된 값은 바꾸지 않는다.
 const OLD_TERMS = [[/계획 비중보다/g, '목표 비중보다'], [/대기 뒤/g, '예약 뒤'], [/다음 세션/g, '다음 장'], [/정규장 밖|장 마감 표시/g, '장 마감'], [/현재가 없음/g, '시세 없음'], [/첫 운용/g, '처음 시작'], [/직접 점검/g, '지금 점검']];
-const fix = v => OLD_TERMS.reduce((t, [re, to]) => t.replace(re, to), String(v ?? ''));
+const fix = v => plainCheckText(OLD_TERMS.reduce((t, [re, to]) => t.replace(re, to), String(v ?? ''))); // 2026-11-30: 막힌 이유의 규칙 이름도 홈과 같게
 const session = () => { try { return sessionStorage.getItem('teamQuantSession') || 'guest'; } catch { return 'guest'; } };
 const KEY = () => `teamQuantVA:${session()}`;
 const load = () => { try { const v = JSON.parse(localStorage.getItem(KEY()) || 'null'); return v ? validateAccount(v) : null; } catch { return null; } };
 const save = a => { try { if (a) localStorage.setItem(KEY(), JSON.stringify(a)); else localStorage.removeItem(KEY()); return true; } catch { return false; } };
-const savedPlan = () => { try { const v = JSON.parse(localStorage.getItem(`teamQuantRules:${session()}`) || 'null'); return v?.plan && Object.keys(v.plan).length ? v.plan : null; } catch { return null; } };
-const savedRules = () => { try { const v = JSON.parse(localStorage.getItem(`teamQuantRules:${session()}`) || 'null'); return normalizeRules(v?.rules || {}).rules; } catch { return normalizeRules({}).rules; } };
+// 2026-11-29(feature-1): 규칙 화면은 예시 자산이면 ':demo' 키에 저장한다. 두 키(내 계좌 · 예시 자산)를 다 읽고 가장 최근에 저장한 규칙·계획을 쓴다(lib/virtual-account.js pickSavedRules).
+const readRuleKey = k => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch { return null; } };
+const mySaved = () => pickSavedRules([readRuleKey(`teamQuantRules:${session()}`), readRuleKey(`teamQuantRules:${session()}:demo`)]);
+const savedPlan = () => { try { return mySaved().plan; } catch { return null; } };
+const savedRules = () => { try { return normalizeRules(mySaved()?.rules || {}).rules; } catch { return normalizeRules({}).rules; } };
+const manWon = v => (Number.isFinite(v) ? (Math.abs(v) >= 1e4 ? `${Math.round(v / 1e4).toLocaleString('ko-KR')}만 원` : `${Math.round(v).toLocaleString('ko-KR')}원`) : '—');
+const sManWon = v => { if (!Number.isFinite(v)) return '—'; const r = Math.round(v); return `${r > 0 ? '+' : r < 0 ? '−' : ''}${manWon(Math.abs(r))}`; };
 
 const PREVIEW_MS = 5 * 60e3; // 미리보기를 이보다 오래 두었다가 '주문하기'를 누르면 다시 점검한다(그사이 시세가 바뀌므로)
 const V = { acc: null, plan: null, planLabel: '', quotes: {}, quotesAt: null, fx: null, fxAt: 0, bars: {}, barsAt: 0, busy: false, queued: null, timer: null, note: '', armed: null, err: '', preview: null, menuOpen: false, draft: null, draftCap: 10_000_000 };
@@ -140,13 +145,14 @@ function planListHtml() {
   const sum = items.reduce((a, [, x]) => a + x.pct, 0);
   return `<h4>${esc(d.label)} · ${items.length}종목 · 현금 ${Math.max(0, 100 - sum).toFixed(0)}% ${tip('만들면 바로 첫 점검을 해 이 목표 비중대로 삽니다. 규칙(한 종목 최대 비중·현금 최소 비중 등)에 걸리는 주문은 막힙니다.')}</h4><div class="pp-scroll"><table class="pp-ref"><thead><tr><th>종목</th><th>목표 비중</th><th>통화</th></tr></thead><tbody>${items.map(([k, x]) => `<tr><td>${esc(x.name || k)} <small class="cr-muted">${esc(k)}</small></td><td>${x.pct}%</td><td>${x.currency === 'USD' ? '달러' : '원화'}</td></tr>`).join('')}</tbody></table></div>`;
 }
-function render() { try { renderInner(); } catch (e) { const box = document.getElementById('pp-va'); if (!box) return; box.innerHTML = `<header><h3>내 가상계좌</h3></header><p class="cr-err">가상계좌를 불러오지 못했습니다(${esc(e.message)}). 저장된 기록이 손상됐을 수 있습니다.</p><div class="cr-actions"><button class="secondary" id="va-wipe">계좌 지우기</button></div>`; box.querySelector('#va-wipe').onclick = () => { clearTimeout(V.timer); V.acc = null; V.plan = null; V.preview = null; save(null); render(); }; } }
+function render() { try { renderInner(); } catch (e) { const box = document.getElementById('pp-va'); if (!box) return; box.innerHTML = `<header><h3>내 연습 계좌</h3></header><p class="cr-err">가상계좌를 불러오지 못했습니다(${esc(e.message)}). 저장된 기록이 손상됐을 수 있습니다.</p><div class="cr-actions"><button class="secondary" id="va-wipe">계좌 지우기</button></div>`; box.querySelector('#va-wipe').onclick = () => { clearTimeout(V.timer); V.acc = null; V.plan = null; V.preview = null; save(null); render(); }; } }
 function renderInner() {
   const box = document.getElementById('pp-va'); if (!box) return; const acc = V.acc;
   if (!acc) {
     const mine = savedPlan(), src = V.draft?.source === 'mine' && mine ? 'mine' : 'team';
     if (!V.draft || V.draft.source !== src) void loadDraft(src);
-    box.innerHTML = `<header><h3 class="pp-head">내 가상계좌 ${tip('증권사 계좌 없이 이 브라우저에 내 가상계좌를 만듭니다. 팀 모의계좌와 같은 규칙으로 주 1번(그 주 처음 열 때) 점검해 사고팔고, 가격은 실제 시세를 씁니다. 만들면 바로 첫 점검을 해 목표 비중대로 주문합니다. 기록은 이 브라우저에만 남습니다.', '내 가상계좌 설명')}</h3></header>
+    // 2026-11-29 초보 문구: '가상'과 '모의'가 같은 뜻으로 읽혀 이름을 '내 연습 계좌'로 · 차이(누가 주문하나)는 ⓘ 첫 문장. 동의 창 제목('내 가상계좌 만들기')은 동의 기록과 묶여 그대로 둔다.
+    box.innerHTML = `<header><h3 class="pp-head">내 연습 계좌 ${tip('내가 버튼을 눌러 이 브라우저 안에서 사고파는 계좌이고, 팀 모의계좌는 팀 PC가 규칙대로 자동으로 사고팝니다. 규칙 화면에서 확정한 내 규칙으로 주 1회 점검하고, 가격은 실제 시세를 씁니다.\n예: 1,000만 원으로 만들면 바로 첫 점검을 해 목표 비율대로 주문합니다.', '내 연습 계좌 설명')}</h3></header>
     <div class="pp-form"><label class="ck-field unit"><span>시작 자금</span><input id="va-cap" type="number" value="${Number(V.draftCap) || 10000000}" min="1000000" step="1000000" inputmode="numeric"><i>원</i></label>
     <label class="ck-field"><span>따를 계획</span><select id="va-plan"><option value="team"${src === 'team' ? ' selected' : ''}>팀 기본 계획 (팀 모의계좌와 같은 비중)</option><option value="mine"${mine ? '' : ' disabled'}${src === 'mine' ? ' selected' : ''}>내 계획${mine ? ' (규칙 화면)' : ' (규칙 화면에서 먼저 저장)'}</option></select></label></div>
     <div class="pp-va-plan" id="va-plan-list">${planListHtml()}</div>
@@ -160,14 +166,15 @@ function renderInner() {
   const pnl = v.totalKrw - acc.startKrw, prev = acc.marks.filter(m => m.date < kstDay(now)).at(-1), day = v.complete && prev?.totalKrw > 0 ? v.totalKrw - prev.totalKrw : null;
   const mk = m => { const s = sessionState(new Date(now), m); return `${m === 'KR' ? '국내' : '미국'} ${s.open ? '<b class="run">장중</b>' : '장 마감'}`; };
   const tiles = [
-    `<div><span>원금 대비</span><b class="${tone(pnl)}">${swon(pnl)}</b><small class="${tone(v.retPct)}">${pctS(v.retPct)}</small><small>원금 ${won(acc.startKrw)} · ${esc(md(kstDay(Date.parse(acc.createdAt))))} 시작</small></div>`,
-    day === null ? '' : `<div><span>전날 대비</span><b class="${tone(day)}">${swon(day)}</b><small class="${tone(day)}">${pctS(day / prev.totalKrw * 100)}</small><small>${esc(md(prev.date))} 기록과 비교</small></div>`,
-    `<div><span>현금</span><b>${won(v.cashKrw)}</b><small>${v.totalKrw > 0 ? (v.cashKrw / v.totalKrw * 100).toFixed(1) + '%' : ''}</small></div>`,
-    `<div><span>쓴 비용 ${tip('수수료·거래세·SEC 수수료·환전 비용에, 시세보다 불리하게 체결된 금액을 더한 값입니다.')}</span><b>${won(costs)}</b><small>수수료 ${won(acc.feesKrw)} · 세금 ${won(acc.taxKrw)}</small></div>`,
+    // 2026-11-29(디자인 7): 홈과 같은 만 원 표기 · '원금 대비' → '총 손익'. 원 단위 정확한 값은 ⓘ 안에 한 번만.
+    `<div><span>총 손익 ${tip(`지금 총자산에서 처음 넣은 돈을 뺀 값입니다. 판 종목에서 번 돈과 아직 가진 종목의 오르내림이 모두 들어 있습니다.\n원 단위: ${swon(pnl)}`)}</span><b class="${tone(pnl)}">${sManWon(pnl)}</b><small class="${tone(v.retPct)}">${pctS(v.retPct)}</small><small>원금 ${manWon(acc.startKrw)} · ${esc(md(kstDay(Date.parse(acc.createdAt))))} 시작</small></div>`,
+    day === null ? '' : `<div><span>전날 대비</span><b class="${tone(day)}">${sManWon(day)}</b><small class="${tone(day)}">${pctS(day / prev.totalKrw * 100)}</small><small>${esc(md(prev.date))} 기록과 비교</small></div>`,
+    `<div><span>현금</span><b>${manWon(v.cashKrw)}</b><small>${v.totalKrw > 0 ? (v.cashKrw / v.totalKrw * 100).toFixed(1) + '%' : ''}</small></div>`,
+    `<div><span>쓴 비용 ${tip('수수료·거래세·SEC 수수료·환전 비용에, 시세보다 불리하게 체결된 금액을 더한 값입니다.')}</span><b>${manWon(costs)}</b><small>수수료 ${won(acc.feesKrw)} · 세금 ${won(acc.taxKrw)}</small></div>`,
     `<div><span>다음 점검</span><b>${due.due ? '지금' : '다음 주에 처음 열 때'}</b><small>${last ? `마지막 ${esc(String(last.at).slice(5, 16).replace('T', ' '))}` : ''}</small></div>`
   ].filter(Boolean);
   box.innerHTML = `<header><h3 class="pp-head"><b>${esc(V.planLabel || '계획 읽는 중')}</b> · 이 브라우저 ${costTip()}</h3></header>
-  <div class="pp-hero" style="--pp-n:${tiles.length}"><div><span>총자산</span><b>${won(v.totalKrw)}</b><small>${v.complete ? '' : '일부 종목 가격 없음'}</small></div>${tiles.join('')}</div>
+  <div class="pp-hero" style="--pp-n:${tiles.length}"><div><span>총자산 ${tip(`원 단위: ${won(v.totalKrw)}`)}</span><b>${manWon(v.totalKrw)}</b><small>${v.complete ? '' : '일부 종목 가격 없음'}</small></div>${tiles.join('')}</div>
   <p class="pp-kis-note">${mk('KR')} · ${mk('US')} · 시세 ${V.quotesAt ? esc(hm(V.quotesAt)) : '—'}${V.fx ? ` · 환율 ${V.fx.toLocaleString('ko-KR', { maximumFractionDigits: 1 })}원` : ''}${V.busy ? ' · 새로고침 중…' : ''} ${tip('장중 30초 · 장 밖 5분마다 자동으로 새로고침합니다.')}</p>
   <p class="pp-va-status" role="status">${esc(fix(V.note))}</p>
   ${V.err ? `<p class="cr-err">${esc(V.err)}</p>` : ''}
@@ -197,7 +204,7 @@ export function mountVirtual(page) {
   const anchor = page.querySelector('#pp-kis'); if (anchor) anchor.after(card); else page.querySelector('.cr-main')?.prepend(card);
   // 2026-11-25 UI·UX P0: 두 계좌를 탭으로 나눈다(띠·숫자·표가 고른 계좌만). 고른 탭은 이 브라우저에 기억(편의). 2026-11-26: 탭을 제목 줄로 올려 위쪽 빈자리를 줄였다.
   const tabs = document.createElement('div'); tabs.className = 'pp-tabs'; tabs.setAttribute('role', 'tablist'); tabs.setAttribute('aria-label', '계좌');
-  tabs.innerHTML = '<button type="button" role="tab" data-pp-tab-btn="mine">내 가상계좌</button><button type="button" role="tab" data-pp-tab-btn="team">팀 모의계좌</button>';
+  tabs.innerHTML = '<button type="button" role="tab" data-pp-tab-btn="mine">내 연습 계좌</button><button type="button" role="tab" data-pp-tab-btn="team">팀 모의계좌</button>';
   const head = page.querySelector('.page-head'); if (head) head.append(tabs); else (page.querySelector('#pp-kis') || card).before(tabs);
   const setTab = t => { page.dataset.ppTab = t; for (const b of tabs.querySelectorAll('[data-pp-tab-btn]')) { const on = b.dataset.ppTabBtn === t; b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1; } try { localStorage.setItem('teamQuantPaperTab', t); } catch { } };
   tabs.addEventListener('click', e => { const b = e.target.closest('[data-pp-tab-btn]'); if (b) setTab(b.dataset.ppTabBtn); });

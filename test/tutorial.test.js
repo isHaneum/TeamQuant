@@ -83,7 +83,7 @@ test('4 shouldAutoShow: 앱이 보이고 창이 없고, 계좌 판정이 끝났�
 test('5 bandFor: 계좌·화면마다 띠 한 장(본문은 한 줄 · 설명은 ⓘ)', () => {
   const f = fresh(), now = T0;
   let b = bandFor({ s: f, account: 'paper', view: 'home', now });
-  assert.equal(b.target, '#rl-now'); assert.match(b.body, /\[예시 자산으로 바꿔서 직접 정하기\]/); assert.equal(b.move, TOUR_COPY.band.move.rules); assert.equal(b.checklist, false);
+  assert.equal(b.target, '#rl-now'); assert.match(b.body, /\[내 규칙 만들어 보기\]/); assert.equal(b.move, TOUR_COPY.band.move.rules); assert.equal(b.checklist, false);
   // 규칙 화면이 아니면 본문은 같고 [규칙으로] 이동 버튼이 함께 나온다(어디 있는지는 ⓘ 에)
   assert.equal(b.body, TOUR_COPY.band.rulePaper); assert.match(b.tip, /규칙 화면 맨 위 카드/);
   b = bandFor({ s: f, account: 'paper', view: 'rules', now }); assert.equal(b.move, null); assert.equal(b.checklist, true); assert.equal(b.body, TOUR_COPY.band.rulePaper);
@@ -179,14 +179,26 @@ test('9 카드는 제목 "투자 규칙 확인 도구"만 · 설명 줄 없음 �
   for (const s of ALL) for (const w of ['무료 도구', '가상 돈', '가상 1억', '실제 아님', '내 계좌가 아닙', '투자 권유 아님', '수업 과제용', '그 뒤 갱신 안 됨']) assert.ok(!s.includes(w), `'${w}' in ${s}`);
 });
 
+// 2026-11-29(design-6 · usability-10 · 사용자 지시 "초보도 쓸 수 있게"): 같은 무게의 [하러 가기] 3개와 닫기 2개('나중에'·'그만 보기')를 줄였다.
+// 다음 단계 하나만 채운 버튼, 나머지는 글자 링크 · 펼친 카드의 닫기는 [나중에] 하나(그만 보기는 접은 줄과 띠에 남음) · 제목 옆 ⓘ 하나.
+test('9b 카드: 다음 단계만 채운 버튼 · 나머지는 글자 링크 · 펼친 카드 닫기는 [나중에] 하나 · 390px 은 줄마다 한 줄', () => {
+  const fn = name => { const i = TUT.indexOf(`function ${name}(`); assert.ok(i >= 0, name); return TUT.slice(i, TUT.indexOf('\n}', i)); };
+  const row = fn('stepRow'), open = fn('openHtml'), mini = TUT.slice(TUT.indexOf('const miniHtml'), TUT.indexOf('\n', TUT.indexOf('const miniHtml')));
+  assert.match(row, /p\.next === key/); assert.match(row, /class="primary" data-tq-act="go"/); assert.match(row, /class="text-button tq-tour-link" data-tq-act="go"/);
+  assert.equal(TOUR_COPY.btn.goLink, '하러 가기 ›'); assert.ok(TOUR_COPY.titleTip.includes('예:'));
+  assert.equal((open.match(/data-tq-act="later"/g) || []).length, 1); assert.doesNotMatch(open, /data-tq-act="off"/); assert.match(open, /tip\(T\.titleTip\)/);
+  assert.match(mini, /data-tq-act="expand"/); assert.match(mini, /data-tq-act="off"/, '접은 줄에서 그만 보기');
+  assert.match(CSS, /\.tq-tour-step\.is-next\{/); assert.match(CSS, /@media\(max-width:640px\)\{[\s\S]*\.tq-tour-steps\{gap:var\(--tq-sp-1\)\}/);
+});
+
 test('10 어떤 문구도 ? 로 끝나지 않는다', () => { for (const s of ALL) assert.ok(!/[?？]\s*$/.test(s), s); });
 
 test('11 문구의 [버튼 이름]이 앱 소스에 있다', () => {
   const app = ['core-ui.js', 'brief-ui.js', 'virtual-ui.js'].map(src).join('\n'), names = new Set();
   for (const s of ALL) for (const m of s.matchAll(/\[([^\]]+)\]/g)) names.add(m[1]);
-  for (const n of ['예시 자산으로 바꿔서 직접 정하기', '이 규칙으로 확정', '값 고쳐서 확정', '변경 내용 확인', '취소', '예시 자산으로 둘러보기', '예시 끄기', '팀 모의계좌']) assert.ok(names.has(n), n);
+  for (const n of ['내 규칙 만들어 보기', '이 규칙으로 확정', '값 고쳐서 확정', '변경 내용 확인', '취소', '예시 자산으로 둘러보기', '예시 끄기', '팀 모의계좌']) assert.ok(names.has(n), n);
   for (const n of names) assert.ok(app.includes(`>${n}<`) || app.includes(`'${n}'`) || app.includes(n), n);
-  for (const [f, n] of [['core-ui.js', '>예시 자산으로 바꿔서 직접 정하기<'], ['core-ui.js', '>이 규칙으로 확정<'], ['core-ui.js', '>값 고쳐서 확정<'], ['core-ui.js', '>변경 내용 확인<'], ['core-ui.js', '>취소<'], ['brief-ui.js', '>예시 자산으로 둘러보기<'], ['brief-ui.js', '>예시 끄기<'], ['virtual-ui.js', '>팀 모의계좌<']]) assert.ok(src(f).includes(n), `${f} ${n}`);
+  for (const [f, n] of [['core-ui.js', '>내 규칙 만들어 보기<'], ['core-ui.js', '>이 규칙으로 확정<'], ['core-ui.js', '>값 고쳐서 확정<'], ['core-ui.js', '>변경 내용 확인<'], ['core-ui.js', '>취소<'], ['brief-ui.js', '>예시 자산으로 둘러보기<'], ['brief-ui.js', '>예시 끄기<'], ['virtual-ui.js', '>팀 모의계좌<']]) assert.ok(src(f).includes(n), `${f} ${n}`);
 });
 
 test('12 가리키는 선택자가 앱 소스에 있다', () => {
@@ -258,6 +270,17 @@ test('19b C15 AI 사용 안내: 고지 창(NOTICES)과 LEGAL 5.3 이 같은 글 
   assert.match(m[1], /'오늘 시장' AI 요약은 2026-11-27부터 멈췄습니다/); assert.match(m[1], /Anthropic Claude/);
   const sec53 = legal.slice(legal.indexOf('### 5.3'), legal.indexOf('### 5.4'));
   assert.doesNotMatch(sec53, /"AI 요약"과 하락 매수 카드는/); assert.doesNotMatch(sec53, /"오늘 시장" 요약\(AI 요약 표시\)은 생성형 AI/);
+});
+
+// 2026-11-29(fss-6): 고지 창에 팀원 매매 제한 한 줄(C14)을 넣었다. 고지(체크 없음)라 REQUIRED 지문(시험 19)·VER 은 그대로다.
+test('19c C14 팀원 매매 제한: 고지 창(NOTICES)과 LEGAL 5.3 이 같은 글 · 5거래일 · 본인·가족·지인 · 뻔한 말 없음', () => {
+  const c = src('consent-ui.js'), n = c.slice(c.indexOf('const NOTICES = ['), c.indexOf('];', c.indexOf('const NOTICES = [')));
+  const m = n.match(/\['C14', '팀원 매매 제한', '([^']+)'\]/); assert.ok(m, 'C14 in NOTICES');
+  const legal = src('docs/LEGAL.md'), i = legal.indexOf('**C14 팀원 매매 제한**'); assert.ok(i > 0, 'LEGAL 5.3 C14');
+  assert.equal(m[1], legal.slice(i).split('\n').find(l => l.startsWith('> ')).slice(2).trim());
+  assert.match(m[1], /5거래일/); assert.match(m[1], /본인·가족·지인/);
+  // 뻔한 말(사용자 지시 2026-11-27)은 고지 창에도 두지 않는다. 고지 문장('…뜻이 아닙니다')은 고지 창 본문이라 남긴다.
+  for (const w of ['가상 돈', '실제 돈 아님', '실제 돈 없이']) assert.ok(!n.includes(w), w);
 });
 
 test('20 core-ui.js 가 ① 결과를 알린다(확인 표가 보인 뒤 · 저장이 된 뒤)', () => {

@@ -59,7 +59,7 @@
 .pp-gap { grid-column: 1 / -1; margin: 0 0 var(--tq-sp-2); padding: var(--tq-sp-2) var(--tq-sp-3); border-radius: var(--tq-r-1); background: var(--tq-warn-bg); color: var(--tq-ink); font-size: var(--tq-fs-2); line-height: 1.5; }
 .pp-kis-note { margin: var(--tq-sp-2) 0 0; font-size: var(--tq-fs-1); color: var(--tq-sub); line-height: 1.6; }
 .pp-kis-note.pp-adh, .pp-kis-note.pp-issue-head { font-size: var(--tq-fs-2); }
-.pp-ro { margin: 0 0 var(--tq-sp-2); padding: var(--tq-sp-2) var(--tq-sp-3); border-radius: var(--tq-r-1); background: var(--tq-soft); color: var(--tq-accent); font-size: var(--tq-fs-1); line-height: 1.5; }
+.pp-ro { margin: 0 0 var(--tq-sp-2); padding: var(--tq-sp-2) var(--tq-sp-3); border-radius: var(--tq-r-1); background: var(--tq-soft); color: var(--tq-sub); font-size: var(--tq-fs-1); line-height: 1.5; }
 .pp-badge { margin-left: var(--tq-sp-2); padding: 0 var(--tq-sp-2); border-radius: var(--tq-r-pill); background: var(--tq-warn-bg); color: var(--tq-warn); font-size: var(--tq-fs-1); font-weight: 700; vertical-align: middle; }
 
 /* 상태 띠(자세히 안) */
@@ -83,7 +83,8 @@
 
 /* 접힘(자세히 · 계획 기준 · 처음 계획 그대로) */
 .pp-kis-plan { margin: var(--tq-sp-3) 0; }
-.pp-kis-plan > summary { cursor: pointer; font-size: var(--tq-fs-2); font-weight: 600; color: var(--tq-accent); }
+/* 2026-11-29(초보 디자인): 글자 링크·접기 글자는 검정(--tq-ink). 파란 글자는 내림(--tq-down)에만 쓴다(링크 파랑과 내림 파랑이 헷갈림). */
+.pp-kis-plan > summary { cursor: pointer; font-size: var(--tq-fs-2); font-weight: 600; color: var(--tq-ink); }
 .pp-kis-plan h4 { margin: var(--tq-sp-3) 0 var(--tq-sp-2); }
 .pp-kis-plan .pp-ref td, .pp-kis-plan .pp-ref th { font-size: var(--tq-fs-1); }
 .pp-kis-plan .pp-kis-plan { margin-left: 0; }
@@ -172,7 +173,8 @@
 .ph-new .pp-check { margin-top: var(--tq-sp-2); }
 
 /* 버튼 줄 안의 ⓘ: core.css 의 '.ck .cr-actions button'(높이 44px)을 받지 않게 원래 크기로 */
-#core-paper .cr-actions .tip, #core-paper .ph-item .acts .tip { width: var(--tq-sp-4); height: var(--tq-sp-4); padding: 0; border-radius: 50%; align-self: center; }
+/* 2026-11-29: ⓘ 크기는 tooltip-ui.js 기본(더 크고 잘 보임)을 따른다 — 여기서 16px로 줄이던 width/height 를 뺐다. */
+#core-paper .cr-actions .tip, #core-paper .ph-item .acts .tip { padding: 0; border-radius: 50%; align-self: center; }
 
 /* 팀 모의계좌 주문 줄(팀 PC에서만 보임) */
 #pp-kis-actions { flex-wrap: wrap; gap: var(--tq-sp-2); }

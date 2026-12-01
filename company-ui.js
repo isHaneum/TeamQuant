@@ -56,7 +56,7 @@ function analyze(sym, ym) {
     </section>
     <section><h4>모델 판단 <small>${esc(m.date)} 기준 · 그 전 공개 결과로만 학습</small> ${tip(modelTip)}</h4>
       <table class="ch-verdict"><tbody>
-        <tr><td>다음 1년 매출 성장 전망</td><td><b>${rankWord(gRank) ?? '판단 없음'}</b>${gRank !== null ? ` <small>같은 달 같은 시장 비교 기업 중 ${topPct(gRank)}</small>` : ''}</td></tr>
+        <tr><td>다음 1년 매출 성장 전망(참고)</td><td><b>${rankWord(gRank) ?? '판단 없음'}</b>${gRank !== null ? ` <small>같은 달 같은 시장 비교 기업 중 ${topPct(gRank)}</small>` : ''}</td></tr>
         ${drivers.length ? `<tr><td>이유 ${tip('그 판단에 영향이 컸던 항목 3개입니다. ▲는 성장 순위를 올렸고 ▼는 내렸습니다. PSR·주가 흐름이 크면 시장이 이미 그 성장을 기대하고 있었다는 뜻입니다.')}</td><td>${drivers.map(esc).join('<br>')}</td></tr>` : ''}
         <tr><td>가격에 반영된 기대</td><td><b>${priceWord ?? '—'}</b>${psrRank !== null ? ` <small>PSR ${topPct(psrRank)}</small>` : ''}</td></tr>
         <tr><td>지수 대비 주가</td><td><b>판단하지 않음</b> <small>확인 기간에 맞히지 못함</small></td></tr>

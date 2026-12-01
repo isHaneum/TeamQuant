@@ -23,7 +23,7 @@ const ABOUT = '20분마다 공개 뉴스 제목과 지수·환율·유가·공�
 const ON_TILES = new Set(['^KS11', '^KQ11', '^GSPC', '^IXIC', 'KRW=X']);
 const EMPTY_MINE = '<p class="iss-muted">보유 종목 없음 · <button type="button" class="text-button" data-demo-start>예시 자산 켜기</button></p>';
 
-const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/issues.css?v=20261126'; document.head.append(css);
+const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/issues.css?v=20261129'; document.head.append(css);
 const nav = document.createElement('button'); nav.className = 'nav-button'; nav.dataset.view = 'issues'; nav.textContent = '이슈';
 // instruments.js의 최상위 await 때문에 이 모듈이 overview-ui보다 먼저 실행될 수 있다. 처음부터 있는 .sidebar nav에 붙인다.
 ($('.overview-nav nav') || $('.sidebar nav')).append(nav);
@@ -109,11 +109,13 @@ async function load(force = false) {
   if (loading && !force) return loading;
   loading = (async () => {
     try { latest = await getJson('/api/issues?file=latest'); } catch (e) { latest = { available: false, error: e.message }; }
+    // 2026-11-29(design-11): 홈 '오늘 시장'도 이 결과를 받으므로 받을 때 한 번 제목 꼬리를 자른다.
+    for (const i of [...(latest?.issues || []), ...(latest?.briefing?.issues || [])]) { i.title = cleanTitle(i.title); for (const l of i.links || []) l.title = cleanTitle(l.title); }
     $('#iss-updated').textContent = latest?.available ? `${ago(latest.updatedAt)} 기준` : '';
     renderNow(); renderMarkets(); renderMine();
     window.dispatchEvent(new CustomEvent('teamquant:issues', { detail: latest }));
     void renderBrief(null); void loadBriefIndex();
-    try { const d = await getJson(`/api/issues?file=events&month=${month()}`); events = d.available ? d.events : []; } catch { events = []; }
+    try { const d = await getJson(`/api/issues?file=events&month=${month()}`); events = d.available ? d.events.map(e => ({ ...e, title: cleanTitle(e.title) })) : []; } catch { events = []; }
     renderLog();
   })();
   try { await loading; } finally { loading = null; }
@@ -129,3 +131,8 @@ window.addEventListener('teamquant:asset-clear', () => { positions = []; renderM
 window.addEventListener('teamquant:page', () => { if (document.querySelector('.view.active')?.dataset.page === 'issues' && (!latest || Date.now() - (latest._at || 0) > 120000)) void load().then(() => { if (latest) latest._at = Date.now(); }); });
 setInterval(() => { if (document.visibilityState === 'visible') void load(); }, 5 * 60000);
 void load().then(() => { if (latest) latest._at = Date.now(); });
+function cleanTitle(t) { // 2026-11-29(design-11): 제목 끝의 꺾쇠 꼬리('[자막…', '[영상]')를 잘라 낸다. 앞쪽 머리표는 둔다.
+  const o = String(t ?? '').trim(); let s = o;
+  for (let k = 0; k < 2; k++) s = s.replace(/\s*[\[【〔][^\]】〕]*$/, '').replace(/\s*[\[【〔][^\]】〕]{1,12}[\]】〕]\s*$/, '').trim();
+  return s || o;
+}

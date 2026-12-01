@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizeRules, isLeveraged, initialPlan, multOf, evaluate, preTradeCheck, maxBuyAmount, allocateCash, DEFAULT_RULES, BAND } from '../lib/core-rules.js';
+import { normalizeRules, isLeveraged, initialPlan, multOf, evaluate, preTradeCheck, maxBuyAmount, allocateCash, DEFAULT_RULES, BAND, checkName, plainCheckText, CHECK_NAMES } from '../lib/core-rules.js';
 import { krwReturns, ewmaSigma, assetRisk, riskPath, portfolioRisk, buildEngine } from '../lib/core-risk.js';
 import { reportCard } from '../lib/report-card.js';
 import { rng } from '../lib/risk-models.js';
@@ -157,4 +157,18 @@ test('새 돈은 모자란 종목부터, 상한·현금·손실 한도 안에서
   assert.equal(allocateCash(s, 0).ok, false);
   const lev = allocateCash({ ...s, positions: [...s.positions, { symbol: 'TQQQ', name: 'TQQQ', currency: 'USD', valueKrw: 100_000 }], plan: { ...s.plan, TQQQ: 10 } }, 1_000_000);
   assert.ok(!lev.buys.some(b => b.symbol === 'TQQQ'), '레버리지 상품에는 넣지 않음');
+});
+
+// 2026-11-30(재확인): '사기 전 규칙 확인' 표와 내 연습 계좌의 막힌 이유는 홈·규칙 표와 같은 이름으로 보인다. 엔진 기록의 label 은 팀 장부의 막힌 이유 키라 그대로다.
+test('주문 점검 화면 이름: id 로 홈과 같은 이름을 보이고, 엔진 label(장부 키)은 바꾸지 않는다', () => {
+  const s = { positions: [{ symbol: 'A', name: 'A', currency: 'KRW', valueKrw: 5_000_000 }], cashKrw: 5_000_000, rules: DEFAULT_RULES, plan: { A: 50 }, portVar: () => ({ ok: true, var95: 100_000 }), trades30: 8 };
+  const r = preTradeCheck(s, { symbol: 'A', name: 'A', currency: 'KRW', side: 'BUY', amountKrw: 1_000_000 }, { ok: true, vol: 0.2 });
+  const byId = Object.fromEntries(r.checks.map(c => [c.id, c]));
+  assert.equal(byId.maxTrades30.label, '30일 매매 횟수'); assert.equal(byId.maxSingle.label, '한 종목 최대 비중'); // 장부 키
+  assert.equal(checkName(byId.maxTrades30), '30일 매매'); assert.equal(checkName(byId.maxSingle), '한 종목 최대'); assert.equal(checkName(byId.dailyLoss), '나쁜 날 예상 손실');
+  for (const c of r.checks) assert.ok(CHECK_NAMES[c.id], c.id);
+  assert.equal(checkName({ id: 'x', label: '모르는 점검' }), '모르는 점검');
+  assert.equal(plainCheckText('30일 매매 횟수: 이 주문까지 9회 (최대 8회)'), '30일 매매: 이 주문까지 9회 (최대 8회)');
+  assert.equal(plainCheckText('하루 손실 한도: x'), '나쁜 날 예상 손실: x');
+  assert.match(byId.maxTrades30.detail, /최대 8회/);
 });

@@ -129,7 +129,7 @@ test('결정 60 ⑤: close 조건은 끝난 세션 종가로만 깨진다(오늘
   h = pl.hypothesis('add', { symbol: 'UPRO', name: 'UPRO', capPct: 5, thesis: 't', approve: true, stops: [{ kind: 'close', symbol: 'SPY', below: 623 }] }); backdate(pl, h.id);
   const before = (await pl.status()).planVersionNow; // status 도 자동 깨짐을 본다(10분 간격 · 첫 호출은 바로)
   const x = pl._ledger().hypotheses[0];
-  assert.equal(x.status, 'broken'); assert.match(x.closeNote, /^자동 제외: SPY 종가 623 아래 \(2026-11-23 SPY 종가 610\)/); // 2026-11-26 화면 말: 자동 깨짐 → 자동 제외 assert.equal(x.autoBroken.close, 610); assert.equal(x.autoBroken.date, '2026-11-23');
+  assert.equal(x.status, 'broken'); assert.match(x.closeNote, /^자동 제외: SPY 종가 623 아래 \(2026-11-23 SPY 종가 610\)/); assert.equal(x.autoBroken.close, 610); assert.equal(x.autoBroken.date, '2026-11-23'); // 2026-11-26 화면 말: 자동 깨짐 → 자동 제외 · 2026-11-30: 줄 주석이 뒤의 확인 두 개를 지우고 있던 것 고침
   assert.ok(!/\+H:/.test(before), '열린 가설이 없어져 계획 버전에서 빠진다(→ 자동 실행이 재조정): ' + before);
   assert.ok(pl._ledger().hypLog.some(l => l.event === 'auto-broken'));
 });

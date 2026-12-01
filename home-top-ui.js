@@ -1,8 +1,10 @@
-// 홈 맨 위 두 칸: ① 지수 대비 수익률(같은 기간 내 계좌 · S&P500(원화 기준) · 코스피, 1·3·6개월, 시작 = 100인 선 3개) ② 오늘 시장(지수·환율 한 줄 · 기사에 많이 나온 이유 · 내 종목 소식).
-// 셋째 자리(#hm-tonight)는 비워 둔다. 계산은 이 브라우저 안에서만 하고, 서버에는 지수·종목 코드로 공개 시세·기사만 묻는다.
+// 홈 맨 위 두 칸: ① 시장 평균과 비교(같은 날짜의 내 계좌 · S&P500(원화 기준) · 코스피, 1·3·6개월, 시작 = 100인 선 3개) ② 오늘 시장(지수·업종 수·환율 숫자 · 출처 링크 · 내 종목 소식).
+// 셋째 자리(#hm-tonight)는 비워 둔다. 계산은 이 브라우저 안에서만 하고, 서버에는 지수·종목 코드로 공개 시세만 묻는다.
 // 체결 내역·보유는 홈(brief-ui.js)이 이미 받아 둔 것을 다시 쓰고(PC 조회를 늘리지 않음) 저장하지 않는다. 브라우저에 남기는 것은 고른 기간 하나뿐이다.
-// 원인을 단정하는 말(때문·덕분·탓·영향)은 쓰지 않는다. 기사 낱말 수와 원문 링크, 등락 숫자만 보여 준다.
+// 2026-11-29(legal-6 · usability-9): 장 마감 기사 낱말 세기('기사에 많이 나온 이유')·AI 요약·이슈 기사 제목은 보이지 않는다(네이버 검색 결과 가공·제3자 제공 소지). 숫자와 출처 링크만 둔다.
+// 2026-12-01(결정 74): '오늘 시장' 카드 아래에 '다가오는 일정'(data/upcoming-events.json · PC 서버의 API 예약 작업이 월·목 갱신) — 날짜·제목·출처 링크만. 파일이 없거나 10일 넘게 오래되면 칸을 그리지 않는다.
 import { tip } from '/tooltip-ui.js';
+import { upcoming, dateLabel } from '/lib/upcoming-events.js';
 import { reportCard } from '/lib/report-card.js';
 import { koreaDay } from '/lib/asset-timeline.js';
 import { monthsAgo, indexCompare, pickNews } from '/lib/index-compare.js';
@@ -10,20 +12,18 @@ import { chartModel, chartSvg, pointAt, nearestIndex, summaryText, keySvg } from
 import { getJson } from '/lib/client-data.js';
 import { kstStamp } from '/lib/paper-public.js';
 import { mockCached, loadMockAccount } from '/paper-account-ui.js';
-import { homeSnapshot, homeBriefs, homeHistory, homeIndex, homeConnection, marketReasonsBoth } from '/brief-ui.js';
+import { homeSnapshot, homeBriefs, homeHistory, homeIndex, homeConnection } from '/brief-ui.js';
 
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const safeUrl = u => { try { const x = new URL(u); return ['https:', 'http:'].includes(x.protocol) ? x.href : null; } catch { return null; } };
 const MINUS = '−';
 const signOf = v => v > 0 ? '+' : v < 0 ? MINUS : '';
 const pct1 = v => { if (!Number.isFinite(v)) return '—'; const r = Number(v.toFixed(1)); return `${signOf(r)}${Math.abs(r).toFixed(1)}%`; };
-const pp = v => { if (!Number.isFinite(v)) return '—'; const r = Number(v.toFixed(1)); return `${signOf(r)}${Math.abs(r).toFixed(1)}%p`; };
 const tone = v => !Number.isFinite(v) ? '' : v > 0 ? 'up' : v < 0 ? 'down' : 'flat';
 const today = () => koreaDay(Date.now());
 const day = ymd => !ymd ? '' : String(ymd).slice(0, 4) === today().slice(0, 4) ? String(ymd).slice(5, 10) : String(ymd).slice(0, 10);
 const stamp = iso => { const k = kstStamp(iso); return /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(k) ? `${day(k.slice(0, 10))} ${k.slice(11)}` : ''; };
 const shiftDays = (ymd, n) => new Date(Date.parse(`${ymd}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
-const daysBetween = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
 const clip = (s, n = 40) => { const t = String(s || ''); return t.length > n ? t.slice(0, n - 1) + '…' : t; };
 const link = (url, text) => { const u = safeUrl(url); return u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>` : esc(text); };
 const onHome = () => document.querySelector('.view.active')?.dataset.page === 'home';
@@ -36,8 +36,13 @@ export { monthsAgo, indexCompare, pickNews };
 const MONTHS = [1, 3, 6], KEY = 'tq:home-top:months';
 let months = (() => { try { const v = Number(localStorage.getItem(KEY)); return MONTHS.includes(v) ? v : 3; } catch { return 3; } })();
 const OWN_NAME = { real: '내 계좌', paper: '팀 모의계좌', demo: '예시 자산' }, LINE_NAME = { real: '내 계좌', paper: '모의계좌', demo: '예시' };
-const TIP_HOLD = '체결 기록으로 날마다 보유를 되돌려 계산했습니다.\n중간에 넣은 돈(추가 매수)은 수익으로 치지 않습니다.\n현금은 빠져 있어 토스 앱 수익률과 다를 수 있습니다.\nS&P500은 원화 기준(지수 × 달러 환율)이라 뉴스의 달러 기준 등락과 다릅니다.\n두 지수 모두 배당이 빠진 가격입니다. 짧은 기간은 운에 좌우됩니다.';
-const TIP_PAPER = '팀 모의계좌가 하루 1번 기록한 총자산(현금 포함)으로 계산했습니다.\nS&P500은 원화 기준(지수 × 달러 환율)이고, 그 날짜에 아직 끝나지 않은 미국 장은 전날 종가를 씁니다.\n두 지수 모두 배당이 빠진 가격입니다. 짧은 기간은 운에 좌우됩니다.';
+// 2026-11-29 초보용(fss-9 · maker-1): 제목 ⓘ는 지수 뜻만, 계산 기준은 기간 줄 ⓘ(기준)에 둔다. 이 칸의 계좌 숫자는 '시작일 대비'라 계좌 띠의 총 손익(원금 대비)과 다르다고 ⓘ에 숫자로 적는다.
+const TIP_TITLE = '코스피(한국 큰 회사들)와 S&P500(미국 큰 회사 500곳)은 시장 전체의 평균 성적(지수)입니다. 내 계좌 선이 그보다 위에 있으면 시장보다 잘한 것입니다.';
+const TIP_PP = '%p는 두 수익률을 뺀 차이입니다. 예: 내 계좌 +0.2%, S&P500 +0.3%면 0.1%p 낮음.';
+const BASIS = { paper: '총자산(현금 포함) · S&P500은 원화로 바꾼 값 · 배당 빠짐 · 아직 안 끝난 미국 장은 전날 종가', hold: '현금 빼고 주식만 · 중간에 더 산 돈은 수익으로 안 셈 · S&P500은 원화로 바꾼 값 · 배당 빠짐' };
+const AND = { 'S&P500': 'S&P500과', '코스피': '코스피와' };
+const gapHtml = (label, v) => { if (v === null || !Number.isFinite(v)) return ''; const r = Number(v.toFixed(1)); return r === 0 ? `${AND[label]} 같음` : `${label}보다 <b class="${tone(r)}">${Math.abs(r).toFixed(1)}%p ${r > 0 ? '높음' : '낮음'}</b>`; };
+const wonShort = v => !Number.isFinite(v) ? '—' : v % 1e8 === 0 ? `${(v / 1e8).toLocaleString('ko-KR')}억 원` : `${Math.round(v / 1e4).toLocaleString('ko-KR')}만 원`;
 let cmpRun = 0, cmpTimer = 0, errorAt = 0, lastChart = null;
 // 내 계좌 선: 규칙 화면 '내 계좌 최근 기간'과 같은 계산(core-ui.js accountPath)을 먼저 쓴다. 없거나 실패하면 홈이 받아 둔 체결 내역으로 같은 방식(reportCard)으로 계산한다.
 const DAYS = { 1: 31, 3: 91, 6: 183 };
@@ -66,12 +71,20 @@ async function indexCandles(symbol) {
   try { return (await homeIndex(symbol))?.candles || []; }
   catch (e) { if (e?.name !== 'AbortError') return []; try { return (await homeIndex(symbol))?.candles || []; } catch { return []; } } // 홈이 새 계좌로 바뀌며 취소된 요청이면 한 번 더
 }
-function compareHead(kind) {
-  const title = kind === 'real' ? '지수 대비 내 수익률' : '지수 대비 수익률';
-  const seg = `<div class="ht-seg" role="group" aria-label="비교 기간">${MONTHS.map(m => `<button type="button" data-ht-months="${m}" aria-pressed="${m === months}">${m}개월</button>`).join('')}</div>`;
-  return `<header><h3>${title} ${tip(kind === 'paper' ? TIP_PAPER : TIP_HOLD)}</h3>${kind === 'none' ? '' : seg}</header>`;
+// seg: {hide, off:Set(끈 기간), on(눌린 기간)}. 없으면 세 버튼을 모두 켠다.
+function compareHead(kind, seg = null) {
+  const s = seg || { hide: false, off: new Set(), on: months };
+  const buttons = s.hide ? '' : `<div class="ht-seg" role="group" aria-label="비교 기간">${MONTHS.map(m => `<button type="button" data-ht-months="${m}" aria-pressed="${m === s.on}"${s.off.has(m) ? ' disabled aria-disabled="true"' : ''}>${m}개월</button>`).join('')}</div>`;
+  return `<header><h3>시장 평균과 비교 ${tip(TIP_TITLE)}</h3>${kind === 'none' ? '' : buttons}</header>`;
 }
-function drawCompare(kind, html) { const el = $id('ht-compare'); if (!el) return; lastChart = null; el.innerHTML = compareHead(kind) + html; }
+function drawCompare(kind, html, seg = null) { const el = $id('ht-compare'); if (!el) return; lastChart = null; el.innerHTML = compareHead(kind, seg) + html; }
+// 2026-11-29: 기록이 고른 기간보다 짧으면 더 긴 기간 버튼은 같은 그림이라 끈다(눌러도 안 바뀌어 고장처럼 보였음). 하나만 남으면 버튼 줄을 숨기고 기간 줄만 둔다.
+function periodSeg(dataFrom, winFrom, to) {
+  if (!(dataFrom > shiftDays(winFrom, 7))) return { hide: false, off: new Set(), on: months }; // 고른 기간 전체에 기록이 있음
+  const edge = shiftDays(dataFrom, -7), cover = MONTHS.find(m => monthsAgo(to, m) <= edge); // 기록 전체를 담는 가장 짧은 기간
+  const off = new Set(MONTHS.filter(m => m > cover));
+  return { hide: MONTHS.length - off.size <= 1, off, on: off.has(months) ? cover : months };
+}
 // 그래프: 좌표·눈금·이름표는 lib/compare-chart.js(순수 함수 · node 시험)가 만들고, 여기서는 붙이기·마우스·키보드만 한다.
 // 세로축 = 시작일 대비 %, 가로축 = 날짜. 마우스를 올리거나 그래프에 포커스를 두고 ←·→ 를 누르면 그날 세 값을 보여 준다.
 const CHART_H = 220;
@@ -98,7 +111,8 @@ const CHART_CSS = `#ht-compare .ht-chart{position:relative;height:auto;min-heigh
 #ht-compare .cc-tip b{display:block;font-weight:700}
 #ht-compare .cc-tip span{display:flex;align-items:center;gap:var(--tq-sp-2)}
 #ht-compare .cc-tip em{margin-left:auto;padding-left:var(--tq-sp-3);font-style:normal;font-weight:600;font-variant-numeric:tabular-nums}
-#ht-compare .cc-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}`;
+#ht-compare .cc-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#ht-compare .ht-seg button:disabled{color:var(--tq-faint);cursor:default}`;
 function chartStyle() { if ($id('ht-chart-style')) return; const s = document.createElement('style'); s.id = 'ht-chart-style'; s.textContent = CHART_CSS; document.head.append(s); }
 function chartHide(host) {
   if (lastChart) lastChart.at = null;
@@ -183,17 +197,24 @@ async function renderCompare() {
   if (run !== cmpRun) return;
   if (!res) { drawCompare(kind, '<p class="ht-empty">거래일이 이틀 넘게 쌓이면 비교합니다</p>'); return; }
   const name = OWN_NAME[kind], noIndex = res.spx === null && res.kospi === null;
-  const vs = [res.vsSpx === null ? '' : `S&P500보다 <b class="${tone(res.vsSpx)}">${pp(res.vsSpx)}</b>`, res.vsKospi === null ? '' : `코스피보다 <b class="${tone(res.vsKospi)}">${pp(res.vsKospi)}</b>`].filter(Boolean).join(' · ');
-  // 2026-11-27 보완 2: 기간 줄은 날짜만 보이고, 기준(현금 포함 여부 · 원화)과 '그 뒤만 비교' 같은 메모는 ⓘ 안에 둔다('가상 돈'·'실제 아님'은 뺌).
-  const basis = kind === 'paper' ? '총자산(현금 포함)' : '현금 제외';
-  const metaTip = [`${basis} · 원화 기준 · ${months}개월 비교`, ...notes].join(String.fromCharCode(10));
+  // 2026-11-29: '보다 −0.1%p'(이중 부정처럼 읽힘) → '0.1%p 낮음/높음'. %p 뜻은 줄 끝 ⓘ.
+  const vs = [gapHtml('S&P500', res.vsSpx), gapHtml('코스피', res.vsKospi)].filter(Boolean).join(' · ');
+  // 2026-11-27 보완 2: 기간 줄은 날짜만 보이고, 기준과 '그 뒤만 비교' 같은 메모는 ⓘ 안에 둔다.
+  // 2026-11-29(fss-9 · maker-1): 이 칸은 시작일 대비, 계좌 띠 총 손익은 원금 대비라 ⓘ에 두 숫자를 함께 적는다(계산은 바꾸지 않음).
+  const pub = kind === 'paper' ? mockCached() : null;
+  const principal = Number.isFinite(pub?.principalKrw) && pub.principalKrw > 0 ? pub.principalKrw : null;
+  const vsPrincipal = principal && Number.isFinite(pub?.total) && pub.total > 0 ? (pub.total / principal - 1) * 100 : null;
+  const first = kind === 'paper' ? `시작일(${day(res.from)}) 총자산을 0%로 두고 같은 날짜의 지수와 견줍니다.` : `시작일(${day(res.from)}) 보유 주식 값을 0%로 두고 같은 날짜의 지수와 견줍니다.`;
+  const second = vsPrincipal === null ? '계좌 띠의 총 손익은 원금 대비라 숫자가 다를 수 있습니다.' : `계좌 띠의 총 손익은 원금(${wonShort(principal)}) 대비라 숫자가 다릅니다. 예: 원금 대비 ${pct1(vsPrincipal)} · ${day(res.from)} 대비 ${pct1(res.own)}.`;
+  const metaTip = [`${first} ${second}`, BASIS[kind === 'paper' ? 'paper' : 'hold'], ...notes].join(String.fromCharCode(10));
+  const seg = periodSeg(res.from, from, to);
   // 숫자 줄이 범례를 겸한다(선 모양 + 이름 + 기간 수익률). 지수 선이 없으면 그 칸은 '—'.
   const key = (k, has) => has ? keySvg(k) : '';
   const aria = `${summaryText({ months, from: res.from, to: res.to, values: [{ name, v: res.own }, ...(res.spx === null ? [] : [{ name: 'S&P500', v: res.spx }]), ...(res.kospi === null ? [] : [{ name: '코스피', v: res.kospi }])] })}. 세로축은 시작일 대비 %, 가로축은 날짜입니다. 왼쪽·오른쪽 화살표로 날짜별 값을 읽습니다.`;
-  drawCompare(kind, `<p class="ht-meta">기간 ${esc(day(res.from))} ~ ${esc(day(res.to))} ${tip(metaTip, '기준')}</p>
+  drawCompare(kind, `<p class="ht-meta">${esc(day(res.from))} ~ ${esc(day(res.to))} 같은 날짜로 비교 ${tip(metaTip, '기준')}</p>
     <p class="ht-nums"><span>${key('own', true)}${name} <b class="${tone(res.own)}">${pct1(res.own)}</b></span><span>${key('spx', res.spx !== null)}S&P500 <b class="${tone(res.spx)}">${pct1(res.spx)}</b></span><span>${key('kospi', res.kospi !== null)}코스피 <b class="${tone(res.kospi)}">${pct1(res.kospi)}</b></span></p>
-    <p class="ht-vs">${noIndex ? '지수 시세를 못 받아 내 계좌만 보여 줍니다' : vs}</p>
-    <div class="ht-chart" tabindex="0" role="img" aria-label="${esc(aria)}"></div><p class="cc-sr" aria-live="polite"></p>`);
+    <p class="ht-vs">${noIndex ? '지수 시세를 못 받아 내 계좌만 보여 줍니다' : `${vs} ${tip(TIP_PP, '%p 뜻')}`}</p>
+    <div class="ht-chart" tabindex="0" role="img" aria-label="${esc(aria)}"></div><p class="cc-sr" aria-live="polite"></p>`, seg);
   lastChart = { line: res.line, names: { own: LINE_NAME[kind], spx: 'S&P500', kospi: '코스피' }, w: 0, model: null, at: null };
   chartStyle();
   paintChart();
@@ -207,9 +228,23 @@ $id('ht-compare')?.addEventListener('click', e => {
 });
 
 // ── ② 오늘 시장 ──────────────────────────────────────────────
-const MARKET_TIP = 'AI 요약: 2026-11-27부터 멈춤.\n지수·환율: 네이버 증권 시세(늦을 수 있음). 미국 장이 끝났으면 간밤 종가입니다.\n기사에 많이 나온 이유: 국내·미국 장 마감 기사 제목·요약에 많이 나온 낱말을 센 것이며, 원인을 확인한 것은 아닙니다.\n평소보다 큰 움직임: 최근 60거래일 하루 움직임의 2배를 넘을 때 표시합니다.\n내 종목 소식: 3일 안 공시 · 평소의 2배 넘는 움직임 · 오늘 기사 2건 이상인 종목을 최대 3개 보여 줍니다.';
-const ISSUE_KEY = { '^KS11': 'KOSPI', '^KQ11': 'KOSDAQ', '^GSPC': 'SPX', '^IXIC': 'IXIC', 'KRW=X': 'USDKRW' }, LEVEL = { urgent: '긴급', caution: '주의' };
-const mk = { at: 0, data: null, failed: false, issues: null, issuesAt: 0, reasons: null, why: null, loading: null };
+// 2026-11-29(legal-6 · usability-9·12 · 초보용): 숫자(지수 등락 · 오른/내린 업종 수 · 환율)와 출처 링크만. 줄마다 '국내 11-27 마감'처럼 마감 날짜를 붙이고, 가져온 시각은 ⓘ 안에 둔다.
+const MARKET_TIP = '코스피는 한국 큰 회사들, 코스닥은 한국 중소·기술 회사들, S&P500은 미국 큰 회사 500곳, 나스닥은 미국 기술 회사들의 평균 주가(지수)입니다. 예: 코스피 +4.3%면 한국 큰 회사들이 평균 4.3% 올랐다는 뜻.\n평소보다 큰 움직임: 최근 60거래일(약 3개월) 하루 움직임의 2배를 넘은 날입니다.';
+const TIP_SECTOR = '업종은 같은 일을 하는 회사 묶음(은행·반도체 등)입니다. 예: 오른 73 · 내린 6이면 오늘 73개 묶음은 평균이 올랐다는 뜻.';
+const TIP_MINE = '3일 안에 공시가 나왔거나, 평소의 2배 넘게 움직였거나, 오늘 기사가 2건 넘는 종목을 3개까지 보여 줍니다.';
+const SRC_URL = 'https://m.stock.naver.com/';
+const ISSUE_KEY = { '^KS11': 'KOSPI', '^KQ11': 'KOSDAQ', '^GSPC': 'SPX', '^IXIC': 'IXIC', 'KRW=X': 'USDKRW' };
+const mk = { at: 0, data: null, failed: false, issues: null, issuesAt: 0, loading: null };
+// 다가오는 일정(결정 74): 공개 파일 하나를 30분에 한 번 읽는다. 종목 코드·보유를 보내지 않는다.
+const TIP_UPCOMING = '금리 결정(미국 FOMC·한국은행), 미국 물가·고용 지표, 후보 종목의 실적 발표, 휴장일·만기일처럼 날짜가 정해진 일정입니다. AI(Claude)가 공개 일정 페이지에서 모았고, 날짜·시각은 바뀔 수 있습니다. 시각은 한국 시간. 제목을 누르면 출처가 열립니다.';
+const up = { at: 0, doc: null };
+async function loadUpcoming() { if (up.at && Date.now() - up.at < 30 * 60e3) return; up.at = Date.now(); try { up.doc = await getJson('/data/upcoming-events.json'); } catch { up.doc = null; } }
+function upcomingBlock() {
+  const items = upcoming(up.doc, today(), { days: 14, max: 6 }); if (!items.length) return '';
+  const got = up.doc?.asOf ? stamp(up.doc.asOf) : '';
+  return `<div class="ht-mine ht-upcoming"><h4>다가오는 일정 ${tip(`${TIP_UPCOMING}${got ? `\n${got} 갱신` : ''}`)}</h4><ul class="ht-lines">${items.map(e => `<li><span class="ht-k">${esc(dateLabel(e))}</span> ${link(e.url, e.title)}${e.confirmed ? '' : ' <small>예정 · 미확정</small>'}</li>`).join('')}</ul></div>`;
+}
+const closeLabel = (where, x) => x?.open ? `${where} 장중` : x?.at ? `${where} ${day(String(x.at).slice(0, 10))} 마감` : where;
 const fxText = v => Number.isFinite(v) ? `${v.toLocaleString('ko-KR', { maximumFractionDigits: 1 })}원` : '—';
 
 async function loadMarket(force = false) {
@@ -217,16 +252,14 @@ async function loadMarket(force = false) {
   if (!force && mk.at && Date.now() - mk.at < 5 * 60e3) { drawMarket(); return; }
   mk.loading = (async () => {
     const wantIssues = !mk.issues || Date.now() - mk.issuesAt > 5 * 60e3;
-    const [ov, iss, rs, why] = await Promise.allSettled([
-      getJson(`/api/market-overview?market=KOSPI&part=index&t=${Math.floor(Date.now() / 60e3)}`),
-      wantIssues ? getJson('/api/issues?file=latest') : Promise.resolve(mk.issues),
-      marketReasonsBoth(),
-      getJson(`/data/market-why.json?v=${Math.floor(Date.now() / 600e3)}`) // AI 요약(없으면 실패 → 낱말 세기)
+    // 2026-11-29: 업종 수가 필요해 part=index 대신 전체 응답(서버 45초 캐시 · 시장 화면과 같은 캐시)을 받는다. 장 마감 기사(/api/news)·AI 요약 파일은 더 받지 않는다.
+    const [ov, iss] = await Promise.allSettled([
+      getJson(`/api/market-overview?market=KOSPI&t=${Math.floor(Date.now() / 60e3)}`),
+      wantIssues ? getJson('/api/issues?file=latest') : Promise.resolve(mk.issues), // '평소보다 큰 움직임' 판정(z)만 쓴다
+      loadUpcoming() // 다가오는 일정 파일(없으면 칸을 안 그림)
     ]);
     if (ov.status === 'fulfilled') { mk.data = ov.value; mk.failed = false; } else mk.failed = true;
     if (iss.status === 'fulfilled' && wantIssues) { mk.issues = iss.value; mk.issuesAt = Date.now(); }
-    if (rs.status === 'fulfilled') mk.reasons = rs.value;
-    if (why.status === 'fulfilled') mk.why = why.value;
     mk.at = Date.now();
     drawMarket();
   })().finally(() => { mk.loading = null; });
@@ -244,41 +277,29 @@ function indexLine() {
   const ix = Object.fromEntries(d.indices.map(x => [x.key, x])), big = bigMoves();
   const one = (key, label) => { const x = ix[key]; return x ? `<span class="ht-ix">${label} <b class="${tone(x.pct)}">${pct1(x.pct)}</b>${big.has(key) ? '<span class="ht-big">평소보다 큰 움직임</span>' : ''}</span>` : ''; };
   const kr = [one('KOSPI', '코스피'), one('KOSDAQ', '코스닥')].filter(Boolean).join(' · ');
-  const usDate = String(ix.SPX?.at || ix.IXIC?.at || '').slice(0, 10), usOpen = ix.SPX?.open || ix.IXIC?.open;
-  const usLabel = usOpen ? '미국 장중' : usDate && daysBetween(usDate, today()) <= 1 ? `간밤(${day(usDate)})` : usDate ? `${day(usDate)} 마감` : '미국';
   const us = [one('SPX', 'S&P500'), one('IXIC', '나스닥')].filter(Boolean).join(' · ');
   const f = ix.USDKRW;
-  return [kr ? `<li>${kr} <small class="ht-sub-i">${ix.KOSPI?.open ? '장중' : '장 마감'}</small></li>` : '',
-    us ? `<li><span class="ht-k">${usLabel}</span> ${us}</li>` : '',
+  // 업종: 전체 응답의 sectors(업종별 평균 등락)에서 오른·내린 묶음 수만 센다.
+  const sec = Array.isArray(d.sectors) ? d.sectors.filter(s => Number.isFinite(s?.pct)) : [];
+  const up = sec.filter(s => s.pct > 0).length, down = sec.filter(s => s.pct < 0).length;
+  return [kr ? `<li><span class="ht-k">${closeLabel('국내', ix.KOSPI || ix.KOSDAQ)}</span> ${kr}</li>` : '',
+    sec.length ? `<li><span class="ht-k">국내 업종${tip(TIP_SECTOR)}</span> 오른 <b class="up">${up}</b> · 내린 <b class="down">${down}</b></li>` : '',
+    us ? `<li><span class="ht-k">${closeLabel('미국', ix.SPX || ix.IXIC)}</span> ${us}</li>` : '',
     f ? `<li>달러 환율 <b>${fxText(f.price)}</b> <small class="${tone(f.pct)}">${pct1(f.pct)}</small>${big.has('USDKRW') ? '<span class="ht-big">평소보다 큰 움직임</span>' : ''}</li>` : ''].join('');
 }
-function reasonsLines() {
-  const r = mk.reasons; if (!r && !mk.why) return '<li class="ht-empty">장 마감 기사 확인 중…</li>';
-  const row = (label, x) => {
-    if (!x) return '';
-    if (x.error) return `<li><span class="ht-k">${label}</span> 기사를 불러오지 못했습니다</li>`;
-    if (!x.available) return ''; // 2026-11-27: 기사 없음 줄은 보이지 않게(정보 없는 문장 · 사용자 지시)
-    const top = (x.themes || []).filter(t => t.count >= 1).slice(0, 2).map(t => t.label), a = x.articles?.[0];
-    return `<li><span class="ht-k">${label}</span> ${top.length ? `기사에 많이 나온 이유: <b>${esc(top.join(', '))}</b>` : '기사에서 뚜렷한 이유 낱말을 못 찾았습니다'}${a && safeUrl(a.link) ? ` · ${link(a.link, '첫 기사')}` : ''}</li>`;
-  };
-  // AI 요약(2026-11-26): 30시간 안 · 출처 붙은 이유가 있을 때만. 이유마다 첫 기사 하나만 건다.
-  const ai = s => { const e = mk.why?.[s]; return e?.headline && e.reasons?.length && Date.now() - Date.parse(e.at || mk.why.generatedAt || 0) < 30 * 3600e3 ? e : null; };
-  const aiRow = (label, e) => `<li><span class="ht-k">${label}</span> <b>${esc(e.headline)}</b> <small class="ht-ai">AI 요약${e.date ? ` · ${esc(day(e.date))}` : ''}</small><ul class="ht-why">${e.reasons.slice(0, 3).map(x => `<li>${esc(x.text)}${x.links?.[0] && safeUrl(x.links[0].url) ? ` · ${link(x.links[0].url, x.links[0].host || '기사')}` : ''}</li>`).join('')}</ul></li>`;
-  const hot = (mk.issues?.issues || []).find(i => LEVEL[i?.assess?.level] && Date.now() - Date.parse(i.lastSeen || i.firstSeen) < 6 * 3600e3);
-  return (ai('KR') ? aiRow('국내', ai('KR')) : row('국내', r?.KR)) + (ai('US') ? aiRow('미국', ai('US')) : row('미국', r?.US)) + (hot ? `<li><span class="ht-level l-${esc(hot.assess.level)}">${LEVEL[hot.assess.level]}</span> ${link(hot.links?.[0]?.link, clip(hot.title, 60))}</li>` : '');
-}
 function mineBlock() {
-  const snap = homeSnapshot(), head = '<h4>내 종목 소식</h4>';
+  const snap = homeSnapshot(), head = `<h4>내 종목 소식 ${tip(TIP_MINE)}</h4>`;
   if (!snap) return `<div class="ht-mine">${head}<p class="ht-empty">계좌를 연결하면 내 종목 소식이 보입니다</p></div>`;
   const positions = snap.positions || []; if (!positions.length) return `<div class="ht-mine">${head}<p class="ht-empty">보유 종목이 없습니다</p></div>`;
   const briefs = homeBriefs(), items = pickNews(positions, briefs, today()), pending = positions.some(p => !briefs.has(p.symbol));
   if (!items.length) return `<div class="ht-mine">${head}<p class="ht-empty">${pending ? '내 종목 소식 확인 중…' : '내 종목: 오늘 공시·큰 움직임 없음'}</p></div>`;
-  return `<div class="ht-mine">${head}<ul class="ht-lines">${items.map(x => `<li><button type="button" class="ht-name" data-open-stock="${esc(x.symbol)}">${esc(x.name)}</button> <b class="${tone(x.day)}">${pct1(x.day)}</b>${x.big ? ` · 평소보다 큰 폭${Number.isFinite(x.typical) ? `(평소 ±${x.typical}%)` : ''}` : ''}${x.disc ? ` · 공시 ${link(x.disc.link, `「${clip(x.disc.title)}」`)}` : x.news ? ` · 오늘 기사 ${x.news.count}건 ${link(x.news.first.link, `「${clip(x.news.first.title)}」`)}` : ''}</li>`).join('')}</ul></div>`;
+  return `<div class="ht-mine">${head}<ul class="ht-lines">${items.map(x => `<li><button type="button" class="ht-name" data-open-stock="${esc(x.symbol)}">${esc(x.name)}</button> <b class="${tone(x.day)}">${pct1(x.day)}</b>${x.big ? ` · 평소보다 큰 폭${Number.isFinite(x.typical) ? `(평소 ±${x.typical}%)` : ''}` : ''}${x.disc ? ` · 공시 ${link(x.disc.link, `「${clip(x.disc.title)}」`)}` : x.news && safeUrl(x.news.first?.link) ? ` · ${link(x.news.first.link, '오늘 기사')}` : ''}</li>`).join('')}</ul></div>`; // 2026-11-29: 뉴스 검색 결과의 기사 제목·건수는 보이지 않고 원문 링크만(legal-6). 공시(DART) 제목은 그대로.
 }
 function drawMarket() {
   const el = $id('ht-market'); if (!el) return;
-  const when = mk.data?.asOf ? `<span class="ht-when">${esc(stamp(mk.data.asOf))} 기준</span>` : '';
-  el.innerHTML = `<header><h3>오늘 시장 ${tip(MARKET_TIP)}</h3>${when}</header><ul class="ht-lines">${indexLine()}${reasonsLines()}</ul>${mineBlock()}`;
+  const got = mk.data?.asOf ? stamp(mk.data.asOf) : '';
+  const tipText = `${MARKET_TIP}\n시세: 네이버 증권${got ? ` · ${got} 가져옴` : ''} · 늦을 수 있음 · AI 요약은 11-27부터 멈춤`;
+  el.innerHTML = `<header><h3>오늘 시장 ${tip(tipText)}</h3><span class="ht-when">${link(SRC_URL, '네이버 증권')}</span></header><ul class="ht-lines">${indexLine()}</ul>${mineBlock()}${upcomingBlock()}`;
 }
 $id('ht-market')?.addEventListener('click', e => { const b = e.target.closest?.('[data-open-stock]'); if (b) window.dispatchEvent(new CustomEvent('teamquant:open-stock', { detail: { symbol: b.dataset.openStock } })); });
 

@@ -95,3 +95,17 @@ test('결정 63: 가져오기 파일 검사 — HTML 이 든 수량 · 숫자 cr
   assert.throws(() => validateAccount({ ...ok, orders: [null] }), /주문/);
   assert.throws(() => validateAccount({ ...ok, orders: [{ ...ok.orders[0], fill: { ...ok.orders[0].fill, qty: '<i>' } }] }), /체결/);
 });
+
+// 2026-11-29(feature-1 · maker-6): 규칙 화면은 예시 자산이면 'teamQuantRules:<세션>:demo' 에 저장하는데 가상계좌는 예전 키만 읽었다.
+import { pickSavedRules } from '../lib/virtual-account.js';
+import { readFileSync as readSrc } from 'node:fs';
+test('pickSavedRules: 두 키(내 계좌 · 예시 자산) 중 가장 최근에 저장한 규칙·계획을 쓴다 · 예전 키만 있어도 읽는다', () => {
+  const real = { rules: { dailyLoss: 3 }, plan: { '005930': { pct: 20 } }, savedAt: '2026-11-20T00:00:00Z' };
+  const demo = { rules: { dailyLoss: 1.5, maxSingle: 20 }, plan: { NVDA: { pct: 15, currency: 'USD' } }, savedAt: '2026-11-28T00:00:00Z' };
+  const a = pickSavedRules([real, demo]); assert.equal(a.rules.dailyLoss, 1.5); assert.equal(a.rules.maxSingle, 20); assert.deepEqual(Object.keys(a.plan), ['NVDA']);
+  const b = pickSavedRules([real, null]); assert.equal(b.rules.dailyLoss, 3); assert.deepEqual(Object.keys(b.plan), ['005930']);
+  const c = pickSavedRules([null, null]); assert.equal(c.rules.dailyLoss, 2.5); assert.equal(c.plan, null);
+  const d = pickSavedRules([{ rules: { dailyLoss: 2 }, plan: {}, savedAt: '2026-11-29T00:00:00Z' }]); assert.equal(d.rules.dailyLoss, 2); assert.equal(d.plan, null, '빈 계획은 팀 기본 계획으로');
+  const src = readSrc(new URL('../virtual-ui.js', import.meta.url), 'utf8');
+  assert.match(src, /teamQuantRules:\$\{session\(\)\}:demo/, '가상계좌가 예시 자산 키도 읽는다');
+});

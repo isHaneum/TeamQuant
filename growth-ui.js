@@ -23,8 +23,8 @@ get('growth-outlook').then(o => { O = o; if (!O) return failed(); head(); render
 function head() {
   if (!O) return;
   const asOf = Object.values(O.companies)[0]?.asOf, n = Object.values(O.companies).reduce((a, c) => (a[c.market] = (a[c.market] || 0) + 1, a), {}), total = Object.keys(O.companies).length;
-  $('#gr-tip').innerHTML = tip(`비교 기업 ${total}개(한국 ${n.KR ?? 0} · 미국 ${n.US ?? 0}) 중 다음 1년 매출 성장 순위입니다(${md(asOf)} 기준). 주가가 오른다는 뜻이 아니며 이 순위로 사고팔지 않습니다(과거 테스트에서 효과 없음).`);
-  $('#gr-sub').textContent = `${md(asOf)} 기준 · 매매 신호 아님 · 비교 기업 ${total}개 안의 순위`;
+  $('#gr-tip').innerHTML = tip(`비교 기업 ${total}개(한국 ${n.KR ?? 0} · 미국 ${n.US ?? 0}) 중 다음 1년 매출 성장 순위입니다(${md(asOf)} 기준). 예상치라 참고만 하고, 과거 시험에서 효과가 없어 주문에 쓰지 않습니다.`);
+  $('#gr-sub').textContent = `${md(asOf)} 기준 · 참고 · 주문에 쓰지 않음 · 비교 기업 ${total}개 안의 순위`;
 }
 function render() {
   if (!O) return;

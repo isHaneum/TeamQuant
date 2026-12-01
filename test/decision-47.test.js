@@ -38,3 +38,20 @@ test('주문 보호(order-guard): capExempt 주문은 한 종목 비중 검사�
   const ok = checkOrder({ ...base, capExempt: true }, ctx); assert.equal(ok.ok, true, ok.blocks.join(' | '));
   assert.match(checkOrder({ ...base, capExempt: true }, { ...ctx, killSwitch: true }).blocks.join(), /전체 정지/);
 });
+
+// 2026-11-29(design-2 · feature-3 · maker-2): 홈 점검이 핵심 지수(SPY)에도 200일선을 적용해 '규칙 비중 0%' ✕를 띄웠다.
+// 팀 계획의 핵심·위성 역할(또는 capExempt) 종목은 200일선을 쓰지 않는다 — 엔진(paper-live)·가상계좌(decide)와 같은 판단.
+import { trendExemptOf, multOf } from '../lib/core-rules.js';
+import { readFileSync } from 'node:fs';
+test('200일선 예외: 계획 역할 core·satellite 또는 capExempt 이면 쓰지 않고, 홈 점검(core-ui)도 그 판단을 넘긴다', () => {
+  assert.equal(trendExemptOf({ pct: 29.2, role: 'core' }), true); assert.equal(trendExemptOf({ pct: 5, role: 'satellite' }), true); assert.equal(trendExemptOf({ pct: 10, capExempt: true }), true);
+  assert.equal(trendExemptOf({ pct: 10 }), false); assert.equal(trendExemptOf({ pct: 3, role: 'hypothesis' }), false); assert.equal(trendExemptOf(10), false); assert.equal(trendExemptOf(undefined), false);
+  const below = { ok: true, vol: 0.15, above200: false }, plan = { SPY: { pct: 29.2, role: 'core', capExempt: true }, QQQ: { pct: 10 } };
+  assert.equal(multOf({ ...below, trendApplies: !trendExemptOf(plan.QQQ) }, DEFAULT_RULES), 0, '계획 밖 지수 상품은 200일선 아래면 0');
+  assert.equal(multOf({ ...below, trendApplies: !trendExemptOf(plan.SPY) }, DEFAULT_RULES), 1, '핵심 지수는 200일선 아래여도 목표 그대로');
+  const e = evaluate({ positions: [{ symbol: 'SPY', name: 'S&P500 ETF', currency: 'USD', valueKrw: 29_200_000 }], cashKrw: 70_800_000, rules: DEFAULT_RULES, plan, risk: { SPY: { ...below, trendApplies: !trendExemptOf(plan.SPY) } }, trades30: 0 });
+  assert.equal(e.checks.find(c => c.id === 'volTarget').ok, true, 'SPY 목표 29.2% 그대로 → ✕ 없음');
+  const src = readFileSync(new URL('../core-ui.js', import.meta.url), 'utf8');
+  assert.match(src, /trendUS: isIndexEtf\(p\) && !trendExemptOf\(plan\[p\.symbol\]\)/, '홈 점검이 계획 역할을 본다');
+  assert.match(src, /\.\.\.\(v\.role \? \{ role: v\.role \} : \{\}\)/, '팀 계획을 읽을 때 role·capExempt 를 버리지 않는다');
+});

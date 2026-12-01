@@ -229,3 +229,45 @@ test('헤드라인 비교선(엔진): 기준선에 계획의 국가 비중·현�
   // 기준선이 없으면 benchmark 는 null(아직 운용을 정하지 않음)
   assert.equal((await createPaperLive({ client: b.client, store: createLedgerStore(tmp()), readMarket: rm, now: () => t }).status()).benchmark, null);
 });
+
+// 2026-11-29(fss-8 · feature-8 · profit-8): 재조정 묶음이 30일 매매 상한을 건너뛰던 결함. 묶음은 1회로 세되 상한은 지킨다. 급한 상태에서 위험을 줄이는 매도만 '상한 예외'로 나가고 기록된다.
+const seedFill = (pl, t, symbol = '035420') => pl._ledger().orders.push({ key: 'seed', at: new Date(t - 864e5).toISOString(), symbol, name: symbol, market: 'KR', currency: 'KRW', side: 'BUY', qty: 1, price: 100000, amountKrw: 100000, why: 'seed', batch: null, status: 'filled', odno: '9001', orgno: '', filledQty: 1, remaining: 0, avgPrice: 100000 });
+test('재조정 묶음도 30일 매매 상한을 지킨다: 상한을 채웠으면 묶음 전체가 막히고, 상한까지 1회 남았으면 묶음(1회)은 나간다', async () => {
+  const b = fakeBroker({ cash: 50_000_000 }); const pl = createPaperLive({ client: b.client, store: createLedgerStore(tmp()), readMarket, now: kstMonday1030, limits: { maxOrderKrw: 20_000_000, maxDailyKrw: 60_000_000 } });
+  seedFill(pl, kstMonday1030()); const plan = { '005930': { pct: 10 }, '000660': { pct: 10 } };
+  const full = await pl.preview({ rules: { ...rules, maxTrades30: 1 }, plan, rebalance: true });
+  assert.equal(full.trades30, 1); assert.ok(full.items.length >= 2 && full.items.every(i => !i.ok && i.blocks.some(t => /30일 매매 횟수/.test(t))), JSON.stringify(full.items.map(i => i.blocks)));
+  const room = await pl.preview({ rules: { ...rules, maxTrades30: 2 }, plan, rebalance: true });
+  assert.ok(room.items.every(i => !i.blocks.some(t => /30일 매매 횟수/.test(t))), '묶음 안 주문끼리는 세지 않음(묶음 = 1회): ' + JSON.stringify(room.items.map(i => i.blocks)));
+});
+test('급한 상태(한 종목 상한 1.2배 초과)의 위험 줄이는 매도는 상한을 넘어도 나가되 상한 예외로 표시·기록되고, 같은 묶음의 매수는 막힌다', async () => {
+  const pos = [{ symbol: '005930', name: '삼성전자', currency: 'KRW', market: 'KR', qty: 400, valueKrw: 44_000_000, value: 44_000_000, price: 110000 }];
+  const b = fakeBroker({ cash: 50_000_000, positions: pos, prices: { KR: 110000, US: 180 } }); const pl = createPaperLive({ client: b.client, store: createLedgerStore(tmp()), readMarket, now: kstMonday1030, limits: { maxOrderKrw: 60_000_000, maxDailyKrw: 100_000_000 } });
+  seedFill(pl, kstMonday1030()); const args = { rules: { ...rules, maxTrades30: 1 }, plan: { '005930': { pct: 10 }, '000660': { pct: 10 } }, rebalance: true };
+  const pv = await pl.preview(args); assert.ok(pv.evaluation.urgent, '46.8% > 25%×1.2 → 급함');
+  const sell = pv.items.find(i => i.symbol === '005930' && i.side === 'SELL'), buy = pv.items.find(i => i.side === 'BUY');
+  assert.ok(sell && sell.ok && sell.capException && sell.warnings.some(w => /상한 예외/.test(w)), JSON.stringify(sell));
+  assert.ok(buy && !buy.ok && buy.blocks.some(t => /30일 매매 횟수/.test(t)), '매수는 예외 아님: ' + JSON.stringify(buy));
+  const r = await pl.run(args); const sent = r.sent.find(o => o.symbol === '005930');
+  assert.ok(sent && sent.capException === true, '주문 기록에 상한 예외'); assert.equal(pl._ledger().runs.at(-1).capExceptions, 1);
+  assert.equal((await pl.status()).activity30.capExceptions, 1);
+});
+// 2026-11-29(feature-2): 운용을 시작한 계좌의 첫 규칙 저장이 28일 잠금 밖이라 운용 2주 차에 레버리지 금지를 풀 수 있었던 결함.
+test('첫 규칙 저장: 운용을 시작한 계좌는 기본 규칙에서 바꾸는 첫 저장도 이유가 있어야 하고 28일 잠금이 운용 시작일부터 걸린다 · 기본값 그대로는 통과', async () => {
+  let t = kstMonday1030(); const t0 = t, b = fakeBroker({ cash: 50_000_000 });
+  const pl = createPaperLive({ client: b.client, store: createLedgerStore(tmp()), readMarket, now: () => t, prefsCooldownDays: 28, limits: { maxOrderKrw: 20_000_000, maxDailyKrw: 60_000_000 } });
+  const r = await pl.run({ rules, plan: { '005930': { pct: 10 } } }); assert.ok(r.sent.length >= 1);
+  assert.equal((await pl.status()).prefsNextChangeAt, new Date(t0 + 28 * 864e5).toISOString(), '아직 저장 전이어도 다음 변경 가능일은 운용 시작 + 28일');
+  t = t0 + 14 * 864e5;
+  assert.throws(() => pl.setPrefs({ rules: { noLeverage: false }, cadence: 'weekly', reason: '3배 상품 시험' }), e => e.code === 'prefs_locked');
+  assert.equal(pl._ledger().prefs, null, '막힌 저장은 아무것도 바꾸지 않음');
+  t = t0 + 29 * 864e5;
+  assert.throws(() => pl.setPrefs({ rules: { noLeverage: false }, cadence: 'weekly' }), /이유/);
+  const p = pl.setPrefs({ rules: { noLeverage: false }, cadence: 'weekly', reason: '3배 상품 시험' }); assert.deepEqual(p.changed, ['noLeverage']);
+  const h = (await pl.status()).prefsHistory.at(-1); assert.equal(h.before.defaults, true); assert.equal(h.reason, '3배 상품 시험');
+  t += 864e5; assert.throws(() => pl.setPrefs({ rules: { noLeverage: true }, cadence: 'weekly', reason: '되돌림' }), e => e.code === 'prefs_locked', '첫 저장이 잠금을 시작');
+  // 다른 운용 계좌: 기본값 그대로 첫 저장은 이유 없이 통과하고 잠금 기준은 운용 시작일 그대로
+  let u = kstMonday1030(); const b2 = fakeBroker({ cash: 50_000_000 }); const pl2 = createPaperLive({ client: b2.client, store: createLedgerStore(tmp()), readMarket, now: () => u, prefsCooldownDays: 28, limits: { maxOrderKrw: 20_000_000, maxDailyKrw: 60_000_000 } });
+  await pl2.run({ rules, plan: { '005930': { pct: 10 } } }); u += 3 * 864e5;
+  const q = pl2.setPrefs({ rules: {}, cadence: 'weekly' }); assert.deepEqual(q.changed, ['init']); assert.equal(pl2._ledger().prefs.savedAt, new Date(kstMonday1030()).toISOString());
+});
