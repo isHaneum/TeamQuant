@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-01T04:38:44.544Z",
+ "updatedAt": "2026-12-01T04:52:47.386Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,12 +10,11 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 5332.23,
-   "change": 2.13,
+   "last": 5334.240234375,
+   "change": 2.17,
    "z": 0.7,
    "sd": 3.2075933826700123,
-   "source": "네이버 현재가",
-   "live": true,
+   "source": "Yahoo",
    "checked": true
   },
   {
@@ -24,12 +23,11 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 742.42,
-   "change": 0.8,
-   "z": 0.3,
+   "last": 741.97998046875,
+   "change": 0.74,
+   "z": 0.2,
    "sd": 3.116907846899659,
-   "source": "네이버 현재가",
-   "live": true,
+   "source": "Yahoo",
    "checked": true
   },
   {
@@ -64,8 +62,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 1324.780029296875,
-   "change": -0.5,
+   "last": 1324.52001953125,
+   "change": -0.52,
    "z": -0.8,
    "sd": 0.6183443835846721,
    "source": "Yahoo"
@@ -76,8 +74,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 83.58000183105469,
-   "change": 1.43,
+   "last": 83.6500015258789,
+   "change": 1.52,
    "z": 0.5,
    "sd": 2.869638935464781,
    "source": "Yahoo"
@@ -88,9 +86,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-11-30",
-   "last": 3658.199951171875,
-   "change": -0.21,
-   "z": -0.1,
+   "last": 3666.39990234375,
+   "change": 0.02,
+   "z": 0,
    "sd": 1.5572055044340627,
    "source": "Yahoo"
   },
@@ -121,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": 0.3,
+  "war": 0.2,
   "politics": -0.2,
-  "rates": 0.9,
-  "trade": 0.1,
+  "rates": 0.8,
+  "trade": 0,
   "fx": 1.7,
   "energy": -0.5,
   "market": 0.1,
   "credit": 0,
   "disaster": 0.4,
-  "policy": -0.2
+  "policy": -0.4
  },
  "rates": {
   "war": {
-   "rate": 1.6,
+   "rate": 1.4,
    "saturated": 0,
    "queries": 3
   },
@@ -144,12 +142,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 4.3,
+   "rate": 4.2,
    "saturated": 1,
    "queries": 3
   },
   "trade": {
-   "rate": 4.2,
+   "rate": 4,
    "saturated": 1,
    "queries": 2
   },
@@ -164,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 3.2,
+   "rate": 3.1,
    "saturated": 1,
    "queries": 3
   },
@@ -179,7 +177,7 @@
    "queries": 1
   },
   "policy": {
-   "rate": 1.3,
+   "rate": 1,
    "saturated": 0,
    "queries": 1
   }
@@ -217,20 +215,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 38,
-    "spike": 0.9,
+    "score": 37,
+    "spike": 0.8,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.5,
+     "change": -0.52,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-01"
     },
     "why": [
      "큰 사건 단어 '관세 폭탄'",
-     "달러 환율 −0.5%"
+     "달러 환율 −0.52%"
     ]
    }
   },
@@ -238,14 +236,20 @@
    "id": "1kzfchh",
    "title": "증안펀드에 외국인 '사자'…5,200선 회복",
    "firstSeen": "2026-11-30T20:42:00.000Z",
-   "lastSeen": "2026-12-01T04:20:00.000Z",
-   "count": 9,
-   "sources": 9,
+   "lastSeen": "2026-12-01T04:42:00.000Z",
+   "count": 10,
+   "sources": 10,
    "topics": [
     "fx"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "코스피, 2주 만에 5300선 탈환…외국인 매수세에 반도체주 강세",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324091",
+     "host": "ppss.kr",
+     "at": "2026-12-01T04:42:00.000Z"
+    },
     {
      "title": "코스피, 2.5% 강세 5300선 탈환…외국인 사흘째 ‘순매수’",
      "link": "https://www.g-enews.com/view.php?ud=202612011309247284923c501012_1",
@@ -263,30 +267,81 @@
      "link": "https://www.ajunews.com/view/20261201130933966",
      "host": "ajunews.com",
      "at": "2026-12-01T04:14:00.000Z"
-    },
-    {
-     "title": "[장중시황] 코스피, 외국인 매수에 2.75% 상승…5360선 올라서",
-     "link": "https://www.viva100.com/article/20261201500725",
-     "host": "viva100.com",
-     "at": "2026-12-01T02:42:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
+    "score": 34,
     "spike": 1.7,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.5,
+     "change": -0.52,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-01"
     },
     "why": [
-     "달러 환율 −0.5%"
+     "달러 환율 −0.52%"
+    ]
+   }
+  },
+  {
+   "id": "w8tsmf",
+   "title": "환율 1320원대로 하락…국내증시 급등·월말 달러 매도",
+   "firstSeen": "2026-11-30T05:35:00.000Z",
+   "lastSeen": "2026-12-01T04:46:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "원·달러 환율 1320원대 중반 등락",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084964",
+     "host": "newsclaim.co.kr",
+     "at": "2026-12-01T04:46:00.000Z"
+    },
+    {
+     "title": "환율, 1320원대 초중반으로 하락…국내 증시 반등에 강달러 압력 상쇄",
+     "link": "https://www.news2day.co.kr/article/20261201500071",
+     "host": "news2day.co.kr",
+     "at": "2026-12-01T01:06:00.000Z"
+    },
+    {
+     "title": "원·달러 환율, 1320원대서 숨 고르기…위험자산 선호 회복",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155273",
+     "host": "ziksir.com",
+     "at": "2026-12-01T00:52:00.000Z"
+    },
+    {
+     "title": "[위클리오늘] 코스피 5200선 상승 출발···원·달러 환율 1320원대",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804074",
+     "host": "weeklytoday.com",
+     "at": "2026-12-01T00:50:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 1.7,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.52,
+     "unit": "%",
+     "z": -0.8,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "달러 환율 −0.52%"
     ]
    }
   },
@@ -320,71 +375,14 @@
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 2.13,
+     "change": 2.17,
      "unit": "%",
      "z": 0.7,
      "date": "2026-12-01"
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "코스피 +2.13%"
-    ]
-   }
-  },
-  {
-   "id": "w8tsmf",
-   "title": "환율 1320원대로 하락…국내증시 급등·월말 달러 매도",
-   "firstSeen": "2026-11-30T05:35:00.000Z",
-   "lastSeen": "2026-12-01T01:06:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "환율, 1320원대 초중반으로 하락…국내 증시 반등에 강달러 압력 상쇄",
-     "link": "https://www.news2day.co.kr/article/20261201500071",
-     "host": "news2day.co.kr",
-     "at": "2026-12-01T01:06:00.000Z"
-    },
-    {
-     "title": "원·달러 환율, 1320원대서 숨 고르기…위험자산 선호 회복",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=155273",
-     "host": "ziksir.com",
-     "at": "2026-12-01T00:52:00.000Z"
-    },
-    {
-     "title": "[위클리오늘] 코스피 5200선 상승 출발···원·달러 환율 1320원대",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804074",
-     "host": "weeklytoday.com",
-     "at": "2026-12-01T00:50:00.000Z"
-    },
-    {
-     "title": "환율 1320원대로 하락…국내증시 급등·월말 달러 매도",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02689606645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-11-30T05:35:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 26,
-    "spike": 1.7,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.5,
-     "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "달러 환율 −0.5%"
+     "코스피 +2.17%"
     ]
    }
   },
@@ -430,76 +428,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 25,
-    "spike": 0.9,
+    "score": 24,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.5,
+     "change": -0.52,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-01"
     },
     "why": [
-     "달러 환율 −0.5%"
-    ]
-   }
-  },
-  {
-   "id": "1gs3ovy",
-   "title": "이 대통령 \"고금리 파장 최소화할 대책 강구\"…한은 기준금리 3.25% 인상",
-   "firstSeen": "2026-12-01T01:35:00.000Z",
-   "lastSeen": "2026-12-01T03:48:00.000Z",
-   "count": 8,
-   "sources": 8,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "李대통령, 한은 기준금리인상 조치에 \"불가피... 고금리 파장 최소화할...",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612011245591446b3279dfb36_12",
-     "host": "lawissue.co.kr",
-     "at": "2026-12-01T03:48:00.000Z"
-    },
-    {
-     "title": "기준금리 3.25% 시대…李, 고금리發 내수 위축에 \"과감한 대책 강구\"",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430817",
-     "host": "daily.hankooki.com",
-     "at": "2026-12-01T03:24:00.000Z"
-    },
-    {
-     "title": "또 오른 금리에…李 \"고금리 파장 최소화할 대책 강구\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/01/2026120190140.html",
-     "host": "news.tvchosun.com",
-     "at": "2026-12-01T02:43:00.000Z"
-    },
-    {
-     "title": "李대통령 \"고금리의 부정적 파장 최소화할 과감한 대책 강구\"",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395826",
-     "host": "sisajournal.com",
-     "at": "2026-12-01T02:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 25,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.5,
-     "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "달러 환율 −0.5%"
+     "달러 환율 −0.52%"
     ]
    }
   },
@@ -551,13 +492,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.5,
+     "change": -0.52,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-01"
     },
     "why": [
-     "달러 환율 −0.5%"
+     "달러 환율 −0.52%"
     ]
    }
   },
@@ -602,13 +543,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.5,
+     "change": -0.52,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-01"
     },
     "why": [
-     "달러 환율 −0.5%"
+     "달러 환율 −0.52%"
     ]
    }
   },
@@ -652,13 +593,70 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.5,
+     "change": -0.52,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-01"
     },
     "why": [
-     "달러 환율 −0.5%"
+     "달러 환율 −0.52%"
+    ]
+   }
+  },
+  {
+   "id": "1gs3ovy",
+   "title": "李 대통령 \"고금리 대책 적극 강구…강력범죄 대응 체계 강화\"",
+   "firstSeen": "2026-12-01T01:35:00.000Z",
+   "lastSeen": "2026-12-01T03:48:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "李대통령, 한은 기준금리인상 조치에 \"불가피... 고금리 파장 최소화할...",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612011245591446b3279dfb36_12",
+     "host": "lawissue.co.kr",
+     "at": "2026-12-01T03:48:00.000Z"
+    },
+    {
+     "title": "기준금리 3.25% 시대…李, 고금리發 내수 위축에 \"과감한 대책 강구\"",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430817",
+     "host": "daily.hankooki.com",
+     "at": "2026-12-01T03:24:00.000Z"
+    },
+    {
+     "title": "또 오른 금리에…李 \"고금리 파장 최소화할 대책 강구\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/01/2026120190140.html",
+     "host": "news.tvchosun.com",
+     "at": "2026-12-01T02:43:00.000Z"
+    },
+    {
+     "title": "李대통령 \"고금리의 부정적 파장 최소화할 과감한 대책 강구\"",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=395826",
+     "host": "sisajournal.com",
+     "at": "2026-12-01T02:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 21,
+    "spike": 0.8,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.52,
+     "unit": "%",
+     "z": -0.8,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "달러 환율 −0.52%"
     ]
    }
   },
@@ -705,18 +703,18 @@
     "level": "watch",
     "label": "참고",
     "score": 20,
-    "spike": 0.3,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.5,
+     "change": -0.52,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-01"
     },
     "why": [
-     "달러 환율 −0.5%"
+     "달러 환율 −0.52%"
     ]
    }
   },
@@ -754,71 +752,69 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.5,
+     "change": -0.52,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-01"
     },
     "why": [
-     "달러 환율 −0.5%"
+     "달러 환율 −0.52%"
     ]
    }
   },
   {
-   "id": "1cnqho3",
-   "title": "[오늘의 증시]코스피, 상승세 이어갈까…美 반도체주 강세에도 단기 과...",
-   "firstSeen": "2026-11-30T22:45:00.000Z",
-   "lastSeen": "2026-12-01T01:40:00.000Z",
+   "id": "szjqbm",
+   "title": "모건스탠리 \"한은 내년 금리 2번 더 인상…성장률 3.0→3.5%\"",
+   "firstSeen": "2026-12-01T01:28:00.000Z",
+   "lastSeen": "2026-12-01T04:45:00.000Z",
    "count": 4,
    "sources": 4,
    "topics": [
-    "rates",
-    "energy",
-    "market"
+    "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "코스피, 4거래일 연속 상승 출발…장 초반 1%대 강세",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732462",
-     "host": "the-biz.co.kr",
-     "at": "2026-12-01T01:40:00.000Z"
+     "title": "모건스탠리 \"한은 내년 금리 2번 더 인상‥3.75%까지 올릴 것\"",
+     "link": "https://imnews.imbc.com/news/2026/econo/article/6870000_36932.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-01T04:45:00.000Z"
     },
     {
-     "title": "코스피, 美 기술주 강세에 1%대 상승 출발…코스닥은 약보합",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447359",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-01T00:16:00.000Z"
+     "title": "“한은 내년 금리 2번 더 인상, 3.75%까지 올릴 것” 모건스탠리 ‘수정...",
+     "link": "https://biz.heraldcorp.com/article/10955245?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-01T04:04:00.000Z"
     },
     {
-     "title": "美 반도체주 강세에 삼전닉스 2~3%대 상승 출발…4거래일 연속↑",
-     "link": "https://www.mt.co.kr/stock/2026/12/01/2026120109141722450",
-     "host": "mt.co.kr",
-     "at": "2026-12-01T00:14:00.000Z"
+     "title": "“코스피 최악 땐 4000까지 하락”…모건스탠리, 내년 증시 전망 대폭 수...",
+     "link": "https://www.ddaily.co.kr/page/view/2026120111343661586",
+     "host": "ddaily.co.kr",
+     "at": "2026-12-01T02:47:00.000Z"
     },
     {
-     "title": "[오늘의 증시]코스피, 상승세 이어갈까…美 반도체주 강세에도 단기 과...",
-     "link": "https://www.newsis.com/view/NISX20261201_0003889742",
-     "host": "newsis.com",
-     "at": "2026-11-30T22:45:00.000Z"
+     "title": "모건스탠리 \"한은 내년 금리 2번 더 인상…성장률 3.0→3.5%\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350000?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-01T02:32:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 19,
-    "spike": 0.9,
+    "score": 18,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 2.13,
+     "change": 2.17,
      "unit": "%",
      "z": 0.7,
      "date": "2026-12-01"
     },
     "why": [
-     "코스피 +2.13%"
+     "코스피 +2.17%"
     ]
    }
   },
@@ -851,13 +847,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.5,
+     "change": -0.52,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-01"
     },
     "why": [
-     "달러 환율 −0.5%"
+     "달러 환율 −0.52%"
     ]
    }
   },
@@ -891,13 +887,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.5,
+     "change": -0.52,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-01"
     },
     "why": [
-     "달러 환율 −0.5%"
+     "달러 환율 −0.52%"
     ]
    }
   },
@@ -929,13 +925,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.5,
+     "change": -0.52,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-01"
     },
     "why": [
-     "달러 환율 −0.5%"
+     "달러 환율 −0.52%"
     ]
    }
   }
