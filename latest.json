@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-01T20:19:05.195Z",
+ "updatedAt": "2026-12-01T20:34:47.840Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -38,8 +38,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 7408.240234375,
-   "change": 0.86,
+   "last": 7409.8701171875,
+   "change": 0.89,
    "z": 0.7,
    "sd": 1.275874061249293,
    "source": "Yahoo",
@@ -51,8 +51,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 24807.494140625,
-   "change": 1.34,
+   "last": 24824.771484375,
+   "change": 1.41,
    "z": 0.8,
    "sd": 1.7783876960672051,
    "source": "Yahoo",
@@ -64,8 +64,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 1326.719970703125,
-   "change": -0.36,
+   "last": 1326.47998046875,
+   "change": -0.37,
    "z": -0.6,
    "sd": 0.6183443835846721,
    "source": "Yahoo"
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 86.19999694824219,
-   "change": 4.61,
+   "last": 86.23999786376953,
+   "change": 4.66,
    "z": 1.6,
    "sd": 2.869638935464781,
    "source": "Yahoo"
@@ -88,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 3643.5,
-   "change": -0.61,
+   "last": 3640.800048828125,
+   "change": -0.68,
    "z": -0.4,
    "sd": 1.5572055044340627,
    "source": "Yahoo"
@@ -100,8 +100,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 19.299999237060547,
-   "change": -12.11,
+   "last": 19.309999465942383,
+   "change": -12.07,
    "z": -0.9,
    "sd": 13.143747813511366,
    "source": "Yahoo",
@@ -121,36 +121,36 @@
   }
  ],
  "spikes": {
-  "war": -0.9,
-  "politics": -0.2,
-  "rates": -0.9,
-  "trade": -0.5,
+  "war": -0.8,
+  "politics": -0.3,
+  "rates": -0.8,
+  "trade": -0.4,
   "fx": -0.2,
-  "energy": -0.2,
-  "market": -1.5,
+  "energy": 0,
+  "market": -1.4,
   "credit": 0,
   "disaster": 0,
   "policy": -1
  },
  "rates": {
   "war": {
-   "rate": 0.2,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 1.1,
-   "saturated": 0,
-   "queries": 3
-  },
-  "rates": {
    "rate": 1,
    "saturated": 0,
    "queries": 3
   },
-  "trade": {
-   "rate": 3.2,
+  "rates": {
+   "rate": 1.1,
    "saturated": 0,
+   "queries": 3
+  },
+  "trade": {
+   "rate": 3.3,
+   "saturated": 1,
    "queries": 2
   },
   "fx": {
@@ -159,12 +159,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1.7,
+   "rate": 2,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 0.6,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
@@ -239,6 +239,55 @@
     },
     "why": [
      "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "e7qhxe",
+   "title": "국제유가 3%대 급등…중동 호르무즈 긴장 고조",
+   "firstSeen": "2026-12-01T17:36:00.000Z",
+   "lastSeen": "2026-12-01T20:30:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "energy",
+    "market"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "국제유가 5% 급등…호르무즈 유조선 3척 기뢰 충돌·수요 회복",
+     "link": "https://www.news1.kr/world/international-economy/6372653",
+     "host": "news1.kr",
+     "at": "2026-12-01T20:30:00.000Z"
+    },
+    {
+     "title": "국제유가 3%대 급등…중동 호르무즈 긴장 고조",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96184",
+     "host": "thefairnews.co.kr",
+     "at": "2026-12-01T17:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 40,
+    "spike": 0,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 4.66,
+     "unit": "%",
+     "z": 1.6,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "유가(WTI) +4.66%"
     ]
    }
   },
@@ -353,49 +402,6 @@
     },
     "why": [
      "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "e7qhxe",
-   "title": "국제유가 3%대 급등…중동 호르무즈 긴장 고조",
-   "firstSeen": "2026-12-01T17:36:00.000Z",
-   "lastSeen": "2026-12-01T17:36:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "국제유가 3%대 급등…중동 호르무즈 긴장 고조",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96184",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-01T17:36:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 4.61,
-     "unit": "%",
-     "z": 1.6,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "유가(WTI) +4.61%"
     ]
    }
   },
@@ -538,14 +544,14 @@
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": 0.86,
+     "change": 0.89,
      "unit": "%",
      "z": 0.7,
      "date": "2026-12-01"
     },
     "why": [
      "큰 사건 단어 '관세 폭탄'",
-     "S&P500 +0.86%"
+     "S&P500 +0.89%"
     ]
    }
   },
@@ -579,14 +585,14 @@
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": -12.11,
+     "change": -12.07,
      "unit": "%",
      "z": -0.9,
      "date": "2026-12-01"
     },
     "why": [
      "큰 사건 단어 '사이드카'",
-     "공포지수(VIX) −12.11%"
+     "공포지수(VIX) −12.07%"
     ]
    }
   },
@@ -632,47 +638,60 @@
    }
   },
   {
-   "id": "10pwda",
-   "title": "美국채금리 '혼조'...달러 '절상', 엔화 '보합', 유로 & 파운드 '절하'",
-   "firstSeen": "2026-11-30T22:00:00.000Z",
-   "lastSeen": "2026-12-01T08:36:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "10274p5",
+   "title": "[사설] ‘110일에 1조원’ 석유 최고가격제, 이제 출구전략을",
+   "firstSeen": "2026-12-01T09:44:00.000Z",
+   "lastSeen": "2026-12-01T20:05:00.000Z",
+   "count": 8,
+   "sources": 6,
    "topics": [
-    "rates",
-    "fx"
+    "fx",
+    "energy",
+    "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "유로·엔화 약세인데 왜 원화 강세?",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315512",
-     "host": "m.skyedaily.com",
-     "at": "2026-12-01T08:36:00.000Z"
+     "title": "“3.6조 손실” vs “1조 보전”… 석유 최고가격제 법정 다툼 가나",
+     "link": "https://www.seoul.co.kr/news/economy/2026/12/02/20261202032001?wlog_tag3=naver",
+     "host": "seoul.co.kr",
+     "at": "2026-12-01T20:05:00.000Z"
     },
     {
-     "title": "美국채금리 '혼조'...달러 '절상', 엔화 '보합', 유로 & 파운드 '절하'",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173648",
-     "host": "choicenews.co.kr",
-     "at": "2026-11-30T22:00:00.000Z"
+     "title": "[사설]석유 최고가격제 첫 '계산서',예견된 갈등",
+     "link": "https://www.mt.co.kr/opinion/2026/12/02/2026120116491188751",
+     "host": "mt.co.kr",
+     "at": "2026-12-01T19:00:00.000Z"
+    },
+    {
+     "title": "3.6조 손실봤단 정유사, 정부는 “1조만 보전”",
+     "link": "https://www.joongang.co.kr/article/25483747",
+     "host": "joongang.co.kr",
+     "at": "2026-12-01T15:17:00.000Z"
+    },
+    {
+     "title": "[사설] 110일 만에 혈세 1조 투입…석유 최고가격제 끝내야",
+     "link": "https://www.sedaily.com/article/20121498?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-01T15:02:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 25,
+    "score": 27,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 4.66,
+     "unit": "%",
+     "z": 1.6,
      "date": "2026-12-01"
     },
     "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+     "유가(WTI) +4.66%"
     ]
    }
   },
@@ -721,28 +740,29 @@
    }
   },
   {
-   "id": "14cofob",
-   "title": "외국인 3거래일째 순매수…장중 5300선 돌파",
-   "firstSeen": "2026-12-01T06:37:00.000Z",
-   "lastSeen": "2026-12-01T15:38:00.000Z",
+   "id": "1e8m1wt",
+   "title": "美 연준 금리인상 유력…韓 원화 강세·물가 안정 변수",
+   "firstSeen": "2026-12-01T07:28:00.000Z",
+   "lastSeen": "2026-12-01T08:36:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
-    "rates"
+    "rates",
+    "fx"
    ],
    "critical": [],
    "links": [
     {
-     "title": "미 국채가, 지표 대기·증시 강세에 하락…10년물 장중 5% 돌파",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447513",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-01T15:38:00.000Z"
+     "title": "유로·엔화 약세인데 왜 원화 강세?",
+     "link": "https://m.skyedaily.com/news_view.html?ID=315512",
+     "host": "m.skyedaily.com",
+     "at": "2026-12-01T08:36:00.000Z"
     },
     {
-     "title": "외국인 3거래일째 순매수…장중 5300선 돌파",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350059?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-01T06:37:00.000Z"
+     "title": "美 연준 금리인상 유력…韓 원화 강세·물가 안정 변수",
+     "link": "http://www.metroseoul.co.kr/article/20261201500387",
+     "host": "metroseoul.co.kr",
+     "at": "2026-12-01T07:28:00.000Z"
     }
    ],
    "assess": {
