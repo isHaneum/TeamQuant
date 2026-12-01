@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-01T21:33:55.070Z",
+ "updatedAt": "2026-12-01T21:48:21.011Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -64,8 +64,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 1326.9599609375,
-   "change": -0.34,
+   "last": 1327.050048828125,
+   "change": -0.33,
    "z": -0.5,
    "sd": 0.6183443835846721,
    "source": "Yahoo"
@@ -76,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 86.22000122070312,
-   "change": 4.64,
-   "z": 1.6,
+   "last": 86.31999969482422,
+   "change": 4.76,
+   "z": 1.7,
    "sd": 2.869638935464781,
    "source": "Yahoo"
   },
@@ -88,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 3631,
-   "change": -0.95,
+   "last": 3631.300048828125,
+   "change": -0.94,
    "z": -0.6,
    "sd": 1.5572055044340627,
    "source": "Yahoo"
@@ -121,31 +121,31 @@
   }
  ],
  "spikes": {
-  "war": -0.8,
-  "politics": 0.3,
-  "rates": -0.1,
+  "war": -0.7,
+  "politics": 0.4,
+  "rates": 0.6,
   "trade": -0.3,
   "fx": 0.3,
-  "energy": 1.4,
-  "market": -0.5,
+  "energy": 2.2,
+  "market": 0,
   "credit": 0,
   "disaster": 0,
   "policy": -0.8
  },
  "rates": {
   "war": {
-   "rate": 0.3,
+   "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 1.6,
+   "rate": 1.8,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.4,
-   "saturated": 0,
+   "rate": 3.8,
+   "saturated": 1,
    "queries": 3
   },
   "trade": {
@@ -159,12 +159,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 5,
-   "saturated": 0,
+   "rate": 6.7,
+   "saturated": 1,
    "queries": 1
   },
   "market": {
-   "rate": 2.1,
+   "rate": 2.8,
    "saturated": 0,
    "queries": 3
   },
@@ -187,20 +187,32 @@
  "issues": [
   {
    "id": "e7qhxe",
-   "title": "국제유가 3%대 급등…중동 호르무즈 긴장 고조",
+   "title": "호르무즈 유조선 잇단 기뢰 피격에 국제유가 5% 가까이 급등",
    "firstSeen": "2026-12-01T17:36:00.000Z",
-   "lastSeen": "2026-12-01T21:30:00.000Z",
-   "count": 9,
-   "sources": 8,
+   "lastSeen": "2026-12-01T21:36:00.000Z",
+   "count": 8,
+   "sources": 7,
    "topics": [
-    "war",
     "energy",
-    "market"
+    "market",
+    "disaster"
    ],
    "critical": [
     "energy"
    ],
    "links": [
+    {
+     "title": "“호르무즈 인근 유조선 폭발” 국제유가 5% 가까이 올랐다",
+     "link": "https://biz.heraldcorp.com/article/10955971?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-01T21:36:00.000Z"
+    },
+    {
+     "title": "호르무즈 유조선 잇단 기뢰 피격에 국제유가 5% 가까이 급등",
+     "link": "https://imnews.imbc.com/news/2026/world/article/6870190_36925.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-01T21:32:00.000Z"
+    },
     {
      "title": "국제유가, 호르무즈 선박 피격에 급등⋯WTI 4.87%↑ [상보]",
      "link": "https://www.etoday.co.kr/news/view/2655522",
@@ -212,76 +224,73 @@
      "link": "https://www.ytn.co.kr/_ln/0104_202612020616432753",
      "host": "ytn.co.kr",
      "at": "2026-12-01T21:16:00.000Z"
-    },
-    {
-     "title": "호르무즈 유조선 2척 피격…국제유가 4% 급등",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612020009",
-     "host": "bntnews.co.kr",
-     "at": "2026-12-01T21:08:00.000Z"
-    },
-    {
-     "title": "[속보] 국제유가, 급등⋯WTI 4.87% ↑",
-     "link": "https://www.etoday.co.kr/news/view/2655516",
-     "host": "etoday.co.kr",
-     "at": "2026-12-01T21:02:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 64,
-    "spike": 1.4,
+    "score": 71,
+    "spike": 2.2,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 4.64,
+     "change": 4.76,
      "unit": "%",
-     "z": 1.6,
+     "z": 1.7,
      "date": "2026-12-01"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "유가(WTI) +4.64%"
+     "유가(WTI) +4.76%"
     ]
    }
   },
   {
-   "id": "1o7f2ii",
-   "title": "[뉴욕 금가격] 유가↑·고용 호조發 금리 급등에 1% 하락",
-   "firstSeen": "2026-12-01T18:46:00.000Z",
-   "lastSeen": "2026-12-01T20:37:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "14eenxc",
+   "title": "[속보]AI주 저가매수 몰리며 강세…나스닥 1.3% 상승",
+   "firstSeen": "2026-11-30T23:14:00.000Z",
+   "lastSeen": "2026-12-01T21:44:00.000Z",
+   "count": 8,
+   "sources": 8,
    "topics": [
     "rates",
-    "fx",
     "energy",
     "market"
    ],
-   "critical": [
-    "energy"
-   ],
+   "critical": [],
    "links": [
     {
-     "title": "[금/유가] 금, 달러 강세에 하락…유가는 호르무즈 기뢰 공격에 급등",
-     "link": "https://www.newspim.com/news/view/20261202000020",
-     "host": "newspim.com",
-     "at": "2026-12-01T20:37:00.000Z"
+     "title": "[뉴욕증시] 엔비디아 2.7% 상승 AI주 매수 유입...나스닥 1.3%↑",
+     "link": "https://www.jasm.co.kr/news/view/327113/?sc=Naver",
+     "host": "jasm.co.kr",
+     "at": "2026-12-01T21:44:00.000Z"
     },
     {
-     "title": "[뉴욕 금가격] 유가↑·고용 호조發 금리 급등에 1% 하락",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447520",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-01T18:46:00.000Z"
+     "title": "뉴욕증시, AI주 반등에 동반 상승…나스닥 1.31%↑",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102421",
+     "host": "newsian.co.kr",
+     "at": "2026-12-01T21:44:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, AI주 반등 이어지며 상승⋯나스닥 1.31%↑ [종합]",
+     "link": "https://www.etoday.co.kr/news/view/2655526",
+     "host": "etoday.co.kr",
+     "at": "2026-12-01T21:38:00.000Z"
+    },
+    {
+     "title": "AI주 반등에 다우 6일째 상승…나스닥 1.31%↑",
+     "link": "https://www.kbmaeil.com/article/20261202500038",
+     "host": "kbmaeil.com",
+     "at": "2026-12-01T21:38:00.000Z"
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 62,
-    "spike": 1.4,
-    "news": true,
+    "level": "watch",
+    "label": "참고",
+    "score": 55,
+    "spike": 2.2,
+    "news": false,
     "reaction": {
      "symbol": "^TNX",
      "label": "미국 10년 금리",
@@ -291,7 +300,110 @@
      "date": "2026-12-01"
     },
     "why": [
-     "큰 사건 단어 '호르무즈'",
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "opvdoi",
+   "title": "美 AI 랠리에 韓 수출 신기록…코스피 5300선",
+   "firstSeen": "2026-12-01T02:20:00.000Z",
+   "lastSeen": "2026-12-01T21:42:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates",
+    "fx",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美 기술주 랠리에 코스피 5300선 재도전…금리·유가 변수",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733648",
+     "host": "ebn.co.kr",
+     "at": "2026-12-01T21:42:00.000Z"
+    },
+    {
+     "title": "4거래일 12.5% 반등한 코스피, 5300선 안착 조건은?",
+     "link": "https://www.etoday.co.kr/news/view/2655477",
+     "host": "etoday.co.kr",
+     "at": "2026-12-01T21:02:00.000Z"
+    },
+    {
+     "title": "반도체 수출 630억달러 역대 최대·엔비디아 4% 반등…코스피 5300선 재도...",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=356109",
+     "host": "greened.kr",
+     "at": "2026-12-01T16:46:00.000Z"
+    },
+    {
+     "title": "美 AI 랠리에 韓 수출 신기록…코스피 5300선",
+     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200648",
+     "host": "mstoday.co.kr",
+     "at": "2026-12-01T02:20:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 49,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "1o7f2ii",
+   "title": "[뉴욕 금가격] 유가↑·고용 호조發 금리 급등에 1% 하락",
+   "firstSeen": "2026-12-01T18:46:00.000Z",
+   "lastSeen": "2026-12-01T21:42:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美 증시, AI 반도체 반등에 나스닥 1.3%↑…유가 5% 급등에 금리 부담 재...",
+     "link": "https://www.ddaily.co.kr/page/view/2026120206414517805",
+     "host": "ddaily.co.kr",
+     "at": "2026-12-01T21:42:00.000Z"
+    },
+    {
+     "title": "[뉴욕 금가격] 유가↑·고용 호조發 금리 급등에 1% 하락",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447520",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-01T18:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 43,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
      "미국 10년 금리 +0.13%p(평소의 2.3배)"
     ]
    }
@@ -338,8 +450,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 0,
+    "score": 42,
+    "spike": 0.6,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -394,8 +506,205 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 36,
-    "spike": 0,
+    "score": 40,
+    "spike": 0.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "16frwsk",
+   "title": "\"금리가 오른다\" 힘 빠진 금값... 11월 하락 폭 10년 만에 최대 기록",
+   "firstSeen": "2026-12-01T04:28:00.000Z",
+   "lastSeen": "2026-12-01T04:28:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"금리가 오른다\" 힘 빠진 금값... 11월 하락 폭 10년 만에 최대 기록",
+     "link": "https://www.insight.co.kr/news/584287",
+     "host": "insight.co.kr",
+     "at": "2026-12-01T04:28:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "129fbk7",
+   "title": "\"역사적 저평가 구간…내년 증시도 8000 이상\"",
+   "firstSeen": "2026-12-01T08:14:00.000Z",
+   "lastSeen": "2026-12-01T08:14:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"역사적 저평가 구간…내년 증시도 8000 이상\"",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322554&inflow=N",
+     "host": "newstomato.com",
+     "at": "2026-12-01T08:14:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "1hjndoo",
+   "title": "[서학개미 레이더] 엔비디아 주가 2.46% 뛰어도…10년물 5% 턱밑",
+   "firstSeen": "2026-12-01T12:30:00.000Z",
+   "lastSeen": "2026-12-01T12:30:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[서학개미 레이더] 엔비디아 주가 2.46% 뛰어도…10년물 5% 턱밑",
+     "link": "http://coinreaders.com/274890",
+     "host": "coinreaders.com",
+     "at": "2026-12-01T12:30:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "1obpmr9",
+   "title": "유가·지표·엔비디아까지 매도 요인 수두룩…美국채 전구간 금리 10bp↑",
+   "firstSeen": "2026-12-01T17:52:00.000Z",
+   "lastSeen": "2026-12-01T17:52:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "유가·지표·엔비디아까지 매도 요인 수두룩…美국채 전구간 금리 10bp↑",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447519",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-01T17:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "1p1nz1v",
+   "title": "엔비디아 2.7%, 마이크론 6%↑...반도체주, 상승세 이어",
+   "firstSeen": "2026-12-01T19:44:00.000Z",
+   "lastSeen": "2026-12-01T21:40:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "엔비디아 2.7%, 마이크론 6%↑...반도체주, 상승세 이어",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=2026120206334127542aaae0046f_30",
+     "host": "beyondpost.co.kr",
+     "at": "2026-12-01T21:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 2.2,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -451,8 +760,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 34,
-    "spike": 0.3,
+    "score": 36,
+    "spike": 0.6,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -468,148 +777,42 @@
    }
   },
   {
-   "id": "utvet2",
-   "title": "\"금리가 오른다\" 힘 빠진 금값... 11월 하락 폭 10년 만에 최대 기록",
-   "firstSeen": "2026-12-01T01:16:00.000Z",
-   "lastSeen": "2026-12-01T04:28:00.000Z",
-   "count": 1,
-   "sources": 1,
+   "id": "wi46nu",
+   "title": "美 연준 연말 추가 긴축 전망 확산…12월 금리 결정에 쏠린 눈",
+   "firstSeen": "2026-12-01T19:42:00.000Z",
+   "lastSeen": "2026-12-01T21:12:00.000Z",
+   "count": 3,
+   "sources": 2,
    "topics": [
     "rates",
-    "energy"
+    "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "\"금리가 오른다\" 힘 빠진 금값... 11월 하락 폭 10년 만에 최대 기록",
-     "link": "https://www.insight.co.kr/news/584287",
-     "host": "insight.co.kr",
-     "at": "2026-12-01T04:28:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 1.4,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
+     "title": "미 국채금리 급등…연준 12월 금리 인상 가능성",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612020010",
+     "host": "bntnews.co.kr",
+     "at": "2026-12-01T21:12:00.000Z"
     },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "129fbk7",
-   "title": "\"역사적 저평가 구간…내년 증시도 8000 이상\"",
-   "firstSeen": "2026-12-01T08:14:00.000Z",
-   "lastSeen": "2026-12-01T08:14:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "rates",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
     {
-     "title": "\"역사적 저평가 구간…내년 증시도 8000 이상\"",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322554&inflow=N",
-     "host": "newstomato.com",
-     "at": "2026-12-01T08:14:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 1.4,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
+     "title": "美 고용보고서 앞두고 국채금리 상승…연준 추가 긴축에 촉각",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849240",
+     "host": "jemin.com",
+     "at": "2026-12-01T20:26:00.000Z"
     },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1hjndoo",
-   "title": "[서학개미 레이더] 엔비디아 주가 2.46% 뛰어도…10년물 5% 턱밑",
-   "firstSeen": "2026-12-01T12:30:00.000Z",
-   "lastSeen": "2026-12-01T12:30:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
     {
-     "title": "[서학개미 레이더] 엔비디아 주가 2.46% 뛰어도…10년물 5% 턱밑",
-     "link": "http://coinreaders.com/274890",
-     "host": "coinreaders.com",
-     "at": "2026-12-01T12:30:00.000Z"
+     "title": "美 연준 연말 추가 긴축 전망 확산…12월 금리 결정에 쏠린 눈",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849223",
+     "host": "jemin.com",
+     "at": "2026-12-01T19:42:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 34,
-    "spike": 1.4,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1obpmr9",
-   "title": "유가·지표·엔비디아까지 매도 요인 수두룩…美국채 전구간 금리 10bp↑",
-   "firstSeen": "2026-12-01T17:52:00.000Z",
-   "lastSeen": "2026-12-01T17:52:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "유가·지표·엔비디아까지 매도 요인 수두룩…美국채 전구간 금리 10bp↑",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447519",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-01T17:52:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 1.4,
+    "score": 31,
+    "spike": 0.6,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -696,8 +899,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 0.3,
+    "score": 31,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -710,193 +913,6 @@
     "why": [
      "큰 사건 단어 '관세 폭탄'",
      "S&P500 +0.81%"
-    ]
-   }
-  },
-  {
-   "id": "1p91ab4",
-   "title": "12월 첫 거래일 뉴욕증시 강보합… 저가 매수 유입된 엔비디아 3%대 반등",
-   "firstSeen": "2026-12-01T14:38:00.000Z",
-   "lastSeen": "2026-12-01T21:14:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "다시 불붙은 AI주로 12월 첫 거래일 상승…나스닥 1.31%↑[뉴욕마감]",
-     "link": "https://news.mtn.co.kr/article/2026120206131727634",
-     "host": "news.mtn.co.kr",
-     "at": "2026-12-01T21:14:00.000Z"
-    },
-    {
-     "title": "[속보]뉴욕증시 12월 첫 거래일 혼조세…다우 약보합, 나스닥·S&P500 상승",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632420",
-     "host": "cbci.co.kr",
-     "at": "2026-12-01T15:00:00.000Z"
-    },
-    {
-     "title": "12월 첫 거래일 뉴욕증시 강보합… 저가 매수 유입된 엔비디아 3%대 반등",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3769387",
-     "host": "gukjenews.com",
-     "at": "2026-12-01T14:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "10pwda",
-   "title": "美국채금리 '혼조'...달러 '절상', 엔화 '보합', 유로 & 파운드 '절하'",
-   "firstSeen": "2026-11-30T22:00:00.000Z",
-   "lastSeen": "2026-12-01T08:36:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "유로·엔화 약세인데 왜 원화 강세?",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315512",
-     "host": "m.skyedaily.com",
-     "at": "2026-12-01T08:36:00.000Z"
-    },
-    {
-     "title": "美국채금리 '혼조'...달러 '절상', 엔화 '보합', 유로 & 파운드 '절하'",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173648",
-     "host": "choicenews.co.kr",
-     "at": "2026-11-30T22:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "w6rbhl",
-   "title": "4600선 뚫린 11월 코스피...사이드카, 2002년 이후 누적 추월",
-   "firstSeen": "2026-12-01T08:22:00.000Z",
-   "lastSeen": "2026-12-01T08:22:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "4600선 뚫린 11월 코스피...사이드카, 2002년 이후 누적 추월",
-     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108424",
-     "host": "womentimes.co.kr",
-     "at": "2026-12-01T08:22:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -12.3,
-     "unit": "%",
-     "z": -0.9,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "큰 사건 단어 '사이드카'",
-     "공포지수(VIX) −12.3%"
-    ]
-   }
-  },
-  {
-   "id": "wi46nu",
-   "title": "美 연준 연말 추가 긴축 전망 확산…12월 금리 결정에 쏠린 눈",
-   "firstSeen": "2026-12-01T19:42:00.000Z",
-   "lastSeen": "2026-12-01T21:12:00.000Z",
-   "count": 3,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미 국채금리 급등…연준 12월 금리 인상 가능성",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612020010",
-     "host": "bntnews.co.kr",
-     "at": "2026-12-01T21:12:00.000Z"
-    },
-    {
-     "title": "美 고용보고서 앞두고 국채금리 상승…연준 추가 긴축에 촉각",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849240",
-     "host": "jemin.com",
-     "at": "2026-12-01T20:26:00.000Z"
-    },
-    {
-     "title": "美 연준 연말 추가 긴축 전망 확산…12월 금리 결정에 쏠린 눈",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849223",
-     "host": "jemin.com",
-     "at": "2026-12-01T19:42:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 26,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
     ]
    }
   }
