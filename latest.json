@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-02T03:38:40.471Z",
+ "updatedAt": "2026-12-02T03:53:43.490Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,9 +10,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-02",
-   "last": 5319.7001953125,
-   "change": 0.66,
-   "z": 0.2,
+   "last": 5329.009765625,
+   "change": 0.84,
+   "z": 0.3,
    "sd": 3.178939858251849,
    "source": "Yahoo",
    "checked": true
@@ -23,9 +23,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-02",
-   "last": 731.7999877929688,
-   "change": 0.01,
-   "z": 0,
+   "last": 734.3499755859375,
+   "change": 0.36,
+   "z": 0.1,
    "sd": 3.1069929151293185,
    "source": "Yahoo",
    "checked": true
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-02",
-   "last": 1326.75,
-   "change": 0.21,
-   "z": 0.3,
+   "last": 1327.780029296875,
+   "change": 0.29,
+   "z": 0.5,
    "sd": 0.6222678245348382,
    "source": "Yahoo"
   },
@@ -74,8 +74,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 86.61000061035156,
-   "change": 0.23,
+   "last": 86.63999938964844,
+   "change": 0.27,
    "z": 0.1,
    "sd": 2.94108342179669,
    "source": "Yahoo"
@@ -86,9 +86,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 3600.800048828125,
-   "change": -0.74,
-   "z": -0.5,
+   "last": 3604.39990234375,
+   "change": -0.64,
+   "z": -0.4,
    "sd": 1.5538175727089447,
    "source": "Yahoo"
   },
@@ -119,9 +119,9 @@
   }
  ],
  "spikes": {
-  "war": -0.2,
+  "war": -0.3,
   "politics": 0.6,
-  "rates": 1.3,
+  "rates": 0.9,
   "trade": -0.3,
   "fx": 0.3,
   "energy": 2.2,
@@ -132,18 +132,18 @@
  },
  "rates": {
   "war": {
-   "rate": 0.9,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 1.9,
+   "rate": 2,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 5,
-   "saturated": 1,
+   "rate": 4.4,
+   "saturated": 0,
    "queries": 3
   },
   "trade": {
@@ -184,6 +184,54 @@
  },
  "issues": [
   {
+   "id": "29ng9n",
+   "title": "[외환] 美 '빅스텝' 경계보다 수급에 상승폭 축소…한때 하락 반전",
+   "firstSeen": "2026-12-02T02:20:00.000Z",
+   "lastSeen": "2026-12-02T03:36:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "코스피 장중 3.29% 급등…삼성전자·SK하이닉스는 상승폭 축소",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=415039",
+     "host": "vegannews.co.kr",
+     "at": "2026-12-02T03:36:00.000Z"
+    },
+    {
+     "title": "[외환] 美 '빅스텝' 경계보다 수급에 상승폭 축소…한때 하락 반전",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447642",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-02T02:20:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 55,
+    "spike": 0.5,
+    "news": true,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
    "id": "1skckzw",
    "title": "[뉴욕채권] 연준 압박 재료 총공세에 빅스텝 베팅…10년물 5% 돌파",
    "firstSeen": "2026-12-01T22:38:00.000Z",
@@ -207,8 +255,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 58,
-    "spike": 1.3,
+    "score": 55,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -248,57 +296,9 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 58,
-    "spike": 1.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "큰 사건 단어 '빅스텝'",
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "29ng9n",
-   "title": "[외환] 美 '빅스텝' 경계보다 수급에 상승폭 축소…한때 하락 반전",
-   "firstSeen": "2026-12-02T02:20:00.000Z",
-   "lastSeen": "2026-12-02T03:36:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "fx",
-    "market"
-   ],
-   "critical": [
-    "rates"
-   ],
-   "links": [
-    {
-     "title": "코스피 장중 3.29% 급등…삼성전자·SK하이닉스는 상승폭 축소",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=415039",
-     "host": "vegannews.co.kr",
-     "at": "2026-12-02T03:36:00.000Z"
-    },
-    {
-     "title": "[외환] 美 '빅스텝' 경계보다 수급에 상승폭 축소…한때 하락 반전",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447642",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-02T02:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
     "score": 55,
-    "spike": 0.5,
-    "news": true,
+    "spike": 0.9,
+    "news": false,
     "reaction": {
      "symbol": "^TNX",
      "label": "미국 10년 금리",
@@ -394,8 +394,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 45,
-    "spike": 1.3,
+    "score": 42,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -531,63 +531,12 @@
    }
   },
   {
-   "id": "1ciqkdm",
-   "title": "기준금리 인상·증시 불안에 경제심리 위축…뉴스심리지수 1년 7개월 만...",
-   "firstSeen": "2026-12-01T03:42:00.000Z",
-   "lastSeen": "2026-12-02T01:32:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "“AI 위축” 1년 뒤 금리하락 돈 거는 트레이더들 [트럼프 스톡커]",
-     "link": "https://www.sedaily.com/article/20121683?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-02T01:32:00.000Z"
-    },
-    {
-     "title": "금리 인상·증시 흔들… 뉴스심리지수 1년 7개월여 만에 최저",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315508",
-     "host": "m.skyedaily.com",
-     "at": "2026-12-01T05:32:00.000Z"
-    },
-    {
-     "title": "기준금리 인상·증시 불안에 경제심리 위축…뉴스심리지수 1년 7개월 만...",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749664",
-     "host": "polinews.co.kr",
-     "at": "2026-12-01T03:42:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 1.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
    "id": "l8fuos",
    "title": "11월 소비자물가 발표 주목…한은 금리 인상 후 첫 물가 지표에 시장 촉...",
    "firstSeen": "2026-12-01T22:54:00.000Z",
    "lastSeen": "2026-12-02T03:02:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "count": 4,
+   "sources": 4,
    "topics": [
     "rates"
    ],
@@ -598,6 +547,12 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=415034",
      "host": "vegannews.co.kr",
      "at": "2026-12-02T03:02:00.000Z"
+    },
+    {
+     "title": "유로존, 11월 물가 상승세 둔화...12월 금리 인상 전망은 지속",
+     "link": "http://coinreaders.com/275057",
+     "host": "coinreaders.com",
+     "at": "2026-12-02T01:52:00.000Z"
     },
     {
      "title": "11월 소비자물가 2.7% 상승…근원물가는 2.9%로 반등",
@@ -616,7 +571,7 @@
     "level": "watch",
     "label": "참고",
     "score": 39,
-    "spike": 1.3,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -665,8 +620,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
-    "spike": 1.3,
+    "score": 36,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -716,8 +671,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 1.3,
+    "score": 34,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -761,8 +716,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 36,
-    "spike": 1.3,
+    "score": 33,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -805,8 +760,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 36,
-    "spike": 1.3,
+    "score": 33,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -849,8 +804,53 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 36,
-    "spike": 1.3,
+    "score": 33,
+    "spike": 0.9,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "v91t3e",
+   "title": "비트코인(BTC) 6만 달러 버텼지만…국채금리 5% 뚫렸다",
+   "firstSeen": "2026-12-02T03:00:00.000Z",
+   "lastSeen": "2026-12-02T03:19:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "비트코인, '4년만에 최악의 달' 딛고 6만 달러 안팎 거래",
+     "link": "https://imnews.imbc.com/news/2026/world/article/6870296_36925.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-02T03:19:00.000Z"
+    },
+    {
+     "title": "비트코인(BTC) 6만 달러 버텼지만…국채금리 5% 뚫렸다",
+     "link": "http://coinreaders.com/275072",
+     "host": "coinreaders.com",
+     "at": "2026-12-02T03:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 33,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
