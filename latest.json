@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-02T04:53:30.490Z",
+ "updatedAt": "2026-12-02T05:19:21.884Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,9 +10,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-02",
-   "last": 5357.81982421875,
-   "change": 1.39,
-   "z": 0.4,
+   "last": 5336.009765625,
+   "change": 0.97,
+   "z": 0.3,
    "sd": 3.178939858251849,
    "source": "Yahoo",
    "checked": true
@@ -23,8 +23,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-02",
-   "last": 736.47998046875,
-   "change": 0.65,
+   "last": 735.8400268554688,
+   "change": 0.56,
    "z": 0.2,
    "sd": 3.1069929151293185,
    "source": "Yahoo",
@@ -49,7 +49,7 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-01",
-   "last": 24800.046875,
+   "last": 24800.05078125,
    "change": 1.31,
    "z": 0.7,
    "sd": 1.7783876960672051,
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-02",
-   "last": 1325.72998046875,
-   "change": 0.13,
-   "z": 0.2,
+   "last": 1323.8800048828125,
+   "change": -0.01,
+   "z": 0,
    "sd": 0.6222678245348382,
    "source": "Yahoo"
   },
@@ -73,9 +73,9 @@
    "label": "유가(WTI)",
    "unit": "%",
    "available": true,
-   "date": "2026-12-01",
-   "last": 86.73999786376953,
-   "change": 0.38,
+   "date": "2026-12-02",
+   "last": 86.72000122070312,
+   "change": 0.36,
    "z": 0.1,
    "sd": 2.94108342179669,
    "source": "Yahoo"
@@ -85,9 +85,9 @@
    "label": "금",
    "unit": "%",
    "available": true,
-   "date": "2026-12-01",
-   "last": 3628.10009765625,
-   "change": 0.01,
+   "date": "2026-12-02",
+   "last": 3627.5,
+   "change": -0.01,
    "z": 0,
    "sd": 1.5538175727089447,
    "source": "Yahoo"
@@ -119,30 +119,30 @@
   }
  ],
  "spikes": {
-  "war": -0.5,
-  "politics": -0.3,
-  "rates": 0.5,
+  "war": -0.3,
+  "politics": -0.5,
+  "rates": 0.1,
   "trade": -0.2,
   "fx": -0.2,
-  "energy": 2.1,
-  "market": 0.1,
+  "energy": 1.8,
+  "market": -0.3,
   "credit": 0,
   "disaster": 0,
-  "policy": -0.8
+  "policy": -1
  },
  "rates": {
   "war": {
-   "rate": 0.6,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.9,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.6,
+   "rate": 2.9,
    "saturated": 0,
    "queries": 3
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 6.7,
-   "saturated": 1,
+   "rate": 6,
+   "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 3,
+   "rate": 2.4,
    "saturated": 0,
    "queries": 3
   },
@@ -177,12 +177,118 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0.3,
+   "rate": 0,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
+  {
+   "id": "29ng9n",
+   "title": "[외환] 美 '빅스텝' 경계보다 수급에 상승폭 축소…한때 하락 반전",
+   "firstSeen": "2026-12-02T02:20:00.000Z",
+   "lastSeen": "2026-12-02T03:36:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "코스피 장중 3.29% 급등…삼성전자·SK하이닉스는 상승폭 축소",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=415039",
+     "host": "vegannews.co.kr",
+     "at": "2026-12-02T03:36:00.000Z"
+    },
+    {
+     "title": "[외환] 美 '빅스텝' 경계보다 수급에 상승폭 축소…한때 하락 반전",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447642",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-02T02:20:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 51,
+    "spike": 0,
+    "news": true,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "1mqsqda",
+   "title": "코스피, 美반도체주 강세에 3%대↑…'20만전자·130만닉스'",
+   "firstSeen": "2026-12-02T01:10:00.000Z",
+   "lastSeen": "2026-12-02T02:37:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "어느새 20만전자·130만닉스…美 반도체 훈풍에 코스피 5400선 탈환",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350290?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-02T02:37:00.000Z"
+    },
+    {
+     "title": "20만전자·132만닉스 재탈환…\"내년 코스피 최대 9300 간다”",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020058&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-02T02:13:00.000Z"
+    },
+    {
+     "title": "‘20만전자, 얼마만이냐’ SK하이닉스도 ‘130만닉스’ 탈환…“내년에...",
+     "link": "https://biz.heraldcorp.com/article/10956442?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-02T02:08:00.000Z"
+    },
+    {
+     "title": "[오늘증시] 코스피 5400선도 넘었다…'20만전자' 복귀 눈앞에",
+     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820702",
+     "host": "startuptoday.co.kr",
+     "at": "2026-12-02T02:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 49,
+    "spike": 1.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
   {
    "id": "1skckzw",
    "title": "[뉴욕채권] 연준 압박 재료 총공세에 빅스텝 베팅…10년물 5% 돌파",
@@ -207,8 +313,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 52,
-    "spike": 0.5,
+    "score": 48,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -248,8 +354,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 52,
-    "spike": 0.5,
+    "score": 48,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -289,8 +395,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 52,
-    "spike": 0.5,
+    "score": 48,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -307,39 +413,32 @@
    }
   },
   {
-   "id": "29ng9n",
-   "title": "[외환] 美 '빅스텝' 경계보다 수급에 상승폭 축소…한때 하락 반전",
-   "firstSeen": "2026-12-02T02:20:00.000Z",
-   "lastSeen": "2026-12-02T03:36:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "8pxlyt",
+   "title": "미 10년물 금리 5%·유가 4% 급등 악재 뚫은 뉴욕증시···반도체 폭등",
+   "firstSeen": "2026-12-01T22:34:00.000Z",
+   "lastSeen": "2026-12-01T22:34:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "fx",
+    "rates",
+    "energy",
     "market"
    ],
-   "critical": [
-    "rates"
-   ],
+   "critical": [],
    "links": [
     {
-     "title": "코스피 장중 3.29% 급등…삼성전자·SK하이닉스는 상승폭 축소",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=415039",
-     "host": "vegannews.co.kr",
-     "at": "2026-12-02T03:36:00.000Z"
-    },
-    {
-     "title": "[외환] 美 '빅스텝' 경계보다 수급에 상승폭 축소…한때 하락 반전",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447642",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-02T02:20:00.000Z"
+     "title": "미 10년물 금리 5%·유가 4% 급등 악재 뚫은 뉴욕증시···반도체 폭등",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=41977",
+     "host": "globale.co.kr",
+     "at": "2026-12-01T22:34:00.000Z"
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 51,
-    "spike": 0.1,
-    "news": true,
+    "level": "watch",
+    "label": "참고",
+    "score": 37,
+    "spike": 1.8,
+    "news": false,
     "reaction": {
      "symbol": "^TNX",
      "label": "미국 10년 금리",
@@ -349,18 +448,57 @@
      "date": "2026-12-01"
     },
     "why": [
-     "큰 사건 단어 '빅스텝'",
      "미국 10년 금리 +0.13%p(평소의 2.3배)"
     ]
    }
   },
   {
-   "id": "1mqsqda",
-   "title": "코스피, 美반도체주 강세에 3%대↑…'20만전자·130만닉스'",
-   "firstSeen": "2026-12-02T01:10:00.000Z",
-   "lastSeen": "2026-12-02T02:37:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "id": "18wfrom",
+   "title": "\"9300 찍고, 4500까지\"...롤러코스피에 내년 주식시장 전망도 \"극과 극\"",
+   "firstSeen": "2026-12-01T23:02:00.000Z",
+   "lastSeen": "2026-12-01T23:02:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"9300 찍고, 4500까지\"...롤러코스피에 내년 주식시장 전망도 \"극과 극\"",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230606",
+     "host": "youthdaily.co.kr",
+     "at": "2026-12-01T23:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 37,
+    "spike": 1.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "1avl2vx",
+   "title": "돌아온 外人 4일째 '사자' … 삼전 20만·하닉 130만 장중 탈환",
+   "firstSeen": "2026-12-02T03:06:00.000Z",
+   "lastSeen": "2026-12-02T03:06:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
     "rates",
     "energy",
@@ -369,35 +507,56 @@
    "critical": [],
    "links": [
     {
-     "title": "어느새 20만전자·130만닉스…美 반도체 훈풍에 코스피 5400선 탈환",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350290?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-02T02:37:00.000Z"
-    },
-    {
-     "title": "20만전자·132만닉스 재탈환…\"내년 코스피 최대 9300 간다”",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020058&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-02T02:13:00.000Z"
-    },
-    {
-     "title": "‘20만전자, 얼마만이냐’ SK하이닉스도 ‘130만닉스’ 탈환…“내년에...",
-     "link": "https://biz.heraldcorp.com/article/10956442?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-02T02:08:00.000Z"
-    },
-    {
-     "title": "코스피, 美반도체주 강세에 3%대↑…'20만전자·130만닉스'",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102458",
-     "host": "newsian.co.kr",
-     "at": "2026-12-02T01:10:00.000Z"
+     "title": "돌아온 外人 4일째 '사자' … 삼전 20만·하닉 130만 장중 탈환",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250180.html",
+     "host": "biz.newdaily.co.kr",
+     "at": "2026-12-02T03:06:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 2.1,
+    "score": 37,
+    "spike": 1.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 13.1,
+     "unit": "bp",
+     "z": 2.3,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "15d9pc9",
+   "title": "코스피 5460선 찍고 후퇴…반도체 랠리 속 차익실현",
+   "firstSeen": "2026-12-02T04:24:00.000Z",
+   "lastSeen": "2026-12-02T04:24:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피 5460선 찍고 후퇴…반도체 랠리 속 차익실현",
+     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200668",
+     "host": "mstoday.co.kr",
+     "at": "2026-12-02T04:24:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 37,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -452,207 +611,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "8pxlyt",
-   "title": "미 10년물 금리 5%·유가 4% 급등 악재 뚫은 뉴욕증시···반도체 폭등",
-   "firstSeen": "2026-12-01T22:34:00.000Z",
-   "lastSeen": "2026-12-01T22:34:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미 10년물 금리 5%·유가 4% 급등 악재 뚫은 뉴욕증시···반도체 폭등",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=41977",
-     "host": "globale.co.kr",
-     "at": "2026-12-01T22:34:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 2.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "18wfrom",
-   "title": "\"9300 찍고, 4500까지\"...롤러코스피에 내년 주식시장 전망도 \"극과 극\"",
-   "firstSeen": "2026-12-01T23:02:00.000Z",
-   "lastSeen": "2026-12-01T23:02:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "rates",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "\"9300 찍고, 4500까지\"...롤러코스피에 내년 주식시장 전망도 \"극과 극\"",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230606",
-     "host": "youthdaily.co.kr",
-     "at": "2026-12-01T23:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 2.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1iutrm1",
-   "title": "[오늘증시] 코스피 5400선도 넘었다…'20만전자' 복귀 눈앞에",
-   "firstSeen": "2026-12-02T00:03:00.000Z",
-   "lastSeen": "2026-12-02T02:04:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[오늘증시] 코스피 5400선도 넘었다…'20만전자' 복귀 눈앞에",
-     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820702",
-     "host": "startuptoday.co.kr",
-     "at": "2026-12-02T02:04:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 2.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1avl2vx",
-   "title": "돌아온 外人 4일째 '사자' … 삼전 20만·하닉 130만 장중 탈환",
-   "firstSeen": "2026-12-02T03:06:00.000Z",
-   "lastSeen": "2026-12-02T03:06:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "돌아온 外人 4일째 '사자' … 삼전 20만·하닉 130만 장중 탈환",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250180.html",
-     "host": "biz.newdaily.co.kr",
-     "at": "2026-12-02T03:06:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 2.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
-    },
-    "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "15d9pc9",
-   "title": "코스피 5460선 찍고 후퇴…반도체 랠리 속 차익실현",
-   "firstSeen": "2026-12-02T04:24:00.000Z",
-   "lastSeen": "2026-12-02T04:24:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피 5460선 찍고 후퇴…반도체 랠리 속 차익실현",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200668",
-     "host": "mstoday.co.kr",
-     "at": "2026-12-02T04:24:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 2.1,
+    "score": 35,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -701,8 +661,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 0.5,
+    "score": 29,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -718,141 +678,167 @@
    }
   },
   {
-   "id": "3r83s3",
-   "title": "[개장 시황] 코스피, 상승 출발…미국 반도체 급등 여파",
-   "firstSeen": "2026-12-01T01:52:00.000Z",
-   "lastSeen": "2026-12-02T02:06:00.000Z",
-   "count": 3,
-   "sources": 2,
+   "id": "w6rbhl",
+   "title": "4600선 뚫린 11월 코스피...사이드카, 2002년 이후 누적 추월",
+   "firstSeen": "2026-12-01T08:22:00.000Z",
+   "lastSeen": "2026-12-01T08:22:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "rates",
     "market"
    ],
-   "critical": [],
+   "critical": [
+    "market"
+   ],
    "links": [
     {
-     "title": "10년 국채선물, 美 금리 급등 충격에 반빅 급락 출발(종합)",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447634",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-02T02:06:00.000Z"
-    },
-    {
-     "title": "10년 국채선물, 美 금리 급등 충격에 반빅 가까이 급락 출발",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447626",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-02T01:48:00.000Z"
-    },
-    {
-     "title": "[개장 시황] 코스피, 상승 출발…미국 반도체 급등 여파",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33593",
-     "host": "fieldnews.kr",
-     "at": "2026-12-02T00:16:00.000Z"
+     "title": "4600선 뚫린 11월 코스피...사이드카, 2002년 이후 누적 추월",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108424",
+     "host": "womentimes.co.kr",
+     "at": "2026-12-01T08:22:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 0.5,
+    "score": 28,
+    "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -12.3,
+     "unit": "%",
+     "z": -0.9,
      "date": "2026-12-01"
     },
     "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+     "큰 사건 단어 '사이드카'",
+     "공포지수(VIX) −12.3%"
     ]
    }
   },
   {
-   "id": "9tavjo",
-   "title": "美 국채금리 2주 만에 최고 … 10년물 장중 5.06%까지 올라",
-   "firstSeen": "2026-12-02T00:42:00.000Z",
-   "lastSeen": "2026-12-02T03:22:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "1exvv3z",
+   "title": "증안펀드 투입 초읽기인데…공매도 금지는 신중한 정부",
+   "firstSeen": "2026-12-01T21:00:00.000Z",
+   "lastSeen": "2026-12-01T21:00:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "rates"
+    "policy"
    ],
-   "critical": [],
+   "critical": [
+    "policy"
+   ],
    "links": [
     {
-     "title": "日 국채금리, 전 구간 상승…10년물 5bp 넘게 올라 2.72%(상보)",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447660",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-02T03:22:00.000Z"
-    },
-    {
-     "title": "美 국채금리 2주 만에 최고 … 10년물 장중 5.06%까지 올라",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250054.html",
-     "host": "newdaily.co.kr",
-     "at": "2026-12-02T00:42:00.000Z"
+     "title": "증안펀드 투입 초읽기인데…공매도 금지는 신중한 정부",
+     "link": "https://www.news1.kr/finance/general-stock/6372529",
+     "host": "news1.kr",
+     "at": "2026-12-01T21:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
-    "spike": 0.5,
+    "score": 28,
+    "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
-     "date": "2026-12-01"
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 0.97,
+     "unit": "%",
+     "z": 0.3,
+     "date": "2026-12-02"
     },
     "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+     "큰 사건 단어 '공매도 금지'",
+     "코스피 +0.97%"
     ]
    }
   },
   {
-   "id": "oom7f6",
-   "title": "[뉴욕 증시] 美 국채금리 5%도 못 막아 … AI 기술주 강세에 3대 지수 상...",
-   "firstSeen": "2026-12-02T00:56:00.000Z",
-   "lastSeen": "2026-12-02T02:58:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "1gtoh9b",
+   "title": "[국제금융 브리핑] 美 제조업 PMI 예상 웃돌아...호르무즈 선박 폭발에 ...",
+   "firstSeen": "2026-12-01T23:32:00.000Z",
+   "lastSeen": "2026-12-01T23:32:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "rates"
+    "disaster"
    ],
-   "critical": [],
+   "critical": [
+    "energy"
+   ],
    "links": [
     {
-     "title": "삼성전기 주가 5%대 강세…미국 기술주 훈풍 속 실적 전망 주목",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632579",
-     "host": "cbci.co.kr",
-     "at": "2026-12-02T02:58:00.000Z"
-    },
-    {
-     "title": "[뉴욕 증시] 美 국채금리 5%도 못 막아 … AI 기술주 강세에 3대 지수 상...",
-     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80064",
-     "host": "hanyangeconomy.com",
-     "at": "2026-12-02T00:56:00.000Z"
+     "title": "[국제금융 브리핑] 美 제조업 PMI 예상 웃돌아...호르무즈 선박 폭발에 ...",
+     "link": "https://www.tokenpost.kr/news/economy/447552",
+     "host": "tokenpost.kr",
+     "at": "2026-12-01T23:32:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
-    "spike": 0.5,
+    "score": 28,
+    "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 13.1,
-     "unit": "bp",
-     "z": 2.3,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.81,
+     "unit": "%",
+     "z": 0.6,
      "date": "2026-12-01"
     },
     "why": [
-     "미국 10년 금리 +0.13%p(평소의 2.3배)"
+     "큰 사건 단어 '호르무즈'",
+     "S&P500 +0.81%"
+    ]
+   }
+  },
+  {
+   "id": "gllpp7",
+   "title": "네타냐후, 이란 공습 승인 요청했다가 트럼프 만류에 철회…AP 보도에 총...",
+   "firstSeen": "2026-12-02T04:40:00.000Z",
+   "lastSeen": "2026-12-02T04:40:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "네타냐후, 이란 공습 승인 요청했다가 트럼프 만류에 철회…AP 보도에 총...",
+     "link": "https://www.wikitree.co.kr/articles/1179729",
+     "host": "wikitree.co.kr",
+     "at": "2026-12-02T04:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -12.3,
+     "unit": "%",
+     "z": -0.9,
+     "date": "2026-12-01"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "공포지수(VIX) −12.3%"
     ]
    }
   }
