@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-03T13:51:18.352Z",
+ "updatedAt": "2026-12-03T14:19:43.701Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -35,12 +35,13 @@
    "label": "S&P500",
    "unit": "%",
    "available": true,
-   "date": "2026-12-02",
-   "last": 7401.259765625,
-   "change": -0.04,
+   "date": "2026-12-03",
+   "last": 7401.26,
+   "change": 0,
    "z": 0,
    "sd": 1.2804025508027572,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -48,12 +49,13 @@
    "label": "나스닥",
    "unit": "%",
    "available": true,
-   "date": "2026-12-02",
-   "last": 24689.009765625,
-   "change": -0.45,
-   "z": -0.3,
+   "date": "2026-12-03",
+   "last": 24689.01,
+   "change": 0,
+   "z": 0,
    "sd": 1.7878028296467956,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -62,8 +64,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 1322.5799560546875,
-   "change": -0.37,
+   "last": 1322.27001953125,
+   "change": -0.39,
    "z": -0.6,
    "sd": 0.6220687144420737,
    "source": "Yahoo"
@@ -74,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 85.02999877929688,
-   "change": -2.25,
+   "last": 84.94999694824219,
+   "change": -2.35,
    "z": -0.8,
    "sd": 2.933743080542883,
    "source": "Yahoo"
@@ -86,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 3793,
-   "change": 3.08,
-   "z": 2,
+   "last": 3767.199951171875,
+   "change": 2.38,
+   "z": 1.5,
    "sd": 1.5689084695319513,
    "source": "Yahoo"
   },
@@ -98,9 +100,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 20.809999465942383,
-   "change": 13.22,
-   "z": 1,
+   "last": 20.139999389648438,
+   "change": 9.58,
+   "z": 0.7,
    "sd": 13.270662399383108,
    "source": "Yahoo",
    "checked": true
@@ -111,28 +113,28 @@
    "unit": "bp",
    "available": true,
    "date": "2026-12-03",
-   "last": 5.02400016784668,
-   "change": -5.2,
-   "z": -0.9,
+   "last": 5.046000003814697,
+   "change": -3,
+   "z": -0.5,
    "sd": 6.012963769702353,
    "source": "Yahoo"
   }
  ],
  "spikes": {
-  "war": -0.7,
+  "war": -0.4,
   "politics": -0.8,
-  "rates": -0.9,
+  "rates": -0.8,
   "trade": -0.2,
   "fx": -0.2,
   "energy": -0.9,
-  "market": -0.6,
+  "market": -0.9,
   "credit": -0.2,
   "disaster": -0.1,
   "policy": -0.8
  },
  "rates": {
   "war": {
-   "rate": 0.4,
+   "rate": 0.6,
    "saturated": 0,
    "queries": 3
   },
@@ -142,7 +144,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 1,
+   "rate": 1.1,
    "saturated": 0,
    "queries": 3
   },
@@ -162,7 +164,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 1.6,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 3
   },
@@ -214,20 +216,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 46,
+    "score": 39,
     "spike": 0,
     "news": true,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 3.08,
+     "change": 2.38,
      "unit": "%",
-     "z": 2,
+     "z": 1.5,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +3.08%(평소의 2배)"
+     "금 +2.38%"
     ]
    }
   },
@@ -257,20 +259,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 43,
+    "score": 36,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 3.08,
+     "change": 2.38,
      "unit": "%",
-     "z": 2,
+     "z": 1.5,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "금 +3.08%(평소의 2배)"
+     "금 +2.38%"
     ]
    }
   },
@@ -299,20 +301,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 43,
+    "score": 36,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 3.08,
+     "change": 2.38,
      "unit": "%",
-     "z": 2,
+     "z": 1.5,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +3.08%(평소의 2배)"
+     "금 +2.38%"
     ]
    }
   },
@@ -341,20 +343,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 43,
+    "score": 36,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 3.08,
+     "change": 2.38,
      "unit": "%",
-     "z": 2,
+     "z": 1.5,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "금 +3.08%(평소의 2배)"
+     "금 +2.38%"
     ]
    }
   },
@@ -383,20 +385,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 43,
+    "score": 36,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 3.08,
+     "change": 2.38,
      "unit": "%",
-     "z": 2,
+     "z": 1.5,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "금 +3.08%(평소의 2배)"
+     "금 +2.38%"
     ]
    }
   },
@@ -425,20 +427,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 43,
+    "score": 36,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 3.08,
+     "change": 2.38,
      "unit": "%",
-     "z": 2,
+     "z": 1.5,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +3.08%(평소의 2배)"
+     "금 +2.38%"
     ]
    }
   },
@@ -467,20 +469,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 43,
+    "score": 36,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 3.08,
+     "change": 2.38,
      "unit": "%",
-     "z": 2,
+     "z": 1.5,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +3.08%(평소의 2배)"
+     "금 +2.38%"
     ]
    }
   },
@@ -567,6 +569,231 @@
    }
   },
   {
+   "id": "hx9adt",
+   "title": "코스피 5일간 13.87% 급등…외국인 6조원 순매수",
+   "firstSeen": "2026-12-02T15:10:00.000Z",
+   "lastSeen": "2026-12-03T14:07:00.000Z",
+   "count": 22,
+   "sources": 20,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피, 6거래일 연속 올라 5,500선 탈환",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261203230700mLX",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-03T14:07:00.000Z"
+    },
+    {
+     "title": "코스피, 한 달 만에 5,500선 탈환…6거래일간 17.47% 급등",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=324762",
+     "host": "ppss.kr",
+     "at": "2026-12-03T12:45:00.000Z"
+    },
+    {
+     "title": "코스피, 6거래일 연속 상승...한 달 만에 5천5백 탈환",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612032017028507",
+     "host": "ytn.co.kr",
+     "at": "2026-12-03T11:17:00.000Z"
+    },
+    {
+     "title": "코스피 5,518.27 마감…6거래일 연속 상승",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261203185149ui9",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-03T09:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 3.17,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "코스피 +3.17%"
+    ]
+   }
+  },
+  {
+   "id": "ld5o91",
+   "title": "[마감시황] 코스피, 외국인·기관 ‘사자’에 5500선 회복…“수급 여건...",
+   "firstSeen": "2026-12-03T04:12:00.000Z",
+   "lastSeen": "2026-12-03T11:20:00.000Z",
+   "count": 11,
+   "sources": 11,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피, 외인·기관 '사자'에 3%↑...5500선 탈환",
+     "link": "https://www.betanews.net/article/view/beta202612030183",
+     "host": "betanews.net",
+     "at": "2026-12-03T11:20:00.000Z"
+    },
+    {
+     "title": "코스피 3.17% 상승해 5500선 회복",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=415723",
+     "host": "vegannews.co.kr",
+     "at": "2026-12-03T10:24:00.000Z"
+    },
+    {
+     "title": "연기금·외국인 쌍끌이…한달 만에 5500 회복",
+     "link": "https://www.hankyung.com/article/2026120383011",
+     "host": "hankyung.com",
+     "at": "2026-12-03T09:09:00.000Z"
+    },
+    {
+     "title": "[KDF 시황] 외국인·기관 매수에 코스피 5500선 회복… 반도체·기계·건...",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191800",
+     "host": "kdfnews.com",
+     "at": "2026-12-03T09:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 3.17,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "코스피 +3.17%"
+    ]
+   }
+  },
+  {
+   "id": "ngg5mk",
+   "title": "美상무, 젠슨 황 관련 공개 청문회 수용…\"숨길 것 없다\"(종합2보)",
+   "firstSeen": "2026-12-03T01:10:00.000Z",
+   "lastSeen": "2026-12-03T13:27:00.000Z",
+   "count": 9,
+   "sources": 9,
+   "topics": [
+    "trade",
+    "credit"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美 상무, 젠슨 황 의혹 관련 공개 청문회 출석…“숨길 것 없어”",
+     "link": "https://www.joongang.co.kr/article/25484455",
+     "host": "joongang.co.kr",
+     "at": "2026-12-03T13:27:00.000Z"
+    },
+    {
+     "title": "“숨길 것 없다”… 러트닉 美 상무장관, 젠슨 황 공개 청문회 출석 수...",
+     "link": "https://biz.chosun.com/international/international_general/2026/12/03/4HIM5YHCOFBIRGJEOLHDM5YQA4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-03T12:59:00.000Z"
+    },
+    {
+     "title": "美러트닉 장관, 젠슨 황 공개 청문회 수용…\"숨길 것 1도 없다\"",
+     "link": "https://www.nocutnews.co.kr/news/6616931?utm_source=naver&utm_medium=article&utm_campaign=20261203211253",
+     "host": "nocutnews.co.kr",
+     "at": "2026-12-03T12:13:00.000Z"
+    },
+    {
+     "title": "러트닉, '젠슨 황 스캔들' 17일 공개 청문회 출석 수용",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466994",
+     "host": "goodnews1.com",
+     "at": "2026-12-03T12:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 19,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 3.17,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "코스피 +3.17%"
+    ]
+   }
+  },
+  {
+   "id": "r2jpr6",
+   "title": "원·달러 환율, '2년 2개월' 만에 장중 1310원대로 내려와...원·엔도 연...",
+   "firstSeen": "2026-12-03T07:23:00.000Z",
+   "lastSeen": "2026-12-03T12:34:00.000Z",
+   "count": 8,
+   "sources": 7,
+   "topics": [
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "원·달러, 장중 1310원대로…2년 2개월만에 최저 기록",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567345",
+     "host": "idaegu.co.kr",
+     "at": "2026-12-03T12:34:00.000Z"
+    },
+    {
+     "title": "원/달러 환율 장중 1,318원대 하락…2년 2개월 만에 최저",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466993",
+     "host": "goodnews1.com",
+     "at": "2026-12-03T11:52:00.000Z"
+    },
+    {
+     "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에...",
+     "link": "https://www.khan.co.kr/article/202612032015005",
+     "host": "khan.co.kr",
+     "at": "2026-12-03T11:15:00.000Z"
+    },
+    {
+     "title": "달러 당 원화값, 1321.3원에 마감…장중 2년 2개월만에 1,320원 상회",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005976599",
+     "host": "mbnmoney.mbn.co.kr",
+     "at": "2026-12-03T09:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.39,
+     "unit": "%",
+     "z": -0.6,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "달러 환율 −0.39%"
+    ]
+   }
+  },
+  {
    "id": "vpm8om",
    "title": "김정은 국빈 방중…美 “북미회담 절박하지 않아”",
    "firstSeen": "2026-12-02T21:50:00.000Z",
@@ -595,19 +822,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 21,
+    "score": 14,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 3.08,
+     "change": 2.38,
      "unit": "%",
-     "z": 2,
+     "z": 1.5,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +3.08%(평소의 2배)"
+     "금 +2.38%"
     ]
    }
   },
@@ -639,207 +866,36 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 21,
+    "score": 14,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 3.08,
+     "change": 2.38,
      "unit": "%",
-     "z": 2,
+     "z": 1.5,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +3.08%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "4gyk28",
-   "title": "이란 돈줄 옥죄려…美 '중재자' 파키스탄 은행까지 제재",
-   "firstSeen": "2026-12-03T00:35:00.000Z",
-   "lastSeen": "2026-12-03T01:05:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미국, ‘이란 제재 회피 조력’ 파키스탄 은행 제재",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729090&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-03T01:05:00.000Z"
-    },
-    {
-     "title": "이란 돈줄 옥죄려…美 '중재자' 파키스탄 은행까지 제재",
-     "link": "https://www.yna.co.kr/view/AKR20261203043800009?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-03T00:35:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 3.08,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "금 +3.08%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "puidkr",
-   "title": "[아시아라운드업 20261203] UAE, 수단 내전 중재 '쿼드' 탈퇴",
-   "firstSeen": "2026-12-02T09:29:00.000Z",
-   "lastSeen": "2026-12-03T05:28:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "내전 당사자 후원국이 평화 중재자?… UAE 탈퇴로 美 주도 수단 평화협...",
-     "link": "https://www.hankookilbo.com/news/article/A2026120309390000945?did=NA",
-     "host": "hankookilbo.com",
-     "at": "2026-12-03T05:28:00.000Z"
-    },
-    {
-     "title": "[아시아라운드업 20261203] UAE, 수단 내전 중재 '쿼드' 탈퇴",
-     "link": "http://kor.theasian.asia/archives/424095",
-     "host": "kor.theasian.asia",
-     "at": "2026-12-03T02:22:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 3.08,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "금 +3.08%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "1lunn3",
-   "title": "대한항공, 내년 1월 국내선 유류할증료 13.6% 인하…다른 항공사는?",
-   "firstSeen": "2026-12-03T04:41:00.000Z",
-   "lastSeen": "2026-12-03T07:32:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "대한항공, 내년 1월 국내선 유류할증료 2만원…이달보다 13.6% 인하",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026961",
-     "host": "m-i.kr",
-     "at": "2026-12-03T07:32:00.000Z"
-    },
-    {
-     "title": "대한항공, 내년 1월 국내선 유류할증료 13.6% 인하…다른 항공사는?",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173749",
-     "host": "choicenews.co.kr",
-     "at": "2026-12-03T05:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 3.08,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "금 +3.08%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "ld5o91",
-   "title": "코스피, 21거래일만에 5500선 탈환…개인 2.8조 '팔자'·외국인 1.1조 '사...",
-   "firstSeen": "2026-12-03T04:12:00.000Z",
-   "lastSeen": "2026-12-03T07:04:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "energy",
-    "market",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "개인 2조 '팔자'에도 코스피 5500 탈환…6거래일 연속↑",
-     "link": "https://www.nocutnews.co.kr/news/6616722?utm_source=naver&utm_medium=article&utm_campaign=20261203160351",
-     "host": "nocutnews.co.kr",
-     "at": "2026-12-03T07:04:00.000Z"
-    },
-    {
-     "title": "코스피, 21거래일만에 5500선 탈환…개인 2.8조 '팔자'·외국인 1.1조 '사...",
-     "link": "https://www.etoday.co.kr/news/view/2656570",
-     "host": "etoday.co.kr",
-     "at": "2026-12-03T06:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 3.08,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "금 +3.08%(평소의 2배)"
+     "금 +2.38%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-03T14:19:43.701Z",
+   "id": "ddbuq1",
+   "level": "caution",
+   "title": "비상계엄 이후 2년, 한국 경제 체급과 체질이 달라졌다: 슬로우레터 12월...",
+   "why": [
+    "큰 사건 단어 '계엄'",
+    "금 +2.38%"
+   ],
+   "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46810",
+   "delivered": false
+  },
   {
    "at": "2026-12-03T12:57:16.321Z",
    "id": "ddbuq1",
@@ -1066,18 +1122,6 @@
     "금 +1.23%"
    ],
    "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46810",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-03T00:45:57.295Z",
-   "id": "2w48fp",
-   "level": "caution",
-   "title": "국제유가, 호르무즈 유조선 추가피격에 이틀째 상승‥WTI 0.7%↑",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "금 +1.23%"
-   ],
-   "link": "https://www.ppss.kr/news/articleView.html?idxno=324515",
    "delivered": false
   }
  ],
