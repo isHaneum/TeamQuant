@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-03T21:48:18.436Z",
+ "updatedAt": "2026-12-03T22:16:26.566Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -64,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 1317.7099609375,
-   "change": -0.74,
-   "z": -1.2,
+   "last": 1319.280029296875,
+   "change": -0.62,
+   "z": -1,
    "sd": 0.6220687144420737,
    "source": "Yahoo"
   },
@@ -76,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 84.30000305175781,
-   "change": -3.09,
-   "z": -1.1,
+   "last": 84.37000274658203,
+   "change": -3.01,
+   "z": -1,
    "sd": 2.933743080542883,
    "source": "Yahoo"
   },
@@ -88,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 3759.199951171875,
-   "change": 2.17,
+   "last": 3758.800048828125,
+   "change": 2.16,
    "z": 1.4,
    "sd": 1.5689084695319513,
    "source": "Yahoo"
@@ -121,35 +121,35 @@
   }
  ],
  "spikes": {
-  "war": -0.6,
-  "politics": -0.8,
-  "rates": -0.5,
-  "trade": 0.2,
+  "war": -0.3,
+  "politics": -0.3,
+  "rates": 0.2,
+  "trade": 0.3,
   "fx": 0.3,
-  "energy": -0.2,
-  "market": 0.3,
+  "energy": 1.1,
+  "market": 0.9,
   "credit": -0.2,
   "disaster": -0.1,
   "policy": -0.8
  },
  "rates": {
   "war": {
-   "rate": 0.4,
+   "rate": 0.6,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.3,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 1.6,
+   "rate": 2.9,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3.7,
+   "rate": 3.8,
    "saturated": 1,
    "queries": 2
   },
@@ -159,13 +159,13 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1.7,
+   "rate": 4.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 2.8,
-   "saturated": 0,
+   "rate": 3.7,
+   "saturated": 1,
    "queries": 3
   },
   "credit": {
@@ -185,6 +185,49 @@
   }
  },
  "issues": [
+  {
+   "id": "1neit8z",
+   "title": "호르무즈서 美·이란 교전 격화…국제유가 95달러 돌파",
+   "firstSeen": "2026-12-02T22:46:00.000Z",
+   "lastSeen": "2026-12-02T22:46:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "fx",
+    "energy"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "호르무즈서 美·이란 교전 격화…국제유가 95달러 돌파",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01741686645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-02T22:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 43,
+    "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 2.16,
+     "unit": "%",
+     "z": 1.4,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "금 +2.16%"
+    ]
+   }
+  },
   {
    "id": "ddbuq1",
    "title": "비상계엄 이후 2년, 한국 경제 체급과 체질이 달라졌다: 슬로우레터 12월...",
@@ -222,57 +265,14 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.17,
+     "change": 2.16,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +2.17%"
-    ]
-   }
-  },
-  {
-   "id": "1neit8z",
-   "title": "호르무즈서 美·이란 교전 격화…국제유가 95달러 돌파",
-   "firstSeen": "2026-12-02T22:46:00.000Z",
-   "lastSeen": "2026-12-02T22:46:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "fx",
-    "energy"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "호르무즈서 美·이란 교전 격화…국제유가 95달러 돌파",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01741686645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-02T22:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 36,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 2.17,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "금 +2.17%"
+     "금 +2.16%"
     ]
    }
   },
@@ -307,56 +307,14 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.17,
+     "change": 2.16,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +2.17%"
-    ]
-   }
-  },
-  {
-   "id": "t2fh0v",
-   "title": "하나증권 \"호르무즈 유조선 29척 피격…팬오션 VLCC 운임 상승 수혜 기대...",
-   "firstSeen": "2026-12-03T02:40:00.000Z",
-   "lastSeen": "2026-12-03T02:40:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "energy"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "하나증권 \"호르무즈 유조선 29척 피격…팬오션 VLCC 운임 상승 수혜 기대...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510782",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-03T02:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 2.17,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "금 +2.17%"
+     "금 +2.16%"
     ]
    }
   },
@@ -391,14 +349,14 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.17,
+     "change": 2.16,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "금 +2.17%"
+     "금 +2.16%"
     ]
    }
   },
@@ -433,14 +391,14 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.17,
+     "change": 2.16,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +2.17%"
+     "금 +2.16%"
     ]
    }
   },
@@ -474,14 +432,14 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.17,
+     "change": 2.16,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "금 +2.17%"
+     "금 +2.16%"
     ]
    }
   },
@@ -527,48 +485,48 @@
    }
   },
   {
-   "id": "ld5o91",
-   "title": "개인 2조 '팔자'에도 코스피 5500 탈환…6거래일 연속↑",
-   "firstSeen": "2026-12-03T04:12:00.000Z",
-   "lastSeen": "2026-12-03T17:26:00.000Z",
-   "count": 15,
-   "sources": 15,
+   "id": "1kb59lb",
+   "title": "\"양자 암호 쇼크에 비트코인·엔비디아 동반 급락\"…뉴욕증시 일제히 하...",
+   "firstSeen": "2026-12-03T14:44:00.000Z",
+   "lastSeen": "2026-12-03T22:14:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
-    "rates",
+    "politics",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "코스피 5500선 회복에도 월가 불안…엔비디아 청문회·美 금리 인상 '변...",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356405",
-     "host": "greened.kr",
-     "at": "2026-12-03T17:26:00.000Z"
+     "title": "뉴욕증시, 엔비디아 의회 검증·AI 보안 경고에 혼조…반도체·사이버보...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065564588169797",
+     "host": "megaeconomy.co.kr",
+     "at": "2026-12-03T22:14:00.000Z"
     },
     {
-     "title": "코스피 5,500선 회복에도 개인 11조5천억 순매도…외국인은 5조5천억 순...",
-     "link": "http://www.kjdaily.com/article.php?aid=1796312662694473276",
-     "host": "kjdaily.com",
-     "at": "2026-12-03T15:46:00.000Z"
+     "title": "미국증시 혼조…엔비디아 하락에도 SK하이닉스·마이크론 급등",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292843",
+     "host": "topstarnews.net",
+     "at": "2026-12-03T22:02:00.000Z"
     },
     {
-     "title": "코스피 한달만에 5500선 회복… 외국인, 5거래일간 7조 순매수",
-     "link": "https://www.donga.com/news/Economy/article/all/20261203/135140007/2",
-     "host": "donga.com",
-     "at": "2026-12-03T15:31:00.000Z"
+     "title": "[속보] 엔비디아 하락, 마이크론·샌디스크 급등...뉴욕증시 혼조 마감...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633281",
+     "host": "cbci.co.kr",
+     "at": "2026-12-03T22:00:00.000Z"
     },
     {
-     "title": "반등장서 개인 11조 팔 때, 외국인 5조 샀다… 코스피 5,500 탈환",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436297",
-     "host": "dailysportshankook.co.kr",
-     "at": "2026-12-03T15:10:00.000Z"
+     "title": "[글로벌증시] 뉴욕증시 혼조…'암호 보안' 우려에 비트코인 급락",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204064608YCW",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-03T21:47:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
-    "spike": 0.3,
+    "score": 24,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -587,25 +545,25 @@
    "id": "1kb59lb",
    "title": "뉴욕증시 혼조…비트코인 급락에도 나스닥 상승 전환",
    "firstSeen": "2026-12-03T16:40:00.000Z",
-   "lastSeen": "2026-12-03T21:47:00.000Z",
-   "count": 11,
-   "sources": 11,
+   "lastSeen": "2026-12-03T22:14:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[글로벌증시] 뉴욕증시 혼조…'암호 보안' 우려에 비트코인 급락",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204064608YCW",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-03T21:47:00.000Z"
+     "title": "뉴욕증시, 젠슨 황 청문회 속 혼조…나스닥 0.34%↑",
+     "link": "https://news.tf.co.kr/read/world/2396828.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-03T22:14:00.000Z"
     },
     {
-     "title": "[뉴욕증시] AI 관련주 보안 위협 우려속 혼조 마감…나스닥 0.34% 상승",
-     "link": "https://www.jasm.co.kr/news/view/327361/?sc=Naver",
-     "host": "jasm.co.kr",
-     "at": "2026-12-03T21:46:00.000Z"
+     "title": "뉴욕증시, AI발 암호체계 무력화 우려 속 혼조⋯나스닥 0.34%↑[상보]",
+     "link": "https://www.etoday.co.kr/news/view/2656724",
+     "host": "etoday.co.kr",
+     "at": "2026-12-03T21:54:00.000Z"
     },
     {
      "title": "[뉴욕증시] AI 보안 쇼크·엔비디아 약세에도 나스닥 84P 상승",
@@ -614,17 +572,17 @@
      "at": "2026-12-03T21:46:00.000Z"
     },
     {
-     "title": "뉴욕증시, 젠슨 황 청문회·AI發 보안 우려 혼조 마감…나스닥 0.3%↑",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895254",
-     "host": "newsis.com",
-     "at": "2026-12-03T21:45:00.000Z"
+     "title": "뉴욕증시, 젠슨 황 청문회 소화하며 혼조…나스닥 0.34%↑",
+     "link": "https://www.newspim.com/news/view/20261204000027",
+     "host": "newspim.com",
+     "at": "2026-12-03T21:35:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
-    "spike": 0.3,
+    "score": 24,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -641,9 +599,9 @@
   },
   {
    "id": "1diovyq",
-   "title": "AI發 암호체계 위협에 가상화폐주 급락·사이버 보안주 급등",
+   "title": "AI發 암호체계 위협에 보안·양자주 급등…가상화폐주 급락(종합)",
    "firstSeen": "2026-12-03T15:42:00.000Z",
-   "lastSeen": "2026-12-03T21:42:00.000Z",
+   "lastSeen": "2026-12-03T22:14:00.000Z",
    "count": 7,
    "sources": 6,
    "topics": [
@@ -652,35 +610,35 @@
    "critical": [],
    "links": [
     {
-     "title": "AI가 암호체계까지 뚫는다? 뉴욕증시 뒤흔든 보안 위협…안랩·드림시큐...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511027",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-03T21:42:00.000Z"
+     "title": "뉴욕증시, 혼조세 마감...'AI 보안 위협'에 보안주 상승",
+     "link": "http://www.inews24.com/view/2033771",
+     "host": "inews24.com",
+     "at": "2026-12-03T22:14:00.000Z"
     },
     {
-     "title": "‘때아닌’ AI 보안 위협 우려… 다우지수 8거래일만에 하락",
-     "link": "https://www.kmib.co.kr/article/20261204500003",
-     "host": "kmib.co.kr",
-     "at": "2026-12-03T21:38:00.000Z"
+     "title": "뉴욕증시, AI 보안 위협 속 혼조…가상화폐 급락",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68926",
+     "host": "newsroad.co.kr",
+     "at": "2026-12-03T22:14:00.000Z"
     },
     {
-     "title": "뉴욕증시, AI발 보안 위협 우려에 혼조세…다우 8거래일만에 하락",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729880&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-03T21:33:00.000Z"
+     "title": "뉴욕증시, AI 보안 위협·엔비디아 약세 속에 혼조 마감",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889517",
+     "host": "getnews.co.kr",
+     "at": "2026-12-03T22:10:00.000Z"
     },
     {
-     "title": "AI發 암호화 보안 위협 우려에 뉴욕증시 가상화폐주 급락…보안주는 강...",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467000",
-     "host": "goodnews1.com",
-     "at": "2026-12-03T19:36:00.000Z"
+     "title": "AI발 암호체계 위협에 보안·양자주 급등…가상화폐주 급락",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350780?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-03T22:09:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 19,
-    "spike": 0.3,
+    "score": 24,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -696,47 +654,48 @@
    }
   },
   {
-   "id": "1lf4ser",
-   "title": "\"양자 암호 쇼크에 비트코인·엔비디아 동반 급락\"…뉴욕증시 일제히 하...",
-   "firstSeen": "2026-12-03T13:42:00.000Z",
-   "lastSeen": "2026-12-03T21:36:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "id": "koxato",
+   "title": "[이슈분석] 젠슨 황, 엔비디아 칩 中 밀반입 인정…청문회 쟁점은?",
+   "firstSeen": "2026-12-03T15:30:00.000Z",
+   "lastSeen": "2026-12-03T22:09:00.000Z",
+   "count": 5,
+   "sources": 5,
    "topics": [
+    "politics",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "엔비디아 하락에도 나스닥 0.34%↑다우는 소폭 하락[뉴욕마감]",
-     "link": "https://news.mtn.co.kr/article/2026120406350363738",
-     "host": "news.mtn.co.kr",
-     "at": "2026-12-03T21:36:00.000Z"
+     "title": "美증시, 젠슨 황 청문회에 엔비디아 '휘청'…반도체 경쟁사들은 급등",
+     "link": "https://www.dailian.co.kr/news/view/1723332/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-03T22:09:00.000Z"
     },
     {
-     "title": "엔비디아 하락·비트코인 폭락…뉴욕증시 혼조",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612040007",
-     "host": "bntnews.co.kr",
-     "at": "2026-12-03T21:26:00.000Z"
+     "title": "젠슨 황, 美 상원서 엔비디아 칩 중국 밀반입 인정",
+     "link": "https://www.kbmaeil.com/article/20261204500011",
+     "host": "kbmaeil.com",
+     "at": "2026-12-03T22:08:00.000Z"
     },
     {
-     "title": "[뉴욕증시]엔비디아 청문회 경계에 일제히 하락",
-     "link": "https://view.asiae.co.kr/article/2026120318125062519",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-03T15:15:00.000Z"
+     "title": "젠슨 황 청문회에 뉴욕 증시·엔비디아 주가 '요동'",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612040705312562",
+     "host": "ytn.co.kr",
+     "at": "2026-12-03T22:05:00.000Z"
     },
     {
-     "title": "\"양자 암호 쇼크에 비트코인·엔비디아 동반 급락\"…뉴욕증시 일제히 하...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771988",
-     "host": "gukjenews.com",
-     "at": "2026-12-03T14:44:00.000Z"
+     "title": "젠슨 황, 엔비디아 칩 中 밀반입 가능성 인정…美 여야 '십자포화'",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454584",
+     "host": "newscj.com",
+     "at": "2026-12-03T22:02:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 14,
-    "spike": 0.3,
+    "score": 22,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -753,7 +712,7 @@
   },
   {
    "id": "1gw0u0h",
-   "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
+   "title": "증시 급락·거래 위축에 증권사 실적 '타격'…3분기 순익 60% 급감",
    "firstSeen": "2026-12-03T21:00:00.000Z",
    "lastSeen": "2026-12-03T21:02:00.000Z",
    "count": 4,
@@ -776,23 +735,23 @@
      "at": "2026-12-03T21:02:00.000Z"
     },
     {
-     "title": "증시 급락·거래 위축에 증권사 실적 '타격'…3분기 순익 60% 급감",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091060",
-     "host": "shinailbo.co.kr",
-     "at": "2026-12-03T21:00:00.000Z"
-    },
-    {
      "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
      "link": "https://www.yna.co.kr/view/AKR20261203185300002?input=1195m",
      "host": "yna.co.kr",
+     "at": "2026-12-03T21:00:00.000Z"
+    },
+    {
+     "title": "증시 급락·거래 위축에 증권사 실적 '타격'…3분기 순익 60% 급감",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091060",
+     "host": "shinailbo.co.kr",
      "at": "2026-12-03T21:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 14,
-    "spike": 0.3,
+    "score": 19,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -808,107 +767,161 @@
    }
   },
   {
-   "id": "1pse4n9",
-   "title": "내년 세계경제 3%대 성장 전망…AI 투자 지속성 '관건'",
-   "firstSeen": "2026-12-03T06:16:00.000Z",
-   "lastSeen": "2026-12-03T08:17:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "620o27",
+   "title": "美 “암호 체계 바꿔라” 경고에 보안주 14% 급등… 다우는 8거래일 만에...",
+   "firstSeen": "2026-12-03T21:34:00.000Z",
+   "lastSeen": "2026-12-03T22:00:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
-    "fx"
+    "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "국제금융센터 “대미 투자에도 내년 원화 강세…AI 투자 내후년 둔화”...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04080326645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-03T08:17:00.000Z"
+     "title": "뉴욕증시 혼조…다우 8거래일 만에 하락",
+     "link": "https://www.kbmaeil.com/article/20261204500008",
+     "host": "kbmaeil.com",
+     "at": "2026-12-03T22:00:00.000Z"
     },
     {
-     "title": "국금센터 \"내년 세계경제 3%대 중반 성장…원화는 강세 압력\"(종합)",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447945",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-03T08:12:00.000Z"
+     "title": "美증시, AI발 보안 우려 속 혼조‥다우 8거래일 만에 하락-[글로벌 마감...",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040015&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-03T21:58:00.000Z"
     },
     {
-     "title": "내년 세계경제 3%대 성장 전망…AI 투자 지속성 '관건'",
-     "link": "https://www.asiatime.co.kr/article/20261203500387",
-     "host": "asiatime.co.kr",
-     "at": "2026-12-03T06:56:00.000Z"
+     "title": "[속보]‘AI 보안’ 공포에 희비 엇갈린 기술주…다우 8거래일 만에 하락",
+     "link": "https://www.munhwa.com/article/11636147?ref=naver",
+     "host": "munhwa.com",
+     "at": "2026-12-03T21:53:00.000Z"
+    },
+    {
+     "title": "美 “암호 체계 바꿔라” 경고에 보안주 14% 급등… 다우는 8거래일 만에...",
+     "link": "https://www.chosun.com/economy/int_economy/2026/12/04/LYAYD765ZRDIPABJC2LGGW7CWY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-03T21:34:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 14,
-    "spike": 0.3,
+    "score": 19,
+    "spike": 0.9,
     "news": false,
     "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.74,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 3.17,
      "unit": "%",
-     "z": -1.2,
+     "z": 1,
      "date": "2026-12-03"
     },
     "why": [
-     "달러 환율 −0.74%"
+     "코스피 +3.17%"
     ]
    }
   },
   {
-   "id": "t0kotz",
-   "title": "원·달러 환율, 장중 1310원대, 엔화 820원대까지 떨어져",
-   "firstSeen": "2026-12-03T08:59:00.000Z",
-   "lastSeen": "2026-12-03T12:34:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "1scgm4d",
+   "title": "[글로벌 특징주] \"2026년보다 나쁠 순 없다\"… 금융권 거물들, 2027년 낙...",
+   "firstSeen": "2026-12-03T13:34:00.000Z",
+   "lastSeen": "2026-12-03T14:13:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
-    "fx"
+    "war",
+    "rates",
+    "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "원·달러, 장중 1310원대로…2년 2개월만에 최저 기록",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567345",
-     "host": "idaegu.co.kr",
-     "at": "2026-12-03T12:34:00.000Z"
+     "title": "[기자가만난세상] ‘개미’의 2026년",
+     "link": "https://www.segye.com/newsView/20261203515550?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-03T14:13:00.000Z"
     },
     {
-     "title": "원/달러 환율 장중 1,318원대 하락…2년 2개월 만에 최저",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=466993",
-     "host": "goodnews1.com",
-     "at": "2026-12-03T11:52:00.000Z"
-    },
-    {
-     "title": "원·달러 환율, 장중 1310원대, 엔화 820원대까지 떨어져",
-     "link": "https://www.khan.co.kr/article/202612031759001",
-     "host": "khan.co.kr",
-     "at": "2026-12-03T08:59:00.000Z"
+     "title": "[글로벌 특징주] \"2026년보다 나쁠 순 없다\"… 금융권 거물들, 2027년 낙...",
+     "link": "https://www.newspim.com/news/view/20261203001425",
+     "host": "newspim.com",
+     "at": "2026-12-03T13:34:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 14,
-    "spike": 0.3,
+    "score": 19,
+    "spike": 0.9,
     "news": false,
     "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.74,
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 2.16,
      "unit": "%",
-     "z": -1.2,
+     "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
-     "달러 환율 −0.74%"
+     "금 +2.16%"
+    ]
+   }
+  },
+  {
+   "id": "1sud8b",
+   "title": "김종대 “김정은, 핵 문제 세게 질러 놓고 중국의 묵인 이끌어내” [김...",
+   "firstSeen": "2026-12-02T23:10:00.000Z",
+   "lastSeen": "2026-12-02T23:10:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "김종대 “김정은, 핵 문제 세게 질러 놓고 중국의 묵인 이끌어내” [김...",
+     "link": "https://www.sisain.co.kr/news/articleView.html?idxno=58921",
+     "host": "sisain.co.kr",
+     "at": "2026-12-02T23:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 2.16,
+     "unit": "%",
+     "z": 1.4,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "금 +2.16%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-03T22:16:26.566Z",
+   "id": "ddbuq1",
+   "level": "caution",
+   "title": "비상계엄 이후 2년, 한국 경제 체급과 체질이 달라졌다: 슬로우레터 12월...",
+   "why": [
+    "큰 사건 단어 '계엄'",
+    "금 +2.16%"
+   ],
+   "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46810",
+   "delivered": false
+  },
   {
    "at": "2026-12-03T14:19:43.701Z",
    "id": "ddbuq1",
@@ -1135,18 +1148,6 @@
     "달러 환율 −0.41%"
    ],
    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804333",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-03T00:45:57.295Z",
-   "id": "15hyd22",
-   "level": "caution",
-   "title": "비상계엄 이후 2년, 한국 경제 체급과 체질이 달라졌다: 슬로우레터 12월...",
-   "why": [
-    "큰 사건 단어 '계엄'",
-    "금 +1.23%"
-   ],
-   "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46810",
    "delivered": false
   }
  ],
