@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-03T00:45:57.295Z",
+ "updatedAt": "2026-12-03T01:28:35.992Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,9 +10,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 5388.14,
-   "change": 0.73,
-   "z": 0.2,
+   "last": 5435.48,
+   "change": 1.62,
+   "z": 0.5,
    "sd": 3.2053517800829536,
    "source": "네이버 현재가",
    "live": true,
@@ -24,11 +24,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 742.6799926757812,
-   "change": 1.5,
-   "z": 0.5,
+   "last": 750.43,
+   "change": 2.49,
+   "z": 0.8,
    "sd": 3.1264620951165076,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": true,
    "checked": true
   },
   {
@@ -63,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 1323.5799560546875,
-   "change": -0.29,
-   "z": -0.5,
+   "last": 1321.97998046875,
+   "change": -0.41,
+   "z": -0.7,
    "sd": 0.6220687144420737,
    "source": "Yahoo"
   },
@@ -75,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-02",
-   "last": 87.1500015258789,
-   "change": 0.86,
-   "z": 0.3,
+   "last": 87.37999725341797,
+   "change": 1.12,
+   "z": 0.4,
    "sd": 2.94108342179669,
    "source": "Yahoo"
   },
@@ -87,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-02",
-   "last": 3672.39990234375,
-   "change": 1.23,
+   "last": 3671.5,
+   "change": 1.21,
    "z": 0.8,
    "sd": 1.5538175727089447,
    "source": "Yahoo"
@@ -120,10 +121,10 @@
   }
  ],
  "spikes": {
-  "war": 0.9,
-  "politics": 0.9,
-  "rates": 1.7,
-  "trade": 0.1,
+  "war": 0.8,
+  "politics": 0.6,
+  "rates": 1.5,
+  "trade": 0,
   "fx": -0.2,
   "energy": 1.9,
   "market": 1.6,
@@ -133,22 +134,22 @@
  },
  "rates": {
   "war": {
-   "rate": 2,
+   "rate": 1.9,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 2.2,
+   "rate": 1.9,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 5.8,
+   "rate": 5.4,
    "saturated": 1,
    "queries": 3
   },
   "trade": {
-   "rate": 3.8,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 2
   },
@@ -163,7 +164,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 4.9,
+   "rate": 4.8,
    "saturated": 2,
    "queries": 3
   },
@@ -188,9 +189,9 @@
    "id": "2w48fp",
    "title": "국제유가, 호르무즈 유조선 추가피격에 이틀째 상승‥WTI 0.7%↑",
    "firstSeen": "2026-12-02T22:18:00.000Z",
-   "lastSeen": "2026-12-03T00:41:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "lastSeen": "2026-12-03T01:06:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
     "fx",
     "energy"
@@ -199,6 +200,12 @@
     "energy"
    ],
    "links": [
+    {
+     "title": "국제유가, 호르무즈 해협 유조선 추가 피격에 이틀 연속 상승… 브렌트...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403062",
+     "host": "fntoday.co.kr",
+     "at": "2026-12-03T01:06:00.000Z"
+    },
     {
      "title": "국제유가 이틀째 상승...호르무즈 유조선 잇단 피격에 WTI 86.99달러",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=324515",
@@ -216,31 +223,25 @@
      "link": "http://www.segyebiz.com/newsView/20261203503335?OutUrl=naver",
      "host": "segyebiz.com",
      "at": "2026-12-02T23:40:00.000Z"
-    },
-    {
-     "title": "호르무즈 해협 유조선 잇단 피격에 원유 수송 차질 우려...국제유가 이틀...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568385",
-     "host": "joongangenews.com",
-     "at": "2026-12-02T23:38:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 56,
+    "score": 57,
     "spike": 1.9,
     "news": true,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.23,
+     "change": 1.21,
      "unit": "%",
      "z": 0.8,
      "date": "2026-12-02"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "금 +1.23%"
+     "금 +1.21%"
     ]
    }
   },
@@ -276,14 +277,14 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.23,
+     "change": 1.21,
      "unit": "%",
      "z": 0.8,
      "date": "2026-12-02"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "금 +1.23%"
+     "금 +1.21%"
     ]
    }
   },
@@ -318,20 +319,73 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 38,
-    "spike": 0.9,
+    "score": 36,
+    "spike": 0.6,
     "news": true,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.23,
+     "change": 1.21,
      "unit": "%",
      "z": 0.8,
      "date": "2026-12-02"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +1.23%"
+     "금 +1.21%"
+    ]
+   }
+  },
+  {
+   "id": "iywyaq",
+   "title": "환율, 1320원대 초반으로 하락…美 빅스텝 가능성에 강달러 추세는 지속",
+   "firstSeen": "2026-12-03T00:48:00.000Z",
+   "lastSeen": "2026-12-03T01:10:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "fx"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "[위클리오늘] 코스피 5300선 강보합 출발···환율 1320원대",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804333",
+     "host": "weeklytoday.com",
+     "at": "2026-12-03T01:10:00.000Z"
+    },
+    {
+     "title": "환율, 1320원대 초반 소폭 하락…美·日 재무수장 회담 주목",
+     "link": "https://www.ajunews.com/view/20261203091617437",
+     "host": "ajunews.com",
+     "at": "2026-12-03T01:04:00.000Z"
+    },
+    {
+     "title": "환율, 1320원대 초반으로 하락…美 빅스텝 가능성에 강달러 추세는 지속",
+     "link": "https://www.news2day.co.kr/article/20261203500085",
+     "host": "news2day.co.kr",
+     "at": "2026-12-03T00:48:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 34,
+    "spike": 0,
+    "news": true,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.41,
+     "unit": "%",
+     "z": -0.7,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "달러 환율 −0.41%"
     ]
    }
   },
@@ -360,20 +414,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 35,
-    "spike": 0.9,
+    "score": 34,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.23,
+     "change": 1.21,
      "unit": "%",
      "z": 0.8,
      "date": "2026-12-02"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "금 +1.23%"
+     "금 +1.21%"
     ]
    }
   },
@@ -402,58 +456,60 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 35,
-    "spike": 0.9,
+    "score": 34,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.23,
+     "change": 1.21,
      "unit": "%",
      "z": 0.8,
      "date": "2026-12-02"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "금 +1.23%"
+     "금 +1.21%"
     ]
    }
   },
   {
-   "id": "1twc9f1",
-   "title": "코스피, 외국인 '사자'에 상승 출발…5400선 재도전",
-   "firstSeen": "2026-12-02T15:26:00.000Z",
-   "lastSeen": "2026-12-03T00:40:00.000Z",
-   "count": 10,
-   "sources": 10,
+   "id": "1b3apm1",
+   "title": "코스피, 美 기술주 약세에도 5400선 회복...반도체·2차전지주 강세",
+   "firstSeen": "2026-12-02T15:03:00.000Z",
+   "lastSeen": "2026-12-03T01:25:00.000Z",
+   "count": 12,
+   "sources": 12,
    "topics": [
-    "market"
+    "rates",
+    "market",
+    "policy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "“美 반도체주 약세에도 외국인 매수”…코스피 5400선 회복, 6일째 상승",
-     "link": "https://www.ddaily.co.kr/page/view/2026120309274001602",
-     "host": "ddaily.co.kr",
-     "at": "2026-12-03T00:40:00.000Z"
+     "title": "개미만 판다…1%대 상승세 코스피, 5400선 회복 [시황]",
+     "link": "https://www.dailian.co.kr/news/view/1722927/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-03T01:25:00.000Z"
     },
     {
-     "title": "코스피, 장 초반 1%대 상승해 5400선 회복…외국인 '사자'",
-     "link": "https://www.newsis.com/view/NISX20261203_0003893713",
-     "host": "newsis.com",
-     "at": "2026-12-03T00:40:00.000Z"
+     "title": "코스피 장중 5천4백 회복...6거래일째 상승세 이어가",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612031022150194",
+     "host": "ytn.co.kr",
+     "at": "2026-12-03T01:22:00.000Z"
     },
     {
-     "title": "코스피, 美 기술주 약세에도 5400선 터치…외인 또 '사자'[개장시황]",
-     "link": "https://www.news1.kr/finance/market-exr/6374450",
-     "host": "news1.kr",
-     "at": "2026-12-03T00:40:00.000Z"
+     "title": "외국인 닷새째 ‘사자’…코스피, 美 기술주 약세 딛고 6거래일째 상승",
+     "link": "https://www.segye.com/newsView/20261203505091?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-03T00:55:00.000Z"
     },
     {
-     "title": "코스피, 美 AI주 약세에도 0.94% 상승 출발",
-     "link": "https://www.etnews.com/20261203000055",
-     "host": "etnews.com",
-     "at": "2026-12-03T00:39:00.000Z"
+     "title": "코스피, 6거래일째 상승하며 5400선 회복…코스닥도 강세",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089364",
+     "host": "jnilbo.com",
+     "at": "2026-12-03T00:55:00.000Z"
     }
    ],
    "assess": {
@@ -463,128 +519,127 @@
     "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -4.57,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 1.62,
      "unit": "%",
-     "z": -0.3,
-     "date": "2026-12-02"
+     "z": 0.5,
+     "date": "2026-12-03"
     },
     "why": [
-     "공포지수(VIX) −4.57%"
+     "코스피 +1.62%"
+    ]
+   }
+  },
+  {
+   "id": "1twc9f1",
+   "title": "코스피, 외국인 '사자'에 상승 출발…5400선 재도전",
+   "firstSeen": "2026-12-02T15:26:00.000Z",
+   "lastSeen": "2026-12-03T01:28:00.000Z",
+   "count": 11,
+   "sources": 11,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피, 6거래일 연속 상승...외국인·기관 매수에 5,400선 돌파",
+     "link": "https://www.m-economynews.com/news/article.html?no=73909",
+     "host": "m-economynews.com",
+     "at": "2026-12-03T01:28:00.000Z"
+    },
+    {
+     "title": "코스피, 외국인 매수에 5390선 돌파…전선·2차전지株 강세",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849524",
+     "host": "jemin.com",
+     "at": "2026-12-03T01:24:00.000Z"
+    },
+    {
+     "title": "[서울데이터랩]코스피, 5364.12로 상승 출발 뒤 강보합…외국인·기관 순...",
+     "link": "https://www.seoul.co.kr/news/economy/securities/2026/12/03/20261203500043?wlog_tag3=naver",
+     "host": "seoul.co.kr",
+     "at": "2026-12-03T01:22:00.000Z"
+    },
+    {
+     "title": "코스피, 외국인·기관 매수에 5,400선 회복…코스닥 2%대 강세",
+     "link": "https://www.news2day.co.kr/article/20261203500114",
+     "host": "news2day.co.kr",
+     "at": "2026-12-03T01:20:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 33,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 1.62,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "코스피 +1.62%"
     ]
    }
   },
   {
    "id": "4r8rwj",
-   "title": "자영업자 변동금리 대출 급증…금리 0.25%p에 이자 1.9조원↑",
+   "title": "자영업자 대출 68% 변동금리…이자 부담 확대",
    "firstSeen": "2026-12-02T20:55:00.000Z",
-   "lastSeen": "2026-12-03T00:35:00.000Z",
-   "count": 8,
-   "sources": 8,
+   "lastSeen": "2026-12-03T01:28:00.000Z",
+   "count": 10,
+   "sources": 10,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "자영업자 변동금리 대출 반년 새 42조↑…금리 오르면 ‘직격탄’",
-     "link": "https://www.dt.co.kr/article/12098662?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-12-03T00:35:00.000Z"
+     "title": "자영업자 변동금리 대출 반년 새 42조원 증가",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3454316",
+     "host": "newscj.com",
+     "at": "2026-12-03T01:28:00.000Z"
     },
     {
-     "title": "자영업자 대출 68% 변동금리에 쏠려…금리 반등에 이자 부담 직격탄",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68862",
-     "host": "newsroad.co.kr",
-     "at": "2026-12-03T00:06:00.000Z"
+     "title": "자영업자 대출 68%가 변동금리…금리 0.25%p 오르면 이자 1.9조 원 늘어",
+     "link": "https://www.news1.kr/economy/trend/6374380",
+     "host": "news1.kr",
+     "at": "2026-12-03T01:01:00.000Z"
     },
     {
-     "title": "자영업자 대출 이자 얼마나 늘까?…변동금리 0.25%p 오르면 연평균 58만...",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114383",
-     "host": "kizmom.com",
-     "at": "2026-12-02T23:45:00.000Z"
+     "title": "자영업자 대출 68%가 변동금리… 금리 0.25%p 오르면 이자 1.9조↑",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403042",
+     "host": "fntoday.co.kr",
+     "at": "2026-12-03T00:48:00.000Z"
     },
     {
-     "title": "자영업자 변동금리 대출 747조원...반년 새 42조원 급증",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230681",
-     "host": "youthdaily.co.kr",
-     "at": "2026-12-02T23:32:00.000Z"
+     "title": "올해 상반기 자영업자 변동금리 대출 급증…6개월새 6.0%↑",
+     "link": "https://www.jasm.co.kr/news/view/327262/?sc=Naver",
+     "host": "jasm.co.kr",
+     "at": "2026-12-03T00:46:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 32,
-    "spike": 1.7,
+    "spike": 1.5,
     "news": false,
     "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 2.2,
-     "unit": "bp",
-     "z": 0.4,
-     "date": "2026-12-02"
-    },
-    "why": [
-     "미국 10년 금리 +0.02%p"
-    ]
-   }
-  },
-  {
-   "id": "o9rdok",
-   "title": "[뉴욕마감]다우 7거래일째 상승…엔비디아 3% 하락에 나스닥 약세",
-   "firstSeen": "2026-12-02T21:42:00.000Z",
-   "lastSeen": "2026-12-03T00:36:00.000Z",
-   "count": 7,
-   "sources": 6,
-   "topics": [
-    "politics",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[뉴욕 브리핑] 젠슨황 청문회에 AI주 '흔들'…엔비디아 3% 하락",
-     "link": "https://news.dealsitetv.com/articles/179570",
-     "host": "news.dealsitetv.com",
-     "at": "2026-12-03T00:36:00.000Z"
-    },
-    {
-     "title": "[굿모닝 美 증시] 뉴욕증시 혼조 마감…엔비디아 3% 급락에 나스닥 하락",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001193",
-     "host": "asiatoday.co.kr",
-     "at": "2026-12-02T23:30:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 3대 지수 혼조 마감…엔비디아 등 반도체주 일제히 하락",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770717",
-     "host": "gukjenews.com",
-     "at": "2026-12-02T23:20:00.000Z"
-    },
-    {
-     "title": "엔비디아, 의회 압박 재개에 3% 하락…AI 종목 순환매로[뉴스새벽배송]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01751526645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-02T22:50:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 1.6,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.29,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 1.62,
      "unit": "%",
-     "z": -0.5,
+     "z": 0.5,
      "date": "2026-12-03"
     },
     "why": [
-     "달러 환율 −0.29%"
+     "코스피 +1.62%"
     ]
    }
   },
@@ -592,9 +647,9 @@
    "id": "1w9uvwn",
    "title": "11월 신규 ETF, 1위는 NH아문디 AI 기판…일주일 새 21.49%↑",
    "firstSeen": "2026-12-02T20:10:00.000Z",
-   "lastSeen": "2026-12-03T00:34:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "lastSeen": "2026-12-03T01:27:00.000Z",
+   "count": 9,
+   "sources": 9,
    "topics": [
     "rates",
     "market"
@@ -602,120 +657,74 @@
    "critical": [],
    "links": [
     {
-     "title": "NH-Amundi운용 “11월 급락장, AI 붕괴 아닌 금리·레버리지 재조정”",
-     "link": "https://www.g-enews.com/view.php?ud=202612030923554222923c501012_1",
-     "host": "g-enews.com",
-     "at": "2026-12-03T00:34:00.000Z"
+     "title": "NH아문디 \"AI 수요 지표 견조…장기적 관점에서 접근해야\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350542?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-03T01:27:00.000Z"
     },
     {
-     "title": "AI 성장 둔화 우려 과도했나…“기업 수요는 확대”",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02059846645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-03T00:17:00.000Z"
+     "title": "NH아문디, \"AI 수요 견조···증시 조정은 일시적\"",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500155",
+     "host": "enewstoday.co.kr",
+     "at": "2026-12-03T01:19:00.000Z"
     },
     {
-     "title": "NH-Amundi운용 \"증시 조정 속 AI 수요 지표는 견조\"",
-     "link": "https://view.asiae.co.kr/article/2026120309140673607",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-03T00:14:00.000Z"
+     "title": "NH-아문디운용, 12월 ETF 리포트 발간…“증시 조정 속 AI 수요 지표 견...",
+     "link": "https://biz.heraldcorp.com/article/10957717?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-03T01:13:00.000Z"
     },
     {
-     "title": "NH아문디 \"증시 조정 속 AI 수요 지표는 견조\"",
-     "link": "https://www.hankyung.com/article/2026120362766",
-     "host": "hankyung.com",
-     "at": "2026-12-03T00:02:00.000Z"
+     "title": "NH아문디운용 \"AI 성장세 여전히 견조…증시 조정은 매수 기회\"",
+     "link": "https://www.fnnews.com/news/202612030953314089",
+     "host": "fnnews.com",
+     "at": "2026-12-03T01:05:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 1.7,
+    "score": 32,
+    "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 2.2,
-     "unit": "bp",
-     "z": 0.4,
-     "date": "2026-12-02"
-    },
-    "why": [
-     "미국 10년 금리 +0.02%p"
-    ]
-   }
-  },
-  {
-   "id": "a5o6zu",
-   "title": "美증시, AI주 반등 '삼일천하'에 혼조…엔비디아 또 3% 급락",
-   "firstSeen": "2026-12-02T14:28:00.000Z",
-   "lastSeen": "2026-12-03T00:28:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[개장시황] 뉴욕증시 혼조 속 상승 개장…2차전지·반도체주 오름세",
-     "link": "http://www.segyebiz.com/newsView/20261203504431?OutUrl=naver",
-     "host": "segyebiz.com",
-     "at": "2026-12-03T00:28:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, AI주 약세 속 혼조…엔비디아 3% 하락",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545820",
-     "host": "obsnews.co.kr",
-     "at": "2026-12-03T00:26:00.000Z"
-    },
-    {
-     "title": "[해외시황] 뉴욕증시, 엔비디아發 기술주 약세에 '혼조'…나스닥 0.45%↓",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=757549",
-     "host": "newsprime.co.kr",
-     "at": "2026-12-02T23:50:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, AI주 약세 속 혼조…국제유가, 이틀째 상승",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889795",
-     "host": "hansbiz.co.kr",
-     "at": "2026-12-02T22:58:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 1.23,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 1.62,
      "unit": "%",
-     "z": 0.8,
-     "date": "2026-12-02"
+     "z": 0.5,
+     "date": "2026-12-03"
     },
     "why": [
-     "금 +1.23%"
+     "코스피 +1.62%"
     ]
    }
   },
   {
    "id": "67ljc1",
-   "title": "[마켓뷰] 5거래일 연속 달린 코스피, 잠시 쉬어가나",
+   "title": "[증시전망대] 코스피 5거래일 연속 상승…美 기술주 흔들림에 반도체 경...",
    "firstSeen": "2026-12-02T00:01:00.000Z",
-   "lastSeen": "2026-12-03T00:10:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "lastSeen": "2026-12-03T00:49:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
     "rates",
-    "energy",
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "“코스피 반등, 베어마켓 랠리냐 추세 변곡점이냐…6000p 돌파가 분수령...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02266486645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-03T00:49:00.000Z"
+    },
+    {
+     "title": "[애널픽] \"코스피 6000선, 추세 전환 분수령\"",
+     "link": "https://theviewers.co.kr/View.aspx?No=4341159",
+     "host": "theviewers.co.kr",
+     "at": "2026-12-03T00:30:00.000Z"
+    },
     {
      "title": "5거래일 연속 오른 코스피…추세 전환 관건은 ‘6000선’ 돌파",
      "link": "https://www.segye.com/newsView/20261203503835?OutUrl=naver",
@@ -727,64 +736,57 @@
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68859",
      "host": "newsroad.co.kr",
      "at": "2026-12-02T23:30:00.000Z"
-    },
-    {
-     "title": "[마켓뷰] 5거래일 연속 달린 코스피, 잠시 쉬어가나",
-     "link": "https://www.yna.co.kr/view/AKR20261203022700008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-02T23:03:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 1.9,
+    "score": 25,
+    "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 1.23,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 1.62,
      "unit": "%",
-     "z": 0.8,
-     "date": "2026-12-02"
+     "z": 0.5,
+     "date": "2026-12-03"
     },
     "why": [
-     "금 +1.23%"
+     "코스피 +1.62%"
     ]
    }
   },
   {
-   "id": "1l83ak4",
-   "title": "삼전닉스, 프리마켓서 1%대 약세…美 AI주 '숨고르기'",
-   "firstSeen": "2026-12-02T23:29:00.000Z",
-   "lastSeen": "2026-12-03T00:30:00.000Z",
+   "id": "a5o6zu",
+   "title": "美증시, AI주 반등 '삼일천하'에 혼조…엔비디아 또 3% 급락",
+   "firstSeen": "2026-12-02T14:28:00.000Z",
+   "lastSeen": "2026-12-02T23:20:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
-    "war",
     "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "“코스피 숨고르기 진입…외국인이 사들인 소외 업종 주목”<키움證>",
-     "link": "https://www.news2day.co.kr/article/20261203500047",
-     "host": "news2day.co.kr",
-     "at": "2026-12-03T00:30:00.000Z"
+     "title": "뉴욕증시 3대 지수 혼조 마감…엔비디아 등 반도체주 일제히 하락",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770717",
+     "host": "gukjenews.com",
+     "at": "2026-12-02T23:20:00.000Z"
     },
     {
-     "title": "[모닝 리포트] \"코스피, 美 AI주 숨고르기에 하락 출발 전망\"",
-     "link": "https://www.newspim.com/news/view/20261203000069",
-     "host": "newspim.com",
-     "at": "2026-12-02T23:55:00.000Z"
+     "title": "뉴욕증시, AI주 약세 속 혼조…국제유가, 이틀째 상승",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889795",
+     "host": "hansbiz.co.kr",
+     "at": "2026-12-02T22:58:00.000Z"
     },
     {
-     "title": "삼전닉스, 프리마켓서 1%대 약세…美 AI주 '숨고르기'",
-     "link": "https://www.news1.kr/finance/market-exr/6374237",
-     "host": "news1.kr",
-     "at": "2026-12-02T23:29:00.000Z"
+     "title": "美증시, AI주 반등 '삼일천하'에 혼조…엔비디아 또 3% 급락",
+     "link": "https://www.dailian.co.kr/news/view/1722757/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-02T22:06:00.000Z"
     }
    ],
    "assess": {
@@ -796,46 +798,45 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.23,
+     "change": 1.21,
      "unit": "%",
      "z": 0.8,
      "date": "2026-12-02"
     },
     "why": [
-     "금 +1.23%"
+     "금 +1.21%"
     ]
    }
   },
   {
-   "id": "1g1bc6e",
-   "title": "버핏 “내가 죽으면 주가 오를 것” 예언했는데…버크셔해서웨이, 안정...",
-   "firstSeen": "2026-12-02T19:53:00.000Z",
-   "lastSeen": "2026-12-02T23:48:00.000Z",
+   "id": "hx9adt",
+   "title": "코스피 5일간 13.87% 급등…외국인 6조원 순매수",
+   "firstSeen": "2026-12-02T15:10:00.000Z",
+   "lastSeen": "2026-12-03T01:12:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
-    "fx",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "“내가 죽으면 주가 오를 것”…96세 버핏의 예측, 실제로 벌어진 일",
-     "link": "https://www.wikitree.co.kr/articles/1179926",
-     "host": "wikitree.co.kr",
-     "at": "2026-12-02T23:48:00.000Z"
+     "title": "코스피, 6거래일째 오르며 5,400선 등락…코스닥도 1%대 상승",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95418",
+     "host": "seouleconews.com",
+     "at": "2026-12-03T01:12:00.000Z"
     },
     {
-     "title": "버핏 \"내가 죽으면 주가 오를 것\"…버크셔 주가 실제 올라",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106848",
-     "host": "tjb.co.kr",
-     "at": "2026-12-02T23:34:00.000Z"
+     "title": "코스피, 6거래일째 오르며 5,400선 등락…외국인, 5거래일째 순매수 행진",
+     "link": "https://www.kwnews.co.kr/article/20261203500216",
+     "host": "kwnews.co.kr",
+     "at": "2026-12-03T01:01:00.000Z"
     },
     {
-     "title": "버핏 “내가 죽으면 주가 오를 것” 예언했는데…버크셔해서웨이, 안정...",
-     "link": "https://www.mk.co.kr/article/12224698",
-     "host": "mk.co.kr",
-     "at": "2026-12-02T23:32:00.000Z"
+     "title": "코스피 5일간 13.87% 급등…외국인 6조원 순매수",
+     "link": "http://www.kjdaily.com/article.php?aid=1796224075694145276",
+     "host": "kjdaily.com",
+     "at": "2026-12-02T15:10:00.000Z"
     }
    ],
    "assess": {
@@ -845,15 +846,65 @@
     "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.29,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 1.62,
      "unit": "%",
-     "z": -0.5,
+     "z": 0.5,
      "date": "2026-12-03"
     },
     "why": [
-     "달러 환율 −0.29%"
+     "코스피 +1.62%"
+    ]
+   }
+  },
+  {
+   "id": "1fe9nkm",
+   "title": "삼성전자·SK하이닉스, 외국인·기관 매수에 강보합",
+   "firstSeen": "2026-12-02T04:04:00.000Z",
+   "lastSeen": "2026-12-03T01:00:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "삼성전자·SK하이닉스 장초반 강보합…샌디스크 \"낸드 수요 견조\"[핫종...",
+     "link": "https://www.news1.kr/finance/market-exr/6374497",
+     "host": "news1.kr",
+     "at": "2026-12-03T01:00:00.000Z"
+    },
+    {
+     "title": "저번 주가 폭등 전에도 이랬다…삼성전자·SK하이닉스에 다시 찾아온 기...",
+     "link": "https://www.wikitree.co.kr/articles/1179960",
+     "host": "wikitree.co.kr",
+     "at": "2026-12-03T00:52:00.000Z"
+    },
+    {
+     "title": "삼성전자·SK하이닉스, 외국인·기관 매수에 강보합",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089355",
+     "host": "jnilbo.com",
+     "at": "2026-12-03T00:49:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 1.62,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "코스피 +1.62%"
     ]
    }
   },
@@ -861,7 +912,7 @@
    "id": "sv3var",
    "title": "뉴욕증시, 반도체 차익매물 속 방어주로 순환매…다우 7거래일 연속 상...",
    "firstSeen": "2026-12-02T16:32:00.000Z",
-   "lastSeen": "2026-12-02T23:56:00.000Z",
+   "lastSeen": "2026-12-03T01:28:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
@@ -872,10 +923,10 @@
    "critical": [],
    "links": [
     {
-     "title": "뉴욕증시, AI주 약세에 혼조…다우 7거래일 연속 상승",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612030017",
-     "host": "sentv.co.kr",
-     "at": "2026-12-02T23:56:00.000Z"
+     "title": "엔비디아 3% 하락…다우는 7거래일 연속 상승",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49477",
+     "host": "newstopkorea.com",
+     "at": "2026-12-03T01:28:00.000Z"
     },
     {
      "title": "뉴욕증시, 반도체 차익매물 속 방어주로 순환매…다우 7거래일 연속 상...",
@@ -893,65 +944,30 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.23,
+     "change": 1.21,
      "unit": "%",
      "z": 0.8,
      "date": "2026-12-02"
     },
     "why": [
-     "금 +1.23%"
-    ]
-   }
-  },
-  {
-   "id": "1oi8bvk",
-   "title": "미국 금광주 동반 상승… 고려아연·금 ETF 투자심리 살아나나",
-   "firstSeen": "2026-12-02T23:38:00.000Z",
-   "lastSeen": "2026-12-03T00:08:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "fx",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[개장시황] 코스피·코스닥 동반 상승 출발…코스닥 1.40%↑",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=931207",
-     "host": "namdonews.com",
-     "at": "2026-12-03T00:08:00.000Z"
-    },
-    {
-     "title": "미국 금광주 동반 상승… 고려아연·금 ETF 투자심리 살아나나",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510665",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-02T23:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 1.23,
-     "unit": "%",
-     "z": 0.8,
-     "date": "2026-12-02"
-    },
-    "why": [
-     "금 +1.23%"
+     "금 +1.21%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-03T01:28:35.992Z",
+   "id": "iywyaq",
+   "level": "caution",
+   "title": "환율, 1320원대 초반으로 하락…美 빅스텝 가능성에 강달러 추세는 지속",
+   "why": [
+    "큰 사건 단어 '빅스텝'",
+    "달러 환율 −0.41%"
+   ],
+   "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804333",
+   "delivered": false
+  },
   {
    "at": "2026-12-03T00:45:57.295Z",
    "id": "15hyd22",
@@ -1178,18 +1194,6 @@
     "코스피 +3.12%"
    ],
    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447292",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-01T03:23:36.767Z",
-   "id": "1kzfchh",
-   "level": "caution",
-   "title": "증안펀드에 외국인 '사자'…5,200선 회복",
-   "why": [
-    "기사 급증",
-    "달러 환율 −0.65%"
-   ],
-   "link": "https://www.viva100.com/article/20261201500725",
    "delivered": false
   }
  ],
