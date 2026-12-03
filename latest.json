@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-03T14:52:29.449Z",
+ "updatedAt": "2026-12-03T15:18:17.834Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,11 +10,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 5518.27001953125,
+   "last": 5518.27,
    "change": 3.17,
    "z": 1,
-   "sd": 3.184255540103052,
-   "source": "Yahoo",
+   "sd": 3.2053517800829536,
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -23,11 +24,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 756.1300048828125,
+   "last": 756.13,
    "change": 3.27,
-   "z": 1.1,
-   "sd": 3.099912099296535,
-   "source": "Yahoo",
+   "z": 1,
+   "sd": 3.1264620951165076,
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -36,9 +38,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 7362.89013671875,
-   "change": -0.52,
-   "z": -0.4,
+   "last": 7369.330078125,
+   "change": -0.43,
+   "z": -0.3,
    "sd": 1.2785623540317015,
    "source": "Yahoo",
    "checked": true
@@ -49,9 +51,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 24589.279296875,
-   "change": -0.4,
-   "z": -0.2,
+   "last": 24639.37890625,
+   "change": -0.2,
+   "z": -0.1,
    "sd": 1.7881451282766065,
    "source": "Yahoo",
    "checked": true
@@ -62,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 1320.0999755859375,
-   "change": -0.56,
-   "z": -0.9,
+   "last": 1320.97998046875,
+   "change": -0.49,
+   "z": -0.8,
    "sd": 0.6220687144420737,
    "source": "Yahoo"
   },
@@ -74,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 85.01000213623047,
-   "change": -2.28,
-   "z": -0.8,
+   "last": 84.69000244140625,
+   "change": -2.64,
+   "z": -0.9,
    "sd": 2.933743080542883,
    "source": "Yahoo"
   },
@@ -86,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 3788.199951171875,
-   "change": 2.95,
+   "last": 3788.89990234375,
+   "change": 2.97,
    "z": 1.9,
    "sd": 1.5689084695319513,
    "source": "Yahoo"
@@ -98,8 +100,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 19.719999313354492,
-   "change": 7.29,
+   "last": 19.579999923706055,
+   "change": 6.53,
    "z": 0.5,
    "sd": 13.270662399383108,
    "source": "Yahoo",
@@ -111,48 +113,48 @@
    "unit": "bp",
    "available": true,
    "date": "2026-12-03",
-   "last": 5.065999984741211,
-   "change": -1,
-   "z": -0.2,
+   "last": 5.056000232696533,
+   "change": -2,
+   "z": -0.3,
    "sd": 6.012963769702353,
    "source": "Yahoo"
   }
  ],
  "spikes": {
-  "war": -0.4,
-  "politics": -0.9,
-  "rates": -0.7,
-  "trade": -0.4,
-  "fx": -0.2,
+  "war": -0.8,
+  "politics": -1.1,
+  "rates": -0.5,
+  "trade": -0.2,
+  "fx": 0.3,
   "energy": -0.9,
-  "market": -0.5,
+  "market": -0.2,
   "credit": -0.2,
   "disaster": -0.1,
   "policy": -0.8
  },
  "rates": {
   "war": {
-   "rate": 0.6,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.2,
+   "rate": 0,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 1.2,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3,
-   "saturated": 0,
+   "rate": 3.3,
+   "saturated": 1,
    "queries": 2
   },
   "fx": {
-   "rate": 0,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 1
   },
@@ -162,7 +164,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 1.7,
+   "rate": 2.1,
    "saturated": 0,
    "queries": 3
   },
@@ -220,14 +222,14 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.95,
+     "change": 2.97,
      "unit": "%",
      "z": 1.9,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +2.95%"
+     "금 +2.97%"
     ]
    }
   },
@@ -257,20 +259,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 0,
+    "score": 44,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.95,
+     "change": 2.97,
      "unit": "%",
      "z": 1.9,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "금 +2.95%"
+     "금 +2.97%"
     ]
    }
   },
@@ -305,14 +307,14 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.95,
+     "change": 2.97,
      "unit": "%",
      "z": 1.9,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +2.95%"
+     "금 +2.97%"
     ]
    }
   },
@@ -347,14 +349,14 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.95,
+     "change": 2.97,
      "unit": "%",
      "z": 1.9,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "금 +2.95%"
+     "금 +2.97%"
     ]
    }
   },
@@ -389,14 +391,14 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.95,
+     "change": 2.97,
      "unit": "%",
      "z": 1.9,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "금 +2.95%"
+     "금 +2.97%"
     ]
    }
   },
@@ -431,14 +433,111 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.95,
+     "change": 2.97,
      "unit": "%",
      "z": 1.9,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +2.95%"
+     "금 +2.97%"
+    ]
+   }
+  },
+  {
+   "id": "owl375",
+   "title": "[코인 시황] 비트코인 5만6500달러도 붕괴…양자컴퓨팅 공포·美 빅스텝...",
+   "firstSeen": "2026-12-03T09:48:00.000Z",
+   "lastSeen": "2026-12-03T09:48:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "fx"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "[코인 시황] 비트코인 5만6500달러도 붕괴…양자컴퓨팅 공포·美 빅스텝...",
+     "link": "https://www.newspim.com/news/view/20261203001308",
+     "host": "newspim.com",
+     "at": "2026-12-03T09:48:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 3.17,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "코스피 +3.17%"
+    ]
+   }
+  },
+  {
+   "id": "16n7xnz",
+   "title": "젠슨 황, 불법행위 거듭 부인…\"엔비디아 지정학적 위치 몰랐다\"",
+   "firstSeen": "2026-12-03T14:48:00.000Z",
+   "lastSeen": "2026-12-03T15:17:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "war"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "젠슨 황 “엔비디아의 지정학적 위상 제대로 몰랐다”… 中 우회 수출 ...",
+     "link": "https://www.chosun.com/international/international_general/2026/12/04/VUDVRI35CJGKXCCODCTDCU2BKA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-03T15:17:00.000Z"
+    },
+    {
+     "title": "젠슨 황 \"엔비디아 지정학적 위치 인식 못해…기밀 안 넘겨\"",
+     "link": "https://www.nocutnews.co.kr/news/6616945?utm_source=naver&utm_medium=article&utm_campaign=20261204001355",
+     "host": "nocutnews.co.kr",
+     "at": "2026-12-03T15:14:00.000Z"
+    },
+    {
+     "title": "젠슨 황, 불법행위 거듭 부인...\"엔비디아 지정학적 위치 몰랐다\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612040013181607",
+     "host": "ytn.co.kr",
+     "at": "2026-12-03T15:13:00.000Z"
+    },
+    {
+     "title": "젠슨 황, 불법행위 거듭 부인…\"엔비디아 지정학적 위치 몰랐다\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261204000045nq7",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-03T15:01:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 2.97,
+     "unit": "%",
+     "z": 1.9,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "금 +2.97%"
     ]
    }
   },
@@ -484,58 +583,29 @@
    }
   },
   {
-   "id": "owl375",
-   "title": "[코인 시황] 비트코인 5만6500달러도 붕괴…양자컴퓨팅 공포·美 빅스텝...",
-   "firstSeen": "2026-12-03T09:48:00.000Z",
-   "lastSeen": "2026-12-03T09:48:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "fx"
-   ],
-   "critical": [
-    "rates"
-   ],
-   "links": [
-    {
-     "title": "[코인 시황] 비트코인 5만6500달러도 붕괴…양자컴퓨팅 공포·美 빅스텝...",
-     "link": "https://www.newspim.com/news/view/20261203001308",
-     "host": "newspim.com",
-     "at": "2026-12-03T09:48:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.17,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "큰 사건 단어 '빅스텝'",
-     "코스피 +3.17%"
-    ]
-   }
-  },
-  {
-   "id": "hx9adt",
-   "title": "코스피 5일간 13.87% 급등…외국인 6조원 순매수",
-   "firstSeen": "2026-12-02T15:10:00.000Z",
-   "lastSeen": "2026-12-03T14:07:00.000Z",
-   "count": 25,
-   "sources": 23,
+   "id": "1uohnqo",
+   "title": "[마켓뷰] 외국인 6거래일 연속 순매수…코스피, 한 달 만에 5500선 탈환",
+   "firstSeen": "2026-12-03T06:34:00.000Z",
+   "lastSeen": "2026-12-03T15:10:00.000Z",
+   "count": 30,
+   "sources": 29,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "반등장서 개인 11조 팔 때, 외국인 5조 샀다… 코스피 5,500 탈환",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436297",
+     "host": "dailysportshankook.co.kr",
+     "at": "2026-12-03T15:10:00.000Z"
+    },
+    {
+     "title": "코스피 한 달 만에 5500선 탈환… “6500선까지” 산타랠리 기대감",
+     "link": "https://www.kmib.co.kr/article/20261203502081",
+     "host": "kmib.co.kr",
+     "at": "2026-12-03T15:08:00.000Z"
+    },
     {
      "title": "코스피, 6거래일 연속 올라 5,500선 탈환",
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261203230700mLX",
@@ -547,18 +617,6 @@
      "link": "https://www.ppss.kr/news/articleView.html?idxno=324762",
      "host": "ppss.kr",
      "at": "2026-12-03T12:45:00.000Z"
-    },
-    {
-     "title": "코스피, 외인·기관 '사자'에 3%↑...5500선 탈환",
-     "link": "https://www.betanews.net/article/view/beta202612030183",
-     "host": "betanews.net",
-     "at": "2026-12-03T11:20:00.000Z"
-    },
-    {
-     "title": "코스피, 6거래일 연속 상승...한 달 만에 5천5백 탈환",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612032017028507",
-     "host": "ytn.co.kr",
-     "at": "2026-12-03T11:17:00.000Z"
     }
    ],
    "assess": {
@@ -615,13 +673,13 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.95,
+     "change": 2.97,
      "unit": "%",
      "z": 1.9,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.95%"
+     "금 +2.97%"
     ]
    }
   },
@@ -659,13 +717,13 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.95,
+     "change": 2.97,
      "unit": "%",
      "z": 1.9,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.95%"
+     "금 +2.97%"
     ]
    }
   },
@@ -704,13 +762,13 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.95,
+     "change": 2.97,
      "unit": "%",
      "z": 1.9,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.95%"
+     "금 +2.97%"
     ]
    }
   },
@@ -749,41 +807,41 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.95,
+     "change": 2.97,
      "unit": "%",
      "z": 1.9,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.95%"
+     "금 +2.97%"
     ]
    }
   },
   {
-   "id": "1lunn3",
-   "title": "대한항공, 내년 1월 국내선 유류할증료 13.6% 인하…다른 항공사는?",
-   "firstSeen": "2026-12-03T04:41:00.000Z",
-   "lastSeen": "2026-12-03T07:32:00.000Z",
+   "id": "1scgm4d",
+   "title": "[글로벌 특징주] \"2026년보다 나쁠 순 없다\"… 금융권 거물들, 2027년 낙...",
+   "firstSeen": "2026-12-03T13:34:00.000Z",
+   "lastSeen": "2026-12-03T14:13:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
     "war",
-    "energy",
+    "rates",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "대한항공, 내년 1월 국내선 유류할증료 2만원…이달보다 13.6% 인하",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2026961",
-     "host": "m-i.kr",
-     "at": "2026-12-03T07:32:00.000Z"
+     "title": "[기자가만난세상] ‘개미’의 2026년",
+     "link": "https://www.segye.com/newsView/20261203515550?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-03T14:13:00.000Z"
     },
     {
-     "title": "대한항공, 내년 1월 국내선 유류할증료 13.6% 인하…다른 항공사는?",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173749",
-     "host": "choicenews.co.kr",
-     "at": "2026-12-03T05:40:00.000Z"
+     "title": "[글로벌 특징주] \"2026년보다 나쁠 순 없다\"… 금융권 거물들, 2027년 낙...",
+     "link": "https://www.newspim.com/news/view/20261203001425",
+     "host": "newspim.com",
+     "at": "2026-12-03T13:34:00.000Z"
     }
    ],
    "assess": {
@@ -795,60 +853,13 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.95,
+     "change": 2.97,
      "unit": "%",
      "z": 1.9,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.95%"
-    ]
-   }
-  },
-  {
-   "id": "ld5o91",
-   "title": "코스피, 21거래일만에 5500선 탈환…개인 2.8조 '팔자'·외국인 1.1조 '사...",
-   "firstSeen": "2026-12-03T04:12:00.000Z",
-   "lastSeen": "2026-12-03T07:04:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "energy",
-    "market",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "개인 2조 '팔자'에도 코스피 5500 탈환…6거래일 연속↑",
-     "link": "https://www.nocutnews.co.kr/news/6616722?utm_source=naver&utm_medium=article&utm_campaign=20261203160351",
-     "host": "nocutnews.co.kr",
-     "at": "2026-12-03T07:04:00.000Z"
-    },
-    {
-     "title": "코스피, 21거래일만에 5500선 탈환…개인 2.8조 '팔자'·외국인 1.1조 '사...",
-     "link": "https://www.etoday.co.kr/news/view/2656570",
-     "host": "etoday.co.kr",
-     "at": "2026-12-03T06:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 2.95,
-     "unit": "%",
-     "z": 1.9,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "금 +2.95%"
+     "금 +2.97%"
     ]
    }
   }
