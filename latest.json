@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-03T23:16:53.174Z",
+ "updatedAt": "2026-12-03T23:30:35.831Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -64,7 +64,7 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 1317.4599609375,
+   "last": 1317.489990234375,
    "change": -0.75,
    "z": -1.2,
    "sd": 0.6220687144420737,
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 84.41999816894531,
-   "change": -2.95,
+   "last": 84.33999633789062,
+   "change": -3.05,
    "z": -1,
    "sd": 2.933743080542883,
    "source": "Yahoo"
@@ -88,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 3756.39990234375,
-   "change": 2.09,
+   "last": 3755.5,
+   "change": 2.07,
    "z": 1.3,
    "sd": 1.5689084695319513,
    "source": "Yahoo"
@@ -121,20 +121,20 @@
   }
  ],
  "spikes": {
-  "war": 0.2,
+  "war": 0.4,
   "politics": 0.2,
-  "rates": 1,
+  "rates": 1.3,
   "trade": 0.5,
   "fx": 0.2,
   "energy": 2,
   "market": 1.4,
   "credit": -0.2,
-  "disaster": 0.4,
+  "disaster": 0.9,
   "policy": -0.8
  },
  "rates": {
   "war": {
-   "rate": 1,
+   "rate": 1.1,
    "saturated": 0,
    "queries": 3
   },
@@ -144,7 +144,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 4.4,
+   "rate": 4.9,
    "saturated": 1,
    "queries": 3
   },
@@ -174,7 +174,7 @@
    "queries": 2
   },
   "disaster": {
-   "rate": 0.3,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   },
@@ -186,24 +186,101 @@
  },
  "issues": [
   {
-   "id": "cihjw",
-   "title": "뉴욕증시, 엔비디아 의회 검증·AI 보안 경고에 혼조…반도체·사이버보...",
-   "firstSeen": "2026-12-03T21:57:00.000Z",
-   "lastSeen": "2026-12-03T23:09:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "qsd28q",
+   "title": "이란 공습 자제하기로 한 트럼프⋯셧다운 피할까",
+   "firstSeen": "2026-12-03T04:54:00.000Z",
+   "lastSeen": "2026-12-03T04:54:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "이란 공습 자제하기로 한 트럼프⋯셧다운 피할까",
+     "link": "https://www.etoday.co.kr/news/view/2656447",
+     "host": "etoday.co.kr",
+     "at": "2026-12-03T04:54:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 36,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 2.07,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "금 +2.07%"
+    ]
+   }
+  },
+  {
+   "id": "18ncv66",
+   "title": "호르무즈, 사실상 이란 손 안에? 해협에서 피격된 상선, 전쟁 이후 가장...",
+   "firstSeen": "2026-12-03T19:06:00.000Z",
+   "lastSeen": "2026-12-03T19:06:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "호르무즈, 사실상 이란 손 안에? 해협에서 피격된 상선, 전쟁 이후 가장...",
+     "link": "https://www.pressian.com/pages/articles/2026120318003363534?utm_source=naver&utm_medium=search",
+     "host": "pressian.com",
+     "at": "2026-12-03T19:06:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 36,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 2.07,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "금 +2.07%"
+    ]
+   }
+  },
+  {
+   "id": "1mi4ud1",
+   "title": "미국증시 혼조…엔비디아 하락에도 SK하이닉스·마이크론 급등",
+   "firstSeen": "2026-12-03T14:44:00.000Z",
+   "lastSeen": "2026-12-03T23:06:00.000Z",
+   "count": 10,
+   "sources": 10,
    "topics": [
     "politics",
-    "energy"
+    "market"
    ],
    "critical": [],
    "links": [
-    {
-     "title": "뉴욕증시, 젠슨 황 청문회·AI 보안 영향받아 혼조세 보여",
-     "link": "https://www.sidae.com/article/2026120408002380327",
-     "host": "sidae.com",
-     "at": "2026-12-03T23:09:00.000Z"
-    },
     {
      "title": "美 NSA, AI 보안 '경고'...미국증시 '혼조', 빅테크 '뚝', 보안주 '점프'",
      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173761",
@@ -211,34 +288,40 @@
      "at": "2026-12-03T23:06:00.000Z"
     },
     {
-     "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 보안 안전성 우려 속 3대지수 혼조세",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147914",
-     "host": "opinionnews.co.kr",
-     "at": "2026-12-03T22:44:00.000Z"
+     "title": "뉴욕증시 혼조 마감…마이크론·AMD 급등에도 엔비디아 약세 지속",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849787",
+     "host": "jemin.com",
+     "at": "2026-12-03T23:04:00.000Z"
     },
     {
-     "title": "뉴욕증시, AI 보안 경고 혼조세 다우 0.20%↓·나스닥 0.34%↑...국제유가...",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59682",
-     "host": "public25.com",
-     "at": "2026-12-03T22:32:00.000Z"
+     "title": "[뉴욕증시] 엔비디아 약세 속 반도체·보안주 강세…혼조 마감",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091244",
+     "host": "shinailbo.co.kr",
+     "at": "2026-12-03T23:02:00.000Z"
+    },
+    {
+     "title": "[3분증시] 뉴욕증시, 반도체 강세 속 혼조 마감",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204074514PXH",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-03T22:46:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 36,
-    "spike": 2,
+    "score": 34,
+    "spike": 1.4,
     "news": false,
     "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 2.09,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.75,
      "unit": "%",
-     "z": 1.3,
+     "z": -1.2,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.09%"
+     "달러 환율 −0.75%"
     ]
    }
   },
@@ -273,14 +356,14 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.09,
+     "change": 2.07,
      "unit": "%",
      "z": 1.3,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +2.09%"
+     "금 +2.07%"
     ]
    }
   },
@@ -315,56 +398,14 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.09,
+     "change": 2.07,
      "unit": "%",
      "z": 1.3,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +2.09%"
-    ]
-   }
-  },
-  {
-   "id": "qsd28q",
-   "title": "이란 공습 자제하기로 한 트럼프⋯셧다운 피할까",
-   "firstSeen": "2026-12-03T04:54:00.000Z",
-   "lastSeen": "2026-12-03T04:54:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "이란 공습 자제하기로 한 트럼프⋯셧다운 피할까",
-     "link": "https://www.etoday.co.kr/news/view/2656447",
-     "host": "etoday.co.kr",
-     "at": "2026-12-03T04:54:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 2.09,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "금 +2.09%"
+     "금 +2.07%"
     ]
    }
   },
@@ -399,89 +440,46 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.09,
+     "change": 2.07,
      "unit": "%",
      "z": 1.3,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +2.09%"
+     "금 +2.07%"
     ]
    }
   },
   {
-   "id": "18ncv66",
-   "title": "호르무즈, 사실상 이란 손 안에? 해협에서 피격된 상선, 전쟁 이후 가장...",
-   "firstSeen": "2026-12-03T19:06:00.000Z",
-   "lastSeen": "2026-12-03T19:06:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "호르무즈, 사실상 이란 손 안에? 해협에서 피격된 상선, 전쟁 이후 가장...",
-     "link": "https://www.pressian.com/pages/articles/2026120318003363534?utm_source=naver&utm_medium=search",
-     "host": "pressian.com",
-     "at": "2026-12-03T19:06:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 2.09,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "금 +2.09%"
-    ]
-   }
-  },
-  {
-   "id": "1mi4ud1",
-   "title": "[속보]‘AI 보안’ 공포에 희비 엇갈린 기술주…다우 8거래일 만에 하락",
-   "firstSeen": "2026-12-03T14:44:00.000Z",
-   "lastSeen": "2026-12-03T22:34:00.000Z",
+   "id": "1bkvii4",
+   "title": "뉴욕증시, AI 보안 경고 혼조세 다우 0.20%↓·나스닥 0.34%↑...국제유가...",
+   "firstSeen": "2026-12-03T21:46:00.000Z",
+   "lastSeen": "2026-12-03T23:09:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
-    "fx",
-    "energy",
-    "market"
+    "energy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "비트코인, 2년여 만에 최저치···AI 보안 충격에 엇갈린 뉴욕증시",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161490",
-     "host": "smartbizn.com",
-     "at": "2026-12-03T22:34:00.000Z"
+     "title": "뉴욕증시, 젠슨 황 청문회·AI 보안 영향받아 혼조세 보여",
+     "link": "https://www.sidae.com/article/2026120408002380327",
+     "host": "sidae.com",
+     "at": "2026-12-03T23:09:00.000Z"
     },
     {
-     "title": "美증시, AI발 보안 우려 속 혼조‥다우 8거래일 만에 하락-[글로벌 마감...",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040015&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-03T21:58:00.000Z"
+     "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 보안 안전성 우려 속 3대지수 혼조세",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147914",
+     "host": "opinionnews.co.kr",
+     "at": "2026-12-03T22:44:00.000Z"
     },
     {
-     "title": "[속보]‘AI 보안’ 공포에 희비 엇갈린 기술주…다우 8거래일 만에 하락",
-     "link": "https://www.munhwa.com/article/11636147?ref=naver",
-     "host": "munhwa.com",
-     "at": "2026-12-03T21:53:00.000Z"
+     "title": "뉴욕증시, AI 보안 경고 혼조세 다우 0.20%↓·나스닥 0.34%↑...국제유가...",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59682",
+     "host": "public25.com",
+     "at": "2026-12-03T22:32:00.000Z"
     }
    ],
    "assess": {
@@ -493,57 +491,57 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.09,
+     "change": 2.07,
      "unit": "%",
      "z": 1.3,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.09%"
+     "금 +2.07%"
     ]
    }
   },
   {
-   "id": "1mi4ud1",
-   "title": "미국증시 혼조…엔비디아 하락에도 SK하이닉스·마이크론 급등",
-   "firstSeen": "2026-12-03T14:44:00.000Z",
-   "lastSeen": "2026-12-03T23:04:00.000Z",
-   "count": 8,
-   "sources": 8,
+   "id": "j10t87",
+   "title": "[매크로 인사이트] 윤원태 부서장 “미 증시 산타랠리, 젠슨 황 청문회...",
+   "firstSeen": "2026-12-03T07:36:00.000Z",
+   "lastSeen": "2026-12-03T23:24:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "뉴욕증시 혼조 마감…마이크론·AMD 급등에도 엔비디아 약세 지속",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849787",
-     "host": "jemin.com",
-     "at": "2026-12-03T23:04:00.000Z"
+     "title": "뉴욕증시 혼조 마감…나스닥 0.34% 상승",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82319",
+     "host": "issuenbiz.com",
+     "at": "2026-12-03T23:24:00.000Z"
     },
     {
-     "title": "[뉴욕증시] 엔비디아 약세 속 반도체·보안주 강세…혼조 마감",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091244",
-     "host": "shinailbo.co.kr",
-     "at": "2026-12-03T23:02:00.000Z"
+     "title": "젠슨 황 청문회에 뉴욕 증시·엔비디아 주가 '요동'",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612040759090136",
+     "host": "ytn.co.kr",
+     "at": "2026-12-03T22:59:00.000Z"
     },
     {
-     "title": "\"엔비디아·애플 내렸지만 마이크론·AMD·팔로알토 폭등\"…뉴욕증시 3대...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772040",
-     "host": "gukjenews.com",
-     "at": "2026-12-03T22:58:00.000Z"
-    },
-    {
-     "title": "[3분증시] 뉴욕증시, 반도체 강세 속 혼조 마감",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261204074514PXH",
-     "host": "yonhapnewstv.co.kr",
+     "title": "뉴욕증시, '젠슨 황 청문회·보안주 급등' 혼조 마감...나스닥 0.34% 상승",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581077&class=53&grp=",
+     "host": "joseilbo.com",
      "at": "2026-12-03T22:46:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 암호체계 우려ㆍ젠슨 청문회 속 혼조⋯나스닥 0.34%↑[종합]",
+     "link": "https://www.etoday.co.kr/news/view/2656731",
+     "host": "etoday.co.kr",
+     "at": "2026-12-03T22:32:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
+    "score": 28,
     "spike": 1.4,
     "news": false,
     "reaction": {
@@ -556,6 +554,63 @@
     },
     "why": [
      "코스피 0%"
+    ]
+   }
+  },
+  {
+   "id": "786yt7",
+   "title": "“연준 의장과 통화했다” 트럼프, ‘버젓이 공개’하더니 밝힌 대화 내...",
+   "firstSeen": "2026-12-03T20:41:00.000Z",
+   "lastSeen": "2026-12-03T23:18:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프, 워시 연준 의장에 기준금리 인하 압박…“경제 호황에도 금리 ...",
+     "link": "https://www.segye.com/newsView/20261204502877?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-03T23:18:00.000Z"
+    },
+    {
+     "title": "워시 \"금리 인상해야\" vs 트럼프 \"경제 죽이자는 것\"",
+     "link": "http://www.inews24.com/view/2033775",
+     "host": "inews24.com",
+     "at": "2026-12-03T23:12:00.000Z"
+    },
+    {
+     "title": "트럼프 \"워시 연준 의장과 통화…금리 인하해야\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895274",
+     "host": "newsis.com",
+     "at": "2026-12-03T22:58:00.000Z"
+    },
+    {
+     "title": "트럼프 \"케빈 워시 연준 의장과 통화...금리 내려야\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612040745395102",
+     "host": "ytn.co.kr",
+     "at": "2026-12-03T22:45:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 1.3,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.75,
+     "unit": "%",
+     "z": -1.2,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "달러 환율 −0.75%"
     ]
    }
   },
@@ -601,40 +656,40 @@
    }
   },
   {
-   "id": "1kb59lb",
-   "title": "뉴욕증시 혼조…비트코인 급락에도 나스닥 상승 전환",
-   "firstSeen": "2026-12-03T16:40:00.000Z",
-   "lastSeen": "2026-12-03T22:51:00.000Z",
+   "id": "1gw0u0h",
+   "title": "호황 끝나자 증권사 순익 급감…석 달 새 3조 증발",
+   "firstSeen": "2026-12-03T21:00:00.000Z",
+   "lastSeen": "2026-12-03T23:28:00.000Z",
    "count": 6,
-   "sources": 6,
+   "sources": 5,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "뉴욕증시, 젠슨 황 청문회 여파 속 혼조 마감",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870900_37012.html",
-     "host": "imnews.imbc.com",
+     "title": "증시 조정에 발목 잡힌 증권가…3분기 순이익 60% 급감",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88863",
+     "host": "pointe.co.kr",
+     "at": "2026-12-03T23:28:00.000Z"
+    },
+    {
+     "title": "증시 급락에 증권사 3분기 순익 60% 급감…3조원 넘게 줄었다",
+     "link": "https://biz.heraldcorp.com/article/10958749?ref=naver",
+     "host": "biz.heraldcorp.com",
      "at": "2026-12-03T22:51:00.000Z"
     },
     {
-     "title": "뉴욕증시, '젠슨 황 청문회·보안주 급등' 혼조 마감...나스닥 0.34% 상승",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581077&class=53&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-12-03T22:46:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 암호체계 우려ㆍ젠슨 청문회 속 혼조⋯나스닥 0.34%↑[종합]",
-     "link": "https://www.etoday.co.kr/news/view/2656731",
+     "title": "증시 급락에 국내증권사 3분기 순익 60% ‘뚝’…전분기比 3조 줄어",
+     "link": "https://www.etoday.co.kr/news/view/2656737",
      "host": "etoday.co.kr",
-     "at": "2026-12-03T22:32:00.000Z"
+     "at": "2026-12-03T22:34:00.000Z"
     },
     {
-     "title": "美 증시, 양자내성암호 전환 촉구에 보안주 14% 급등…나스닥 0.3%↑",
-     "link": "https://www.ddaily.co.kr/page/view/2026120406344577170",
-     "host": "ddaily.co.kr",
-     "at": "2026-12-03T21:35:00.000Z"
+     "title": "증시 급락에 3분기 증권사 순익 60% 급감…2조원대로 '뚝'",
+     "link": "https://www.jasm.co.kr/news/view/327363/?sc=Naver",
+     "host": "jasm.co.kr",
+     "at": "2026-12-03T22:16:00.000Z"
     }
    ],
    "assess": {
@@ -657,103 +712,102 @@
    }
   },
   {
-   "id": "786yt7",
-   "title": "트럼프, 연준 의장과 통화…\"경제 좋다고 금리 올리면 경제 죽이는 것\"",
-   "firstSeen": "2026-12-03T20:41:00.000Z",
-   "lastSeen": "2026-12-03T23:12:00.000Z",
-   "count": 5,
+   "id": "cihjw",
+   "title": "[뉴욕증시] AI發 암호체계 위협 '혼조'···보안·반도체 VS 가상화폐·...",
+   "firstSeen": "2026-12-03T21:57:00.000Z",
+   "lastSeen": "2026-12-03T23:26:00.000Z",
+   "count": 6,
    "sources": 5,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "워시 \"금리 인상해야\" vs 트럼프 \"경제 죽이자는 것\"",
-     "link": "http://www.inews24.com/view/2033775",
-     "host": "inews24.com",
-     "at": "2026-12-03T23:12:00.000Z"
-    },
-    {
-     "title": "트럼프 \"워시 연준 의장과 통화…금리 인하해야\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895274",
-     "host": "newsis.com",
-     "at": "2026-12-03T22:58:00.000Z"
-    },
-    {
-     "title": "트럼프 \"케빈 워시 연준 의장과 통화...금리 내려야\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612040745395102",
-     "host": "ytn.co.kr",
-     "at": "2026-12-03T22:45:00.000Z"
-    },
-    {
-     "title": "“연준 의장과 통화했다” 트럼프, ‘버젓이 공개’하더니 밝힌 대화 내...",
-     "link": "https://biz.heraldcorp.com/article/10958731?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-03T22:33:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 26,
-    "spike": 1,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.75,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "달러 환율 −0.75%"
-    ]
-   }
-  },
-  {
-   "id": "1gw0u0h",
-   "title": "호황 끝나자 증권사 순익 급감…석 달 새 3조 증발",
-   "firstSeen": "2026-12-03T21:00:00.000Z",
-   "lastSeen": "2026-12-03T22:51:00.000Z",
-   "count": 5,
-   "sources": 4,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "증시 급락에 증권사 3분기 순익 60% 급감…3조원 넘게 줄었다",
-     "link": "https://biz.heraldcorp.com/article/10958749?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-03T22:51:00.000Z"
-    },
-    {
-     "title": "증시 급락에 국내증권사 3분기 순익 60% ‘뚝’…전분기比 3조 줄어",
-     "link": "https://www.etoday.co.kr/news/view/2656737",
+     "title": "AI발 암호체계 우려에 보안ㆍ양자컴주↑ vs 가상자산주↓ [뉴욕증시 무...",
+     "link": "https://www.etoday.co.kr/news/view/2656767",
      "host": "etoday.co.kr",
-     "at": "2026-12-03T22:34:00.000Z"
+     "at": "2026-12-03T23:26:00.000Z"
     },
     {
-     "title": "증시 급락에 3분기 증권사 순익 60% 급감…2조원대로 '뚝'",
-     "link": "https://www.jasm.co.kr/news/view/327363/?sc=Naver",
-     "host": "jasm.co.kr",
-     "at": "2026-12-03T22:16:00.000Z"
+     "title": "뉴욕증시, AI發 암호체계 위협에 혼조 마감",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350801?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-03T23:20:00.000Z"
     },
     {
-     "title": "'증시 혹한기' 증권사도 울었다…3분기 순익 60% 급감",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447990",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-03T21:02:00.000Z"
+     "title": "[마켓무버]뉴욕증시, AI發 암호체계 위협에 혼조…가상자산·기술주 희...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01866326645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-03T23:07:00.000Z"
+    },
+    {
+     "title": "AI發 암호체계 위협…보안주 뛰고 가상화폐주 추락 [투자360]",
+     "link": "https://biz.heraldcorp.com/article/10958747?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-03T22:49:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
+    "score": 27,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 0,
+     "unit": "%",
+     "z": 0,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 0%"
+    ]
+   }
+  },
+  {
+   "id": "1e1dwa7",
+   "title": "비트코인 13% 폭락, 2년래 최저…AI 암호 해독 공포에 '존립 기반' 흔들",
+   "firstSeen": "2026-12-03T20:53:00.000Z",
+   "lastSeen": "2026-12-03T23:20:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[굿모닝! 글로벌 뉴욕증시] AI 암호 해독 우려에 보안주 폭등·비트코인...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306498",
+     "host": "newsquest.co.kr",
+     "at": "2026-12-03T23:20:00.000Z"
+    },
+    {
+     "title": "\"기존 암호 뚫린다\" 美 경고에 비트코인 폭락…보안주 14% 불꽃",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155745",
+     "host": "ziksir.com",
+     "at": "2026-12-03T22:48:00.000Z"
+    },
+    {
+     "title": "[넥스트-샷] '안전한 암호'에 물음표 붙자···비트코인 추락·보안주 ...",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261917",
+     "host": "womaneconomy.co.kr",
+     "at": "2026-12-03T22:30:00.000Z"
+    },
+    {
+     "title": "AI가 흔든 '암호 신뢰'…비트코인 한때 14% 폭락, 보안주는 급등[월스트...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01636726645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-03T21:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 26,
     "spike": 1.4,
     "news": false,
     "reaction": {
@@ -799,13 +853,13 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.09,
+     "change": 2.07,
      "unit": "%",
      "z": 1.3,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.09%"
+     "금 +2.07%"
     ]
    }
   },
@@ -840,52 +894,13 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.09,
+     "change": 2.07,
      "unit": "%",
      "z": 1.3,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.09%"
-    ]
-   }
-  },
-  {
-   "id": "1dqh932",
-   "title": "2040년 ‘미래의 화약고’는 어디인가? [북 트렌드]",
-   "firstSeen": "2026-12-03T07:56:00.000Z",
-   "lastSeen": "2026-12-03T07:56:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "2040년 ‘미래의 화약고’는 어디인가? [북 트렌드]",
-     "link": "https://www.hankyung.com/article/202612037957i",
-     "host": "hankyung.com",
-     "at": "2026-12-03T07:56:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 2.09,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "금 +2.09%"
+     "금 +2.07%"
     ]
    }
   }
