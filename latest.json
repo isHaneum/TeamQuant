@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-03T04:20:58.142Z",
+ "updatedAt": "2026-12-03T04:38:09.210Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,11 +10,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 5515.2099609375,
-   "change": 3.11,
-   "z": 1,
+   "last": 5527.83,
+   "change": 3.35,
+   "z": 1.1,
    "sd": 3.184255540103052,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": true,
    "checked": true
   },
   {
@@ -23,8 +24,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 750.9500122070312,
-   "change": 2.56,
+   "last": 751.2100219726562,
+   "change": 2.6,
    "z": 0.8,
    "sd": 3.099912099296535,
    "source": "Yahoo",
@@ -62,9 +63,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 1318.969970703125,
-   "change": -0.64,
-   "z": -1,
+   "last": 1318.75,
+   "change": -0.66,
+   "z": -1.1,
    "sd": 0.6220687144420737,
    "source": "Yahoo"
   },
@@ -74,8 +75,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-02",
-   "last": 86.94999694824219,
-   "change": -0.05,
+   "last": 86.98999786376953,
+   "change": 0,
    "z": 0,
    "sd": 2.933743080542883,
    "source": "Yahoo"
@@ -86,8 +87,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-02",
-   "last": 3692.60009765625,
-   "change": 0.36,
+   "last": 3689,
+   "change": 0.26,
    "z": 0.2,
    "sd": 1.5689084695319513,
    "source": "Yahoo"
@@ -119,35 +120,35 @@
   }
  ],
  "spikes": {
-  "war": 0.5,
-  "politics": -0.2,
-  "rates": 0.5,
-  "trade": -0.1,
+  "war": 0.4,
+  "politics": -0.1,
+  "rates": -0.2,
+  "trade": 0.1,
   "fx": -0.2,
-  "energy": 0,
-  "market": 0.3,
+  "energy": -0.1,
+  "market": -0.2,
   "credit": 0.6,
   "disaster": 0,
   "policy": -0.7
  },
  "rates": {
   "war": {
-   "rate": 1.4,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 1,
+   "rate": 1.1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.6,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3.5,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 2
   },
@@ -157,13 +158,13 @@
    "queries": 1
   },
   "energy": {
-   "rate": 2.3,
+   "rate": 2,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 3,
-   "saturated": 1,
+   "rate": 2.2,
+   "saturated": 0,
    "queries": 3
   },
   "credit": {
@@ -227,20 +228,68 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 45,
-    "spike": 0.5,
+    "score": 46,
+    "spike": 0.4,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.64,
+     "change": -0.66,
      "unit": "%",
-     "z": -1,
+     "z": -1.1,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "달러 환율 −0.64%"
+     "달러 환율 −0.66%"
+    ]
+   }
+  },
+  {
+   "id": "15hyd22",
+   "title": "비상계엄 이후 2년, 한국 경제 체급과 체질이 달라졌다: 슬로우레터 12월...",
+   "firstSeen": "2026-12-02T22:46:00.000Z",
+   "lastSeen": "2026-12-03T00:12:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "politics"
+   ],
+   "critical": [
+    "war",
+    "politics"
+   ],
+   "links": [
+    {
+     "title": "[역사속 오늘리뷰] 12월 3일 윤석열 비상계엄 선포",
+     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46810",
+     "host": "financialreview.co.kr",
+     "at": "2026-12-03T00:12:00.000Z"
+    },
+    {
+     "title": "비상계엄 이후 2년, 한국 경제 체급과 체질이 달라졌다: 슬로우레터 12월...",
+     "link": "https://slownews.kr/170611",
+     "host": "slownews.kr",
+     "at": "2026-12-02T22:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 33,
+    "spike": 0,
+    "news": true,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 3.35,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "큰 사건 단어 '계엄'",
+     "코스피 +3.35%"
     ]
    }
   },
@@ -269,111 +318,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 0.5,
+    "score": 33,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 3.11,
+     "change": 3.35,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "코스피 +3.11%"
-    ]
-   }
-  },
-  {
-   "id": "1f70d6x",
-   "title": "[역사속 오늘리뷰] 12월 3일 윤석열 비상계엄 선포",
-   "firstSeen": "2026-12-02T22:29:00.000Z",
-   "lastSeen": "2026-12-03T01:42:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics",
-    "energy"
-   ],
-   "critical": [
-    "war",
-    "politics"
-   ],
-   "links": [
-    {
-     "title": "금(금값, 금시세) 12월 3일, 순금 18K 등 전일대비 '반등'",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632865",
-     "host": "cbci.co.kr",
-     "at": "2026-12-03T01:42:00.000Z"
-    },
-    {
-     "title": "[역사속 오늘리뷰] 12월 3일 윤석열 비상계엄 선포",
-     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46810",
-     "host": "financialreview.co.kr",
-     "at": "2026-12-03T00:12:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 31,
-    "spike": 0,
-    "news": true,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.11,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "큰 사건 단어 '계엄'",
-     "코스피 +3.11%"
-    ]
-   }
-  },
-  {
-   "id": "15hyd22",
-   "title": "비상계엄 이후 2년, 한국 경제 체급과 체질이 달라졌다: 슬로우레터 12월...",
-   "firstSeen": "2026-12-02T22:46:00.000Z",
-   "lastSeen": "2026-12-02T22:46:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "politics"
-   ],
-   "critical": [
-    "war",
-    "politics"
-   ],
-   "links": [
-    {
-     "title": "비상계엄 이후 2년, 한국 경제 체급과 체질이 달라졌다: 슬로우레터 12월...",
-     "link": "https://slownews.kr/170611",
-     "host": "slownews.kr",
-     "at": "2026-12-02T22:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.11,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "큰 사건 단어 '계엄'",
-     "코스피 +3.11%"
+     "코스피 +3.35%"
     ]
    }
   },
@@ -401,20 +359,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
+    "score": 30,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 3.11,
+     "change": 3.35,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '빅스텝'",
-     "코스피 +3.11%"
+     "코스피 +3.35%"
     ]
    }
   },
@@ -443,20 +401,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
+    "score": 30,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 3.11,
+     "change": 3.35,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "코스피 +3.11%"
+     "코스피 +3.35%"
     ]
    }
   },
@@ -501,19 +459,75 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 0.5,
+    "score": 22,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 3.11,
+     "change": 3.35,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-03"
     },
     "why": [
-     "코스피 +3.11%"
+     "코스피 +3.35%"
+    ]
+   }
+  },
+  {
+   "id": "67ljc1",
+   "title": "[증시전망대] 코스피 5거래일 연속 상승…美 기술주 흔들림에 반도체 경...",
+   "firstSeen": "2026-12-02T00:01:00.000Z",
+   "lastSeen": "2026-12-03T04:12:00.000Z",
+   "count": 9,
+   "sources": 9,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피, 외인·기관 '사자'에 장중 5500선 회복…3%대 급등",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905457",
+     "host": "newsworks.co.kr",
+     "at": "2026-12-03T04:12:00.000Z"
+    },
+    {
+     "title": "코스피, 美기술주 약세에도 상승…5,400선 회복",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261203105337Hr1",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-03T01:54:00.000Z"
+    },
+    {
+     "title": "[T나는 증시] 외인 사자에 코스피 6거래일째 상승 中…\"6,000선 회복에 달...",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106856",
+     "host": "tjb.co.kr",
+     "at": "2026-12-03T01:44:00.000Z"
+    },
+    {
+     "title": "[오늘증시] 美 반도체주 약세에도 코스피 '질주'…5400선까지 회복",
+     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820825",
+     "host": "startuptoday.co.kr",
+     "at": "2026-12-03T01:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 21,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 3.35,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "코스피 +3.35%"
     ]
    }
   },
@@ -557,132 +571,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 23,
-    "spike": 0.5,
+    "score": 21,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 3.11,
+     "change": 3.35,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-03"
     },
     "why": [
-     "코스피 +3.11%"
-    ]
-   }
-  },
-  {
-   "id": "1odmhf4",
-   "title": "코스피, 외국인·기관 매수에 5,400선 회복…코스닥 2%대 강세",
-   "firstSeen": "2026-12-03T00:49:00.000Z",
-   "lastSeen": "2026-12-03T04:12:00.000Z",
-   "count": 18,
-   "sources": 16,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 외인·기관 '사자'에 장중 5500선 회복…3%대 급등",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905457",
-     "host": "newsworks.co.kr",
-     "at": "2026-12-03T04:12:00.000Z"
-    },
-    {
-     "title": "[속보] 코스피 3%대 상승…장중 5500선 탈환",
-     "link": "https://www.sedaily.com/article/20122260?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-03T03:52:00.000Z"
-    },
-    {
-     "title": "코스피 장중 5500선 회복…기관 1.3조 순매수",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316874",
-     "host": "straightnews.co.kr",
-     "at": "2026-12-03T03:48:00.000Z"
-    },
-    {
-     "title": "코스피, 상승폭 확대해 장중 5,500선 탈환",
-     "link": "https://www.yna.co.kr/view/AKR20261203102600008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-03T03:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 22,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.11,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "코스피 +3.11%"
-    ]
-   }
-  },
-  {
-   "id": "67ljc1",
-   "title": "[증시전망대] 코스피 5거래일 연속 상승…美 기술주 흔들림에 반도체 경...",
-   "firstSeen": "2026-12-02T00:01:00.000Z",
-   "lastSeen": "2026-12-03T01:54:00.000Z",
-   "count": 8,
-   "sources": 8,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 美기술주 약세에도 상승…5,400선 회복",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261203105337Hr1",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-03T01:54:00.000Z"
-    },
-    {
-     "title": "[T나는 증시] 외인 사자에 코스피 6거래일째 상승 中…\"6,000선 회복에 달...",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/106856",
-     "host": "tjb.co.kr",
-     "at": "2026-12-03T01:44:00.000Z"
-    },
-    {
-     "title": "[오늘증시] 美 반도체주 약세에도 코스피 '질주'…5400선까지 회복",
-     "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820825",
-     "host": "startuptoday.co.kr",
-     "at": "2026-12-03T01:36:00.000Z"
-    },
-    {
-     "title": "코스피, 6거래일 연속 상승해 5400선 회복…코스닥 1.73%↑",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102545",
-     "host": "newsian.co.kr",
-     "at": "2026-12-03T01:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 22,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.11,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "코스피 +3.11%"
+     "코스피 +3.35%"
     ]
    }
   },
@@ -728,18 +629,18 @@
     "level": "watch",
     "label": "참고",
     "score": 18,
-    "spike": 0.3,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 3.11,
+     "change": 3.35,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-03"
     },
     "why": [
-     "코스피 +3.11%"
+     "코스피 +3.35%"
     ]
    }
   },
@@ -784,19 +685,75 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 17,
-    "spike": 0.5,
+    "score": 18,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 3.11,
+     "change": 3.35,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-03"
     },
     "why": [
-     "코스피 +3.11%"
+     "코스피 +3.35%"
+    ]
+   }
+  },
+  {
+   "id": "1dh0gvr",
+   "title": "코스피, 6거래일째 오르며 5500선 향해…코스닥도 2%대↑",
+   "firstSeen": "2026-12-03T02:45:00.000Z",
+   "lastSeen": "2026-12-03T04:30:00.000Z",
+   "count": 5,
+   "sources": 4,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피, 기관·외인 쌍끌이 매수에 3% 급등…5500선 탈환",
+     "link": "https://www.etoday.co.kr/news/view/2656417",
+     "host": "etoday.co.kr",
+     "at": "2026-12-03T04:30:00.000Z"
+    },
+    {
+     "title": "코스피, 오후 들어 상승폭 확대…3% 급등 5500선 회복",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894282",
+     "host": "newsis.com",
+     "at": "2026-12-03T04:23:00.000Z"
+    },
+    {
+     "title": "[속보] 코스피, 2.8% 상승 장중 5500선 탈환",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089546",
+     "host": "jnilbo.com",
+     "at": "2026-12-03T04:22:00.000Z"
+    },
+    {
+     "title": "코스피 2.88% 급등…장중 5500선 탈환",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089541",
+     "host": "jnilbo.com",
+     "at": "2026-12-03T04:20:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 15,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 3.35,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "코스피 +3.35%"
     ]
    }
   },
@@ -834,71 +791,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 13,
-    "spike": 0.5,
+    "score": 14,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.64,
+     "change": -0.66,
      "unit": "%",
-     "z": -1,
+     "z": -1.1,
      "date": "2026-12-03"
     },
     "why": [
-     "달러 환율 −0.64%"
-    ]
-   }
-  },
-  {
-   "id": "sv3var",
-   "title": "뉴욕증시, 반도체 차익매물 속 방어주로 순환매…다우 7거래일 연속 상...",
-   "firstSeen": "2026-12-02T16:32:00.000Z",
-   "lastSeen": "2026-12-03T02:38:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "rates",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피 6거래일 상승 5400 터치…다우 7거래일 상승·AI부진에 나스닥 하...",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350565?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-03T02:38:00.000Z"
-    },
-    {
-     "title": "엔비디아 3% 하락…다우는 7거래일 연속 상승",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49477",
-     "host": "newstopkorea.com",
-     "at": "2026-12-03T01:28:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 반도체 차익매물 속 방어주로 순환매…다우 7거래일 연속 상...",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567811635677",
-     "host": "megaeconomy.co.kr",
-     "at": "2026-12-02T23:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 13,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 3.11,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "코스피 +3.11%"
+     "달러 환율 −0.66%"
     ]
    }
   },
@@ -938,24 +843,139 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 13,
-    "spike": 0.5,
+    "score": 14,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 3.11,
+     "change": 3.35,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-03"
     },
     "why": [
-     "코스피 +3.11%"
+     "코스피 +3.35%"
+    ]
+   }
+  },
+  {
+   "id": "1qy2n59",
+   "title": "엔비디아 법무총괄 “앨리스 황, 회사 대관 업무 일자리 요청”",
+   "firstSeen": "2026-12-03T02:15:00.000Z",
+   "lastSeen": "2026-12-03T04:27:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "“엔비디아 법무총괄 진술, 젠슨 황과 배치...앨리스 황은 대관 업무 자...",
+     "link": "https://www.sedaily.com/article/20122279?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-03T04:27:00.000Z"
+    },
+    {
+     "title": "앨리스 황, 젠슨 황에 정부관계 일자리 요청 … 법무총괄 증언",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350200.html",
+     "host": "newdaily.co.kr",
+     "at": "2026-12-03T04:20:00.000Z"
+    },
+    {
+     "title": "엔비디아 법무총괄 “앨리스 황, 회사 대관 업무 일자리 요청”",
+     "link": "https://biz.chosun.com/international/international_general/2026/12/03/OKP7GRCV3JEK3NCRDNY37Q6MJQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-03T03:43:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 14,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 3.35,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "코스피 +3.35%"
+    ]
+   }
+  },
+  {
+   "id": "sv3var",
+   "title": "뉴욕증시, 반도체 차익매물 속 방어주로 순환매…다우 7거래일 연속 상...",
+   "firstSeen": "2026-12-02T16:32:00.000Z",
+   "lastSeen": "2026-12-03T02:38:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피 6거래일 상승 5400 터치…다우 7거래일 상승·AI부진에 나스닥 하...",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350565?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-03T02:38:00.000Z"
+    },
+    {
+     "title": "엔비디아 3% 하락…다우는 7거래일 연속 상승",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49477",
+     "host": "newstopkorea.com",
+     "at": "2026-12-03T01:28:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 반도체 차익매물 속 방어주로 순환매…다우 7거래일 연속 상...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567811635677",
+     "host": "megaeconomy.co.kr",
+     "at": "2026-12-02T23:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 11,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 3.35,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "코스피 +3.35%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-03T04:38:09.210Z",
+   "id": "15hyd22",
+   "level": "caution",
+   "title": "비상계엄 이후 2년, 한국 경제 체급과 체질이 달라졌다: 슬로우레터 12월...",
+   "why": [
+    "큰 사건 단어 '계엄'",
+    "코스피 +3.35%"
+   ],
+   "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=46810",
+   "delivered": false
+  },
   {
    "at": "2026-12-03T04:20:58.142Z",
    "id": "1neit8z",
@@ -1182,18 +1202,6 @@
     "유가(WTI) +4.5%"
    ],
    "link": "http://www.segyebiz.com/newsView/20261202503397?OutUrl=naver",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-01T22:32:07.798Z",
-   "id": "pzyy68",
-   "level": "caution",
-   "title": "국제유가, 호르무즈해협서 유조선 피격 소식에 5% 가까이 급등...브렌트...",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "유가(WTI) +4.77%"
-   ],
-   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889149",
    "delivered": false
   }
  ],
