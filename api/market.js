@@ -5,6 +5,7 @@ export default async function handler(request, response) {
     response.setHeader("Allow", "GET");
     return response.status(405).json({ error: "GET 요청만 지원합니다." });
   }
+  if (String(request.headers['sec-fetch-site'] || '') === 'cross-site') return response.status(403).json({ error: '이 사이트 화면에서만 씁니다.' }); // 결정 78: 다른 사이트에서 부르는 것 막기
 
   try {
     const data = await fetchMarketSeries(request.query.symbol || "005930.KS", request.query.range || "1y");

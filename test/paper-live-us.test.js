@@ -78,7 +78,7 @@ test('한투 클라이언트(미국): 시세 거래소 탐색 → 주문 거래�
     if (u.pathname.endsWith('/inquire-present-balance')) return { ok: true, headers: h, json: async () => ({ rt_cd: '0', output2: [{ crcy_cd: 'USD', frcr_dncl_amt_2: '1234.5' }] }) };
     if (u.pathname.endsWith('/domestic-stock/v1/trading/inquire-balance')) return { ok: true, headers: h, json: async () => ({ rt_cd: '0', output1: [], output2: [{ dnca_tot_amt: '1000', prvs_rcdl_excc_amt: '1000', scts_evlu_amt: '0', tot_evlu_amt: '1000' }] }) };
     return { ok: true, headers: h, json: async () => ({ rt_cd: '0', output: {} }) }; };
-  const env = { KIS_MODE: 'vps', KIS_APP_KEY: 'k'.repeat(36), KIS_APP_SECRET: 's'.repeat(180), KIS_ACCOUNT_NO: '50222787' };
+  const env = { KIS_MODE: 'vps', KIS_APP_KEY: 'k'.repeat(36), KIS_APP_SECRET: 's'.repeat(180), KIS_ACCOUNT_NO: '12345678' };
   const c = createKisClient({ env, fetch, now: () => 0 });
   const p = await c.price('KO'); assert.equal(p.exchange, 'NYSE'); assert.equal(p.price, 181.25); assert.equal(p.currency, 'USD');
   const r = await c.place({ code: 'KO', side: 'BUY', qty: 2, price: 181.25 }); assert.equal(r.odno, '77'); assert.equal(r.exchange, 'NYSE');
@@ -112,7 +112,7 @@ test('호출 간격: 모의 서버 제한(초당 1건)에 맞춰 호출 사이�
   const fetch = async (url) => { times.push(Date.now()); if (url.includes('tokenP')) return { ok: true, json: async () => ({ access_token: 'T' }) };
     if (over-- > 0) return { ok: true, headers: { get: () => '' }, json: async () => ({ rt_cd: '1', msg_cd: 'EGW00201', msg1: '초당 거래건수를 초과하였습니다.' }) };
     return { ok: true, headers: { get: () => '' }, json: async () => ({ rt_cd: '0', output: { stck_prpr: '70000' } }) }; };
-  const env = { KIS_MODE: 'vps', KIS_APP_KEY: 'k'.repeat(36), KIS_APP_SECRET: 's'.repeat(180), KIS_ACCOUNT_NO: '50222787' };
+  const env = { KIS_MODE: 'vps', KIS_APP_KEY: 'k'.repeat(36), KIS_APP_SECRET: 's'.repeat(180), KIS_ACCOUNT_NO: '12345678' };
   const c = createKisClient({ env, fetch, now: () => 0, minGapMs: 50, sleep: async ms => { sleeps.push(ms); } });
   const p = await c.price('005930'); assert.equal(p.price, 70000);
   assert.ok(sleeps.some(ms => ms >= 50 + 400), '초과 응답 뒤 쉬었다 재시도: ' + JSON.stringify(sleeps));

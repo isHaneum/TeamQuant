@@ -112,7 +112,7 @@ test('투자 비중·다음 점검·시각 표기', () => {
   // 금요일 밤 → 월요일; 여름(서머타임)에는 미국 22:30 KST
   assert.deepEqual(nextChecks(null, Date.parse('2026-11-13T15:00:00Z')).checks.map(c => c.kst), ['2026-11-16 (월) 09:00', '2026-11-16 (월) 22:30'.replace('22:30', '23:30')]);
   assert.equal(nextChecks(null, Date.parse('2026-07-14T05:00:00Z')).checks[1].kst, '2026-07-14 (화) 22:30');
-  assert.equal(nextChecks(null).cadenceLabel, '정기 주문은 주 1번(금요일)');
+  assert.equal(nextChecks(null).cadenceLabel, '정기 주문은 주 1번(그 주 첫 거래일 · 지난 종가로 판단)');
   assert.equal(kstStamp('2026-11-09T14:38:30.225Z'), '2026-11-09 23:38'); assert.equal(kstStamp(''), ''); assert.equal(kstStamp('garbage'), 'garbage');
   assert.equal(MARKET_NAME.US, '미국');
 });

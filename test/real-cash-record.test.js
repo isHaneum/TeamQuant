@@ -167,7 +167,7 @@ test('⑨ 미체결 매수 주문이 잡은 금액: 그 평가점은 출금처�
 });
 
 test('⑩ 한투 리더(cashKnown 없음)는 예전 그대로: 지수·원금·현금 추적 없음', async () => {
-  const reader = { settings: () => ({ mode: 'prod', readOnly: true, accountMasked: '****5678' }), orders: async () => [],
+  const reader = { settings: () => ({ source: 'toss', mode: 'prod', readOnly: true, accountMasked: '****5678' }), orders: async () => [],
     balance: async () => ({ cash: 1_000_000, stock: 500_000, stockKrw: 500_000, totalKrwOnly: 1_500_000, stockUsd: 0, cashUsd: 0, usCostKrw: null, fx: 1300, total: 1_500_000, usError: null, cashUsdError: null, note: 'n', positions: [{ symbol: '069500', name: 'KODEX 200', market: 'KR', currency: 'KRW', qty: 5, valueKrw: 500_000 }] }) };
   const rec = createRealRecord({ reader, store: createLedgerStore(mkdtempSync(join(tmpdir(), 'tq-cash-')), { prefix: 'kis-prod' }), readMarket, now: () => at('2026-11-27') });
   const s = await rec.status(); assert.equal(s.marks[0].index, undefined); assert.equal(s.marks[0].holdings, undefined); assert.equal(s.principal, null); assert.equal(s.returns, null); assert.equal(s.cashTracking, null);

@@ -92,7 +92,7 @@ test('④ 미국 체결 조회: 거래소를 비워 한 번에 받고, 거부되
     if (u.pathname.endsWith('/inquire-present-balance')) return { ok: true, headers: h, json: async () => ({ rt_cd: '0', output2: [{ crcy_cd: 'USD', frcr_dncl_amt_2: '0' }] }) };
     if (u.pathname.endsWith('/domestic-stock/v1/trading/inquire-balance')) return { ok: true, headers: h, json: async () => ({ rt_cd: '0', output1: [], output2: [{ dnca_tot_amt: '62669084', prvs_rcdl_excc_amt: '62669084', scts_evlu_amt: '0', tot_evlu_amt: '62669084' }] }) };
     return { ok: true, headers: h, json: async () => ({ rt_cd: '0', output: [], output1: [] }) }; };
-  const env = { KIS_MODE: 'vps', KIS_APP_KEY: 'k'.repeat(36), KIS_APP_SECRET: 's'.repeat(180), KIS_ACCOUNT_NO: '50222787' };
+  const env = { KIS_MODE: 'vps', KIS_APP_KEY: 'k'.repeat(36), KIS_APP_SECRET: 's'.repeat(180), KIS_ACCOUNT_NO: '12345678' };
   const c = createKisClient({ env, fetch, now: () => 0, minGapMs: 0, sleep: async () => { } });
   let us = (await c.orders('20261110')).filter(x => x.market === 'US');
   assert.deepEqual(us.map(x => x.code).sort(), ['JNJ', 'MSFT', 'SPY']); assert.ok(us.every(x => x.status === 'filled' && x.avgPrice === 99.5));

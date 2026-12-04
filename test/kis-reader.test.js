@@ -28,7 +28,7 @@ function fakeFetch(calls, { presentFails = false } = {}) {
 }
 
 test('kisReadOnlySettings: KIS_REAL_READONLY=1 일 때만 실전 이름표를 고르고 process.env 에는 아무것도 쓰지 않는다 · 계좌는 가린 번호 · 꺼져 있거나 실전 키가 없으면 값은 모두 null', () => {
-  const env = { KIS_REAL_READONLY: '1', KIS_KEY_FILE: 'hantu.key', KIS_MODE: 'vps', KIS_ACCOUNT_NO: '50222787' }, before = JSON.stringify(env);
+  const env = { KIS_REAL_READONLY: '1', KIS_KEY_FILE: 'hantu.key', KIS_MODE: 'vps', KIS_ACCOUNT_NO: '12345678' }, before = JSON.stringify(env);
   const s = kisReadOnlySettings(env, { readFile });
   assert.equal(JSON.stringify(env), before, 'env 는 그대로');
   assert.deepEqual([s.configured, s.accountMasked, s.product, s.account, s.appKey === KEY, s.appSecret === SEC, s.reason], [true, '****5678', '01', ACC, true, true, null]);

@@ -41,7 +41,8 @@ test('전환 잔여: 계획이 집행으로 적힌 뒤에도 정리 종목이 �
   for (const d of ['17', '18']) { state.t = Date.parse(`2026-11-${d}T01:30:00Z`); assert.match((await pl.autoRun()).reason, /전환 잔여/); }
   state.t = Date.parse('2026-11-19T01:30:00Z'); assert.equal((await pl.autoRun()).ran, false, '세 번 해도 남으면 사람이 본다');
   const none = setup(); none.pl._ledger().orders.push(buy('2026-11-13T00:08:00.000Z')); const v2 = (await none.pl.status()).planVersionNow; none.pl._ledger().planVersion.KR = v2;
-  assert.equal((await none.pl.autoRun()).ran, false, '남은 것이 없으면 돌지 않는다');
+  const rn = await none.pl.autoRun(); assert.ok(!rn.ran || !/전환 잔여/.test(rn.reason), '남은 것이 없으면 전환 잔여로는 돌지 않는다(월요일이라 주간 점검은 될 수 있음 · 결정 75): ' + JSON.stringify(rn));
+  if (rn.ran) assert.equal(rn.basis, 'close', '주간 점검은 지난 종가로 판단(결정 75)');
 });
 
 test('뉴스: 위험 낱말의 주어가 이 회사일 때만 — 2026-11-13 실제 제목', () => {

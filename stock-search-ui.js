@@ -4,15 +4,16 @@ import { getJson } from '/lib/client-data.js';
 
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export const US_LIST = [['AAPL', '애플'], ['MSFT', '마이크로소프트'], ['NVDA', '엔비디아'], ['AMZN', '아마존'], ['GOOGL', '알파벳'], ['META', '메타'], ['TSLA', '테슬라'], ['BRK-B', '버크셔 해서웨이'], ['JPM', 'JP모건'], ['JNJ', '존슨앤드존슨'], ['KO', '코카콜라'], ['PG', 'P&G'], ['LLY', '일라이 릴리'], ['UNH', '유나이티드헬스'], ['XOM', '엑슨모빌'], ['SPY', 'S&P500 ETF'], ['QQQ', '나스닥100 ETF'], ['VOO', '뱅가드 S&P500 ETF'], ['TLT', '미국 장기채 ETF'], ['SOXX', '반도체 ETF'], ['TSM', 'TSMC'], ['AVGO', '브로드컴'], ['AMD', 'AMD'], ['MU', '마이크론'], ['NFLX', '넷플릭스'], ['COST', '코스트코'], ['WMT', '월마트'], ['LMT', '록히드마틴'], ['RTX', 'RTX'], ['GEV', 'GE 버노바'], ['PLTR', '팔란티어'], ['ISRG', '인튜이티브 서지컬'], ['ASML', 'ASML'], ['V', '비자'], ['MA', '마스터카드'], ['HD', '홈디포'], ['ABBV', '애브비'], ['MRK', '머크'], ['PEP', '펩시코'], ['CSCO', '시스코'], ['ORCL', '오라클'], ['CRM', '세일즈포스'], ['INTC', '인텔'], ['BA', '보잉'], ['GS', '골드만삭스'], ['BAC', '뱅크오브아메리카'], ['CEG', '컨스텔레이션 에너지'], ['ALB', '앨버말'], ['ROK', '로크웰 오토메이션'], ['GM', 'GM'], ['TM', '도요타(미국 상장)'], ['HII', '헌팅턴 잉걸스'], ['PFE', '화이자'], ['NOC', '노스럽그러먼'], ['GD', '제너럴 다이내믹스']];
-const quoteCache = new Map();
-export async function quoteOf(symbol) { if (!quoteCache.has(symbol)) quoteCache.set(symbol, getJson(`/api/quote?symbol=${encodeURIComponent(symbol)}`).catch(() => null)); return quoteCache.get(symbol); }
+// 12-04 API 검토: 현재가는 60초만 기억하고 실패는 기억하지 않는다(전에는 첫 값·실패가 영구히 남아 '내 종목 오늘'이 멈췄다)
+const quoteCache = new Map(), QUOTE_TTL = 60e3;
+export async function quoteOf(symbol) { const hit = quoteCache.get(symbol); if (hit && Date.now() - hit.at < QUOTE_TTL) return hit.p; const p = getJson(`/api/quote?symbol=${encodeURIComponent(symbol)}`).catch(() => { quoteCache.delete(symbol); return null; }); quoteCache.set(symbol, { at: Date.now(), p }); return p; }
 
 /** 검색어 → 제안 목록 [{symbol, name, currency, sub}] (국내는 서버 순위 그대로, 미국은 종목코드·이름 앞글자) */
 export async function searchStocks(q) {
   const up = q.toUpperCase(), out = [];
   if (/^[A-Za-z][A-Za-z.\-]*$/.test(q)) out.push(...US_LIST.filter(([t, n]) => t.startsWith(up) || n.includes(q)).slice(0, 6).map(([t, n]) => ({ symbol: t, name: n, currency: 'USD', sub: t })));
   else out.push(...US_LIST.filter(([, n]) => n.includes(q)).slice(0, 3).map(([t, n]) => ({ symbol: t, name: n, currency: 'USD', sub: t })));
-  if (!/^[A-Za-z]/.test(q)) { try { const d = await getJson(`/api/stocks?q=${encodeURIComponent(q)}`); out.push(...(d.items || []).slice(0, 8).map(x => ({ symbol: x.code, name: x.name, currency: 'KRW', sub: x.code }))); } catch { } }
+  if (q.length >= 2 || !/^[A-Za-z]/.test(q)) { try { const d = await getJson(`/api/stocks?q=${encodeURIComponent(q)}`); out.push(...(d.items || []).slice(0, 8).map(x => ({ symbol: x.code, name: x.name, currency: 'KRW', sub: x.code }))); } catch { } }
   return out;
 }
 

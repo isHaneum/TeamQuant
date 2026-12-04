@@ -17,7 +17,7 @@ const ago = iso => { const m = Math.round((Date.now() - Date.parse(iso)) / 60000
 // 저장된 결과에 옛 이름이 남아 있어도 지금 이름으로 보인다.
 const marketName = m => MARKETS.find(x => x[0] === m.symbol)?.[1] || m.label;
 const tone = v => v > 0 ? 'up' : v < 0 ? 'down' : 'flat';
-const level = l => `<span class="iss-level l-${l}">${esc(LEVELS[l] || l)}</span>`;
+const level = l => `<span class="iss-level l-${LEVELS[l] ? esc(l) : 'watch'}">${esc(LEVELS[l] || l)}</span>`;
 const ABOUT = '20분마다 공개 뉴스 제목과 지수·환율·유가·공포지수(VIX)를 모아 같은 이슈끼리 묶고, 하루 3번(08:30·16:00·22:00) 브리핑을 만듭니다.\n긴급: 큰 사건 단어나 기사 급증이 있고 관련 시장도 평소보다 크게 움직일 때\n주의: 둘 중 하나만\n참고: 그 밖의 주요 이슈\n원인을 단정하지 않고 매수·매도 권유가 아닙니다. 몇 분 늦을 수 있습니다.';
 // 오늘 장 타일(지수·환율)에 이미 있는 것은 '시장 움직임'에 다시 쓰지 않는다.
 const ON_TILES = new Set(['^KS11', '^KQ11', '^GSPC', '^IXIC', 'KRW=X']);
@@ -51,7 +51,7 @@ export const issuesLatest = () => latest;
 function issueRow(i, { compact = false } = {}) {
   const link = safeUrl(i.links?.[0]?.link);
   return `<li class="iss-item">${level(i.assess.level)}<div><a ${link ? `href="${esc(link)}" target="_blank" rel="noopener noreferrer"` : ''}>${esc(i.title)}</a>
-    <small>${esc(time(i.firstSeen))} 처음 보도 · 기사 ${i.count}건 · 언론사 ${i.sources}곳${i.topics.length ? ' · ' + i.topics.map(topicLabel).map(esc).join(', ') : ''}</small>
+    <small>${esc(time(i.firstSeen))} 처음 보도 · 기사 ${Number(i.count) || 0}건 · 언론사 ${Number(i.sources) || 0}곳${i.topics.length ? ' · ' + i.topics.map(topicLabel).map(esc).join(', ') : ''}</small>
     ${!compact && i.assess.why?.length ? `<small class="iss-why">${esc(i.assess.why.join(' · '))}</small>` : ''}
     ${!compact && i.links?.length > 1 ? `<details><summary>같은 이슈 기사 ${i.links.length}건</summary><ul>${i.links.map(l => safeUrl(l.link) ? `<li><a href="${esc(safeUrl(l.link))}" target="_blank" rel="noopener noreferrer">${esc(l.title)}</a> <small>${esc(l.host)}</small></li>` : '').join('')}</ul></details>` : ''}</div></li>`;
 }
@@ -92,7 +92,7 @@ function renderLog() {
   box.innerHTML = rows.length ? `<div class="table-wrap"><table class="iss-table"><thead><tr><th>처음 보도</th><th>중요도</th><th>이슈</th><th>그때 시장 ${tip('처음 보도될 때의 하루 등락입니다.')}</th></tr></thead><tbody>${rows.map(e => {
     const mk = Object.keys(LOG_MARKETS).map(s => e.market?.[s] ? `${LOG_MARKETS[s]} <b class="${tone(e.market[s].change)}">${esc(moveText({ change: e.market[s].change, unit: '%' }))}</b>` : '').filter(Boolean).join(' · ');
     const link = safeUrl(e.links?.[0]?.link);
-    return `<tr><td>${esc(time(e.firstSeen))}</td><td>${level(e.level)}</td><td>${link ? `<a href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(e.title)}</a>` : esc(e.title)}<small>${e.topics.map(topicLabel).map(esc).join(', ')} · 언론사 ${e.sources}곳</small></td><td class="iss-mk">${mk}</td></tr>`;
+    return `<tr><td>${esc(time(e.firstSeen))}</td><td>${level(e.level)}</td><td>${link ? `<a href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(e.title)}</a>` : esc(e.title)}<small>${e.topics.map(topicLabel).map(esc).join(', ')} · 언론사 ${Number(e.sources) || 0}곳</small></td><td class="iss-mk">${mk}</td></tr>`;
   }).join('')}</tbody></table></div>${all.length > rows.length ? `<button type="button" class="text-button iss-more" id="iss-more">더 보기 (${all.length - rows.length}건)</button>` : ''}` : '<p class="iss-muted">이번 달 기록 없음</p>';
   $('#iss-more')?.addEventListener('click', () => { logLimit += 30; renderLog(); });
 }

@@ -244,7 +244,7 @@ function upcomingBlock() {
   const got = up.doc?.asOf ? stamp(up.doc.asOf) : '';
   return `<div class="ht-mine ht-upcoming"><h4>다가오는 일정 ${tip(`${TIP_UPCOMING}${got ? `\n${got} 갱신` : ''}`)}</h4><ul class="ht-lines">${items.map(e => `<li><span class="ht-k">${esc(dateLabel(e))}</span> ${link(e.url, e.title)}${e.confirmed ? '' : ' <small>예정 · 미확정</small>'}</li>`).join('')}</ul></div>`;
 }
-const closeLabel = (where, x) => x?.open ? `${where} 장중` : x?.at ? `${where} ${day(String(x.at).slice(0, 10))} 마감` : where;
+const closeLabel = (where, x) => x?.open ? `${where} 장중` : x?.at ? `${where} ${esc(day(String(x.at).slice(0, 10)))} 마감` : where;
 const fxText = v => Number.isFinite(v) ? `${v.toLocaleString('ko-KR', { maximumFractionDigits: 1 })}원` : '—';
 
 async function loadMarket(force = false) {

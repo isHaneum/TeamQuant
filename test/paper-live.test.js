@@ -13,7 +13,7 @@ function fakeBroker({ cash = 50_000_000, positions = [], price = 70000, failPric
   const orders = []; let seq = 100;
   const state = { cash, positions, price, failPrice, failPlace, placed: [] };
   const client = {
-    settings: () => ({ mode: 'vps', accountMasked: '****2787', product: '01', baseUrl: 'fake' }),
+    settings: () => ({ mode: 'vps', accountMasked: '****5678', product: '01', baseUrl: 'fake' }),
     async price(code) { if (state.failPrice) { const e = new Error('시세 서버 오류'); e.code = 'network'; throw e; } return { code, price: state.price, upper: state.price * 1.3, lower: state.price * 0.7, halted: false, asOf: 'x' }; },
     async balance() { return { cash: state.cash, total: state.cash + state.positions.reduce((a, p) => a + p.valueKrw, 0), stock: state.positions.reduce((a, p) => a + p.valueKrw, 0), positions: state.positions }; },
     async buyingPower(code, px) { return { code, maxQty: Math.floor(state.cash / px), cashQty: Math.floor(state.cash / px), cashAmt: state.cash, ordCash: state.cash }; },
@@ -70,7 +70,7 @@ test('응답이 끊겨 주문번호를 못 받은 주문은 unknown 으로 남�
   const origPlace = b.client.place; b.client.place = async x => { await origPlace(x); const e = new Error('시간 초과'); e.code = 'network'; throw e; };
   const r = await pl.run({ rules, plan });
   assert.ok(r.sent.length >= 1); assert.ok(r.sent.every(s => s.status === 'unknown' || s.status === 'sent'));
-  const led = JSON.parse(readFileSync(createLedgerStore(dir).path('2787'), 'utf8'));
+  const led = JSON.parse(readFileSync(createLedgerStore(dir).path('5678'), 'utf8'));
   assert.ok(led.orders.every(o => o.odno), '재조회가 주문번호를 붙임: ' + JSON.stringify(led.orders.map(o => [o.status, o.odno])));
   const r2 = await pl.run({ rules, plan });
   assert.equal(r2.sent.length, 0); assert.equal(b.state.placed.length, r.sent.length);
@@ -111,13 +111,13 @@ test('한투 클라이언트: 모의 tr_id·본문을 만들고, 실전 모드�
   const fetch = async (url, init) => { calls.push({ url, init }); const body = { rt_cd: '0', msg1: 'ok', output: { ODNO: '0001234', KRX_FWDG_ORD_ORGNO: '00950', ORD_TMD: '101501', stck_prpr: '71000', stck_mxpr: '92000', stck_llam: '50000', temp_stop_yn: 'N' } };
     if (url.includes('tokenP')) return { ok: true, json: async () => ({ access_token: 'T', expires_in: 86400 }) };
     return { ok: true, headers: { get: () => '' }, json: async () => body }; };
-  const env = { KIS_MODE: 'vps', KIS_APP_KEY: 'k'.repeat(36), KIS_APP_SECRET: 's'.repeat(180), KIS_ACCOUNT_NO: '50222787' };
+  const env = { KIS_MODE: 'vps', KIS_APP_KEY: 'k'.repeat(36), KIS_APP_SECRET: 's'.repeat(180), KIS_ACCOUNT_NO: '12345678' };
   const c = createKisClient({ env, fetch, now: () => 0 });
   const r = await c.place({ code: '005930', side: 'BUY', qty: 3, price: 71000 });
   assert.equal(r.odno, '0001234'); const call = calls.at(-1);
   assert.ok(call.url.startsWith('https://openapivts.koreainvestment.com:29443/uapi/domestic-stock/v1/trading/order-cash'));
   assert.equal(call.init.headers.tr_id, TR.buy.vps); const b = JSON.parse(call.init.body);
-  assert.deepEqual([b.CANO, b.PDNO, b.ORD_DVSN, b.ORD_QTY, b.ORD_UNPR, b.EXCG_ID_DVSN_CD], ['50222787', '005930', '00', '3', '71000', 'KRX']);
+  assert.deepEqual([b.CANO, b.PDNO, b.ORD_DVSN, b.ORD_QTY, b.ORD_UNPR, b.EXCG_ID_DVSN_CD], ['12345678', '005930', '00', '3', '71000', 'KRX']);
   await c.place({ code: '005930', side: 'SELL', qty: 1, price: 71000 }); assert.equal(calls.at(-1).init.headers.tr_id, TR.sell.vps);
   const p = await c.price('005930'); assert.equal(p.price, 71000); assert.equal(p.halted, false);
   // 잔고: 당일 매수로 결제 전이면 예수금총금액이 아니라 가수도정산금액을 현금으로 본다
@@ -147,14 +147,14 @@ test('키 파일: 실전·모의 키가 한 파일에 있을 때 모의 모드�
   const prod = pickKisSet(parsed, 'prod'); assert.equal(prod.appKey, 'K'.repeat(36)); assert.equal(prod.appSecret, 'S'.repeat(180)); assert.equal(prod.account, '10172259');
   const files = { 'hantu.key': text, 'dart.key': 'a1b2c3d4e5f60718293a4b5c6d7e8f9012345678\n', 'live-only.key': `appkey=${'K'.repeat(36)}\nappsecret=${'S'.repeat(180)}\n` };
   const readFile = p => { if (!(p in files)) { const e = new Error('ENOENT'); e.code = 'ENOENT'; throw e; } return files[p]; };
-  const env = { KIS_MODE: 'vps', KIS_KEY_FILE: 'hantu.key', KIS_PAPER_ACCOUNT_NO: '50222787', DART_KEY_FILE: 'dart.key' };
+  const env = { KIS_MODE: 'vps', KIS_KEY_FILE: 'hantu.key', KIS_PAPER_ACCOUNT_NO: '12345678', DART_KEY_FILE: 'dart.key' };
   const s = applyKeyFiles(env, { readFile });
-  assert.equal(env.KIS_APP_KEY, 'P'.repeat(36)); assert.equal(env.KIS_APP_SECRET, 'Q'.repeat(180)); assert.equal(env.KIS_ACCOUNT_NO, '50222787'); assert.equal(env.KIS_ACCOUNT_PRODUCT_CODE, '01');
+  assert.equal(env.KIS_APP_KEY, 'P'.repeat(36)); assert.equal(env.KIS_APP_SECRET, 'Q'.repeat(180)); assert.equal(env.KIS_ACCOUNT_NO, '12345678'); assert.equal(env.KIS_ACCOUNT_PRODUCT_CODE, '01');
   assert.equal(env.DART_API_KEY, 'a1b2c3d4e5f60718293a4b5c6d7e8f9012345678');
-  assert.deepEqual([s.kis.configured, s.kis.accountMasked, s.dart.configured], [true, '****2787', true]);
+  assert.deepEqual([s.kis.configured, s.kis.accountMasked, s.dart.configured], [true, '****5678', true]);
   assert.ok(!JSON.stringify(s).includes('PPPP') && !JSON.stringify(s).includes('a1b2c3'), '요약에 키 값이 없음');
   // 모의 키가 없는 파일 + vps → 설정 안 됨, 실전 키는 env 에 올라가지 않음
-  const env2 = { KIS_MODE: 'vps', KIS_KEY_FILE: 'live-only.key', KIS_PAPER_ACCOUNT_NO: '50222787' };
+  const env2 = { KIS_MODE: 'vps', KIS_KEY_FILE: 'live-only.key', KIS_PAPER_ACCOUNT_NO: '12345678' };
   const s2 = applyKeyFiles(env2, { readFile }); assert.equal(s2.kis.configured, false); assert.equal(env2.KIS_APP_KEY, undefined); assert.match(s2.kis.reason, /모의투자 키/);
   // 이미 있는 값은 덮어쓰지 않음 · 파일이 없으면 이유만
   const env3 = { KIS_MODE: 'prod', KIS_KEY_FILE: 'missing.key', DART_API_KEY: 'given', DART_KEY_FILE: 'dart.key' };

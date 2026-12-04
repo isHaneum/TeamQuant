@@ -127,26 +127,28 @@ async function getJson(url, signal) {
   const r = await fetch(url, { signal }); const d = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(d.error || `요청 실패 (${r.status})`); return d;
 }
+// 12-04 API 검토: 캐시용 요청에는 signal 을 넘기지 않는다 — 중단된 promise 가 캐시에 남아 다음 그리기가 그것을 받아 '분석 중' 에 멈췄다. 중단은 호출자에게만 알린다.
+const withAbort = (p, signal) => (signal ? p.then(v => { if (signal.aborted) { const e = new Error('aborted'); e.name = 'AbortError'; throw e; } return v; }) : p);
 async function marketFor(position, signal) {
   const key = position.symbol;
-  if (series.has(key)) return series.get(key);
+  if (series.has(key)) return withAbort(series.get(key), signal);
   const p = (async () => {
     if (position.currency === 'KRW' && /^\d[\dA-Z]{5}$/.test(position.symbol)) {
       for (const suffix of ['.KS', '.KQ']) {
-        try { const d = await getJson(`/api/market?symbol=${position.symbol}${suffix}&range=1y`, signal); if (d.currency === 'KRW') return { ...d, index: suffix === '.KS' ? ['^KS11', '코스피'] : ['^KQ11', '코스닥'] }; } catch (e) { if (e.name === 'AbortError') throw e; }
+        try { const d = await getJson(`/api/market?symbol=${position.symbol}${suffix}&range=1y`); if (d.currency === 'KRW') return { ...d, index: suffix === '.KS' ? ['^KS11', '코스피'] : ['^KQ11', '코스닥'] }; } catch (e) { if (e.name === 'AbortError') throw e; }
       }
       throw new Error('시세를 찾지 못했습니다.');
     }
-    const d = await getJson(`/api/market?symbol=${encodeURIComponent(position.symbol.replace(/\./g, '-'))}&range=1y`, signal);
+    const d = await getJson(`/api/market?symbol=${encodeURIComponent(position.symbol.replace(/\./g, '-'))}&range=1y`);
     return { ...d, index: ['^GSPC', 'S&P500'] };
   })();
   series.set(key, p); p.catch(() => series.delete(key));
-  return p;
+  return withAbort(p, signal);
 }
 const indexCache = new Map();
 function indexSeries(symbol, signal) {
-  if (!indexCache.has(symbol)) { const p = getJson(`/api/market?symbol=${encodeURIComponent(symbol)}&range=1y`, signal); indexCache.set(symbol, p); p.catch(() => indexCache.delete(symbol)); }
-  return indexCache.get(symbol);
+  if (!indexCache.has(symbol)) { const p = getJson(`/api/market?symbol=${encodeURIComponent(symbol)}&range=1y`); indexCache.set(symbol, p); p.catch(() => indexCache.delete(symbol)); }
+  return withAbort(indexCache.get(symbol), signal);
 }
 const valueKrw = (amount, currency, fx) => currency === 'KRW' ? amount : fx?.midRate ? amount * fx.midRate : null;
 
@@ -551,7 +553,7 @@ function syncState() {
   const acct = $('#hm-acct'); acct.hidden = kind === 'demo' || kind === 'paper';
   if (kind === 'none') acct.textContent = '계좌 확인 중…';
   if (kind === 'real') { const old = snapshot.provenance?.kind === 'saved_observation'; acct.innerHTML = `<b>${ACCOUNT_LABEL.real}</b> · ${old ? '마지막 조회 ' : ''}${esc(stamp(snapshot.fetchedAt))} 기준${old ? ' · 최신 조회 실패' : ''}`; }
-  if (kind === 'paper') { const m = snapshot.paperMeta || {}; $('#hm-paper-text').innerHTML = `${m.days ? ` · ${m.days}일째` : ''} · ${esc(stamp(m.asOf || snapshot.fetchedAt))} 기준 ${tip(paperText(m, snapshot.fetchedAt))}`; }
+  if (kind === 'paper') { const m = snapshot.paperMeta || {}; $('#hm-paper-text').innerHTML = `${Number(m.days) > 0 ? ` · ${Number(m.days)}일째` : ''} · ${esc(stamp(m.asOf || snapshot.fetchedAt))} 기준 ${tip(paperText(m, snapshot.fetchedAt))}`; }
   $('#hm-refresh').hidden = !(kind === 'real' || kind === 'paper');
   $('#hm-kpis').hidden = !snapshot;
   if (none) $('#hm-connect-state').textContent = document.querySelector('#toss-status')?.textContent || '';
