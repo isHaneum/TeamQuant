@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-04T00:52:51.983Z",
+ "updatedAt": "2026-12-04T01:33:50.320Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,9 +10,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-04",
-   "last": 5668.65,
-   "change": 2.73,
-   "z": 0.9,
+   "last": 5645.57,
+   "change": 2.31,
+   "z": 0.7,
    "sd": 3.2013852869026236,
    "source": "네이버 현재가",
    "live": true,
@@ -24,9 +24,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-04",
-   "last": 754.010009765625,
-   "change": 2.98,
-   "z": 1,
+   "last": 752.9199829101562,
+   "change": 2.83,
+   "z": 0.9,
    "sd": 3.100722660269017,
    "source": "Yahoo",
    "checked": true
@@ -63,8 +63,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-04",
-   "last": 1315.010009765625,
-   "change": -0.8,
+   "last": 1314.72998046875,
+   "change": -0.82,
    "z": -1.3,
    "sd": 0.6222944661348868,
    "source": "Yahoo"
@@ -75,8 +75,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 84.33000183105469,
-   "change": -3.06,
+   "last": 84.41999816894531,
+   "change": -2.95,
    "z": -1,
    "sd": 2.933743080542883,
    "source": "Yahoo"
@@ -87,8 +87,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 3761.89990234375,
-   "change": 2.24,
+   "last": 3760.10009765625,
+   "change": 2.19,
    "z": 1.4,
    "sd": 1.5689084695319513,
    "source": "Yahoo"
@@ -121,14 +121,14 @@
  ],
  "spikes": {
   "war": 0.1,
-  "politics": 0.5,
-  "rates": 1.2,
-  "trade": 0.5,
+  "politics": 0.4,
+  "rates": 0.9,
+  "trade": 0.2,
   "fx": -0.2,
-  "energy": 1.9,
-  "market": 1.4,
-  "credit": -0.2,
-  "disaster": 1.4,
+  "energy": 1.3,
+  "market": 1.5,
+  "credit": 0.1,
+  "disaster": 1.8,
   "policy": -0.6
  },
  "rates": {
@@ -138,17 +138,17 @@
    "queries": 3
   },
   "politics": {
-   "rate": 1.7,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 4.8,
-   "saturated": 2,
+   "rate": 4.2,
+   "saturated": 1,
    "queries": 3
   },
   "trade": {
-   "rate": 4,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 2
   },
@@ -158,22 +158,22 @@
    "queries": 1
   },
   "energy": {
-   "rate": 6.7,
-   "saturated": 1,
+   "rate": 5.3,
+   "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 4.4,
+   "rate": 4.6,
    "saturated": 2,
    "queries": 3
   },
   "credit": {
-   "rate": 0,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 2
   },
   "disaster": {
-   "rate": 1,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 1
   },
@@ -184,6 +184,54 @@
   }
  },
  "issues": [
+  {
+   "id": "n2uyu5",
+   "title": "[정진황 칼럼] 집권세력이 냉정히 돌아봐야 할 내란 2년",
+   "firstSeen": "2026-12-03T09:01:00.000Z",
+   "lastSeen": "2026-12-04T01:13:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "politics"
+   ],
+   "critical": [
+    "war",
+    "politics"
+   ],
+   "links": [
+    {
+     "title": "[전격시사] 비상 계엄 2년, 국민 여론은? (김준일) 계엄 ‘내란 아니다...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730111&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-04T01:13:00.000Z"
+    },
+    {
+     "title": "[정진황 칼럼] 집권세력이 냉정히 돌아봐야 할 내란 2년",
+     "link": "https://www.hankookilbo.com/news/article/A2026120310090005130?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-03T09:01:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 40,
+    "spike": 0.4,
+    "news": true,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 2.19,
+     "unit": "%",
+     "z": 1.4,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "큰 사건 단어 '계엄'",
+     "금 +2.19%"
+    ]
+   }
+  },
   {
    "id": "125469h",
    "title": "계엄 2년…코스피, 2360→5340선 뛰었지만 '반도체 쏠림'은 과제",
@@ -209,20 +257,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 0.5,
+    "score": 37,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.24,
+     "change": 2.19,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +2.24%"
+     "금 +2.19%"
     ]
    }
   },
@@ -251,20 +299,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 0.5,
+    "score": 37,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.24,
+     "change": 2.19,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "금 +2.24%"
+     "금 +2.19%"
     ]
    }
   },
@@ -293,78 +341,77 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 0.5,
+    "score": 37,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.24,
+     "change": 2.19,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "금 +2.24%"
+     "금 +2.19%"
     ]
    }
   },
   {
-   "id": "cihjw",
-   "title": "뉴욕증시, 엔비디아 의회 검증·AI 보안 경고에 혼조…반도체·사이버보...",
-   "firstSeen": "2026-12-03T21:57:00.000Z",
-   "lastSeen": "2026-12-04T00:00:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "z95hf6",
+   "title": "[마켓 브리핑] AI 발전에 기존 암호체계 위협…비트코인 급락",
+   "firstSeen": "2026-12-03T12:12:00.000Z",
+   "lastSeen": "2026-12-04T01:15:00.000Z",
+   "count": 8,
+   "sources": 8,
    "topics": [
-    "politics",
     "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "뉴욕증시, 사이버 보안 우려 속 혼조...WTI 3%↓",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890365",
-     "host": "hansbiz.co.kr",
-     "at": "2026-12-04T00:00:00.000Z"
+     "title": "코스피 9000 뚫을 때 5조 벌었는데…증권사 순익 석 달 만에 60% 급감",
+     "link": "https://www.joongang.co.kr/article/25484604",
+     "host": "joongang.co.kr",
+     "at": "2026-12-04T01:15:00.000Z"
     },
     {
-     "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 보안 안전성 우려 속 3대지수 혼조세",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147914",
-     "host": "opinionnews.co.kr",
-     "at": "2026-12-03T22:44:00.000Z"
+     "title": "3분기 증권사 순이익 2조 619억 원… 전분기보다 3.1조원 급감",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403545",
+     "host": "fntoday.co.kr",
+     "at": "2026-12-04T01:14:00.000Z"
     },
     {
-     "title": "뉴욕증시, 엔비디아 약세·보안주 급등 속 혼조 마감",
-     "link": "https://biz.chosun.com/international/international_general/2026/12/04/PUGW2DOXPJGGHBPXIN7Q5ZJSOY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-03T22:33:00.000Z"
+     "title": "증시 꺾이자 증권사도 '휘청'…3분기 순이익 60% 급감",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82955",
+     "host": "newsfc.co.kr",
+     "at": "2026-12-04T01:04:00.000Z"
     },
     {
-     "title": "뉴욕증시, AI 보안 경고 혼조세 다우 0.20%↓·나스닥 0.34%↑...국제유가...",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59682",
-     "host": "public25.com",
-     "at": "2026-12-03T22:32:00.000Z"
+     "title": "증권사 3분기 순익 60% 급감, 코스피 급락에 3.1조원 '증발'",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888085",
+     "host": "gokorea.kr",
+     "at": "2026-12-04T01:04:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 36,
-    "spike": 1.9,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.24,
+     "change": 2.19,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.24%"
+     "금 +2.19%"
     ]
    }
   },
@@ -398,136 +445,24 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.24,
+     "change": 2.19,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "금 +2.24%"
+     "금 +2.19%"
     ]
    }
   },
   {
-   "id": "qv93vb",
-   "title": "코스피 5600선 돌파…'140만닉스' 눈앞, 코스닥은 하락",
-   "firstSeen": "2026-12-04T00:22:00.000Z",
-   "lastSeen": "2026-12-04T00:44:00.000Z",
-   "count": 14,
-   "sources": 11,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 美 반도체 훈풍에 장중 5600선 탈환",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612040045",
-     "host": "sentv.co.kr",
-     "at": "2026-12-04T00:44:00.000Z"
-    },
-    {
-     "title": "코스피, 7거래일째 상승...장중 5600선 회복 [TF사진관]",
-     "link": "https://news.tf.co.kr/read/photomovie/2396877.htm",
-     "host": "news.tf.co.kr",
-     "at": "2026-12-04T00:41:00.000Z"
-    },
-    {
-     "title": "코스피, 7거래일째 오르며 장중 5,600선 탈환…코스닥 보합(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261204043100008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-04T00:39:00.000Z"
-    },
-    {
-     "title": "코스피, 7거래일째 상승…반도체 강세에 5600선 회복 시도",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102615",
-     "host": "newsian.co.kr",
-     "at": "2026-12-04T00:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 31,
-    "spike": 1.4,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2.73,
-     "unit": "%",
-     "z": 0.9,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 +2.73%"
-    ]
-   }
-  },
-  {
-   "id": "994jmc",
-   "title": "[개장시황] 코스피 7거래일 연속 상승 출발…장 초반 5620선 터치",
-   "firstSeen": "2026-12-03T01:28:00.000Z",
-   "lastSeen": "2026-12-04T00:50:00.000Z",
-   "count": 14,
-   "sources": 14,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "외국인·반도체주 쌍끌이에 코스피 2%대 상승…5650선 넘어",
-     "link": "https://www.nocutnews.co.kr/news/6617016?utm_source=naver&utm_medium=article&utm_campaign=20261204094959",
-     "host": "nocutnews.co.kr",
-     "at": "2026-12-04T00:50:00.000Z"
-    },
-    {
-     "title": "코스피 장중 5600선 돌파…7거래일 연속 상승 이어갈까",
-     "link": "https://www.mk.co.kr/article/12225987",
-     "host": "mk.co.kr",
-     "at": "2026-12-04T00:49:00.000Z"
-    },
-    {
-     "title": "코스피, 장 초반 상승세 키워…반도체주 강세",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026120409473582236",
-     "host": "busan.com",
-     "at": "2026-12-04T00:48:00.000Z"
-    },
-    {
-     "title": "코스피, 반도체주 강세에 5600선 회복…7거래일 연속 상승",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356414",
-     "host": "greened.kr",
-     "at": "2026-12-04T00:43:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 31,
-    "spike": 1.4,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2.73,
-     "unit": "%",
-     "z": 0.9,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 +2.73%"
-    ]
-   }
-  },
-  {
-   "id": "z95hf6",
-   "title": "[마켓 브리핑] AI 발전에 기존 암호체계 위협…비트코인 급락",
-   "firstSeen": "2026-12-03T12:12:00.000Z",
-   "lastSeen": "2026-12-04T00:34:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "15noji8",
+   "title": "뉴욕증시, 엔비디아 약세·보안주 급등 속 혼조 마감",
+   "firstSeen": "2026-12-03T22:21:00.000Z",
+   "lastSeen": "2026-12-04T01:10:00.000Z",
+   "count": 6,
+   "sources": 6,
    "topics": [
     "energy",
     "market"
@@ -535,40 +470,159 @@
    "critical": [],
    "links": [
     {
-     "title": "젠슨 황 청문회·AI 위협에 증시 불안·가상화폐 급락",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612040934555597",
-     "host": "ytn.co.kr",
-     "at": "2026-12-04T00:34:00.000Z"
+     "title": "[뉴욕 증시] AI發 보안 위협·엔비디아 약세 … 3대 지수 혼조 마감",
+     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80096",
+     "host": "hanyangeconomy.com",
+     "at": "2026-12-04T01:10:00.000Z"
     },
     {
-     "title": "[오늘 금시세]비트코인 11% 급락에 금값 '껑충'…국내 금 1.64% ↑",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=931334",
-     "host": "namdonews.com",
-     "at": "2026-12-04T00:18:00.000Z"
+     "title": "뉴욕증시, 사이버 보안 우려 속 혼조...WTI 3%↓",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890365",
+     "host": "hansbiz.co.kr",
+     "at": "2026-12-04T00:00:00.000Z"
     },
     {
-     "title": "[마켓 브리핑] AI 발전에 기존 암호체계 위협…비트코인 급락",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350771?division=NAVER",
+     "title": "[해외시황] 뉴욕증시, AI發 보안 위협 우려에 '혼조'…나스닥 0.34%↑",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=757784",
+     "host": "newsprime.co.kr",
+     "at": "2026-12-03T23:44:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, AI發 암호체계 위협에 혼조 마감",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350801?division=NAVER",
      "host": "biz.sbs.co.kr",
-     "at": "2026-12-03T22:34:00.000Z"
+     "at": "2026-12-03T23:20:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 1.9,
+    "score": 34,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.24,
+     "change": 2.19,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.24%"
+     "금 +2.19%"
+    ]
+   }
+  },
+  {
+   "id": "e8vzkf",
+   "title": "[이시각헤드라인] 12월 4일 라이브투데이",
+   "firstSeen": "2026-12-03T22:36:00.000Z",
+   "lastSeen": "2026-12-04T01:24:00.000Z",
+   "count": 5,
+   "sources": 4,
+   "topics": [
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "LG씨엔에스 주가, 12월 4일 장중 87,200원 3.96퍼센트 하락",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568847",
+     "host": "joongangenews.com",
+     "at": "2026-12-04T01:24:00.000Z"
+    },
+    {
+     "title": "SK스퀘어 주가, 12월 4일 장중 888,000원 4.35% 상승",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=568845",
+     "host": "joongangenews.com",
+     "at": "2026-12-04T01:24:00.000Z"
+    },
+    {
+     "title": "폴리뉴스 모닝브리핑 12월 4일 금요일",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749966",
+     "host": "polinews.co.kr",
+     "at": "2026-12-04T01:02:00.000Z"
+    },
+    {
+     "title": "금시세·금값 4일",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612040125",
+     "host": "bntnews.co.kr",
+     "at": "2026-12-04T00:06:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 1.3,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 2.19,
+     "unit": "%",
+     "z": 1.4,
+     "date": "2026-12-03"
+    },
+    "why": [
+     "금 +2.19%"
+    ]
+   }
+  },
+  {
+   "id": "1e1dwa7",
+   "title": "비트코인 13% 폭락, 2년래 최저…AI 암호 해독 공포에 '존립 기반' 흔들",
+   "firstSeen": "2026-12-03T20:53:00.000Z",
+   "lastSeen": "2026-12-04T01:16:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "politics",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "AI가 언젠가 비트코인 암호 장벽까지 뚫을까 [트럼프 스톡커]",
+     "link": "https://www.sedaily.com/article/20122718?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-04T01:16:00.000Z"
+    },
+    {
+     "title": "[잠든 사이 월가] 보안주 14% 급등·비트코인 2년 만의 최저…'AI 암호 경...",
+     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38772",
+     "host": "junggi.co.kr",
+     "at": "2026-12-04T00:36:00.000Z"
+    },
+    {
+     "title": "[굿모닝! 글로벌 뉴욕증시] AI 암호 해독 우려에 보안주 폭등·비트코인...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306498",
+     "host": "newsquest.co.kr",
+     "at": "2026-12-03T23:20:00.000Z"
+    },
+    {
+     "title": "비트코인 13% 폭락, 2년래 최저…AI 암호 해독 공포에 '존립 기반' 흔들",
+     "link": "https://www.news1.kr/world/international-economy/6375726",
+     "host": "news1.kr",
+     "at": "2026-12-03T20:53:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 1.5,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.82,
+     "unit": "%",
+     "z": -1.3,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "달러 환율 −0.82%"
     ]
    }
   },
@@ -596,20 +650,117 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 0,
+    "score": 29,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 2.73,
+     "change": 2.31,
      "unit": "%",
-     "z": 0.9,
+     "z": 0.7,
      "date": "2026-12-04"
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "코스피 +2.73%"
+     "코스피 +2.31%"
+    ]
+   }
+  },
+  {
+   "id": "1xfbtro",
+   "title": "예금 인출, 고객 대신 AI가 결정한다면…영국 민관의 새 뱅크런 경고",
+   "firstSeen": "2026-12-04T00:58:00.000Z",
+   "lastSeen": "2026-12-04T00:58:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "credit"
+   ],
+   "critical": [
+    "credit"
+   ],
+   "links": [
+    {
+     "title": "예금 인출, 고객 대신 AI가 결정한다면…영국 민관의 새 뱅크런 경고",
+     "link": "https://www.raonnews.com/news/article.html?no=63339",
+     "host": "raonnews.com",
+     "at": "2026-12-04T00:58:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2.31,
+     "unit": "%",
+     "z": 0.7,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "큰 사건 단어 '뱅크런'",
+     "코스피 +2.31%"
+    ]
+   }
+  },
+  {
+   "id": "uk3seq",
+   "title": "[AI MY 증시전망] 반도체주 강세에 국내 증시 기대…美 고용지표는 변수",
+   "firstSeen": "2026-12-03T23:33:00.000Z",
+   "lastSeen": "2026-12-04T01:16:00.000Z",
+   "count": 16,
+   "sources": 16,
+   "topics": [
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "무려 7일째 달리는 코스피, 장중 5600선 회복…‘140만닉스’도 돌아왔...",
+     "link": "https://biz.heraldcorp.com/article/10959024?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-04T01:16:00.000Z"
+    },
+    {
+     "title": "코스피, 외인 매수에 2% 상승...5600선 회복",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=730683",
+     "host": "cstimes.com",
+     "at": "2026-12-04T01:10:00.000Z"
+    },
+    {
+     "title": "[포토] 7거래일 연속 상승중인 코스피",
+     "link": "https://view.asiae.co.kr/article/2026120410080230545",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-04T01:08:00.000Z"
+    },
+    {
+     "title": "코스피 5500선 탈환, 6거래일 연속 상승 뒤 7일째 도전",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888083",
+     "host": "gokorea.kr",
+     "at": "2026-12-04T01:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 25,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.82,
+     "unit": "%",
+     "z": -1.3,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "달러 환율 −0.82%"
     ]
    }
   },
@@ -617,99 +768,49 @@
    "id": "1kb59lb",
    "title": "뉴욕증시, 암호체계 우려ㆍ젠슨 청문회 속 혼조⋯나스닥 0.34%↑[종합]",
    "firstSeen": "2026-12-03T16:40:00.000Z",
-   "lastSeen": "2026-12-04T00:47:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[특징주] 양자컴·보안주, 'AI發 암호체계 위협' 우려에 강세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261204038251008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-04T00:47:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, AI 암호 위협 경고에 혼조…나스닥 반등·다우 7거래일 연속 ...",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49513",
-     "host": "newstopkorea.com",
-     "at": "2026-12-04T00:30:00.000Z"
-    },
-    {
-     "title": "[해외시황] 뉴욕증시, AI發 보안 위협 우려에 '혼조'…나스닥 0.34%↑",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=757784",
-     "host": "newsprime.co.kr",
-     "at": "2026-12-03T23:44:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, AI發 암호체계 위협에 혼조 마감",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350801?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-03T23:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 27,
-    "spike": 1.4,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2.73,
-     "unit": "%",
-     "z": 0.9,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 +2.73%"
-    ]
-   }
-  },
-  {
-   "id": "9o51mm",
-   "title": "머니투데이 오프라인 헤드라인-4일",
-   "firstSeen": "2026-12-03T19:30:00.000Z",
-   "lastSeen": "2026-12-04T00:06:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "lastSeen": "2026-12-03T22:44:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
     "energy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "금시세·금값 4일",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612040125",
-     "host": "bntnews.co.kr",
-     "at": "2026-12-04T00:06:00.000Z"
+     "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 보안 안전성 우려 속 3대지수 혼조세",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147914",
+     "host": "opinionnews.co.kr",
+     "at": "2026-12-03T22:44:00.000Z"
     },
     {
-     "title": "머니투데이 오프라인 헤드라인-4일",
-     "link": "https://www.mt.co.kr/society/2026/12/04/2026120320440985643",
-     "host": "mt.co.kr",
-     "at": "2026-12-03T19:30:00.000Z"
+     "title": "뉴욕증시, AI 보안 경고 혼조세 다우 0.20%↓·나스닥 0.34%↑...국제유가...",
+     "link": "https://www.public25.com/news/articleView.html?idxno=59682",
+     "host": "public25.com",
+     "at": "2026-12-03T22:32:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 암호체계 우려ㆍ젠슨 청문회 속 혼조⋯나스닥 0.34%↑[종합]",
+     "link": "https://www.etoday.co.kr/news/view/2656731",
+     "host": "etoday.co.kr",
+     "at": "2026-12-03T22:32:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 27,
-    "spike": 1.9,
+    "score": 25,
+    "spike": 1.3,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.24,
+     "change": 2.19,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.24%"
+     "금 +2.19%"
     ]
    }
   },
@@ -717,16 +818,23 @@
    "id": "13ul3j0",
    "title": "EU 환경 규제·유가 급등에…전기차, 휘발유차 첫 추월(종합)",
    "firstSeen": "2026-12-03T03:06:00.000Z",
-   "lastSeen": "2026-12-03T03:06:00.000Z",
-   "count": 1,
-   "sources": 1,
+   "lastSeen": "2026-12-04T01:08:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
+    "trade",
     "energy",
     "market",
     "policy"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "[특징주] DS단석, EU 폐배터리 원료 수출 규제 추진에 10%대 강세…국내...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305607",
+     "host": "widedaily.com",
+     "at": "2026-12-04T01:08:00.000Z"
+    },
     {
      "title": "EU 환경 규제·유가 급등에…전기차, 휘발유차 첫 추월(종합)",
      "link": "https://view.asiae.co.kr/article/2026120310124486367",
@@ -738,141 +846,81 @@
     "level": "watch",
     "label": "참고",
     "score": 24,
-    "spike": 1.9,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.24,
+     "change": 2.19,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.24%"
+     "금 +2.19%"
     ]
    }
   },
   {
-   "id": "qshq6r",
-   "title": "복재성닷컴, 17개 시장지표 담은 '경제와이파이'와 AI복클론 선보여",
-   "firstSeen": "2026-12-03T06:28:00.000Z",
-   "lastSeen": "2026-12-03T06:28:00.000Z",
-   "count": 1,
-   "sources": 1,
+   "id": "1scgm4d",
+   "title": "[글로벌 특징주] \"2026년보다 나쁠 순 없다\"… 금융권 거물들, 2027년 낙...",
+   "firstSeen": "2026-12-03T13:34:00.000Z",
+   "lastSeen": "2026-12-03T14:13:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
+    "war",
     "rates",
-    "fx",
-    "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "복재성닷컴, 17개 시장지표 담은 '경제와이파이'와 AI복클론 선보여",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68897",
-     "host": "newsroad.co.kr",
-     "at": "2026-12-03T06:28:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 2.24,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-12-03"
+     "title": "[기자가만난세상] ‘개미’의 2026년",
+     "link": "https://www.segye.com/newsView/20261203515550?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-03T14:13:00.000Z"
     },
-    "why": [
-     "금 +2.24%"
-    ]
-   }
-  },
-  {
-   "id": "1dqh932",
-   "title": "2040년 ‘미래의 화약고’는 어디인가? [북 트렌드]",
-   "firstSeen": "2026-12-03T07:56:00.000Z",
-   "lastSeen": "2026-12-03T07:56:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
     {
-     "title": "2040년 ‘미래의 화약고’는 어디인가? [북 트렌드]",
-     "link": "https://www.hankyung.com/article/202612037957i",
-     "host": "hankyung.com",
-     "at": "2026-12-03T07:56:00.000Z"
+     "title": "[글로벌 특징주] \"2026년보다 나쁠 순 없다\"… 금융권 거물들, 2027년 낙...",
+     "link": "https://www.newspim.com/news/view/20261203001425",
+     "host": "newspim.com",
+     "at": "2026-12-03T13:34:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 24,
-    "spike": 1.9,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 2.24,
+     "change": 2.19,
      "unit": "%",
      "z": 1.4,
      "date": "2026-12-03"
     },
     "why": [
-     "금 +2.24%"
-    ]
-   }
-  },
-  {
-   "id": "1xy9q1n",
-   "title": "국제유가, 공급 과잉 우려에 하락⋯WTI 3%↓[상보]",
-   "firstSeen": "2026-12-03T22:14:00.000Z",
-   "lastSeen": "2026-12-03T22:14:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "국제유가, 공급 과잉 우려에 하락⋯WTI 3%↓[상보]",
-     "link": "https://www.etoday.co.kr/news/view/2656728",
-     "host": "etoday.co.kr",
-     "at": "2026-12-03T22:14:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 2.24,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-12-03"
-    },
-    "why": [
-     "금 +2.24%"
+     "금 +2.19%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-04T01:33:50.320Z",
+   "id": "n2uyu5",
+   "level": "caution",
+   "title": "[정진황 칼럼] 집권세력이 냉정히 돌아봐야 할 내란 2년",
+   "why": [
+    "큰 사건 단어 '계엄'",
+    "금 +2.19%"
+   ],
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730111&ref=A",
+   "delivered": false
+  },
   {
    "at": "2026-12-03T22:16:26.566Z",
    "id": "ddbuq1",
@@ -1099,18 +1147,6 @@
     "달러 환율 −0.49%"
    ],
    "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403062",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-03T01:28:35.992Z",
-   "id": "iywyaq",
-   "level": "caution",
-   "title": "환율, 1320원대 초반으로 하락…美 빅스텝 가능성에 강달러 추세는 지속",
-   "why": [
-    "큰 사건 단어 '빅스텝'",
-    "달러 환율 −0.41%"
-   ],
-   "link": "http://www.weeklytoday.com/news/articleView.html?idxno=804333",
    "delivered": false
   }
  ],
