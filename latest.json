@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-04T21:27:25.699Z",
+ "updatedAt": "2026-12-04T21:47:54.548Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -64,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-04",
-   "last": 1317.06005859375,
-   "change": -0.64,
-   "z": -1,
+   "last": 1316.6500244140625,
+   "change": -0.67,
+   "z": -1.1,
    "sd": 0.6222944661348868,
    "source": "Yahoo"
   },
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-04",
-   "last": 83.02999877929688,
-   "change": -1.58,
+   "last": 83.05000305175781,
+   "change": -1.55,
    "z": -0.5,
    "sd": 2.92529788957163,
    "source": "Yahoo"
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-04",
-   "last": 3808.89990234375,
-   "change": 1.01,
-   "z": 0.6,
+   "last": 3814.89990234375,
+   "change": 1.17,
+   "z": 0.7,
    "sd": 1.606604979996077,
    "source": "Yahoo"
   },
@@ -100,9 +100,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-04",
-   "last": 21.780000686645508,
-   "change": 17.98,
-   "z": 1.4,
+   "last": 21.670000076293945,
+   "change": 17.39,
+   "z": 1.3,
    "sd": 13.234690408969309,
    "source": "Yahoo",
    "checked": true
@@ -123,11 +123,11 @@
  "spikes": {
   "war": -0.6,
   "politics": -1.1,
-  "rates": -0.5,
+  "rates": -0.2,
   "trade": -1.9,
   "fx": -0.2,
   "energy": -0.6,
-  "market": -0.2,
+  "market": 0.5,
   "credit": -0.1,
   "disaster": -0.1,
   "policy": -0.7
@@ -144,7 +144,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 1.6,
+   "rate": 2.1,
    "saturated": 0,
    "queries": 3
   },
@@ -164,8 +164,8 @@
    "queries": 1
   },
   "market": {
-   "rate": 2.2,
-   "saturated": 0,
+   "rate": 3.2,
+   "saturated": 1,
    "queries": 3
   },
   "credit": {
@@ -186,38 +186,32 @@
  },
  "issues": [
   {
-   "id": "qnbd15",
-   "title": "美 고용 쇼크에 빅스텝 베팅 꺾였다…증시는 AI 악재에 '휘청'(종합)",
-   "firstSeen": "2026-12-04T15:18:00.000Z",
-   "lastSeen": "2026-12-04T16:24:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "eoislw",
+   "title": "한국거래소, 코스피 매도사이드카 발동...올해 34번째",
+   "firstSeen": "2026-12-04T05:40:00.000Z",
+   "lastSeen": "2026-12-04T06:02:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "rates"
+    "market"
    ],
    "critical": [
-    "rates"
+    "market"
    ],
    "links": [
     {
-     "title": "미 국채가, 11월 고용 '쇼크'·AI 불안에 강세",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448149",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-04T16:24:00.000Z"
-    },
-    {
-     "title": "美 고용 쇼크에 빅스텝 베팅 꺾였다…증시는 AI 악재에 '휘청'(종합)",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01108646645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-04T15:18:00.000Z"
+     "title": "한국거래소, 코스피 매도사이드카 발동...올해 34번째",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511277",
+     "host": "pinpointnews.co.kr",
+     "at": "2026-12-04T06:02:00.000Z"
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 40,
-    "spike": 0,
-    "news": true,
+    "level": "watch",
+    "label": "참고",
+    "score": 41,
+    "spike": 0.5,
+    "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
@@ -227,7 +221,48 @@
      "date": "2026-12-04"
     },
     "why": [
-     "큰 사건 단어 '빅스텝'",
+     "큰 사건 단어 '사이드카'",
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "11y9wa3",
+   "title": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
+   "firstSeen": "2026-12-04T08:42:00.000Z",
+   "lastSeen": "2026-12-04T16:46:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "market"
+   ],
+   "critical": [
+    "market"
+   ],
+   "links": [
+    {
+     "title": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
+     "link": "https://www.donga.com/news/Economy/article/all/20261204/135147183/2",
+     "host": "donga.com",
+     "at": "2026-12-04T16:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 41,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "큰 사건 단어 '사이드카'",
      "코스피 −5.01%"
     ]
    }
@@ -269,47 +304,6 @@
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "eoislw",
-   "title": "한국거래소, 코스피 매도사이드카 발동...올해 34번째",
-   "firstSeen": "2026-12-04T05:40:00.000Z",
-   "lastSeen": "2026-12-04T06:02:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "한국거래소, 코스피 매도사이드카 발동...올해 34번째",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511277",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-04T06:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "큰 사건 단어 '사이드카'",
      "코스피 −5.01%"
     ]
    }
@@ -397,31 +391,47 @@
    }
   },
   {
-   "id": "xo1bhm",
-   "title": "예상 밑돈 고용에 美 선물시장 12월 빅스텝 가능성 5%대로 ↓",
-   "firstSeen": "2026-12-04T16:44:00.000Z",
-   "lastSeen": "2026-12-04T16:44:00.000Z",
-   "count": 1,
-   "sources": 1,
+   "id": "q9fw2y",
+   "title": "코스피, 오픈AI 성장 둔화 우려에 5% 급락...7거래일 만에 하락",
+   "firstSeen": "2026-12-04T07:38:00.000Z",
+   "lastSeen": "2026-12-04T21:44:00.000Z",
+   "count": 21,
+   "sources": 19,
    "topics": [
-    "rates"
+    "market"
    ],
-   "critical": [
-    "rates"
-   ],
+   "critical": [],
    "links": [
     {
-     "title": "예상 밑돈 고용에 美 선물시장 12월 빅스텝 가능성 5%대로 ↓",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448151",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-04T16:44:00.000Z"
+     "title": "뉴욕증시, 엔비디아 급락·오픈AI 악재에 하락…나스닥 2.37%↓",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102673",
+     "host": "newsian.co.kr",
+     "at": "2026-12-04T21:44:00.000Z"
+    },
+    {
+     "title": "오픈AI·엔비디아 악재에 AI 인프라주 급락",
+     "link": "https://www.yna.co.kr/view/AKR20261205010000009?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-04T21:43:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730848&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-04T21:40:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아 급락ㆍ오픈AI 악재에 하락⋯나스닥 2.37%↓ [종합]",
+     "link": "https://www.etoday.co.kr/news/view/2657204",
+     "host": "etoday.co.kr",
+     "at": "2026-12-04T21:38:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 0,
+    "score": 33,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -432,48 +442,6 @@
      "date": "2026-12-04"
     },
     "why": [
-     "큰 사건 단어 '빅스텝'",
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "11y9wa3",
-   "title": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
-   "firstSeen": "2026-12-04T08:42:00.000Z",
-   "lastSeen": "2026-12-04T16:46:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
-     "link": "https://www.donga.com/news/Economy/article/all/20261204/135147183/2",
-     "host": "donga.com",
-     "at": "2026-12-04T16:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "큰 사건 단어 '사이드카'",
      "코스피 −5.01%"
     ]
    }
@@ -482,45 +450,44 @@
    "id": "d1gib4",
    "title": "코스피 '오픈AI 쇼크'에 5% 급락···5240선 후퇴",
    "firstSeen": "2026-12-04T07:11:00.000Z",
-   "lastSeen": "2026-12-04T15:28:00.000Z",
-   "count": 9,
-   "sources": 9,
+   "lastSeen": "2026-12-04T21:25:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
-    "rates",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "국고채 금리 일제히 하락…코스피 급락에 채권 매수세 유입",
-     "link": "http://www.kjdaily.com/article.php?aid=1796397997694508276",
-     "host": "kjdaily.com",
-     "at": "2026-12-04T15:28:00.000Z"
+     "title": "3% 뛰다 -5% 급반전…오픈AI 수익성 '쇼크'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878653&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-04T21:25:00.000Z"
     },
     {
-     "title": "두산에너빌리티 주가 9.5% 하락…코스피 급락 속 애프터마켓선 5만원선...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633508",
-     "host": "cbci.co.kr",
-     "at": "2026-12-04T15:06:00.000Z"
+     "title": "미국증시, 오픈AI 매출 쇼크…엔비디아 7.83%·SK하이닉스 ADR 6.21% 급락",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293743",
+     "host": "topstarnews.net",
+     "at": "2026-12-04T14:52:00.000Z"
     },
     {
-     "title": "상승세였는데…오픈AI 쇼크에 코스피 5% 급락",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612042055495wb",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-04T11:56:00.000Z"
+     "title": "[서학개미 레이더] 엔비디아 주가 4% 털렸다…오픈AI 쇼크, 이제 고용지...",
+     "link": "http://coinreaders.com/275958",
+     "host": "coinreaders.com",
+     "at": "2026-12-04T12:40:00.000Z"
     },
     {
-     "title": "코스피 5% 급락…오픈AI 성장 둔화에 반도체주 직격탄",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319389",
-     "host": "mediaus.co.kr",
-     "at": "2026-12-04T11:42:00.000Z"
+     "title": "'오픈AI 쇼크'에 韓 ·亞 증시 '추락'…글로벌 자산시장 '출렁'",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490311.html",
+     "host": "news.tvchosun.com",
+     "at": "2026-12-04T12:38:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 0,
+    "score": 30,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -592,64 +559,8 @@
    }
   },
   {
-   "id": "d1gib4",
-   "title": "뉴욕증시 프리뷰, 오픈AI 매출 정체에 나스닥 선물 2%가까이 급락…美 ...",
-   "firstSeen": "2026-12-04T07:11:00.000Z",
-   "lastSeen": "2026-12-04T21:26:00.000Z",
-   "count": 8,
-   "sources": 7,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시, AI 불안감에 일제히 하락…나스닥 2.37%↓",
-     "link": "https://www.news1.kr/world/usa-canada/6377017",
-     "host": "news1.kr",
-     "at": "2026-12-04T21:26:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 엔비디아 급락ㆍ오픈AI 악재에 하락⋯나스닥 2.37%↓ [상보]",
-     "link": "https://www.etoday.co.kr/news/view/2657202",
-     "host": "etoday.co.kr",
-     "at": "2026-12-04T21:20:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 급락 나스닥 2.4% 하락…AI 투자 회의론 재점화",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96628",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-04T21:16:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓",
-     "link": "https://www.yna.co.kr/view/AKR20261205008900072?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-04T21:14:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 27,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
    "id": "1k9jav7",
-   "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향···‘2년 연속 3%...",
+   "title": "\"반도체 호조\"…OECD, 내년 韓 성장률 2.6→3.1%…2028년 2.8%",
    "firstSeen": "2026-12-04T10:00:00.000Z",
    "lastSeen": "2026-12-04T10:12:00.000Z",
    "count": 7,
@@ -688,62 +599,6 @@
     "level": "watch",
     "label": "참고",
     "score": 26,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "1dlji0h",
-   "title": "[속보] 미국 11월 실업률 4.0%·비농업 고용 6000명 감소…금리 전망 변...",
-   "firstSeen": "2026-12-04T13:32:00.000Z",
-   "lastSeen": "2026-12-04T21:12:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미 고용 예상 밖 감소…“다음 주 금리인상 전망 유지”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730832&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-04T21:12:00.000Z"
-    },
-    {
-     "title": "美 실업률 4.0%로 하락…11월 고용, 예상 밖 6천명 감소",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350973?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-04T20:25:00.000Z"
-    },
-    {
-     "title": "미국 일자리 6천개 줄었다…예상 뒤엎은 고용 한파, 연준 금리 결정 주...",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090175",
-     "host": "jnilbo.com",
-     "at": "2026-12-04T17:00:00.000Z"
-    },
-    {
-     "title": "美 11월 고용 예상 밖 감소…연준 금리 인상 셈법 복잡해져",
-     "link": "https://www.news1.kr/world/usa-canada/6377006",
-     "host": "news1.kr",
-     "at": "2026-12-04T16:33:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 25,
     "spike": 0,
     "news": false,
     "reaction": {
@@ -801,8 +656,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 21,
-    "spike": 0,
+    "score": 25,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -818,10 +673,10 @@
    }
   },
   {
-   "id": "1w8290",
-   "title": "[서학개미 레이더] 엔비디아 주가 4% 털렸다…오픈AI 쇼크, 이제 고용지...",
-   "firstSeen": "2026-12-04T06:40:00.000Z",
-   "lastSeen": "2026-12-04T21:25:00.000Z",
+   "id": "1986p80",
+   "title": "[미국 특징주] 엔비디아, 분기보고서 제출 지연 전망에 8% 급락",
+   "firstSeen": "2026-12-04T14:22:00.000Z",
+   "lastSeen": "2026-12-04T21:33:00.000Z",
    "count": 4,
    "sources": 4,
    "topics": [
@@ -830,28 +685,135 @@
    "critical": [],
    "links": [
     {
-     "title": "3% 뛰다 -5% 급반전…오픈AI 수익성 '쇼크'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878653&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-04T21:25:00.000Z"
+     "title": "美 증시, 오픈AI 매출 부진·엔비디아 공시 지연 우려에 급락…나스닥 ...",
+     "link": "https://www.ddaily.co.kr/page/view/2026120506315979278",
+     "host": "ddaily.co.kr",
+     "at": "2026-12-04T21:33:00.000Z"
     },
     {
-     "title": "[美증시 특징주] 반도체, 오픈AI 매출 부진 쇼크에 급락…엔비디아·브...",
-     "link": "https://www.mediapen.com/news/view/1142601",
+     "title": "[美증시 특징주] 엔비디아 또 폭락…분기보고서 제출 지연에 오픈AI 매출...",
+     "link": "https://www.mediapen.com/news/view/1142603",
      "host": "mediapen.com",
-     "at": "2026-12-04T19:52:00.000Z"
+     "at": "2026-12-04T20:06:00.000Z"
     },
     {
-     "title": "미국증시, 오픈AI 매출 쇼크…엔비디아 7.83%·SK하이닉스 ADR 6.21% 급락",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16293743",
-     "host": "topstarnews.net",
-     "at": "2026-12-04T14:52:00.000Z"
+     "title": "\"엔비디아, 3분기 보고서 제출 지연 전망…투자자 우려 커져\"",
+     "link": "https://www.news1.kr/world/usa-canada/6377014",
+     "host": "news1.kr",
+     "at": "2026-12-04T19:28:00.000Z"
     },
     {
-     "title": "[서학개미 레이더] 엔비디아 주가 4% 털렸다…오픈AI 쇼크, 이제 고용지...",
-     "link": "http://coinreaders.com/275958",
-     "host": "coinreaders.com",
-     "at": "2026-12-04T12:40:00.000Z"
+     "title": "[미국 특징주] 엔비디아, 분기보고서 제출 지연 전망에 8% 급락",
+     "link": "https://www.newspim.com/news/view/20261205000008",
+     "host": "newspim.com",
+     "at": "2026-12-04T16:44:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 25,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "1cglxf8",
+   "title": "뉴욕증시, 오픈AI 매출 우려·비농업 고용 소화하며 혼조 출발",
+   "firstSeen": "2026-12-04T15:00:00.000Z",
+   "lastSeen": "2026-12-04T18:40:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "유럽증시, 미 고용지표와 오픈AI의 '매출 정체' 소화하며 혼조 마감… 주...",
+     "link": "https://www.newspim.com/news/view/20261205000012",
+     "host": "newspim.com",
+     "at": "2026-12-04T18:40:00.000Z"
+    },
+    {
+     "title": "뉴욕 증시, 오픈AI 매출 부진 우려·기대 이하 고용 지표에 혼조 출발",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612050037245095",
+     "host": "ytn.co.kr",
+     "at": "2026-12-04T15:37:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 오픈AI 매출 우려·비농업 고용 소화하며 혼조 출발",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448146",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-04T15:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "1dlji0h",
+   "title": "美 11월 고용 예상 밖 감소…연준 금리 인상 셈법 복잡해져",
+   "firstSeen": "2026-12-04T13:32:00.000Z",
+   "lastSeen": "2026-12-04T21:40:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美 연준, 12월 금리 인상 유력…내년 속도 조절",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96630",
+     "host": "thefairnews.co.kr",
+     "at": "2026-12-04T21:40:00.000Z"
+    },
+    {
+     "title": "미국 고용시장 급랭…연준 FOMC 금리 인상 전망은 유지",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=849996",
+     "host": "jemin.com",
+     "at": "2026-12-04T17:26:00.000Z"
+    },
+    {
+     "title": "미국 일자리 6천개 줄었다…예상 뒤엎은 고용 한파, 연준 금리 결정 주...",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090175",
+     "host": "jnilbo.com",
+     "at": "2026-12-04T17:00:00.000Z"
+    },
+    {
+     "title": "美 11월 고용 예상 밖 감소…연준 금리 인상 셈법 복잡해져",
+     "link": "https://www.news1.kr/world/usa-canada/6377006",
+     "host": "news1.kr",
+     "at": "2026-12-04T16:33:00.000Z"
     }
    ],
    "assess": {
@@ -874,23 +836,18 @@
    }
   },
   {
-   "id": "17v2ykz",
-   "title": "코스피, 美 반도체 랠리에 5619선 안착 시도…삼성전자·SK하이닉스 동반...",
-   "firstSeen": "2026-12-04T00:54:00.000Z",
-   "lastSeen": "2026-12-04T15:38:00.000Z",
-   "count": 4,
-   "sources": 3,
+   "id": "1ac96w0",
+   "title": "전력거래량 줄었는데 거래대금은 2조원 급증…올겨울 전력조달 비용 압...",
+   "firstSeen": "2026-12-04T06:02:00.000Z",
+   "lastSeen": "2026-12-04T11:52:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
+    "energy",
     "market"
    ],
    "critical": [],
    "links": [
-    {
-     "title": "코스피 5.01% 급락 5,241…오픈AI 우려에 삼성전자·SK하이닉스 5%대 하락",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633552",
-     "host": "cbci.co.kr",
-     "at": "2026-12-04T15:38:00.000Z"
-    },
     {
      "title": "삼성전자·SK하이닉스 거래대금 70.5% 급증…합산 12.8조원",
      "link": "http://www.kjdaily.com/article.php?aid=1796385029694517276",
@@ -898,23 +855,61 @@
      "at": "2026-12-04T11:52:00.000Z"
     },
     {
-     "title": "삼성전자 6.07%·SK하이닉스 6.28% 주가 하락 마감",
-     "link": "http://www.kjdaily.com/article.php?aid=1796371259694509276",
-     "host": "kjdaily.com",
-     "at": "2026-12-04T08:04:00.000Z"
-    },
-    {
-     "title": "코스피, 美 반도체 랠리에 5619선 안착 시도…삼성전자·SK하이닉스 동반...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=849808",
-     "host": "jemin.com",
-     "at": "2026-12-04T00:54:00.000Z"
+     "title": "전력거래량 줄었는데 거래대금은 2조원 급증…올겨울 전력조달 비용 압...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305718",
+     "host": "widedaily.com",
+     "at": "2026-12-04T06:02:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 19,
-    "spike": 0,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "nej9iq",
+   "title": "5700선 넘보던 코스피 5200선으로…오픈AI발 충격에 5% 급락 마감",
+   "firstSeen": "2026-12-04T06:46:00.000Z",
+   "lastSeen": "2026-12-04T14:25:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...오픈AI발 충격에 AI·반도체株...",
+     "link": "https://www.newspim.com/news/view/20261204001170",
+     "host": "newspim.com",
+     "at": "2026-12-04T14:25:00.000Z"
+    },
+    {
+     "title": "5700선 넘보던 코스피 5200선으로…오픈AI발 충격에 5% 급락 마감",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=732346",
+     "host": "hidomin.com",
+     "at": "2026-12-04T06:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 19,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
