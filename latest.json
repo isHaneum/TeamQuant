@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-04T02:32:40.068Z",
+ "updatedAt": "2026-12-04T02:47:34.526Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,10 +10,10 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-04",
-   "last": 5557.39,
-   "change": 0.71,
-   "z": 0.2,
-   "sd": 3.2013852869026236,
+   "last": 5506.99,
+   "change": -0.2,
+   "z": -0.1,
+   "sd": 3.206037186488459,
    "source": "네이버 현재가",
    "live": true,
    "checked": true
@@ -24,10 +24,10 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-04",
-   "last": 743.75,
-   "change": -1.64,
-   "z": -0.5,
-   "sd": 3.100722660269017,
+   "last": 737.12,
+   "change": -2.51,
+   "z": -0.8,
+   "sd": 3.105495235471422,
    "source": "네이버 현재가",
    "live": true,
    "checked": true
@@ -64,8 +64,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-04",
-   "last": 1316.9300537109375,
-   "change": -0.65,
+   "last": 1317.3699951171875,
+   "change": -0.62,
    "z": -1,
    "sd": 0.6222944661348868,
    "source": "Yahoo"
@@ -76,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 84.08000183105469,
-   "change": -0.33,
-   "z": -0.1,
+   "last": 83.83000183105469,
+   "change": -0.63,
+   "z": -0.2,
    "sd": 2.92529788957163,
    "source": "Yahoo"
   },
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-03",
-   "last": 3749.199951171875,
-   "change": -0.58,
-   "z": -0.4,
+   "last": 3736,
+   "change": -0.93,
+   "z": -0.6,
    "sd": 1.606604979996077,
    "source": "Yahoo"
   },
@@ -123,13 +123,13 @@
  "spikes": {
   "war": -0.1,
   "politics": 0.1,
-  "rates": 0.8,
+  "rates": 0.6,
   "trade": 0.4,
   "fx": 0.2,
-  "energy": 0.6,
+  "energy": 0.3,
   "market": 1.6,
   "credit": 0.3,
-  "disaster": 0.9,
+  "disaster": 0.3,
   "policy": -0.6
  },
  "rates": {
@@ -144,7 +144,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 3.9,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 3
   },
@@ -159,7 +159,7 @@
    "queries": 1
   },
   "energy": {
-   "rate": 3.7,
+   "rate": 3,
    "saturated": 0,
    "queries": 1
   },
@@ -174,7 +174,7 @@
    "queries": 2
   },
   "disaster": {
-   "rate": 0.7,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 1
   },
@@ -185,6 +185,53 @@
   }
  },
  "issues": [
+  {
+   "id": "k73dwm",
+   "title": "[서학개미 레이더] 비트코인 10% 털렸다…양자 경고에 나스닥은 반등",
+   "firstSeen": "2026-12-04T00:40:00.000Z",
+   "lastSeen": "2026-12-04T02:40:00.000Z",
+   "count": 2,
+   "sources": 1,
+   "topics": [
+    "market"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "비트코인(BTC) 9% 털렸다…고용이 ‘빅스텝’ 부를까",
+     "link": "http://coinreaders.com/275798",
+     "host": "coinreaders.com",
+     "at": "2026-12-04T02:40:00.000Z"
+    },
+    {
+     "title": "[서학개미 레이더] 비트코인 10% 털렸다…양자 경고에 나스닥은 반등",
+     "link": "http://coinreaders.com/275765",
+     "host": "coinreaders.com",
+     "at": "2026-12-04T00:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 42,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -0.2,
+     "unit": "%",
+     "z": -0.1,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "코스피 −0.2%"
+    ]
+   }
+  },
   {
    "id": "n2uyu5",
    "title": "[정진황 칼럼] 집권세력이 냉정히 돌아봐야 할 내란 2년",
@@ -222,24 +269,164 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.65,
+     "change": -0.62,
      "unit": "%",
      "z": -1,
      "date": "2026-12-04"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "달러 환율 −0.65%"
+     "달러 환율 −0.62%"
     ]
    }
   },
   {
-   "id": "1kb59lb",
-   "title": "뉴욕증시, 암호체계 우려ㆍ젠슨 청문회 속 혼조⋯나스닥 0.34%↑[종합]",
-   "firstSeen": "2026-12-03T16:40:00.000Z",
-   "lastSeen": "2026-12-04T01:10:00.000Z",
+   "id": "uk3seq",
+   "title": "[AI MY 증시전망] 반도체주 강세에 국내 증시 기대…美 고용지표는 변수",
+   "firstSeen": "2026-12-03T23:33:00.000Z",
+   "lastSeen": "2026-12-04T02:37:00.000Z",
    "count": 7,
-   "sources": 7,
+   "sources": 6,
+   "topics": [
+    "rates",
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피, 7거래일 연속 상승세…연초 이후 최장",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350839?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-04T02:37:00.000Z"
+    },
+    {
+     "title": "코스피, 7거래일 연속 상승…반도체 훈풍에 5600선 회복",
+     "link": "https://www.segye.com/newsView/20261204506002?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-04T02:02:00.000Z"
+    },
+    {
+     "title": "[특징주] 아스플로, 美 반도체주 강세·반도체 장비 테마 훈풍에 13%대 급...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=305614",
+     "host": "widedaily.com",
+     "at": "2026-12-04T01:42:00.000Z"
+    },
+    {
+     "title": "[장중시황] 코스피 7거래일 연속 상승세…삼전·닉스 강세에 5600선 웃돌...",
+     "link": "https://www.ajunews.com/view/20261204103523119",
+     "host": "ajunews.com",
+     "at": "2026-12-04T01:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.62,
+     "unit": "%",
+     "z": -1,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "달러 환율 −0.62%"
+    ]
+   }
+  },
+  {
+   "id": "wsao4c",
+   "title": "\"수익 극대화\" 지시받은 AI, 뱅크런 유발…\"에이전트 규율 중대\"",
+   "firstSeen": "2026-12-03T07:56:00.000Z",
+   "lastSeen": "2026-12-03T07:56:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "credit"
+   ],
+   "critical": [
+    "credit"
+   ],
+   "links": [
+    {
+     "title": "\"수익 극대화\" 지시받은 AI, 뱅크런 유발…\"에이전트 규율 중대\"",
+     "link": "https://www.news1.kr/it-science/internet-platform/6375182",
+     "host": "news1.kr",
+     "at": "2026-12-03T07:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -0.2,
+     "unit": "%",
+     "z": -0.1,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "큰 사건 단어 '뱅크런'",
+     "코스피 −0.2%"
+    ]
+   }
+  },
+  {
+   "id": "1xfbtro",
+   "title": "예금 인출, 고객 대신 AI가 결정한다면…영국 민관의 새 뱅크런 경고",
+   "firstSeen": "2026-12-04T00:58:00.000Z",
+   "lastSeen": "2026-12-04T00:58:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "credit"
+   ],
+   "critical": [
+    "credit"
+   ],
+   "links": [
+    {
+     "title": "예금 인출, 고객 대신 AI가 결정한다면…영국 민관의 새 뱅크런 경고",
+     "link": "https://www.raonnews.com/news/article.html?no=63339",
+     "host": "raonnews.com",
+     "at": "2026-12-04T00:58:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -0.2,
+     "unit": "%",
+     "z": -0.1,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "큰 사건 단어 '뱅크런'",
+     "코스피 −0.2%"
+    ]
+   }
+  },
+  {
+   "id": "15noji8",
+   "title": "뉴욕증시, 엔비디아 약세·보안주 급등 속 혼조 마감",
+   "firstSeen": "2026-12-03T22:21:00.000Z",
+   "lastSeen": "2026-12-04T01:10:00.000Z",
+   "count": 6,
+   "sources": 6,
    "topics": [
     "energy",
     "market"
@@ -274,141 +461,57 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
+    "score": 29,
     "spike": 1.6,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": -0.58,
+     "change": -0.93,
      "unit": "%",
-     "z": -0.4,
+     "z": -0.6,
      "date": "2026-12-03"
     },
     "why": [
-     "금 −0.58%"
+     "금 −0.93%"
     ]
    }
   },
   {
-   "id": "wsao4c",
-   "title": "\"수익 극대화\" 지시받은 AI, 뱅크런 유발…\"에이전트 규율 중대\"",
-   "firstSeen": "2026-12-03T07:56:00.000Z",
-   "lastSeen": "2026-12-03T07:56:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "credit"
-   ],
-   "critical": [
-    "credit"
-   ],
-   "links": [
-    {
-     "title": "\"수익 극대화\" 지시받은 AI, 뱅크런 유발…\"에이전트 규율 중대\"",
-     "link": "https://www.news1.kr/it-science/internet-platform/6375182",
-     "host": "news1.kr",
-     "at": "2026-12-03T07:56:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "큰 사건 단어 '뱅크런'",
-     "코스피 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1xfbtro",
-   "title": "예금 인출, 고객 대신 AI가 결정한다면…영국 민관의 새 뱅크런 경고",
-   "firstSeen": "2026-12-04T00:58:00.000Z",
-   "lastSeen": "2026-12-04T00:58:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "credit"
-   ],
-   "critical": [
-    "credit"
-   ],
-   "links": [
-    {
-     "title": "예금 인출, 고객 대신 AI가 결정한다면…영국 민관의 새 뱅크런 경고",
-     "link": "https://www.raonnews.com/news/article.html?no=63339",
-     "host": "raonnews.com",
-     "at": "2026-12-04T00:58:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "큰 사건 단어 '뱅크런'",
-     "코스피 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "uk3seq",
-   "title": "[AI MY 증시전망] 반도체주 강세에 국내 증시 기대…美 고용지표는 변수",
-   "firstSeen": "2026-12-03T23:33:00.000Z",
-   "lastSeen": "2026-12-04T02:02:00.000Z",
+   "id": "1993cq1",
+   "title": "코스피, 7거래일째 오르며 장중 5,600선 탈환…코스닥 보합(종합)",
+   "firstSeen": "2026-12-04T00:39:00.000Z",
+   "lastSeen": "2026-12-04T02:42:00.000Z",
    "count": 6,
    "sources": 5,
    "topics": [
-    "rates",
-    "fx",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "코스피, 7거래일 연속 상승…반도체 훈풍에 5600선 회복",
-     "link": "https://www.segye.com/newsView/20261204506002?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-12-04T02:02:00.000Z"
+     "title": "코스피, 7거래일째 상승…장중 5600선 회복",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=787178",
+     "host": "slist.kr",
+     "at": "2026-12-04T02:42:00.000Z"
     },
     {
-     "title": "[특징주] 아스플로, 美 반도체주 강세·반도체 장비 테마 훈풍에 13%대 급...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305614",
-     "host": "widedaily.com",
-     "at": "2026-12-04T01:42:00.000Z"
+     "title": "코스피, 7거래일째 오르며 5,600선 안착 시도…상승탄력 다소 둔화",
+     "link": "https://www.yna.co.kr/view/AKR20261204075600008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-04T02:28:00.000Z"
     },
     {
-     "title": "[장중시황] 코스피 7거래일 연속 상승세…삼전·닉스 강세에 5600선 웃돌...",
-     "link": "https://www.ajunews.com/view/20261204103523119",
-     "host": "ajunews.com",
-     "at": "2026-12-04T01:38:00.000Z"
+     "title": "20만원 되찾더니 장중 21만원…삼전닉스, 7거래일째 '빨간불'",
+     "link": "https://news.tf.co.kr/read/economy/2396961.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-04T02:14:00.000Z"
     },
     {
-     "title": "[특징주] 브이엠, 美 반도체주 강세·반도체 장비 테마 훈풍에 14%대 급...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=305612",
-     "host": "widedaily.com",
-     "at": "2026-12-04T01:38:00.000Z"
+     "title": "코스피, 7거래일째 오르며 장중 5,600선 탈환",
+     "link": "https://www.kbsm.net/news/view.php?idx=544571",
+     "host": "kbsm.net",
+     "at": "2026-12-04T02:10:00.000Z"
     }
    ],
    "assess": {
@@ -418,15 +521,15 @@
     "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.65,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -0.2,
      "unit": "%",
-     "z": -1,
+     "z": -0.1,
      "date": "2026-12-04"
     },
     "why": [
-     "달러 환율 −0.65%"
+     "코스피 −0.2%"
     ]
    }
   },
@@ -461,14 +564,14 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.65,
+     "change": -0.62,
      "unit": "%",
      "z": -1,
      "date": "2026-12-04"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "달러 환율 −0.65%"
+     "달러 환율 −0.62%"
     ]
    }
   },
@@ -503,14 +606,14 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.65,
+     "change": -0.62,
      "unit": "%",
      "z": -1,
      "date": "2026-12-04"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "달러 환율 −0.65%"
+     "달러 환율 −0.62%"
     ]
    }
   },
@@ -561,13 +664,69 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.65,
+     "change": -0.62,
      "unit": "%",
      "z": -1,
      "date": "2026-12-04"
     },
     "why": [
-     "달러 환율 −0.65%"
+     "달러 환율 −0.62%"
+    ]
+   }
+  },
+  {
+   "id": "qv93vb",
+   "title": "[오늘의 증시] 코스피, 2.51% 급등하며 5650선 돌파…코스닥은 약세",
+   "firstSeen": "2026-12-04T00:22:00.000Z",
+   "lastSeen": "2026-12-04T02:43:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피 7거래일 연속 상승 속 '변동성 지수' 하락세",
+     "link": "https://www.yna.co.kr/view/AKR20261204078600008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-04T02:43:00.000Z"
+    },
+    {
+     "title": "코스피 7거래일 연속 상승…외국인 매수에 장중 5600선 돌파",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089920",
+     "host": "jnilbo.com",
+     "at": "2026-12-04T02:31:00.000Z"
+    },
+    {
+     "title": "코스피 반도체주 강세에 장중 5650선 상승, 코스닥은 소폭 내려",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453695",
+     "host": "businesspost.co.kr",
+     "at": "2026-12-04T02:04:00.000Z"
+    },
+    {
+     "title": "코스피 7거래일 연속 상승…5650선 돌파, 외국인 쓸어담아",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633341",
+     "host": "cbci.co.kr",
+     "at": "2026-12-04T01:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -0.2,
+     "unit": "%",
+     "z": -0.1,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −0.2%"
     ]
    }
   },
@@ -601,78 +760,22 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.65,
+     "change": -0.62,
      "unit": "%",
      "z": -1,
      "date": "2026-12-04"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "달러 환율 −0.65%"
+     "달러 환율 −0.62%"
     ]
    }
   },
   {
-   "id": "1993cq1",
-   "title": "코스피, 7거래일째 오르며 장중 5,600선 탈환…코스닥 보합(종합)",
-   "firstSeen": "2026-12-04T00:39:00.000Z",
-   "lastSeen": "2026-12-04T02:28:00.000Z",
-   "count": 5,
-   "sources": 4,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 7거래일째 오르며 5,600선 안착 시도…상승탄력 다소 둔화",
-     "link": "https://www.yna.co.kr/view/AKR20261204075600008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-04T02:28:00.000Z"
-    },
-    {
-     "title": "20만원 되찾더니 장중 21만원…삼전닉스, 7거래일째 '빨간불'",
-     "link": "https://news.tf.co.kr/read/economy/2396961.htm",
-     "host": "news.tf.co.kr",
-     "at": "2026-12-04T02:14:00.000Z"
-    },
-    {
-     "title": "코스피, 7거래일째 오르며 장중 5,600선 탈환",
-     "link": "https://www.kbsm.net/news/view.php?idx=544571",
-     "host": "kbsm.net",
-     "at": "2026-12-04T02:10:00.000Z"
-    },
-    {
-     "title": "코스피, 7거래일째 올라 5,600선…삼전닉스 2∼4% 상승",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95440",
-     "host": "seouleconews.com",
-     "at": "2026-12-04T01:14:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 26,
-    "spike": 1.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1z8409",
-   "title": "[증시 프리즘] 코스피 2.7% 급등해 5,660선…외국인 반도체 집중 매수",
-   "firstSeen": "2026-12-04T01:32:00.000Z",
-   "lastSeen": "2026-12-04T02:31:00.000Z",
+   "id": "1gw0u0h",
+   "title": "증시 급락에 증권사 3분기 순익 60% 급감",
+   "firstSeen": "2026-12-03T21:00:00.000Z",
+   "lastSeen": "2026-12-04T02:40:00.000Z",
    "count": 4,
    "sources": 4,
    "topics": [
@@ -681,61 +784,17 @@
    "critical": [],
    "links": [
     {
-     "title": "코스피 7거래일 연속 상승…외국인 매수에 장중 5600선 돌파",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089920",
-     "host": "jnilbo.com",
-     "at": "2026-12-04T02:31:00.000Z"
+     "title": "[분석] 증권사 3분기 순익 60% 급감...4분기에도 부진 불가피",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629468",
+     "host": "mdtoday.co.kr",
+     "at": "2026-12-04T02:40:00.000Z"
     },
     {
-     "title": "코스피, 외국인 매수에 5640선 상승…SK하이닉스 140만원 돌파",
-     "link": "https://www.mediapen.com/news/view/1142413",
-     "host": "mediapen.com",
-     "at": "2026-12-04T01:52:00.000Z"
+     "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95449",
+     "host": "seouleconews.com",
+     "at": "2026-12-04T02:38:00.000Z"
     },
-    {
-     "title": "[장중시황] 코스피, 외국인 매수에 2%대 상승…5640선",
-     "link": "https://www.viva100.com/article/20261204500312",
-     "host": "viva100.com",
-     "at": "2026-12-04T01:50:00.000Z"
-    },
-    {
-     "title": "[증시 프리즘] 코스피 2.7% 급등해 5,660선…외국인 반도체 집중 매수",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9207",
-     "host": "moneystorm.kr",
-     "at": "2026-12-04T01:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 25,
-    "spike": 1.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1gw0u0h",
-   "title": "코스피 9000 뚫을 때 5조 벌었는데…증권사 순익 석 달 만에 60% 급감",
-   "firstSeen": "2026-12-03T21:00:00.000Z",
-   "lastSeen": "2026-12-04T02:27:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
     {
      "title": "증권사 3분기 순이익 3조 줄었다…60% 급감",
      "link": "https://biz.heraldcorp.com/article/10959235?ref=naver",
@@ -747,80 +806,24 @@
      "link": "https://www.seoul.co.kr/news/economy/finance/2026/12/04/20261204500087?wlog_tag3=naver",
      "host": "seoul.co.kr",
      "at": "2026-12-04T02:03:00.000Z"
-    },
-    {
-     "title": "코스피 9000 뚫을 때 5조 벌었는데…증권사 순익 석 달 만에 60% 급감",
-     "link": "https://www.joongang.co.kr/article/25484604",
-     "host": "joongang.co.kr",
-     "at": "2026-12-04T01:15:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
+    "score": 25,
     "spike": 1.6,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 0.71,
+     "change": -0.2,
      "unit": "%",
-     "z": 0.2,
+     "z": -0.1,
      "date": "2026-12-04"
     },
     "why": [
-     "코스피 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "qv93vb",
-   "title": "[오늘의 증시] 코스피, 2.51% 급등하며 5650선 돌파…코스닥은 약세",
-   "firstSeen": "2026-12-04T00:22:00.000Z",
-   "lastSeen": "2026-12-04T02:04:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피 반도체주 강세에 장중 5650선 상승, 코스닥은 소폭 내려",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453695",
-     "host": "businesspost.co.kr",
-     "at": "2026-12-04T02:04:00.000Z"
-    },
-    {
-     "title": "코스피 7거래일 연속 상승…5650선 돌파, 외국인 쓸어담아",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=633341",
-     "host": "cbci.co.kr",
-     "at": "2026-12-04T01:42:00.000Z"
-    },
-    {
-     "title": "[오늘의 증시] 코스피, 2.51% 급등하며 5650선 돌파…코스닥은 약세",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242971",
-     "host": "job-post.co.kr",
-     "at": "2026-12-04T01:24:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 22,
-    "spike": 1.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 +0.71%"
+     "코스피 −0.2%"
     ]
    }
   },
@@ -865,13 +868,13 @@
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 0.71,
+     "change": -0.2,
      "unit": "%",
-     "z": 0.2,
+     "z": -0.1,
      "date": "2026-12-04"
     },
     "why": [
-     "코스피 +0.71%"
+     "코스피 −0.2%"
     ]
    }
   },
@@ -915,13 +918,13 @@
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": 0.71,
+     "change": -0.2,
      "unit": "%",
-     "z": 0.2,
+     "z": -0.1,
      "date": "2026-12-04"
     },
     "why": [
-     "코스피 +0.71%"
+     "코스피 −0.2%"
     ]
    }
   }
