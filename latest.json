@@ -1,7 +1,7 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-05T12:47:29.561Z",
- "mode": "watch",
+ "updatedAt": "2026-12-05T13:05:50.268Z",
+ "mode": "briefing",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
   {
@@ -121,11 +121,11 @@
  "spikes": {
   "war": -0.8,
   "politics": -0.9,
-  "rates": -1,
-  "trade": -1.3,
+  "rates": -1.2,
+  "trade": -1.5,
   "fx": -0.2,
-  "energy": -0.8,
-  "market": -1.3,
+  "energy": -0.9,
+  "market": -1.5,
   "credit": -0.1,
   "disaster": -0.1,
   "policy": -0.6
@@ -142,12 +142,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 0.7,
+   "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 2.2,
+   "rate": 2,
    "saturated": 0,
    "queries": 2
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 0.3,
+   "rate": 0,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 0.7,
+   "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
@@ -1166,36 +1166,36 @@
   }
  ],
  "briefing": {
-  "id": "2026-12-05-close",
+  "id": "2026-12-05-us",
   "version": "I1-2026-11-06",
-  "slot": "close",
-  "title": "국내 장 마감 브리핑",
-  "at": "2026-12-05T07:04:23.312Z",
-  "headline": "코스피 −5.01% · 코스닥 −5.92% · 달러 환율 +0.48% · 긴급·주의 이슈 없음 · 많이 나온 주제: 금리·통화, 전쟁·지정학, 증시 급변",
+  "slot": "us",
+  "title": "미국 장 브리핑",
+  "at": "2026-12-05T13:05:50.268Z",
+  "headline": "S&P500 −1.47% · 나스닥 −2.37% · 달러 환율 +0.48% · 긴급·주의 이슈 없음 · 많이 나온 주제: 전쟁·지정학, 증시 급변, 환율·달러",
   "markets": [
    {
-    "symbol": "^KS11",
-    "label": "코스피",
+    "symbol": "^GSPC",
+    "label": "S&P500",
     "unit": "%",
     "available": true,
     "date": "2026-12-04",
-    "last": 5241.5498046875,
-    "change": -5.01,
-    "z": -1.6,
-    "sd": 3.206037186488459,
+    "last": 7297.06982421875,
+    "change": -1.47,
+    "z": -1.2,
+    "sd": 1.2773799835578128,
     "source": "Yahoo",
     "checked": true
    },
    {
-    "symbol": "^KQ11",
-    "label": "코스닥",
+    "symbol": "^IXIC",
+    "label": "나스닥",
     "unit": "%",
     "available": true,
     "date": "2026-12-04",
-    "last": 711.3900146484375,
-    "change": -5.92,
-    "z": -1.9,
-    "sd": 3.105495235471422,
+    "last": 24186.779296875,
+    "change": -2.37,
+    "z": -1.3,
+    "sd": 1.787600388047849,
     "source": "Yahoo",
     "checked": true
    },
@@ -1210,19 +1210,6 @@
     "z": 0.8,
     "sd": 0.6217043434335678,
     "source": "Yahoo"
-   },
-   {
-    "symbol": "^GSPC",
-    "label": "S&P500",
-    "unit": "%",
-    "available": true,
-    "date": "2026-12-04",
-    "last": 7297.06982421875,
-    "change": -1.47,
-    "z": -1.2,
-    "sd": 1.2773799835578128,
-    "source": "Yahoo",
-    "checked": true
    },
    {
     "symbol": "CL=F",
@@ -1248,51 +1235,22 @@
     "sd": 13.234690408969309,
     "source": "Yahoo",
     "checked": true
+   },
+   {
+    "symbol": "^TNX",
+    "label": "미국 10년 금리",
+    "unit": "bp",
+    "available": true,
+    "date": "2026-12-04",
+    "last": 5.021999835968018,
+    "change": -5.4,
+    "z": -0.9,
+    "sd": 6.0031182307254465,
+    "source": "Yahoo"
    }
   ],
   "unusual": [],
   "issues": [
-   {
-    "id": "1bmnqjs",
-    "title": "[미리보는 FOMC] 빅스텝 가능성 낮아졌지만 매파 기조 불변",
-    "firstSeen": "2026-12-04T07:20:00.000Z",
-    "lastSeen": "2026-12-04T07:20:00.000Z",
-    "count": 1,
-    "sources": 1,
-    "topics": [
-     "rates"
-    ],
-    "critical": [
-     "rates"
-    ],
-    "links": [
-     {
-      "title": "[미리보는 FOMC] 빅스텝 가능성 낮아졌지만 매파 기조 불변",
-      "link": "https://www.seoulfn.com/news/articleView.html?idxno=644984",
-      "host": "seoulfn.com",
-      "at": "2026-12-04T07:20:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 37,
-     "spike": 0,
-     "news": false,
-     "reaction": {
-      "symbol": "^KS11",
-      "label": "코스피",
-      "change": -5.01,
-      "unit": "%",
-      "z": -1.6,
-      "date": "2026-12-04"
-     },
-     "why": [
-      "큰 사건 단어 '빅스텝'",
-      "코스피 −5.01%"
-     ]
-    }
-   },
    {
     "id": "gemsrt",
     "title": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]",
@@ -1377,12 +1335,125 @@
     }
    },
    {
+    "id": "1cglxf8",
+    "title": "뉴욕증시, 오픈AI 매출 우려·비농업 고용 소화하며 혼조 출발",
+    "firstSeen": "2026-12-04T15:00:00.000Z",
+    "lastSeen": "2026-12-05T07:08:00.000Z",
+    "count": 6,
+    "sources": 6,
+    "topics": [
+     "market"
+    ],
+    "critical": [],
+    "links": [
+     {
+      "title": "오픈AI ‘매출 정체·적자 눈덩이’…AI 거품론 재점화",
+      "link": "https://www.sedaily.com/article/20123137?ref=naver",
+      "host": "sedaily.com",
+      "at": "2026-12-05T07:08:00.000Z"
+     },
+     {
+      "title": "美 증시, 오픈AI 매출 부진·엔비디아 공시 지연에 급락 … 나스닥 2.4% ...",
+      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/05/2026120550006.html",
+      "host": "biz.newdaily.co.kr",
+      "at": "2026-12-04T23:44:00.000Z"
+     },
+     {
+      "title": "美 증시, 오픈AI 매출 부진·엔비디아 공시 지연 우려에 급락…나스닥 ...",
+      "link": "https://www.ddaily.co.kr/page/view/2026120506315979278",
+      "host": "ddaily.co.kr",
+      "at": "2026-12-04T21:33:00.000Z"
+     },
+     {
+      "title": "유럽증시, 미 고용지표와 오픈AI의 '매출 정체' 소화하며 혼조 마감… 주...",
+      "link": "https://www.newspim.com/news/view/20261205000012",
+      "host": "newspim.com",
+      "at": "2026-12-04T18:40:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "watch",
+     "label": "참고",
+     "score": 25,
+     "spike": 0,
+     "news": false,
+     "reaction": {
+      "symbol": "^KS11",
+      "label": "코스피",
+      "change": -5.01,
+      "unit": "%",
+      "z": -1.6,
+      "date": "2026-12-04"
+     },
+     "why": [
+      "코스피 −5.01%"
+     ]
+    }
+   },
+   {
+    "id": "1g3bcy2",
+    "title": "뉴욕증시, 엔비디아 등 반도체 약세에 하락 마감…나스닥 2.4%↓",
+    "firstSeen": "2026-12-04T21:53:00.000Z",
+    "lastSeen": "2026-12-05T11:10:00.000Z",
+    "count": 6,
+    "sources": 6,
+    "topics": [
+     "fx",
+     "market"
+    ],
+    "critical": [],
+    "links": [
+     {
+      "title": "엔비디아·오픈AI 겹악재‥비트코인 '3분의 1 토막'",
+      "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871220_37004.html",
+      "host": "imnews.imbc.com",
+      "at": "2026-12-05T11:10:00.000Z"
+     },
+     {
+      "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져",
+      "link": "https://www.ytn.co.kr/_ln/0104_202612051244342321",
+      "host": "ytn.co.kr",
+      "at": "2026-12-05T03:44:00.000Z"
+     },
+     {
+      "title": "뉴욕증시 일제히 하락…엔비디아·오픈AI에 무슨 일이",
+      "link": "https://news.jtbc.co.kr/article/NB12331498?influxDiv=NAVER",
+      "host": "news.jtbc.co.kr",
+      "at": "2026-12-05T03:28:00.000Z"
+     },
+     {
+      "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 하락…나스닥 2.4% 급락",
+      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888223",
+      "host": "gokorea.kr",
+      "at": "2026-12-05T03:26:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "watch",
+     "label": "참고",
+     "score": 25,
+     "spike": 0,
+     "news": false,
+     "reaction": {
+      "symbol": "^KS11",
+      "label": "코스피",
+      "change": -5.01,
+      "unit": "%",
+      "z": -1.6,
+      "date": "2026-12-04"
+     },
+     "why": [
+      "코스피 −5.01%"
+     ]
+    }
+   },
+   {
     "id": "dp5fqb",
-    "title": "장동혁 \"당게 사태 직후 한동훈 비서실이 게시판 셧다운 지시\"",
+    "title": "장동혁·한동훈 '당게 셧다운' 정면충돌…\"비서실 지시 확인\" vs \"당연한...",
     "firstSeen": "2026-12-04T09:34:00.000Z",
     "lastSeen": "2026-12-04T23:22:00.000Z",
-    "count": 9,
-    "sources": 7,
+    "count": 4,
+    "sources": 4,
     "topics": [
      "politics"
     ],
@@ -1416,7 +1487,7 @@
     "assess": {
      "level": "watch",
      "label": "참고",
-     "score": 28,
+     "score": 21,
      "spike": 0,
      "news": false,
      "reaction": {
@@ -1433,103 +1504,46 @@
     }
    },
    {
-    "id": "1g3bcy2",
-    "title": "뉴욕증시, 엔비디아 등 반도체 약세에 하락 마감…나스닥 2.4%↓",
-    "firstSeen": "2026-12-04T21:53:00.000Z",
-    "lastSeen": "2026-12-05T03:44:00.000Z",
-    "count": 9,
-    "sources": 9,
+    "id": "1a0sd5z",
+    "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합",
+    "firstSeen": "2026-12-05T02:16:00.000Z",
+    "lastSeen": "2026-12-05T04:04:00.000Z",
+    "count": 4,
+    "sources": 4,
     "topics": [
-     "fx",
      "market"
     ],
     "critical": [],
     "links": [
      {
-      "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져",
-      "link": "https://www.ytn.co.kr/_ln/0104_202612051244342321",
-      "host": "ytn.co.kr",
-      "at": "2026-12-05T03:44:00.000Z"
+      "title": "젠슨 황 리스크·AI 투자 우려에 뉴욕증시 출렁…S&P 500은 보합 마감",
+      "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88927",
+      "host": "pointe.co.kr",
+      "at": "2026-12-05T04:04:00.000Z"
      },
      {
-      "title": "뉴욕증시 일제히 하락…엔비디아·오픈AI에 무슨 일이",
-      "link": "https://news.jtbc.co.kr/article/NB12331498?influxDiv=NAVER",
-      "host": "news.jtbc.co.kr",
-      "at": "2026-12-05T03:28:00.000Z"
+      "title": "'황 리스크'에 흔들린 뉴욕증시…S&P500 주간 보합",
+      "link": "https://www.nocutnews.co.kr/news/6617524?utm_source=naver&utm_medium=article&utm_campaign=20261205115112",
+      "host": "nocutnews.co.kr",
+      "at": "2026-12-05T02:52:00.000Z"
      },
      {
-      "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 하락…나스닥 2.4% 급락",
-      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888223",
-      "host": "gokorea.kr",
-      "at": "2026-12-05T03:26:00.000Z"
+      "title": "‘황 리스크’에도 美 S&P 500 주간 보합…AI주는 급락",
+      "link": "https://www.dt.co.kr/article/12098979?ref=naver",
+      "host": "dt.co.kr",
+      "at": "2026-12-05T02:37:00.000Z"
      },
      {
-      "title": "뉴욕증시, 엔비디아·오픈AI 악재에 동반 하락…나스닥 2.37%↓",
-      "link": "https://www.sentv.co.kr/article/view/sentv202612050016",
-      "host": "sentv.co.kr",
-      "at": "2026-12-05T02:30:00.000Z"
+      "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합",
+      "link": "https://www.yna.co.kr/view/AKR20261205028700009?input=1195m",
+      "host": "yna.co.kr",
+      "at": "2026-12-05T02:16:00.000Z"
      }
     ],
     "assess": {
      "level": "watch",
      "label": "참고",
-     "score": 28,
-     "spike": 0,
-     "news": false,
-     "reaction": {
-      "symbol": "^KS11",
-      "label": "코스피",
-      "change": -5.01,
-      "unit": "%",
-      "z": -1.6,
-      "date": "2026-12-04"
-     },
-     "why": [
-      "코스피 −5.01%"
-     ]
-    }
-   },
-   {
-    "id": "1uybanp",
-    "title": "젠슨 황, 미 하원 청문회서 \"모른다\"·\"기억 안 난다\" 260번 무한 반복",
-    "firstSeen": "2026-12-05T01:07:00.000Z",
-    "lastSeen": "2026-12-05T07:00:00.000Z",
-    "count": 9,
-    "sources": 9,
-    "topics": [
-     "trade"
-    ],
-    "critical": [],
-    "links": [
-     {
-      "title": "젠슨 황 ‘모른다·기억 안 나’…美 하원서 260회",
-      "link": "https://www.dailian.co.kr/news/view/1723586/?sc=Naver",
-      "host": "dailian.co.kr",
-      "at": "2026-12-05T07:00:00.000Z"
-     },
-     {
-      "title": "\"기억 장애 ?\" 질책 당한 젠슨황, 美하원 청문회서 \"모른다\" 260회 반복",
-      "link": "https://www.imaeil.com/page/view/2026120514301111450",
-      "host": "imaeil.com",
-      "at": "2026-12-05T06:30:00.000Z"
-     },
-     {
-      "title": "젠슨 황, 美하원 조사서 “모른다·기억 안 난다” 260차례…위원회 집...",
-      "link": "https://www.kukinews.com/article/view/kuk202612050011",
-      "host": "kukinews.com",
-      "at": "2026-12-05T06:16:00.000Z"
-     },
-     {
-      "title": "“기억 안 나” 138번, “모른다” 122번…젠슨 황, 청문회서 ‘모르쇠...",
-      "link": "https://www.khan.co.kr/article/202612051455001",
-      "host": "khan.co.kr",
-      "at": "2026-12-05T05:55:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 28,
+     "score": 21,
      "spike": 0,
      "news": false,
      "reaction": {
@@ -1547,7 +1561,7 @@
    }
   ],
   "alerts": [],
-  "text": "[국내 장 마감 브리핑] 12-05 16:04\n요약: 긴급·주의 이슈 없음 · 많이 나온 주제 금리·통화, 전쟁·지정학, 증시 급변\n평소보다 크게 움직인 지표 없음\n\n시장 · 전 거래일 대비\n코스피 −5.01% · 12-04 기준\n코스닥 −5.92% · 12-04 기준\n달러 환율 +0.48%\nS&P500 −1.47% · 12-04 기준\n유가(WTI) −1.43% · 12-04 기준\n공포지수(VIX) +17.39% · 12-04 기준\n\n주요 이슈 · 긴급·주의 먼저\n1. [미리보는 FOMC] 빅스텝 가능성 낮아졌지만 매파 기조 불변\n   언론사 1곳 · 금리·통화\n   https://www.seoulfn.com/news/articleView.html?idxno=644984\n2. “코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]\n   언론사 1곳 · 전쟁·지정학, 증시 급변\n   https://www.ekn.kr/web/view.php?key=20261205021439177\n3. 미 공군 F-16 호르무즈 해협 추락…조종사 무인정이 구조\n   언론사 1곳 · 전쟁·지정학\n   https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291634&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news\n4. 장동혁 \"당게 사태 직후 한동훈 비서실이 게시판 셧다운 지시\"\n   언론사 7곳 · 선거·정치\n   https://www.insight.co.kr/news/584934\n5. 뉴욕증시, 엔비디아 등 반도체 약세에 하락 마감…나스닥 2.4%↓\n   언론사 9곳 · 환율·달러, 증시 급변\n   https://www.ytn.co.kr/_ln/0104_202612051244342321\n\n기사 제목과 시세를 정해진 규칙으로 모았습니다. 원인을 단정하지 않으며 매수·매도 권유가 아닙니다.",
+  "text": "[미국 장 브리핑] 12-05 22:05\n요약: 긴급·주의 이슈 없음 · 많이 나온 주제 전쟁·지정학, 증시 급변, 환율·달러\n평소보다 크게 움직인 지표 없음\n\n시장 · 전 거래일 대비\nS&P500 −1.47% · 12-04 기준\n나스닥 −2.37% · 12-04 기준\n달러 환율 +0.48%\n유가(WTI) −1.43% · 12-04 기준\n공포지수(VIX) +17.39% · 12-04 기준\n미국 10년 금리 −0.05%p · 12-04 기준\n\n주요 이슈 · 긴급·주의 먼저\n1. “코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]\n   언론사 1곳 · 전쟁·지정학, 증시 급변\n   https://www.ekn.kr/web/view.php?key=20261205021439177\n2. 미 공군 F-16 호르무즈 해협 추락…조종사 무인정이 구조\n   언론사 1곳 · 전쟁·지정학\n   https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291634&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news\n3. 뉴욕증시, 오픈AI 매출 우려·비농업 고용 소화하며 혼조 출발\n   언론사 6곳 · 증시 급변\n   https://www.sedaily.com/article/20123137?ref=naver\n4. 뉴욕증시, 엔비디아 등 반도체 약세에 하락 마감…나스닥 2.4%↓\n   언론사 6곳 · 환율·달러, 증시 급변\n   https://imnews.imbc.com/replay/2026/nwdesk/article/6871220_37004.html\n5. 장동혁·한동훈 '당게 셧다운' 정면충돌…\"비서실 지시 확인\" vs \"당연한...\n   언론사 4곳 · 선거·정치\n   https://www.insight.co.kr/news/584934\n\n기사 제목과 시세를 정해진 규칙으로 모았습니다. 원인을 단정하지 않으며 매수·매도 권유가 아닙니다.",
   "delivered": false
  },
  "problems": []
