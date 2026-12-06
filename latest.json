@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-06T16:27:15.384Z",
+ "updatedAt": "2026-12-06T16:47:14.426Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -120,12 +120,12 @@
  ],
  "spikes": {
   "war": -0.8,
-  "politics": 0,
-  "rates": -1.1,
+  "politics": 0.1,
+  "rates": -1,
   "trade": -2.8,
   "fx": -0.2,
   "energy": -0.9,
-  "market": -0.8,
+  "market": -0.9,
   "credit": 0.1,
   "disaster": -0.1,
   "policy": -0.3
@@ -137,12 +137,12 @@
    "queries": 3
   },
   "politics": {
-   "rate": 1,
+   "rate": 1.1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 0.6,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 1.4,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
@@ -479,8 +479,65 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 0,
+    "score": 25,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "h2pa07",
+   "title": "美민주 상원 원내대표 슈머, 2년 뒤 은퇴 선언 \"재선 불출마\"",
+   "firstSeen": "2026-12-06T14:46:00.000Z",
+   "lastSeen": "2026-12-06T16:02:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美민주 상원 슈머, 2028년 불출마 선언… \"이제 횃불 넘길 때\"",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3455170",
+     "host": "newscj.com",
+     "at": "2026-12-06T16:02:00.000Z"
+    },
+    {
+     "title": "美 민주당 척 슈머, 2028년 정계 은퇴 선언…50년 정치인생 마침표",
+     "link": "https://www.g-enews.com/view.php?ud=2026120622352168679a1f309431_1",
+     "host": "g-enews.com",
+     "at": "2026-12-06T16:02:00.000Z"
+    },
+    {
+     "title": "“이제 횃불 넘겨줄 때”…美 민주당 상원 이끈 슈머, 은퇴 선언",
+     "link": "https://www.joongang.co.kr/article/25485117",
+     "host": "joongang.co.kr",
+     "at": "2026-12-06T15:40:00.000Z"
+    },
+    {
+     "title": "美 민주당 상원 원내대표 슈머, 2028년 불출마·정계 은퇴 선언…\"이제 ...",
+     "link": "https://www.fnnews.com/news/202612070001325619",
+     "host": "fnnews.com",
+     "at": "2026-12-06T15:05:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 25,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -587,63 +644,6 @@
      "link": "https://view.asiae.co.kr/article/2026120615470146682",
      "host": "view.asiae.co.kr",
      "at": "2026-12-06T06:47:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "h2pa07",
-   "title": "美민주 상원 원내대표 슈머, 2년 뒤 은퇴 선언 \"재선 불출마\"",
-   "firstSeen": "2026-12-06T14:46:00.000Z",
-   "lastSeen": "2026-12-06T16:02:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美민주 상원 슈머, 2028년 불출마 선언… \"이제 횃불 넘길 때\"",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455170",
-     "host": "newscj.com",
-     "at": "2026-12-06T16:02:00.000Z"
-    },
-    {
-     "title": "美 민주당 척 슈머, 2028년 정계 은퇴 선언…50년 정치인생 마침표",
-     "link": "https://www.g-enews.com/view.php?ud=2026120622352168679a1f309431_1",
-     "host": "g-enews.com",
-     "at": "2026-12-06T16:02:00.000Z"
-    },
-    {
-     "title": "“이제 횃불 넘겨줄 때”…美 민주당 상원 이끈 슈머, 은퇴 선언",
-     "link": "https://www.joongang.co.kr/article/25485117",
-     "host": "joongang.co.kr",
-     "at": "2026-12-06T15:40:00.000Z"
-    },
-    {
-     "title": "美 민주당 상원 원내대표 슈머, 2028년 불출마·정계 은퇴 선언…\"이제 ...",
-     "link": "https://www.fnnews.com/news/202612070001325619",
-     "host": "fnnews.com",
-     "at": "2026-12-06T15:05:00.000Z"
     }
    ],
    "assess": {
@@ -881,35 +881,37 @@
    }
   },
   {
-   "id": "5vq8jm",
-   "title": "[글로벌 경제지표] FOMC 결과에 모든 시선…금리인상 가능성·점도표·워...",
-   "firstSeen": "2026-12-05T22:00:00.000Z",
-   "lastSeen": "2026-12-06T10:43:00.000Z",
+   "id": "157aje4",
+   "title": "11월 삼성전자·SK하이닉스 거래대금 174조원…전월比 7.4%↓",
+   "firstSeen": "2026-12-05T03:14:00.000Z",
+   "lastSeen": "2026-12-06T09:46:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
-    "rates"
+    "politics",
+    "market",
+    "policy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[뉴욕증시-주간전망] 산타랠리 '분수령'···FOMC 점도표·브로드컴 실...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645048",
-     "host": "seoulfn.com",
-     "at": "2026-12-06T10:43:00.000Z"
+     "title": "삼성전자·SK하이닉스 주가 전망…AI 서버 성장률 하향",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294934",
+     "host": "topstarnews.net",
+     "at": "2026-12-06T09:46:00.000Z"
     },
     {
-     "title": "[글로벌 경제지표] FOMC 결과에 모든 시선…금리인상 가능성·점도표·워...",
-     "link": "https://biz.sbs.co.kr/article_hub/20000350816?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-05T22:00:00.000Z"
+     "title": "11월 삼성전자·SK하이닉스 거래대금 174조원…전월比 7.4%↓",
+     "link": "http://www.kjdaily.com/article.php?aid=1796518031694490276",
+     "host": "kjdaily.com",
+     "at": "2026-12-06T00:48:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 15,
-    "spike": 0,
+    "score": 16,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
