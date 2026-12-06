@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-06T03:16:41.446Z",
+ "updatedAt": "2026-12-06T03:30:23.801Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,12 +119,12 @@
   }
  ],
  "spikes": {
-  "war": 0.2,
-  "politics": 0,
-  "rates": 0.8,
-  "trade": 0.2,
+  "war": 0.1,
+  "politics": -0.2,
+  "rates": 0.7,
+  "trade": 0,
   "fx": -0.2,
-  "energy": -0.6,
+  "energy": -0.8,
   "market": 0.4,
   "credit": -0.1,
   "disaster": -0.1,
@@ -132,22 +132,22 @@
  },
  "rates": {
   "war": {
-   "rate": 0.8,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 1,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.9,
+   "rate": 3.7,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3.5,
+   "rate": 3.3,
    "saturated": 1,
    "queries": 2
   },
@@ -157,7 +157,7 @@
    "queries": 1
   },
   "energy": {
-   "rate": 0.7,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 1
   },
@@ -185,11 +185,11 @@
  "issues": [
   {
    "id": "wwacje",
-   "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측",
+   "title": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도",
    "firstSeen": "2026-12-04T13:24:00.000Z",
    "lastSeen": "2026-12-06T03:06:00.000Z",
-   "count": 7,
-   "sources": 7,
+   "count": 6,
+   "sources": 6,
    "topics": [
     "rates"
    ],
@@ -225,8 +225,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 57,
-    "spike": 0.8,
+    "score": 56,
+    "spike": 0.7,
     "news": true,
     "reaction": {
      "symbol": "^KS11",
@@ -238,48 +238,6 @@
     },
     "why": [
      "큰 사건 단어 '빅스텝'",
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "gemsrt",
-   "title": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]",
-   "firstSeen": "2026-12-05T03:22:00.000Z",
-   "lastSeen": "2026-12-05T03:22:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "market"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]",
-     "link": "https://www.ekn.kr/web/view.php?key=20261205021439177",
-     "host": "ekn.kr",
-     "at": "2026-12-05T03:22:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 40,
-    "spike": 0.4,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
      "코스피 −5.01%"
     ]
    }
@@ -349,8 +307,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 34,
-    "spike": 0.2,
+    "score": 33,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -407,7 +365,233 @@
     "level": "watch",
     "label": "참고",
     "score": 31,
-    "spike": 0.8,
+    "spike": 0.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "q6k4mj",
+   "title": "젠슨 황의 청문회 증언, 엔비디아에 부메랑 되나… 美 주주 집단소송 확...",
+   "firstSeen": "2026-12-06T00:00:00.000Z",
+   "lastSeen": "2026-12-06T03:24:00.000Z",
+   "count": 8,
+   "sources": 8,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "'청문회는 노다지'…젠슨 황 증언, 美 주주소송 '무기' 된다",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888271",
+     "host": "gokorea.kr",
+     "at": "2026-12-06T03:24:00.000Z"
+    },
+    {
+     "title": "中 반도체 밀반입 인정한 젠슨 황 … 청문회 증언 주주 집단소송 '부메...",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/06/2026120650047.html",
+     "host": "newdaily.co.kr",
+     "at": "2026-12-06T03:18:00.000Z"
+    },
+    {
+     "title": "젠슨 황 증언 부메랑 되나…시총 2,600조원 증발에 소송 직면",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612060034&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-06T03:09:00.000Z"
+    },
+    {
+     "title": "젠슨 황 청문회 증언에 커지는 엔비디아 사법 리스크...美 주주 집단소...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569170",
+     "host": "joongangenews.com",
+     "at": "2026-12-06T02:22:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "93hzyh",
+   "title": "‘오천피’ 탈환에도 하락 경계…공매도 잔고 5일 새 1조원 증가",
+   "firstSeen": "2026-12-05T21:10:00.000Z",
+   "lastSeen": "2026-12-06T03:24:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "market",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피 반등 닷새간 공매도 잔고 1조↑…나스닥 급락에 긴장",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026120612230441266",
+     "host": "busan.com",
+     "at": "2026-12-06T03:24:00.000Z"
+    },
+    {
+     "title": "코스피 5000선 회복에도…공매도 잔고 1.6조 불어 '22조' 돌파",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897428",
+     "host": "newsis.com",
+     "at": "2026-12-06T02:20:00.000Z"
+    },
+    {
+     "title": "코스피 반등에도 공매도 잔고 1조 늘어…'급락장 재현' 우려에 긴장",
+     "link": "https://www.news1.kr/finance/general-stock/6377387",
+     "host": "news1.kr",
+     "at": "2026-12-06T01:25:00.000Z"
+    },
+    {
+     "title": "“V자 반등은 착각이었나”…코스피 5% 폭락, 공매도 잔고도 증가 [머니...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261206027379306",
+     "host": "ekn.kr",
+     "at": "2026-12-06T00:30:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "tjt3gl",
+   "title": "뉴욕증시 연말 변동성 확대…브로드컴 실적·미국 연준 금리 결정에 쏠...",
+   "firstSeen": "2026-12-05T22:08:00.000Z",
+   "lastSeen": "2026-12-06T00:34:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[이번주 증시 전망]美 FOMC·반도체 실적에 촉각",
+     "link": "http://www.kjdaily.com/article.php?aid=1796517130694538276",
+     "host": "kjdaily.com",
+     "at": "2026-12-06T00:34:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 올해 마지막 FOMC에 촉각…내년 금리 인상 경로·AI 기업 실적...",
+     "link": "https://www.betanews.net/article/view/beta202612060002",
+     "host": "betanews.net",
+     "at": "2026-12-06T00:16:00.000Z"
+    },
+    {
+     "title": "[증시전망] 코스피 다시 '풀썩'...美 FOMC·브로드컴 실적 변수",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720884",
+     "host": "digitaltoday.co.kr",
+     "at": "2026-12-06T00:12:00.000Z"
+    },
+    {
+     "title": "뉴욕증시 연말 변동성 확대…브로드컴 실적·미국 연준 금리 결정에 쏠...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850280",
+     "host": "jemin.com",
+     "at": "2026-12-05T22:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 0.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "a8wqi8",
+   "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+   "firstSeen": "2026-12-04T23:04:00.000Z",
+   "lastSeen": "2026-12-06T02:53:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한은 4.1%·노무라 2.9%… 엇갈리는 내년 韓 성장률 전망",
+     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/06/TVQDPGHOCJFORFVJKAP4YAOUZ4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-06T02:53:00.000Z"
+    },
+    {
+     "title": "한은은 4.1%·노무라는 2.9%... 엇갈리는 2027년 韓 경제 전망",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889681",
+     "host": "getnews.co.kr",
+     "at": "2026-12-06T02:02:00.000Z"
+    },
+    {
+     "title": "반도체 호황에도 엇갈리는 한국 경제 전망…내년 성장률 2.9~4.2%",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317025",
+     "host": "straightnews.co.kr",
+     "at": "2026-12-06T01:40:00.000Z"
+    },
+    {
+     "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351027?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-06T01:07:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -464,233 +648,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 27,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "q6k4mj",
-   "title": "젠슨 황의 청문회 증언, 엔비디아에 부메랑 되나… 美 주주 집단소송 확...",
-   "firstSeen": "2026-12-06T00:00:00.000Z",
-   "lastSeen": "2026-12-06T03:09:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "젠슨 황 증언 부메랑 되나…시총 2,600조원 증발에 소송 직면",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612060034&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-06T03:09:00.000Z"
-    },
-    {
-     "title": "젠슨 황 청문회 증언에 커지는 엔비디아 사법 리스크...美 주주 집단소...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569170",
-     "host": "joongangenews.com",
-     "at": "2026-12-06T02:22:00.000Z"
-    },
-    {
-     "title": "젠슨 황 청문회 증언이 부메랑으로… 엔비디아, 주주 집단소송 직면",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002701",
-     "host": "it.chosun.com",
-     "at": "2026-12-06T02:10:00.000Z"
-    },
-    {
-     "title": "\"젠슨 황 청문회는 노다지\"…미 주주 집단소송 변호인단 '쾌재'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879626&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-06T01:50:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 27,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "epn2q2",
-   "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
-   "firstSeen": "2026-12-06T00:02:00.000Z",
-   "lastSeen": "2026-12-06T00:55:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美 올해 마지막 FOMC…韓 장래인구추계 ‘주목’ [한동훈의 위클리 전망...",
-     "link": "https://www.sedaily.com/article/20123185?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-06T00:55:00.000Z"
-    },
-    {
-     "title": "[이번주 증시 전망]美 FOMC·반도체 실적에 촉각",
-     "link": "http://www.kjdaily.com/article.php?aid=1796517130694538276",
-     "host": "kjdaily.com",
-     "at": "2026-12-06T00:34:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 올해 마지막 FOMC에 촉각…내년 금리 인상 경로·AI 기업 실적...",
-     "link": "https://www.betanews.net/article/view/beta202612060002",
-     "host": "betanews.net",
-     "at": "2026-12-06T00:16:00.000Z"
-    },
-    {
-     "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448201",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-06T00:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 27,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "a8wqi8",
-   "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
-   "firstSeen": "2026-12-04T23:04:00.000Z",
-   "lastSeen": "2026-12-06T02:53:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "한은 4.1%·노무라 2.9%… 엇갈리는 내년 韓 성장률 전망",
-     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/06/TVQDPGHOCJFORFVJKAP4YAOUZ4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-06T02:53:00.000Z"
-    },
-    {
-     "title": "한은은 4.1%·노무라는 2.9%... 엇갈리는 2027년 韓 경제 전망",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889681",
-     "host": "getnews.co.kr",
-     "at": "2026-12-06T02:02:00.000Z"
-    },
-    {
-     "title": "반도체 호황에도 엇갈리는 한국 경제 전망…내년 성장률 2.9~4.2%",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317025",
-     "host": "straightnews.co.kr",
-     "at": "2026-12-06T01:40:00.000Z"
-    },
-    {
-     "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
-     "link": "https://biz.sbs.co.kr/article_hub/20000351027?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-06T01:07:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 27,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "93hzyh",
-   "title": "‘오천피’ 탈환에도 하락 경계…공매도 잔고 5일 새 1조원 증가",
-   "firstSeen": "2026-12-05T21:10:00.000Z",
-   "lastSeen": "2026-12-06T02:20:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "market",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피 5000선 회복에도…공매도 잔고 1.6조 불어 '22조' 돌파",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897428",
-     "host": "newsis.com",
-     "at": "2026-12-06T02:20:00.000Z"
-    },
-    {
-     "title": "코스피 반등에도 공매도 잔고 1조 늘어…'급락장 재현' 우려에 긴장",
-     "link": "https://www.news1.kr/finance/general-stock/6377387",
-     "host": "news1.kr",
-     "at": "2026-12-06T01:25:00.000Z"
-    },
-    {
-     "title": "“V자 반등은 착각이었나”…코스피 5% 폭락, 공매도 잔고도 증가 [머니...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261206027379306",
-     "host": "ekn.kr",
-     "at": "2026-12-06T00:30:00.000Z"
-    },
-    {
-     "title": "‘오천피’ 탈환에도 하락 경계…공매도 잔고 5일 새 1조원 증가",
-     "link": "https://www.etoday.co.kr/news/view/2657273",
-     "host": "etoday.co.kr",
-     "at": "2026-12-06T00:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 0.4,
+    "score": 26,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -740,7 +699,7 @@
     "level": "watch",
     "label": "참고",
     "score": 24,
-    "spike": 0.8,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -756,36 +715,35 @@
    }
   },
   {
-   "id": "tjt3gl",
-   "title": "뉴욕증시 연말 변동성 확대…브로드컴 실적·미국 연준 금리 결정에 쏠...",
-   "firstSeen": "2026-12-05T22:08:00.000Z",
-   "lastSeen": "2026-12-06T00:12:00.000Z",
+   "id": "epn2q2",
+   "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+   "firstSeen": "2026-12-06T00:02:00.000Z",
+   "lastSeen": "2026-12-06T00:55:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
-    "rates",
-    "market"
+    "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[증시전망] 코스피 다시 '풀썩'...美 FOMC·브로드컴 실적 변수",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720884",
-     "host": "digitaltoday.co.kr",
-     "at": "2026-12-06T00:12:00.000Z"
+     "title": "美 올해 마지막 FOMC…韓 장래인구추계 ‘주목’ [한동훈의 위클리 전망...",
+     "link": "https://www.sedaily.com/article/20123185?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-06T00:55:00.000Z"
     },
     {
-     "title": "뉴욕증시 연말 변동성 확대…브로드컴 실적·미국 연준 금리 결정에 쏠...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850280",
-     "host": "jemin.com",
-     "at": "2026-12-05T22:08:00.000Z"
+     "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448201",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-06T00:02:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 21,
-    "spike": 0.8,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -830,7 +788,7 @@
     "level": "watch",
     "label": "참고",
     "score": 21,
-    "spike": 0.8,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -846,8 +804,8 @@
    }
   },
   {
-   "id": "t0xbue",
-   "title": "[가상자산 나침반] ‘4만달러 붕괴’ 코앞까지 밀린 비트코인…양자 공...",
+   "id": "rdm7bd",
+   "title": "비트코인 4만달러도 위태…휴면지갑 깨어나고 美 FOMC 촉각",
    "firstSeen": "2026-12-06T02:08:00.000Z",
    "lastSeen": "2026-12-06T02:08:00.000Z",
    "count": 2,
@@ -859,15 +817,15 @@
    "critical": [],
    "links": [
     {
-     "title": "비트코인 4만달러도 위태…휴면지갑 깨어나고 美 FOMC 촉각",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01364486645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-06T02:08:00.000Z"
-    },
-    {
      "title": "[가상자산 나침반] ‘4만달러 붕괴’ 코앞까지 밀린 비트코인…양자 공...",
      "link": "https://www.dt.co.kr/article/12099067?ref=naver",
      "host": "dt.co.kr",
+     "at": "2026-12-06T02:08:00.000Z"
+    },
+    {
+     "title": "비트코인 4만달러도 위태…휴면지갑 깨어나고 美 FOMC 촉각",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01364486645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
      "at": "2026-12-06T02:08:00.000Z"
     }
    ],
@@ -875,7 +833,51 @@
     "level": "watch",
     "label": "참고",
     "score": 21,
-    "spike": 0.8,
+    "spike": 0.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "i7bjpy",
+   "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목",
+   "firstSeen": "2026-12-06T02:13:00.000Z",
+   "lastSeen": "2026-12-06T03:16:00.000Z",
+   "count": 2,
+   "sources": 1,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612061216342515",
+     "host": "ytn.co.kr",
+     "at": "2026-12-06T03:16:00.000Z"
+    },
+    {
+     "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612061113595034",
+     "host": "ytn.co.kr",
+     "at": "2026-12-06T02:13:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 19,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
