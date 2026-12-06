@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-06T23:11:30.617Z",
+ "updatedAt": "2026-12-06T23:27:10.874Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -64,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-06",
-   "last": 1316.6600341796875,
-   "change": 0.02,
-   "z": 0,
+   "last": 1319.7900390625,
+   "change": 0.26,
+   "z": 0.4,
    "sd": 0.6217043434335678,
    "source": "Yahoo"
   },
@@ -76,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-06",
-   "last": 83.1500015258789,
-   "change": 0,
-   "z": 0,
+   "last": 82.93000030517578,
+   "change": -0.26,
+   "z": -0.1,
    "sd": 2.7867819356496155,
    "source": "Yahoo"
   },
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-06",
-   "last": 3783.300048828125,
-   "change": 0,
-   "z": 0,
+   "last": 3832.39990234375,
+   "change": 1.3,
+   "z": 0.8,
    "sd": 1.6037045942479604,
    "source": "Yahoo"
   },
@@ -121,12 +121,12 @@
   }
  ],
  "spikes": {
-  "war": 0.5,
-  "politics": 3.5,
-  "rates": 0.3,
+  "war": 0.7,
+  "politics": 4.2,
+  "rates": 0.6,
   "trade": 1.1,
-  "fx": 0.8,
-  "energy": -0.6,
+  "fx": 1.3,
+  "energy": -0.1,
   "market": 1.3,
   "credit": 0.6,
   "disaster": -0.1,
@@ -134,17 +134,17 @@
  },
  "rates": {
   "war": {
-   "rate": 1,
+   "rate": 1.1,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 4.6,
+   "rate": 5.4,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.1,
+   "rate": 3.6,
    "saturated": 1,
    "queries": 3
   },
@@ -154,12 +154,12 @@
    "queries": 2
   },
   "fx": {
-   "rate": 0.7,
+   "rate": 1,
    "saturated": 0,
    "queries": 1
   },
   "energy": {
-   "rate": 0.7,
+   "rate": 1.7,
    "saturated": 0,
    "queries": 1
   },
@@ -185,6 +185,64 @@
   }
  },
  "issues": [
+  {
+   "id": "wxfrfx",
+   "title": "李 대통령 지지율 2주 연속 하락 35.3%, 일간으론 33.6%까지 … 호남 11%p...",
+   "firstSeen": "2026-12-06T21:34:00.000Z",
+   "lastSeen": "2026-12-06T23:16:00.000Z",
+   "count": 11,
+   "sources": 11,
+   "topics": [
+    "politics",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "李 지지율, 2주 연속 하락 35.3%… 국힘, 민주에 10% 넘게 앞서 [리얼미...",
+     "link": "https://www.hankookilbo.com/news/article/A2026120707500004113?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-06T23:16:00.000Z"
+    },
+    {
+     "title": "李대통령 지지율 2주째 하락…국힘, 민주에 10.5%p 앞서 [리얼미터]",
+     "link": "https://www.etoday.co.kr/news/view/2657436",
+     "host": "etoday.co.kr",
+     "at": "2026-12-06T23:14:00.000Z"
+    },
+    {
+     "title": "李 대통령 지지율 35.3%.. 호남서도 과반 무너져",
+     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68332?feed=na",
+     "host": "jibs.co.kr",
+     "at": "2026-12-06T23:05:00.000Z"
+    },
+    {
+     "title": "[속보] 李 지지율 1.0%p 하락 35.3%…국힘 42.7%·민주 32.2%",
+     "link": "https://www.hankyung.com/article/2026120729047",
+     "host": "hankyung.com",
+     "at": "2026-12-06T23:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 50,
+    "spike": 4.2,
+    "news": true,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 17.39,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "기사 급증",
+     "공포지수(VIX) +17.39%"
+    ]
+   }
+  },
   {
    "id": "1lp05nq",
    "title": "美공화·민주, '이란 공격 제한' 조건으로 국방예산 증액 논의",
@@ -227,7 +285,7 @@
     "level": "caution",
     "label": "주의",
     "score": 45,
-    "spike": 3.5,
+    "spike": 4.2,
     "news": true,
     "reaction": {
      "symbol": "^VIX",
@@ -244,49 +302,32 @@
    }
   },
   {
-   "id": "wxfrfx",
-   "title": "李 대통령 지지율 2주 연속 하락 35.3%, 일간으론 33.6%까지 … 호남 11%p...",
-   "firstSeen": "2026-12-06T21:34:00.000Z",
-   "lastSeen": "2026-12-06T23:05:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "1yztxwu",
+   "title": "\"사이드카 발동, 코스피 5% 출렁\"…코스피 1~2주 조정뒤 산타랠리 재개",
+   "firstSeen": "2026-12-06T23:16:00.000Z",
+   "lastSeen": "2026-12-06T23:16:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "politics",
     "market"
    ],
-   "critical": [],
+   "critical": [
+    "market"
+   ],
    "links": [
     {
-     "title": "李 대통령 지지율 35.3%.. 호남서도 과반 무너져",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68332?feed=na",
-     "host": "jibs.co.kr",
-     "at": "2026-12-06T23:05:00.000Z"
-    },
-    {
-     "title": "[리얼미터] 李대통령-민주당 '호남 지지율' 두자릿수 폭락",
-     "link": "https://www.viewsnnews.com/article?q=240171",
-     "host": "viewsnnews.com",
-     "at": "2026-12-06T23:02:00.000Z"
-    },
-    {
-     "title": "李대통령 지지율 2주 연속 하락해 35.3%…호남 11%p·50대 3.2%p↓[리얼미...",
-     "link": "https://www.jasm.co.kr/news/view/327537/?sc=Naver",
-     "host": "jasm.co.kr",
-     "at": "2026-12-06T22:42:00.000Z"
-    },
-    {
-     "title": "이 대통령 지지율 35.3%…호남서 11%p 하락",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5234917",
-     "host": "mbn.mk.co.kr",
-     "at": "2026-12-06T22:27:00.000Z"
+     "title": "\"사이드카 발동, 코스피 5% 출렁\"…코스피 1~2주 조정뒤 산타랠리 재개",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371366",
+     "host": "ftoday.co.kr",
+     "at": "2026-12-06T23:16:00.000Z"
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 45,
-    "spike": 3.5,
-    "news": true,
+    "level": "watch",
+    "label": "참고",
+    "score": 43,
+    "spike": 1.3,
+    "news": false,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
@@ -296,24 +337,36 @@
      "date": "2026-12-04"
     },
     "why": [
-     "기사 급증",
+     "큰 사건 단어 '사이드카'",
      "공포지수(VIX) +17.39%"
     ]
    }
   },
   {
    "id": "1mfiu8l",
-   "title": "트럼프 \"美 금리 너무 높다...대폭 인하 필요\"",
+   "title": "트럼프 \"美 금리 대폭 인하 필요\"…연준 압박",
    "firstSeen": "2026-12-06T16:38:00.000Z",
-   "lastSeen": "2026-12-06T23:10:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "lastSeen": "2026-12-06T23:15:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
     "politics",
     "rates"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "트럼프 \"금리 대폭 내려야\"...사흘 앞두고 연준 또 압박",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070021&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-06T23:15:00.000Z"
+    },
+    {
+     "title": "\"금리 대폭 내려라\"…트럼프, FOMC 앞두고 또 연준 압박",
+     "link": "https://www.mt.co.kr/world/2026/12/07/2026120707581013839",
+     "host": "mt.co.kr",
+     "at": "2026-12-06T23:13:00.000Z"
+    },
     {
      "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
      "link": "https://www.tfmedia.co.kr/news/article.html?no=209514",
@@ -325,25 +378,13 @@
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790067.html",
      "host": "news.tvchosun.com",
      "at": "2026-12-06T23:02:00.000Z"
-    },
-    {
-     "title": "트럼프, 올해 마지막 FOMC 앞두고 \"금리 대폭 인하\" 요구",
-     "link": "http://www.inews24.com/view/2034378",
-     "host": "inews24.com",
-     "at": "2026-12-06T22:53:00.000Z"
-    },
-    {
-     "title": "트럼프는 대문자로 \"시간 없다\"…시장은 금리 인상에 100% 베팅",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114449",
-     "host": "kizmom.com",
-     "at": "2026-12-06T22:47:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 44,
-    "spike": 3.5,
+    "score": 40,
+    "spike": 4.2,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
@@ -360,48 +401,44 @@
    }
   },
   {
-   "id": "h2pa07",
-   "title": "美민주 상원 슈머, 2028년 불출마 선언… \"이제 횃불 넘길 때\"",
-   "firstSeen": "2026-12-06T14:46:00.000Z",
-   "lastSeen": "2026-12-06T22:33:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "id": "312b9e",
+   "title": "[글로벌 리스크 예측] 호르무즈 정상화 확률 5%p 하락…내년 6월 12%",
+   "firstSeen": "2026-12-06T04:10:00.000Z",
+   "lastSeen": "2026-12-06T23:10:00.000Z",
+   "count": 3,
+   "sources": 1,
    "topics": [
-    "politics"
+    "rates"
    ],
-   "critical": [],
+   "critical": [
+    "energy"
+   ],
    "links": [
     {
-     "title": "美민주 상원원내대표 슈머, 2년뒤 은퇴 선언…\"마가 몰아낼 것\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261206052851071?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-06T22:33:00.000Z"
+     "title": "[금리·물가 예측] 스위스 6월 금리 인상 확률 14%p 하락…43%로",
+     "link": "http://coinreaders.com/276460",
+     "host": "coinreaders.com",
+     "at": "2026-12-06T23:10:00.000Z"
     },
     {
-     "title": "미 민주 상원 원내대표 슈머, 2년 뒤 은퇴 선언...트럼프 견제 주력할 듯",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612070153583598",
-     "host": "ytn.co.kr",
-     "at": "2026-12-06T16:53:00.000Z"
+     "title": "[글로벌 리스크 예측] 호르무즈 정상화 13%…기뢰·F-16 추락에 4%p 밀렸...",
+     "link": "http://coinreaders.com/276393",
+     "host": "coinreaders.com",
+     "at": "2026-12-06T10:10:00.000Z"
     },
     {
-     "title": "美 민주당 척 슈머, 2028년 정계 은퇴 선언…50년 정치인생 마침표",
-     "link": "https://www.g-enews.com/view.php?ud=2026120622352168679a1f309431_1",
-     "host": "g-enews.com",
-     "at": "2026-12-06T16:02:00.000Z"
-    },
-    {
-     "title": "美민주 상원 슈머, 2028년 불출마 선언… \"이제 횃불 넘길 때\"",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3455170",
-     "host": "newscj.com",
-     "at": "2026-12-06T16:02:00.000Z"
+     "title": "[글로벌 리스크 예측] 호르무즈 정상화 확률 5%p 하락…내년 6월 12%",
+     "link": "http://coinreaders.com/276363",
+     "host": "coinreaders.com",
+     "at": "2026-12-06T04:10:00.000Z"
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 40,
-    "spike": 3.5,
-    "news": true,
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 0.6,
+    "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
@@ -411,64 +448,7 @@
      "date": "2026-12-04"
     },
     "why": [
-     "기사 급증",
-     "S&P500 −1.47%"
-    ]
-   }
-  },
-  {
-   "id": "1o80dzv",
-   "title": "李대통령 지지율 35.3%·1%p↓…민주 32.2%·국힘 42.7%[리얼미터]",
-   "firstSeen": "2026-12-06T23:00:00.000Z",
-   "lastSeen": "2026-12-06T23:04:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[속보] 李 지지율 1.0%p 하락 35.3%…국힘 42.7%·민주 32.2%",
-     "link": "https://www.hankyung.com/article/2026120729047",
-     "host": "hankyung.com",
-     "at": "2026-12-06T23:04:00.000Z"
-    },
-    {
-     "title": "[속보] 이 대통령 지지율 35.3%…민주 32.2%·국힘 42.7% [리얼미터]",
-     "link": "https://www.mk.co.kr/article/12227379",
-     "host": "mk.co.kr",
-     "at": "2026-12-06T23:02:00.000Z"
-    },
-    {
-     "title": "李 지지율, 1.0%p 하락 35.3%…국힘 42.7%·민주 32.2% [리얼미터]",
-     "link": "https://www.news1.kr/politics/president/6377752",
-     "host": "news1.kr",
-     "at": "2026-12-06T23:00:00.000Z"
-    },
-    {
-     "title": "李대통령 지지율 35.3%·1%p↓…민주 32.2%·국힘 42.7%[리얼미터]",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448237",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-06T23:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 40,
-    "spike": 3.5,
-    "news": true,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "기사 급증",
+     "큰 사건 단어 '호르무즈'",
      "S&P500 −1.47%"
     ]
    }
@@ -497,8 +477,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 0.5,
+    "score": 38,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -539,8 +519,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 0.5,
+    "score": 38,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -553,6 +533,57 @@
     "why": [
      "큰 사건 단어 '테러'",
      "공포지수(VIX) +17.39%"
+    ]
+   }
+  },
+  {
+   "id": "h2pa07",
+   "title": "미 민주 상원 원내대표 슈머, 2년 뒤 은퇴 선언...트럼프 견제 주력할 듯",
+   "firstSeen": "2026-12-06T14:46:00.000Z",
+   "lastSeen": "2026-12-06T23:16:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "척 슈머, 상원 원내대표 선출 닷새 만에 은퇴 미리 선언 “차세대에 바...",
+     "link": "https://www.hani.co.kr/arti/international/international_general/1290794.html",
+     "host": "hani.co.kr",
+     "at": "2026-12-06T23:16:00.000Z"
+    },
+    {
+     "title": "美민주 상원원내대표 슈머, 2년뒤 은퇴 선언…\"마가 몰아낼 것\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261206052851071?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-06T22:33:00.000Z"
+    },
+    {
+     "title": "미 민주 상원 원내대표 슈머, 2년 뒤 은퇴 선언...트럼프 견제 주력할 듯",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612070153583598",
+     "host": "ytn.co.kr",
+     "at": "2026-12-06T16:53:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 37,
+    "spike": 4.2,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -1.47,
+     "unit": "%",
+     "z": -1.2,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "기사 급증",
+     "S&P500 −1.47%"
     ]
    }
   },
@@ -598,149 +629,6 @@
    }
   },
   {
-   "id": "312b9e",
-   "title": "[글로벌 리스크 예측] 호르무즈 정상화 확률 5%p 하락…내년 6월 12%",
-   "firstSeen": "2026-12-06T04:10:00.000Z",
-   "lastSeen": "2026-12-06T23:10:00.000Z",
-   "count": 3,
-   "sources": 1,
-   "topics": [
-    "rates"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "[금리·물가 예측] 스위스 6월 금리 인상 확률 14%p 하락…43%로",
-     "link": "http://coinreaders.com/276460",
-     "host": "coinreaders.com",
-     "at": "2026-12-06T23:10:00.000Z"
-    },
-    {
-     "title": "[글로벌 리스크 예측] 호르무즈 정상화 13%…기뢰·F-16 추락에 4%p 밀렸...",
-     "link": "http://coinreaders.com/276393",
-     "host": "coinreaders.com",
-     "at": "2026-12-06T10:10:00.000Z"
-    },
-    {
-     "title": "[글로벌 리스크 예측] 호르무즈 정상화 확률 5%p 하락…내년 6월 12%",
-     "link": "http://coinreaders.com/276363",
-     "host": "coinreaders.com",
-     "at": "2026-12-06T04:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 35,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "S&P500 −1.47%"
-    ]
-   }
-  },
-  {
-   "id": "xl68f8",
-   "title": "정청래, 反김민석 깃발 들었다…“당대표 1인 중심 안돼”",
-   "firstSeen": "2026-12-06T01:54:00.000Z",
-   "lastSeen": "2026-12-06T02:46:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "\"당대표 1인 중심정당 안 돼\"…'반석' 깃발 든 정청래",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=396484",
-     "host": "sisajournal.com",
-     "at": "2026-12-06T02:46:00.000Z"
-    },
-    {
-     "title": "정청래, 反김민석 깃발 들었다…“당대표 1인 중심 안돼”",
-     "link": "https://www.donga.com/news/Politics/article/all/20261206/135148958/1",
-     "host": "donga.com",
-     "at": "2026-12-06T01:54:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 3.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "기사 급증",
-     "S&P500 −1.47%"
-    ]
-   }
-  },
-  {
-   "id": "1p913mn",
-   "title": "美 법무장관, 젠슨 황 거듭 엄호…범죄 혐의 수사 대상은 거래업체",
-   "firstSeen": "2026-12-06T17:23:00.000Z",
-   "lastSeen": "2026-12-06T23:00:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "\"혐의 벗었다\"는 트럼프와 \"더 지켜보겠다\"는 법무장관",
-     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55016",
-     "host": "fortunekorea.co.kr",
-     "at": "2026-12-06T23:00:00.000Z"
-    },
-    {
-     "title": "美 법무장관, 젠슨 황 거듭 엄호…범죄 혐의 수사 대상은 거래업체",
-     "link": "https://www.ajunews.com/view/20261207072447180",
-     "host": "ajunews.com",
-     "at": "2026-12-06T22:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 3.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "기사 급증",
-     "S&P500 −1.47%"
-    ]
-   }
-  },
-  {
    "id": "yss6w",
    "title": "젠슨 황이 흔든 美·中무역 휴전…의회 '대중 반도체 봉쇄론' 확산",
    "firstSeen": "2026-12-06T00:44:00.000Z",
@@ -765,7 +653,7 @@
     "level": "watch",
     "label": "참고",
     "score": 33,
-    "spike": 3.5,
+    "spike": 4.2,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -805,7 +693,7 @@
     "level": "watch",
     "label": "참고",
     "score": 33,
-    "spike": 3.5,
+    "spike": 4.2,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -845,7 +733,7 @@
     "level": "watch",
     "label": "참고",
     "score": 33,
-    "spike": 3.5,
+    "spike": 4.2,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -885,7 +773,88 @@
     "level": "watch",
     "label": "참고",
     "score": 33,
-    "spike": 3.5,
+    "spike": 4.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 17.39,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "기사 급증",
+     "공포지수(VIX) +17.39%"
+    ]
+   }
+  },
+  {
+   "id": "2enelu",
+   "title": "[속보] 李지지율 최저치 때도 과반 지켰던 ‘호남’, 48.6%로 붕괴…민주...",
+   "firstSeen": "2026-12-06T22:55:00.000Z",
+   "lastSeen": "2026-12-06T22:55:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "politics",
+    "rates",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[속보] 李지지율 최저치 때도 과반 지켰던 ‘호남’, 48.6%로 붕괴…민주...",
+     "link": "https://www.dt.co.kr/article/12099185?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-06T22:55:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 33,
+    "spike": 4.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 17.39,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "기사 급증",
+     "공포지수(VIX) +17.39%"
+    ]
+   }
+  },
+  {
+   "id": "pzw6d1",
+   "title": "셧다운 시한 코앞…美 민주당, '이란전쟁 제동·우크라 지원' 요구",
+   "firstSeen": "2026-12-06T23:11:00.000Z",
+   "lastSeen": "2026-12-06T23:11:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "셧다운 시한 코앞…美 민주당, '이란전쟁 제동·우크라 지원' 요구",
+     "link": "https://www.hankookilbo.com/news/article/A2026120707490005588?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-06T23:11:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 33,
+    "spike": 4.2,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
