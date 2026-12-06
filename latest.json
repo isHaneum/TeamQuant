@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-06T06:20:45.579Z",
+ "updatedAt": "2026-12-06T06:35:03.903Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -120,12 +120,12 @@
  ],
  "spikes": {
   "war": -0.6,
-  "politics": -0.1,
+  "politics": -0.6,
   "rates": 0.3,
   "trade": 0.4,
   "fx": -0.2,
-  "energy": -0.4,
-  "market": 0.3,
+  "energy": -0.6,
+  "market": 0.1,
   "credit": -0.1,
   "disaster": -0.1,
   "policy": -0.6
@@ -137,7 +137,7 @@
    "queries": 3
   },
   "politics": {
-   "rate": 0.9,
+   "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 3,
+   "rate": 2.7,
    "saturated": 0,
    "queries": 3
   },
@@ -266,8 +266,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
-    "spike": 0.3,
+    "score": 38,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -367,6 +367,62 @@
    }
   },
   {
+   "id": "a8wqi8",
+   "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+   "firstSeen": "2026-12-04T23:04:00.000Z",
+   "lastSeen": "2026-12-06T06:34:00.000Z",
+   "count": 14,
+   "sources": 14,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "내년 성장률 2.9~4.2% 엇갈려…관건은 ‘반도체 온기’ 확산",
+     "link": "http://www.segyebiz.com/newsView/20261206507591?OutUrl=naver",
+     "host": "segyebiz.com",
+     "at": "2026-12-06T06:34:00.000Z"
+    },
+    {
+     "title": "한은은 4.1%, 노무라는 2.9%…반도체 슈퍼사이클 '시각차'",
+     "link": "https://www.joongang.co.kr/article/25484984",
+     "host": "joongang.co.kr",
+     "at": "2026-12-06T05:44:00.000Z"
+    },
+    {
+     "title": "반도체 호황에도 내수 전망 엇갈려... 韓 성장률 2.9~4.2% 관측",
+     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204545",
+     "host": "meconomynews.com",
+     "at": "2026-12-06T04:04:00.000Z"
+    },
+    {
+     "title": "내년 韓 성장률 전망 2.9~4.2%…글로벌 IB 시각차 뚜렷",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091747",
+     "host": "shinailbo.co.kr",
+     "at": "2026-12-06T02:54:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
    "id": "cpm9yj",
    "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
    "firstSeen": "2026-12-05T15:27:00.000Z",
@@ -410,118 +466,6 @@
     "label": "참고",
     "score": 29,
     "spike": 0.4,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "lw3feg",
-   "title": "한은 4.1%·노무라 2.9%…반도체 호황 속 내년 성장 전망 엇갈려",
-   "firstSeen": "2026-12-06T00:18:00.000Z",
-   "lastSeen": "2026-12-06T04:04:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "반도체 호황에도 내수 전망 엇갈려... 韓 성장률 2.9~4.2% 관측",
-     "link": "https://www.meconomynews.com/news/articleView.html?idxno=204545",
-     "host": "meconomynews.com",
-     "at": "2026-12-06T04:04:00.000Z"
-    },
-    {
-     "title": "반도체 호황, 소비까지 살릴까…내년 성장률 한은 4.1%·노무라 2.9%",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026120608453734172",
-     "host": "busan.com",
-     "at": "2026-12-06T02:47:00.000Z"
-    },
-    {
-     "title": "한은은 4.1%인데…글로벌 IB, 내년 한국 경제 전망 엇갈려",
-     "link": "https://www.dailian.co.kr/news/view/1723658/?sc=Naver",
-     "host": "dailian.co.kr",
-     "at": "2026-12-06T02:28:00.000Z"
-    },
-    {
-     "title": "반도체 호황에 눈높이 높인 한은…글로벌 IB 전망은 엇갈려",
-     "link": "https://www.dt.co.kr/article/12099048?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-12-06T01:47:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "a8wqi8",
-   "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
-   "firstSeen": "2026-12-04T23:04:00.000Z",
-   "lastSeen": "2026-12-06T05:44:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "한은은 4.1%, 노무라는 2.9%…반도체 슈퍼사이클 '시각차'",
-     "link": "https://www.joongang.co.kr/article/25484984",
-     "host": "joongang.co.kr",
-     "at": "2026-12-06T05:44:00.000Z"
-    },
-    {
-     "title": "한은 4.1%·노무라 2.9%… 엇갈리는 내년 韓 성장률 전망",
-     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/06/TVQDPGHOCJFORFVJKAP4YAOUZ4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-06T02:53:00.000Z"
-    },
-    {
-     "title": "한은은 4.1%·노무라는 2.9%... 엇갈리는 2027년 韓 경제 전망",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889681",
-     "host": "getnews.co.kr",
-     "at": "2026-12-06T02:02:00.000Z"
-    },
-    {
-     "title": "반도체 호황에도 엇갈리는 한국 경제 전망…내년 성장률 2.9~4.2%",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317025",
-     "host": "straightnews.co.kr",
-     "at": "2026-12-06T01:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 26,
-    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -684,8 +628,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 20,
-    "spike": 0.3,
+    "score": 19,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -789,6 +733,100 @@
    }
   },
   {
+   "id": "1xxwgks",
+   "title": "[Weekly Coin] '양자 공포'로 무너진 비트코인",
+   "firstSeen": "2026-12-05T01:54:00.000Z",
+   "lastSeen": "2026-12-06T06:02:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "양자 공포에 AI 쇼크·금리 인상까지…비트코인 6000만원선 '흔들'",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612061337178120129",
+     "host": "dnews.co.kr",
+     "at": "2026-12-06T06:02:00.000Z"
+    },
+    {
+     "title": "[Weekly Coin] '양자 공포'로 무너진 비트코인",
+     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425586",
+     "host": "sisajournal-e.com",
+     "at": "2026-12-06T05:48:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 17,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "i7bjpy",
+   "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목",
+   "firstSeen": "2026-12-06T02:13:00.000Z",
+   "lastSeen": "2026-12-06T05:18:00.000Z",
+   "count": 3,
+   "sources": 1,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612061418351382",
+     "host": "ytn.co.kr",
+     "at": "2026-12-06T05:18:00.000Z"
+    },
+    {
+     "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612061216342515",
+     "host": "ytn.co.kr",
+     "at": "2026-12-06T03:16:00.000Z"
+    },
+    {
+     "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612061113595034",
+     "host": "ytn.co.kr",
+     "at": "2026-12-06T02:13:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 16,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
    "id": "93hzyh",
    "title": "“V자 반등은 착각이었나”…코스피 5% 폭락, 공매도 잔고도 증가 [머니...",
    "firstSeen": "2026-12-05T21:10:00.000Z",
@@ -817,52 +855,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 17,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "11m5l3m",
-   "title": "한은은 4.1%로 높였지만...글로벌 IB 성장률 전망은 '극과 극'",
-   "firstSeen": "2026-12-06T00:54:00.000Z",
-   "lastSeen": "2026-12-06T02:54:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "내년 韓 성장률 전망 2.9~4.2%…글로벌 IB 시각차 뚜렷",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091747",
-     "host": "shinailbo.co.kr",
-     "at": "2026-12-06T02:54:00.000Z"
-    },
-    {
-     "title": "한은은 4.1%로 높였지만...글로벌 IB 성장률 전망은 '극과 극'",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=230839",
-     "host": "youthdaily.co.kr",
-     "at": "2026-12-06T00:54:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 17,
-    "spike": 0.3,
+    "score": 16,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -905,8 +899,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 17,
-    "spike": 0.3,
+    "score": 16,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -923,6 +917,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-06T06:35:03.903Z",
+   "id": "uonf65",
+   "level": "caution",
+   "title": "美 연준 추가 긴축 전망…3차례 추가 인상 관측도",
+   "why": [
+    "큰 사건 단어 '빅스텝'",
+    "코스피 −5.01%"
+   ],
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002211",
+   "delivered": false
+  },
   {
    "at": "2026-12-06T05:27:33.186Z",
    "id": "uonf65",
@@ -1149,18 +1155,6 @@
     "금 −2.78%"
    ],
    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730111&ref=A",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-04T08:30:52.678Z",
-   "id": "nej9iq",
-   "level": "caution",
-   "title": "5700선 넘보던 코스피 5200선으로…오픈AI발 충격에 5% 급락 마감",
-   "why": [
-    "큰 사건 단어 '사이드카'",
-    "코스피 −5.01%"
-   ],
-   "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=68960",
    "delivered": false
   }
  ],
