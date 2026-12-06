@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-06T09:47:52.998Z",
+ "updatedAt": "2026-12-06T10:12:02.011Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,30 +119,30 @@
   }
  ],
  "spikes": {
-  "war": 0.1,
-  "politics": -0.4,
-  "rates": 0,
+  "war": 0.2,
+  "politics": -0.3,
+  "rates": 0.2,
   "trade": 0,
   "fx": -0.2,
   "energy": -0.8,
-  "market": 0.2,
+  "market": 0.4,
   "credit": -0.1,
   "disaster": -0.1,
   "policy": -0.3
  },
  "rates": {
   "war": {
-   "rate": 0.7,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.6,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.6,
+   "rate": 2.9,
    "saturated": 0,
    "queries": 3
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 2.9,
+   "rate": 3.1,
    "saturated": 1,
    "queries": 3
   },
@@ -183,6 +183,47 @@
   }
  },
  "issues": [
+  {
+   "id": "amu5c8",
+   "title": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까",
+   "firstSeen": "2026-12-05T21:00:00.000Z",
+   "lastSeen": "2026-12-06T02:00:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까",
+     "link": "https://news.bizwatch.co.kr/article/finance/2026/12/01/0052",
+     "host": "news.bizwatch.co.kr",
+     "at": "2026-12-06T02:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 39,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "코스피 −5.01%"
+    ]
+   }
+  },
   {
    "id": "vyy67k",
    "title": "\"이란 수출품 이제 테러만 남을 것\"…CIA국장, 경제 압박 효과 자신",
@@ -208,8 +249,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 0.1,
+    "score": 39,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -226,43 +267,50 @@
    }
   },
   {
-   "id": "amu5c8",
-   "title": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까",
-   "firstSeen": "2026-12-05T21:00:00.000Z",
-   "lastSeen": "2026-12-06T02:00:00.000Z",
-   "count": 1,
+   "id": "312b9e",
+   "title": "[글로벌 리스크 예측] 호르무즈 정상화 확률 5%p 하락…내년 6월 12%",
+   "firstSeen": "2026-12-06T04:10:00.000Z",
+   "lastSeen": "2026-12-06T10:10:00.000Z",
+   "count": 2,
    "sources": 1,
    "topics": [
-    "rates"
+    "war",
+    "energy"
    ],
    "critical": [
-    "rates"
+    "energy"
    ],
    "links": [
     {
-     "title": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까",
-     "link": "https://news.bizwatch.co.kr/article/finance/2026/12/01/0052",
-     "host": "news.bizwatch.co.kr",
-     "at": "2026-12-06T02:00:00.000Z"
+     "title": "[글로벌 리스크 예측] 호르무즈 정상화 13%…기뢰·F-16 추락에 4%p 밀렸...",
+     "link": "http://coinreaders.com/276393",
+     "host": "coinreaders.com",
+     "at": "2026-12-06T10:10:00.000Z"
+    },
+    {
+     "title": "[글로벌 리스크 예측] 호르무즈 정상화 확률 5%p 하락…내년 6월 12%",
+     "link": "http://coinreaders.com/276363",
+     "host": "coinreaders.com",
+     "at": "2026-12-06T04:10:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 0,
+    "score": 35,
+    "spike": 0.2,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 17.39,
      "unit": "%",
-     "z": -1.6,
+     "z": 1.3,
      "date": "2026-12-04"
     },
     "why": [
-     "큰 사건 단어 '빅스텝'",
-     "코스피 −5.01%"
+     "큰 사건 단어 '호르무즈'",
+     "공포지수(VIX) +17.39%"
     ]
    }
   },
@@ -290,8 +338,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 0.1,
+    "score": 34,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -308,54 +356,12 @@
    }
   },
   {
-   "id": "312b9e",
-   "title": "[글로벌 리스크 예측] 호르무즈 정상화 확률 5%p 하락…내년 6월 12%",
-   "firstSeen": "2026-12-06T04:10:00.000Z",
-   "lastSeen": "2026-12-06T04:10:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "energy"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "[글로벌 리스크 예측] 호르무즈 정상화 확률 5%p 하락…내년 6월 12%",
-     "link": "http://coinreaders.com/276363",
-     "host": "coinreaders.com",
-     "at": "2026-12-06T04:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 0.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": 17.39,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "공포지수(VIX) +17.39%"
-    ]
-   }
-  },
-  {
-   "id": "lw3feg",
-   "title": "한은 4.1%·노무라 2.9%…반도체 호황 속 내년 성장 전망 엇갈려",
-   "firstSeen": "2026-12-06T00:18:00.000Z",
+   "id": "emy15u",
+   "title": "[N2 포커스] 한은 4.1% vs 노무라 2.9%...반도체 호황, 국민 체감경제 살...",
+   "firstSeen": "2026-12-06T01:22:00.000Z",
    "lastSeen": "2026-12-06T06:34:00.000Z",
-   "count": 13,
-   "sources": 13,
+   "count": 8,
+   "sources": 8,
    "topics": [
     "rates"
    ],
@@ -390,7 +396,7 @@
     "level": "watch",
     "label": "참고",
     "score": 29,
-    "spike": 0,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -410,8 +416,8 @@
    "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
    "firstSeen": "2026-12-05T15:27:00.000Z",
    "lastSeen": "2026-12-06T09:27:00.000Z",
-   "count": 7,
-   "sources": 7,
+   "count": 6,
+   "sources": 6,
    "topics": [
     "war",
     "politics",
@@ -438,17 +444,17 @@
      "at": "2026-12-06T02:18:00.000Z"
     },
     {
-     "title": "젠슨황이 흔든 美·中 무역 휴전…의회서 대중 반도체 봉쇄론 확산",
-     "link": "https://www.dt.co.kr/article/12099032?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-12-06T00:44:00.000Z"
+     "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209507",
+     "host": "tfmedia.co.kr",
+     "at": "2026-12-05T23:12:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 27,
-    "spike": 0.1,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -503,8 +509,65 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 25,
-    "spike": 0,
+    "score": 27,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "zsd518",
+   "title": "코스피 반등 탄력 시험대…젠슨 황 후폭풍·FOMC 주목[주간증시전망]",
+   "firstSeen": "2026-12-05T21:00:00.000Z",
+   "lastSeen": "2026-12-06T09:56:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미국증시 전망…브로드컴 실적, AI 금융위험 시험대",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16294938",
+     "host": "topstarnews.net",
+     "at": "2026-12-06T09:56:00.000Z"
+    },
+    {
+     "title": "[주간 증시 전망대] 코스피 5500선 회복 시험대…美 FOMC·브로드컴 실적...",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732836",
+     "host": "the-biz.co.kr",
+     "at": "2026-12-06T08:00:00.000Z"
+    },
+    {
+     "title": "[마켓 ING]반등 후 숨고르기 코스피, FOMC 주목",
+     "link": "https://view.asiae.co.kr/article/2026120615470146682",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-06T06:47:00.000Z"
+    },
+    {
+     "title": "코스피 반등 탄력 시험대…젠슨 황 후폭풍·FOMC 주목[주간증시전망]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01246406645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-06T00:26:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 23,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -550,6 +613,106 @@
      "link": "https://www.news1.kr/economy/idustry-trade/6375485",
      "host": "news1.kr",
      "at": "2026-12-05T22:05:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 21,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "lw3feg",
+   "title": "반도체 호황에도 엇갈리는 한국 경제 전망…내년 성장률 2.9~4.2%",
+   "firstSeen": "2026-12-06T00:18:00.000Z",
+   "lastSeen": "2026-12-06T02:53:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한은 4.1%·노무라 2.9%… 엇갈리는 내년 韓 성장률 전망",
+     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/06/TVQDPGHOCJFORFVJKAP4YAOUZ4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-06T02:53:00.000Z"
+    },
+    {
+     "title": "한은은 4.1%·노무라는 2.9%... 엇갈리는 2027년 韓 경제 전망",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889681",
+     "host": "getnews.co.kr",
+     "at": "2026-12-06T02:02:00.000Z"
+    },
+    {
+     "title": "반도체 호황에도 엇갈리는 한국 경제 전망…내년 성장률 2.9~4.2%",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317025",
+     "host": "straightnews.co.kr",
+     "at": "2026-12-06T01:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "1syhjxl",
+   "title": "반등한 코스피, 이번 주 넘어야 할 세 가지 고비",
+   "firstSeen": "2026-12-06T08:12:00.000Z",
+   "lastSeen": "2026-12-06T09:00:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[주末머니]단기 반등한 코스피, 추가 상승은 '금리'가 결정",
+     "link": "https://view.asiae.co.kr/article/2026120414224561708",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-06T09:00:00.000Z"
+    },
+    {
+     "title": "[주간증시전망]반등한 코스피, 연말 '산타랠리' 이어갈까",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=931443",
+     "host": "namdonews.com",
+     "at": "2026-12-06T08:38:00.000Z"
+    },
+    {
+     "title": "반등한 코스피, 이번 주 넘어야 할 세 가지 고비",
+     "link": "https://m.skyedaily.com/news_view.html?ID=315798",
+     "host": "m.skyedaily.com",
+     "at": "2026-12-06T08:12:00.000Z"
     }
    ],
    "assess": {
@@ -622,56 +785,6 @@
    }
   },
   {
-   "id": "1syhjxl",
-   "title": "반등한 코스피, 이번 주 넘어야 할 세 가지 고비",
-   "firstSeen": "2026-12-06T08:12:00.000Z",
-   "lastSeen": "2026-12-06T09:00:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[주末머니]단기 반등한 코스피, 추가 상승은 '금리'가 결정",
-     "link": "https://view.asiae.co.kr/article/2026120414224561708",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-06T09:00:00.000Z"
-    },
-    {
-     "title": "[주간증시전망]반등한 코스피, 연말 '산타랠리' 이어갈까",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=931443",
-     "host": "namdonews.com",
-     "at": "2026-12-06T08:38:00.000Z"
-    },
-    {
-     "title": "반등한 코스피, 이번 주 넘어야 할 세 가지 고비",
-     "link": "https://m.skyedaily.com/news_view.html?ID=315798",
-     "host": "m.skyedaily.com",
-     "at": "2026-12-06T08:12:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 18,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
    "id": "93hzyh",
    "title": "“V자 반등은 착각이었나”…코스피 5% 폭락, 공매도 잔고도 증가 [머니...",
    "firstSeen": "2026-12-05T21:10:00.000Z",
@@ -700,8 +813,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 17,
-    "spike": 0.2,
+    "score": 18,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -745,8 +858,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 17,
-    "spike": 0.2,
+    "score": 18,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -791,96 +904,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 17,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "bxo03e",
-   "title": "팔로알토 네트웍스, AI 암호 보안 위협에 14% 폭등…차세대 보안 매출도...",
-   "firstSeen": "2026-12-05T07:08:00.000Z",
-   "lastSeen": "2026-12-06T07:45:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[매일경제TV] AI 암호 해독 위협 … 급등한 보안주 옥석은",
-     "link": "https://www.mk.co.kr/article/12227179",
-     "host": "mk.co.kr",
-     "at": "2026-12-06T07:45:00.000Z"
-    },
-    {
-     "title": "팔로알토 네트웍스, AI 암호 보안 위협에 14% 폭등…차세대 보안 매출도...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850308",
-     "host": "jemin.com",
-     "at": "2026-12-06T02:18:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 17,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "l6crn1",
-   "title": "이더리움 13% 빠질 때 비트코인 23% '뚝'…탈중앙화의 역설",
-   "firstSeen": "2026-12-06T06:02:00.000Z",
-   "lastSeen": "2026-12-06T06:10:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[서학개미 레이더] 비트코인(BTC) 20% 빠질 때 팔로알토 27.85% 올랐다",
-     "link": "http://coinreaders.com/276374",
-     "host": "coinreaders.com",
-     "at": "2026-12-06T06:10:00.000Z"
-    },
-    {
-     "title": "이더리움 13% 빠질 때 비트코인 23% '뚝'…탈중앙화의 역설",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612061432190700137",
-     "host": "dnews.co.kr",
-     "at": "2026-12-06T06:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 17,
-    "spike": 0.2,
+    "score": 18,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
