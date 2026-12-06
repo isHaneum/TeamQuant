@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-06T05:47:45.617Z",
+ "updatedAt": "2026-12-06T06:20:45.579Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -121,11 +121,11 @@
  "spikes": {
   "war": -0.6,
   "politics": -0.1,
-  "rates": 0.1,
+  "rates": 0.3,
   "trade": 0.4,
   "fx": -0.2,
   "energy": -0.4,
-  "market": -0.1,
+  "market": 0.3,
   "credit": -0.1,
   "disaster": -0.1,
   "policy": -0.6
@@ -142,8 +142,8 @@
    "queries": 3
   },
   "rates": {
-   "rate": 2.7,
-   "saturated": 0,
+   "rate": 3,
+   "saturated": 1,
    "queries": 3
   },
   "trade": {
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 2.4,
+   "rate": 3,
    "saturated": 0,
    "queries": 3
   },
@@ -185,9 +185,9 @@
  "issues": [
   {
    "id": "uonf65",
-   "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
+   "title": "美 연준 추가 긴축 전망…3차례 추가 인상 관측도",
    "firstSeen": "2026-12-05T22:48:00.000Z",
-   "lastSeen": "2026-12-06T05:08:00.000Z",
+   "lastSeen": "2026-12-06T06:04:00.000Z",
    "count": 5,
    "sources": 5,
    "topics": [
@@ -197,6 +197,12 @@
     "rates"
    ],
    "links": [
+    {
+     "title": "고용 부진·증시 흔들려도…물가에 무게 둔 美 연준, 추가 인상 전망",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002211",
+     "host": "asiatoday.co.kr",
+     "at": "2026-12-06T06:04:00.000Z"
+    },
     {
      "title": "美 고용 정체에도 '금리 인상' 유력…내년 추가 긴축 기대는 후퇴",
      "link": "http://www.metroseoul.co.kr/article/20261206500198",
@@ -214,19 +220,13 @@
      "link": "https://news.bizwatch.co.kr/article/finance/2026/12/01/0052",
      "host": "news.bizwatch.co.kr",
      "at": "2026-12-06T02:00:00.000Z"
-    },
-    {
-     "title": "美 연준 추가 긴축 전망…3차례 추가 인상 관측도",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612060845242hN",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-05T23:46:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 50,
-    "spike": 0.1,
+    "score": 51,
+    "spike": 0.3,
     "news": true,
     "reaction": {
      "symbol": "^KS11",
@@ -266,8 +266,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 0,
+    "score": 39,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -367,12 +367,70 @@
    }
   },
   {
+   "id": "cpm9yj",
+   "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+   "firstSeen": "2026-12-05T15:27:00.000Z",
+   "lastSeen": "2026-12-06T06:04:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "젠슨 황 “기억 안 나” 138회에 의회 뿔났다⋯대중 강경론 부상",
+     "link": "https://www.etoday.co.kr/news/view/2657339",
+     "host": "etoday.co.kr",
+     "at": "2026-12-06T06:04:00.000Z"
+    },
+    {
+     "title": "젠슨 황 청문회 계기 美의회 '대중 강경론' 급부상",
+     "link": "https://www.imaeil.com/page/view/2026120612382735915",
+     "host": "imaeil.com",
+     "at": "2026-12-06T05:49:00.000Z"
+    },
+    {
+     "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…트럼프 입장 변화 주목",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027515",
+     "host": "m-i.kr",
+     "at": "2026-12-06T02:18:00.000Z"
+    },
+    {
+     "title": "젠슨황이 흔든 美·中 무역 휴전…의회서 대중 반도체 봉쇄론 확산",
+     "link": "https://www.dt.co.kr/article/12099032?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-06T00:44:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
    "id": "lw3feg",
-   "title": "내년 韓 성장률 전망 엇갈려…반도체 호황 내수 효과가 변수",
+   "title": "한은 4.1%·노무라 2.9%…반도체 호황 속 내년 성장 전망 엇갈려",
    "firstSeen": "2026-12-06T00:18:00.000Z",
    "lastSeen": "2026-12-06T04:04:00.000Z",
-   "count": 8,
-   "sources": 8,
+   "count": 7,
+   "sources": 7,
    "topics": [
     "rates"
    ],
@@ -407,65 +465,7 @@
     "level": "watch",
     "label": "참고",
     "score": 28,
-    "spike": 0.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "cpm9yj",
-   "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
-   "firstSeen": "2026-12-05T15:27:00.000Z",
-   "lastSeen": "2026-12-06T02:18:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…트럼프 입장 변화 주목",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027515",
-     "host": "m-i.kr",
-     "at": "2026-12-06T02:18:00.000Z"
-    },
-    {
-     "title": "젠슨황이 흔든 美·中 무역 휴전…의회서 대중 반도체 봉쇄론 확산",
-     "link": "https://www.dt.co.kr/article/12099032?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-12-06T00:44:00.000Z"
-    },
-    {
-     "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209507",
-     "host": "tfmedia.co.kr",
-     "at": "2026-12-05T23:12:00.000Z"
-    },
-    {
-     "title": "\"엔비디아에 미 의회 '대중 강경론' 부상\"…미중 무역 휴전 시험대",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879294&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-05T18:11:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 27,
-    "spike": 0.4,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -520,8 +520,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 25,
-    "spike": 0.1,
+    "score": 26,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -540,14 +540,20 @@
    "id": "tosz4c",
    "title": "\"와, 이건 노다지로구나\"…젠슨 황 청문회 보고 웃은 사람들 누구",
    "firstSeen": "2026-12-06T04:48:00.000Z",
-   "lastSeen": "2026-12-06T05:25:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "lastSeen": "2026-12-06T06:20:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
     "trade"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "\"이건 노다지\"…청문회 젠슨황의 '말말말' 주주 집단소송 무기됐다",
+     "link": "https://www.hankyung.com/article/2026120621337",
+     "host": "hankyung.com",
+     "at": "2026-12-06T06:20:00.000Z"
+    },
     {
      "title": "\"이건 노다지\"…젠슨 황 청문회에 美 소송 변호사들 주목",
      "link": "https://www.dailian.co.kr/news/view/1723684/?sc=Naver",
@@ -570,7 +576,7 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 21,
+    "score": 24,
     "spike": 0.4,
     "news": false,
     "reaction": {
@@ -590,14 +596,20 @@
    "id": "epn2q2",
    "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
    "firstSeen": "2026-12-06T00:02:00.000Z",
-   "lastSeen": "2026-12-06T04:16:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "lastSeen": "2026-12-06T05:58:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "미, 금리 인상 유력…올해 마지막 정례회의에 눈길",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290712.html",
+     "host": "hani.co.kr",
+     "at": "2026-12-06T05:58:00.000Z"
+    },
     {
      "title": "美 올해 마지막 금리 결정…中 수출·물가에 쏠린 눈",
      "link": "https://www.hankyung.com/article/202612062032i",
@@ -620,8 +632,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 19,
-    "spike": 0.1,
+    "score": 23,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -672,104 +684,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "93hzyh",
-   "title": "“V자 반등은 착각이었나”…코스피 5% 폭락, 공매도 잔고도 증가 [머니...",
-   "firstSeen": "2026-12-05T21:10:00.000Z",
-   "lastSeen": "2026-12-06T03:24:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피 반등 닷새간 공매도 잔고 1조↑…나스닥 급락에 긴장",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026120612230441266",
-     "host": "busan.com",
-     "at": "2026-12-06T03:24:00.000Z"
-    },
-    {
-     "title": "코스피 5000선 회복에도…공매도 잔고 1.6조 불어 '22조' 돌파",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897428",
-     "host": "newsis.com",
-     "at": "2026-12-06T02:20:00.000Z"
-    },
-    {
-     "title": "“V자 반등은 착각이었나”…코스피 5% 폭락, 공매도 잔고도 증가 [머니...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261206027379306",
-     "host": "ekn.kr",
-     "at": "2026-12-06T00:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 18,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "q6k4mj",
-   "title": "中 반도체 밀반입 인정한 젠슨 황 … 청문회 증언 주주 집단소송 '부메...",
-   "firstSeen": "2026-12-06T00:00:00.000Z",
-   "lastSeen": "2026-12-06T03:24:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "'청문회는 노다지'…젠슨 황 증언, 美 주주소송 '무기' 된다",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888271",
-     "host": "gokorea.kr",
-     "at": "2026-12-06T03:24:00.000Z"
-    },
-    {
-     "title": "中 반도체 밀반입 인정한 젠슨 황 … 청문회 증언 주주 집단소송 '부메...",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/06/2026120650047.html",
-     "host": "newdaily.co.kr",
-     "at": "2026-12-06T03:18:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 18,
-    "spike": 0.4,
+    "score": 20,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -856,8 +772,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 16,
-    "spike": 0.1,
+    "score": 17,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -873,36 +789,124 @@
    }
   },
   {
-   "id": "1nhtksf",
-   "title": "유가 19% 빠져도 금리 올린다…세계 중앙은행 '인상 막차'",
-   "firstSeen": "2026-12-06T00:38:00.000Z",
-   "lastSeen": "2026-12-06T04:38:00.000Z",
+   "id": "93hzyh",
+   "title": "“V자 반등은 착각이었나”…코스피 5% 폭락, 공매도 잔고도 증가 [머니...",
+   "firstSeen": "2026-12-05T21:10:00.000Z",
+   "lastSeen": "2026-12-06T03:24:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
-    "rates",
-    "energy"
+    "market",
+    "policy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "미국 연준·캐나다 중앙은행, 연말 금리 인상 전망…글로벌 금융시장 긴...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850324",
-     "host": "jemin.com",
-     "at": "2026-12-06T04:38:00.000Z"
+     "title": "코스피 반등 닷새간 공매도 잔고 1조↑…나스닥 급락에 긴장",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026120612230441266",
+     "host": "busan.com",
+     "at": "2026-12-06T03:24:00.000Z"
     },
     {
-     "title": "유가 19% 빠져도 금리 올린다…세계 중앙은행 '인상 막차'",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01269366645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-06T00:38:00.000Z"
+     "title": "“V자 반등은 착각이었나”…코스피 5% 폭락, 공매도 잔고도 증가 [머니...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261206027379306",
+     "host": "ekn.kr",
+     "at": "2026-12-06T00:30:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 16,
-    "spike": 0.1,
+    "score": 17,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "11m5l3m",
+   "title": "한은은 4.1%로 높였지만...글로벌 IB 성장률 전망은 '극과 극'",
+   "firstSeen": "2026-12-06T00:54:00.000Z",
+   "lastSeen": "2026-12-06T02:54:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "내년 韓 성장률 전망 2.9~4.2%…글로벌 IB 시각차 뚜렷",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091747",
+     "host": "shinailbo.co.kr",
+     "at": "2026-12-06T02:54:00.000Z"
+    },
+    {
+     "title": "한은은 4.1%로 높였지만...글로벌 IB 성장률 전망은 '극과 극'",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=230839",
+     "host": "youthdaily.co.kr",
+     "at": "2026-12-06T00:54:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 17,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "1ncseg9",
+   "title": "증시 호황에 '금융자산 10억' 부자 54만 명…처음으로 국민 1% 넘었다",
+   "firstSeen": "2026-12-06T05:14:00.000Z",
+   "lastSeen": "2026-12-06T05:40:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "금융자산 10억 이상 부자, 처음으로 인구 1% 넘었다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261206/135149407/1",
+     "host": "donga.com",
+     "at": "2026-12-06T05:40:00.000Z"
+    },
+    {
+     "title": "증시 호황에 '금융자산 10억' 부자 54만 명…처음으로 국민 1% 넘었다",
+     "link": "https://www.hankookilbo.com/news/article/A2026120612550002648?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-06T05:14:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 17,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
