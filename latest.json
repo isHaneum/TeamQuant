@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-06T00:35:28.546Z",
+ "updatedAt": "2026-12-06T00:55:36.869Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,30 +119,30 @@
   }
  ],
  "spikes": {
-  "war": -0.1,
-  "politics": -0.2,
-  "rates": 0.1,
+  "war": 0.1,
+  "politics": 0,
+  "rates": 0.2,
   "trade": 0.5,
   "fx": -0.2,
   "energy": -0.4,
   "market": 0.6,
   "credit": -0.1,
   "disaster": -0.1,
-  "policy": -0.4
+  "policy": -0.6
  },
  "rates": {
   "war": {
-   "rate": 0.6,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.8,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.8,
+   "rate": 2.9,
    "saturated": 1,
    "queries": 3
   },
@@ -177,7 +177,7 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0.3,
+   "rate": 0,
    "saturated": 0,
    "queries": 1
   }
@@ -226,6 +226,48 @@
    }
   },
   {
+   "id": "7jbcda",
+   "title": "호르무즈 해협 유조선 또 화재…이란, 선박 5척 폭발 주장에 해상 긴장...",
+   "firstSeen": "2026-12-06T00:46:00.000Z",
+   "lastSeen": "2026-12-06T00:46:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "disaster"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "호르무즈 해협 유조선 또 화재…이란, 선박 5척 폭발 주장에 해상 긴장...",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002082",
+     "host": "asiatoday.co.kr",
+     "at": "2026-12-06T00:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
    "id": "1xb89cy",
    "title": "미 공군 F-16 호르무즈 해협 추락…조종사 무인정이 구조",
    "firstSeen": "2026-12-05T02:31:00.000Z",
@@ -250,7 +292,7 @@
     "level": "watch",
     "label": "참고",
     "score": 33,
-    "spike": 0,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -270,14 +312,20 @@
    "id": "wwacje",
    "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
    "firstSeen": "2026-12-04T13:24:00.000Z",
-   "lastSeen": "2026-12-05T23:46:00.000Z",
-   "count": 9,
-   "sources": 8,
+   "lastSeen": "2026-12-06T00:49:00.000Z",
+   "count": 10,
+   "sources": 9,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속",
+     "link": "https://www.news1.kr/world/international-economy/6377348",
+     "host": "news1.kr",
+     "at": "2026-12-06T00:49:00.000Z"
+    },
     {
      "title": "美 연준 추가 긴축 전망…3차례 추가 인상 관측도",
      "link": "http://www.yonhapnewstv.co.kr/news/MYH202612060845242hN",
@@ -295,19 +343,13 @@
      "link": "https://imnews.imbc.com/news/2026/world/article/6871247_36925.html",
      "host": "imnews.imbc.com",
      "at": "2026-12-05T21:21:00.000Z"
-    },
-    {
-     "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
-     "link": "https://www.koreatimes.com/article/11634105?utm_source=naver",
-     "host": "koreatimes.com",
-     "at": "2026-12-05T21:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
-    "spike": 0.1,
+    "score": 31,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -383,15 +425,21 @@
    "id": "1tn9pan",
    "title": "브로드컴 실적, AI 반도체 분수령",
    "firstSeen": "2026-12-05T10:22:00.000Z",
-   "lastSeen": "2026-12-06T00:34:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "lastSeen": "2026-12-06T00:55:00.000Z",
+   "count": 5,
+   "sources": 5,
    "topics": [
     "rates",
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "美 올해 마지막 FOMC에 브로드컴 실적까지…연말 증시 분수령 [한동훈의...",
+     "link": "https://www.sedaily.com/article/20123185?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-06T00:55:00.000Z"
+    },
     {
      "title": "[이번주 증시 전망]美 FOMC·반도체 실적에 촉각",
      "link": "http://www.kjdaily.com/article.php?aid=1796517130694538276",
@@ -409,12 +457,62 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=850280",
      "host": "jemin.com",
      "at": "2026-12-05T22:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 0.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "1svw9fw",
+   "title": "국내 증시 외면한 개미…하반기 美 주식·채권 역대 최대 33조원 순매수",
+   "firstSeen": "2026-12-05T23:50:00.000Z",
+   "lastSeen": "2026-12-06T00:41:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "“국장 떠나 미장으로”…서학개미, 美 주식·채권 33조원 역대최대 쇼...",
+     "link": "https://www.dt.co.kr/article/12099031?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-06T00:41:00.000Z"
     },
     {
-     "title": "브로드컴 실적, AI 반도체 분수령",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96664",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-05T15:02:00.000Z"
+     "title": "국장에 지친 개미들 하반기 美 주식·채권 역대 최대 순매수",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/06/AG73MKHBMRFA5EFRCUKTQGIXMI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-06T00:34:00.000Z"
+    },
+    {
+     "title": "코스피 급락에 美 자산으로…개인투자자 33조원 순매수",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612060008",
+     "host": "sentv.co.kr",
+     "at": "2026-12-06T00:32:00.000Z"
+    },
+    {
+     "title": "국내 증시 외면한 개미…하반기 美 주식·채권 역대 최대 33조원 순매수",
+     "link": "https://www.etoday.co.kr/news/view/2657268",
+     "host": "etoday.co.kr",
+     "at": "2026-12-05T23:50:00.000Z"
     }
    ],
    "assess": {
@@ -422,6 +520,64 @@
     "label": "참고",
     "score": 26,
     "spike": 0.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "cpm9yj",
+   "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+   "firstSeen": "2026-12-05T15:27:00.000Z",
+   "lastSeen": "2026-12-06T00:44:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "젠슨황이 흔든 美·中 무역 휴전…의회서 대중 반도체 봉쇄론 확산",
+     "link": "https://www.dt.co.kr/article/12099032?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-06T00:44:00.000Z"
+    },
+    {
+     "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209507",
+     "host": "tfmedia.co.kr",
+     "at": "2026-12-05T23:12:00.000Z"
+    },
+    {
+     "title": "\"엔비디아에 미 의회 '대중 강경론' 부상\"…미중 무역 휴전 시험대",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879294&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-05T18:11:00.000Z"
+    },
+    {
+     "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+     "link": "https://www.yna.co.kr/view/AKR20261206000400071?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-05T15:27:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 25,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -466,56 +622,6 @@
      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436346",
      "host": "dailysportshankook.co.kr",
      "at": "2026-12-05T14:44:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 23,
-    "spike": 0.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "1svw9fw",
-   "title": "국내 증시 외면한 개미…하반기 美 주식·채권 역대 최대 33조원 순매수",
-   "firstSeen": "2026-12-05T23:50:00.000Z",
-   "lastSeen": "2026-12-06T00:34:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "국장에 지친 개미들 하반기 美 주식·채권 역대 최대 순매수",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/06/AG73MKHBMRFA5EFRCUKTQGIXMI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "host": "chosun.com",
-     "at": "2026-12-06T00:34:00.000Z"
-    },
-    {
-     "title": "코스피 급락에 美 자산으로…개인투자자 33조원 순매수",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612060008",
-     "host": "sentv.co.kr",
-     "at": "2026-12-06T00:32:00.000Z"
-    },
-    {
-     "title": "국내 증시 외면한 개미…하반기 美 주식·채권 역대 최대 33조원 순매수",
-     "link": "https://www.etoday.co.kr/news/view/2657268",
-     "host": "etoday.co.kr",
-     "at": "2026-12-05T23:50:00.000Z"
     }
    ],
    "assess": {
@@ -589,36 +695,34 @@
    }
   },
   {
-   "id": "cpm9yj",
-   "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
-   "firstSeen": "2026-12-05T15:27:00.000Z",
-   "lastSeen": "2026-12-05T23:12:00.000Z",
+   "id": "q6k4mj",
+   "title": "\"젠슨 황 청문회는 노다지\"…美 주주 집단소송 변호인단 '쾌재'",
+   "firstSeen": "2026-12-06T00:00:00.000Z",
+   "lastSeen": "2026-12-06T00:46:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
-    "war",
-    "politics",
     "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209507",
-     "host": "tfmedia.co.kr",
-     "at": "2026-12-05T23:12:00.000Z"
+     "title": "\"젠슨 황 청문회는 노다지\"…집단소송에 불리한 증언 '우수수'",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01282486645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-06T00:46:00.000Z"
     },
     {
-     "title": "\"엔비디아에 미 의회 '대중 강경론' 부상\"…미중 무역 휴전 시험대",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879294&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-05T18:11:00.000Z"
+     "title": "엔비디아 시총 2600조원 증발에 줄소송…美 변호인단 “젠슨 황 청문회...",
+     "link": "https://www.joongang.co.kr/article/25484942",
+     "host": "joongang.co.kr",
+     "at": "2026-12-06T00:41:00.000Z"
     },
     {
-     "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
-     "link": "https://www.yna.co.kr/view/AKR20261206000400071?input=1195m",
+     "title": "\"젠슨 황 청문회는 노다지\"…美 주주 집단소송 변호인단 '쾌재'",
+     "link": "https://www.yna.co.kr/view/AKR20261206013100091?input=1195m",
      "host": "yna.co.kr",
-     "at": "2026-12-05T15:27:00.000Z"
+     "at": "2026-12-06T00:00:00.000Z"
     }
    ],
    "assess": {
@@ -731,29 +835,28 @@
    }
   },
   {
-   "id": "93hzyh",
-   "title": "‘오천피’ 탈환에도 하락 경계…공매도 잔고 5일 새 1조원 증가",
-   "firstSeen": "2026-12-05T21:10:00.000Z",
-   "lastSeen": "2026-12-06T00:30:00.000Z",
+   "id": "12zlz3v",
+   "title": "엔비디아 내부통제 결함에 SOXL 20% 폭락…월요일 코스피 5200선 '시험대...",
+   "firstSeen": "2026-12-05T00:33:00.000Z",
+   "lastSeen": "2026-12-06T00:22:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
-    "market",
-    "policy"
+    "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "“V자 반등은 착각이었나”…코스피 5% 폭락, 공매도 잔고도 증가 [머니...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261206027379306",
-     "host": "ekn.kr",
-     "at": "2026-12-06T00:30:00.000Z"
+     "title": "젠슨 황, “기억 안 난다·모른다” 260회…엔비디아, 내부통제 결함·백...",
+     "link": "https://www.etnews.com/20261206000008",
+     "host": "etnews.com",
+     "at": "2026-12-06T00:22:00.000Z"
     },
     {
-     "title": "‘오천피’ 탈환에도 하락 경계…공매도 잔고 5일 새 1조원 증가",
-     "link": "https://www.etoday.co.kr/news/view/2657273",
-     "host": "etoday.co.kr",
-     "at": "2026-12-06T00:02:00.000Z"
+     "title": "엔비디아 내부통제 결함에 SOXL 20% 폭락…월요일 코스피 5200선 '시험대...",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=356548",
+     "host": "greened.kr",
+     "at": "2026-12-05T10:01:00.000Z"
     }
    ],
    "assess": {
@@ -776,102 +879,12 @@
    }
   },
   {
-   "id": "1315lys",
-   "title": "젠슨 황 \"앨리스 황에 내가 먼저 접근\"…하원서 '모른다·기억 안 난다'...",
-   "firstSeen": "2026-12-05T05:16:00.000Z",
-   "lastSeen": "2026-12-06T00:22:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "젠슨 황, “기억 안 난다·모른다” 260회…엔비디아, 내부통제 결함·백...",
-     "link": "https://www.etnews.com/20261206000008",
-     "host": "etnews.com",
-     "at": "2026-12-06T00:22:00.000Z"
-    },
-    {
-     "title": "젠슨 황 의회 조사 녹취록 공개...\"모른다·기억 안 난다\" 260회",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218145",
-     "host": "aitimes.com",
-     "at": "2026-12-05T22:38:00.000Z"
-    },
-    {
-     "title": "젠슨 황 \"앨리스 황에 내가 먼저 접근\"…하원서 '모른다·기억 안 난다'...",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002031",
-     "host": "asiatoday.co.kr",
-     "at": "2026-12-05T22:16:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 18,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "u2c2go",
-   "title": "유가 뛰자 브라질 원유 수출 127% 급등…11월 무역 흑자 10조 원 규모 넘...",
-   "firstSeen": "2026-12-05T00:44:00.000Z",
-   "lastSeen": "2026-12-05T00:44:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "trade",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "유가 뛰자 브라질 원유 수출 127% 급등…11월 무역 흑자 10조 원 규모 넘...",
-     "link": "https://www.g-enews.com/view.php?ud=20261205093630882fda4f5ab74_1",
-     "host": "g-enews.com",
-     "at": "2026-12-05T00:44:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 17,
-    "spike": 0.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "ngbdyj",
-   "title": "비트코인 급락에도 달러-원 연저점…'달러 현금화'가 변수",
-   "firstSeen": "2026-12-05T01:14:00.000Z",
-   "lastSeen": "2026-12-05T01:14:00.000Z",
-   "count": 1,
-   "sources": 1,
+   "id": "1xy2fwn",
+   "title": "삼성전자, 美 데이터센터 냉각업체 19조8천억원에 인수 추진",
+   "firstSeen": "2026-12-04T22:16:00.000Z",
+   "lastSeen": "2026-12-05T23:10:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
     "fx",
     "market"
@@ -879,16 +892,22 @@
    "critical": [],
    "links": [
     {
-     "title": "비트코인 급락에도 달러-원 연저점…'달러 현금화'가 변수",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448182",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-05T01:14:00.000Z"
+     "title": "삼성전자, 미 AI 냉각업체 인수 막바지…성사 땐 한국 기업 해외 M&A 최대",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002039",
+     "host": "asiatoday.co.kr",
+     "at": "2026-12-05T23:10:00.000Z"
+    },
+    {
+     "title": "삼성전자, 美 데이터센터 냉각업체 19조8천억원에 인수 추진",
+     "link": "http://www.kjdaily.com/article.php?aid=1796484873694525276",
+     "host": "kjdaily.com",
+     "at": "2026-12-05T15:36:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 17,
+    "score": 20,
     "spike": 0.6,
     "news": false,
     "reaction": {
