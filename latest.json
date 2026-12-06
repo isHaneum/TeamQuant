@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-06T01:47:34.976Z",
+ "updatedAt": "2026-12-06T02:18:56.696Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,30 +119,30 @@
   }
  ],
  "spikes": {
-  "war": 0.2,
-  "politics": -0.2,
-  "rates": 0.7,
+  "war": 0.1,
+  "politics": 0,
+  "rates": 0.8,
   "trade": 0.5,
   "fx": -0.2,
   "energy": -0.6,
-  "market": 0.6,
+  "market": 0.4,
   "credit": -0.1,
   "disaster": -0.1,
   "policy": -0.6
  },
  "rates": {
   "war": {
-   "rate": 0.8,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.8,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.8,
+   "rate": 4,
    "saturated": 1,
    "queries": 3
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 3.4,
+   "rate": 3.1,
    "saturated": 1,
    "queries": 3
   },
@@ -183,6 +183,53 @@
   }
  },
  "issues": [
+  {
+   "id": "amu5c8",
+   "title": "[금융 직썰] 연준 긴축 시계 더 길어지나…한은, 금리·시장 조달비용 ...",
+   "firstSeen": "2026-12-05T21:00:00.000Z",
+   "lastSeen": "2026-12-06T02:00:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까",
+     "link": "https://news.bizwatch.co.kr/article/finance/2026/12/01/0052",
+     "host": "news.bizwatch.co.kr",
+     "at": "2026-12-06T02:00:00.000Z"
+    },
+    {
+     "title": "[금융 직썰] 연준 긴축 시계 더 길어지나…한은, 금리·시장 조달비용 ...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=155800",
+     "host": "ziksir.com",
+     "at": "2026-12-05T21:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 46,
+    "spike": 0.8,
+    "news": true,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "코스피 −5.01%"
+    ]
+   }
+  },
   {
    "id": "gemsrt",
    "title": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]",
@@ -208,8 +255,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 0.6,
+    "score": 40,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -249,8 +296,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 0.6,
+    "score": 40,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -262,48 +309,6 @@
     },
     "why": [
      "큰 사건 단어 '사이드카'",
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "7jbcda",
-   "title": "호르무즈 해협 유조선 또 화재…이란, 선박 5척 폭발 주장에 해상 긴장...",
-   "firstSeen": "2026-12-06T00:46:00.000Z",
-   "lastSeen": "2026-12-06T00:46:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "disaster"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "호르무즈 해협 유조선 또 화재…이란, 선박 5척 폭발 주장에 해상 긴장...",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002082",
-     "host": "asiatoday.co.kr",
-     "at": "2026-12-06T00:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
      "코스피 −5.01%"
     ]
    }
@@ -332,8 +337,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 34,
-    "spike": 0.2,
+    "score": 33,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -350,12 +355,12 @@
    }
   },
   {
-   "id": "1vpbzkn",
-   "title": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도",
-   "firstSeen": "2026-12-04T09:46:00.000Z",
+   "id": "wwacje",
+   "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
+   "firstSeen": "2026-12-04T13:24:00.000Z",
    "lastSeen": "2026-12-06T00:49:00.000Z",
-   "count": 8,
-   "sources": 8,
+   "count": 6,
+   "sources": 6,
    "topics": [
     "rates"
    ],
@@ -389,8 +394,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 0.7,
+    "score": 31,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -409,9 +414,9 @@
    "id": "cpm9yj",
    "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
    "firstSeen": "2026-12-05T15:27:00.000Z",
-   "lastSeen": "2026-12-06T01:01:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "lastSeen": "2026-12-06T02:18:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
     "war",
     "politics",
@@ -419,6 +424,18 @@
    ],
    "critical": [],
    "links": [
+    {
+     "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…트럼프 입장 변화 주목",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2027515",
+     "host": "m-i.kr",
+     "at": "2026-12-06T02:18:00.000Z"
+    },
+    {
+     "title": "엔비디아 사태에 美의회 '대중 강경론' 부상",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261206111648sXW",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-06T02:17:00.000Z"
+    },
     {
      "title": "미 의회 대중 강경론 확산...백악관, 젠슨 황에 발언 지침",
      "link": "https://www.ytn.co.kr/_ln/0104_202612061001593650",
@@ -430,18 +447,62 @@
      "link": "https://www.dt.co.kr/article/12099032?ref=naver",
      "host": "dt.co.kr",
      "at": "2026-12-06T00:44:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "gqze1j",
+   "title": "엔비디아, 대만발 AI 반도체 공급망 재조사…중국 우회 수출 의혹에 공...",
+   "firstSeen": "2026-12-05T23:20:00.000Z",
+   "lastSeen": "2026-12-06T02:16:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "중국 다리형 로봇 수출통제, 글로벌 로봇 공급망 재편 변수로 부상",
+     "link": "https://kidd.co.kr/news/248390",
+     "host": "kidd.co.kr",
+     "at": "2026-12-06T02:16:00.000Z"
     },
     {
-     "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209507",
-     "host": "tfmedia.co.kr",
-     "at": "2026-12-05T23:12:00.000Z"
+     "title": "韓 반도체 수출 20.7%, 베트남 등 아세안 3국과 인도로",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002700",
+     "host": "it.chosun.com",
+     "at": "2026-12-06T01:52:00.000Z"
     },
     {
-     "title": "\"엔비디아에 미 의회 '대중 강경론' 부상\"…미중 무역 휴전 시험대",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879294&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-05T18:11:00.000Z"
+     "title": "韓 반도체 수출 14% 베트남…아세안 공급망 거점으로 부상",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/06/5ICAAYCTXREEJPJ6DNEZQDQQUM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-06T01:22:00.000Z"
+    },
+    {
+     "title": "반도체 공급망 재편 속 베트남 부상…韓 수출 비중 14% 넘어",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612060017",
+     "host": "sentv.co.kr",
+     "at": "2026-12-06T01:20:00.000Z"
     }
    ],
    "assess": {
@@ -449,6 +510,118 @@
     "label": "참고",
     "score": 28,
     "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "q6k4mj",
+   "title": "\"젠슨 황 청문회는 노다지\"…美 주주 집단소송 변호인들 '쾌재'",
+   "firstSeen": "2026-12-06T00:00:00.000Z",
+   "lastSeen": "2026-12-06T02:10:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "젠슨 황 청문회 증언이 부메랑으로… 엔비디아, 주주 집단소송 직면",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002701",
+     "host": "it.chosun.com",
+     "at": "2026-12-06T02:10:00.000Z"
+    },
+    {
+     "title": "\"젠슨 황 청문회는 노다지\"…미 주주 집단소송 변호인단 '쾌재'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879626&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-06T01:50:00.000Z"
+    },
+    {
+     "title": "“청문회 발언이 부메랑 됐다”…엔비디아 겨냥 주주 소송 불씨",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581182&class=17&grp=",
+     "host": "joseilbo.com",
+     "at": "2026-12-06T01:49:00.000Z"
+    },
+    {
+     "title": "젠슨 황의 청문회 증언, 엔비디아에 부메랑 되나… 美 주주 집단소송 확...",
+     "link": "https://biz.chosun.com/international/international_general/2026/12/06/RVBSRLDOFFBVLNUZKVCECNFMA4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-06T01:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "a8wqi8",
+   "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+   "firstSeen": "2026-12-04T23:04:00.000Z",
+   "lastSeen": "2026-12-06T02:02:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한은은 4.1%·노무라는 2.9%... 엇갈리는 2027년 韓 경제 전망",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889681",
+     "host": "getnews.co.kr",
+     "at": "2026-12-06T02:02:00.000Z"
+    },
+    {
+     "title": "반도체 호황에도 엇갈리는 한국 경제 전망…내년 성장률 2.9~4.2%",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317025",
+     "host": "straightnews.co.kr",
+     "at": "2026-12-06T01:40:00.000Z"
+    },
+    {
+     "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351027?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-06T01:07:00.000Z"
+    },
+    {
+     "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+     "link": "https://www.yna.co.kr/view/AKR20261205040600002?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-05T21:11:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -504,7 +677,7 @@
     "level": "watch",
     "label": "참고",
     "score": 27,
-    "spike": 0.7,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -560,7 +733,7 @@
     "level": "watch",
     "label": "참고",
     "score": 27,
-    "spike": 0.7,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -577,11 +750,11 @@
   },
   {
    "id": "1a0sd5z",
-   "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합",
+   "title": "‘황 리스크’에도 美 S&P 500 주간 보합…AI주는 급락",
    "firstSeen": "2026-12-05T02:16:00.000Z",
    "lastSeen": "2026-12-05T15:46:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "count": 3,
+   "sources": 3,
    "topics": [
     "market"
    ],
@@ -604,169 +777,13 @@
      "link": "https://www.dt.co.kr/article/12098979?ref=naver",
      "host": "dt.co.kr",
      "at": "2026-12-05T02:37:00.000Z"
-    },
-    {
-     "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합",
-     "link": "https://www.yna.co.kr/view/AKR20261205028700009?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-05T02:16:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 26,
-    "spike": 0.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "12aji14",
-   "title": "경상수지 흑자 신기록 이어질까… 美 연준 금리 인상도 주목",
-   "firstSeen": "2026-12-05T00:24:00.000Z",
-   "lastSeen": "2026-12-06T01:06:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[이번주 경제]경상수지 또 신기록 세우나…성장률·美 금리도 주목",
-     "link": "https://www.news1.kr/economy/trend/6377395",
-     "host": "news1.kr",
-     "at": "2026-12-06T01:06:00.000Z"
-    },
-    {
-     "title": "[N위크] 경상수지 흑자 신기록 이어갈까…美연준 또 금리 오를까",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209498",
-     "host": "tfmedia.co.kr",
-     "at": "2026-12-05T10:14:00.000Z"
-    },
-    {
-     "title": "경상수지 흑자 신기록 이어질까… 美 연준 금리 인상도 주목",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3454893",
-     "host": "newscj.com",
-     "at": "2026-12-05T02:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 0.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "a8wqi8",
-   "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
-   "firstSeen": "2026-12-04T23:04:00.000Z",
-   "lastSeen": "2026-12-06T01:40:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "반도체 호황에도 엇갈리는 한국 경제 전망…내년 성장률 2.9~4.2%",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317025",
-     "host": "straightnews.co.kr",
-     "at": "2026-12-06T01:40:00.000Z"
-    },
-    {
-     "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
-     "link": "https://biz.sbs.co.kr/article_hub/20000351027?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-06T01:07:00.000Z"
-    },
-    {
-     "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
-     "link": "https://www.yna.co.kr/view/AKR20261205040600002?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-05T21:11:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 0.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "12zlz3v",
-   "title": "엔비디아 내부통제 결함에 SOXL 20% 폭락…월요일 코스피 5200선 '시험대...",
-   "firstSeen": "2026-12-05T00:33:00.000Z",
-   "lastSeen": "2026-12-06T01:42:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "엔비디아, 젠슨황 파장에 분기보고서 제출 연기",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002699",
-     "host": "it.chosun.com",
-     "at": "2026-12-06T01:42:00.000Z"
-    },
-    {
-     "title": "엔비디아, 젠슨 황 논란에 분기보고서 제출 연기…“내부통제 중대 결함...",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/06/FCBS5L6A3JA4TEFXG4L32J6JFE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-06T00:58:00.000Z"
-    },
-    {
-     "title": "엔비디아 내부통제 결함에 SOXL 20% 폭락…월요일 코스피 5200선 '시험대...",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356548",
-     "host": "greened.kr",
-     "at": "2026-12-05T10:01:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 23,
-    "spike": 0.6,
+    "score": 21,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -816,8 +833,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 23,
-    "spike": 0.6,
+    "score": 21,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -833,91 +850,80 @@
    }
   },
   {
-   "id": "q6k4mj",
-   "title": "\"젠슨 황 청문회는 노다지\"…집단소송에 불리한 증언 '우수수'",
-   "firstSeen": "2026-12-06T00:00:00.000Z",
-   "lastSeen": "2026-12-06T01:46:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "b1nwdz",
+   "title": "[N위크] 경상수지 흑자 신기록 이어갈까…美연준 또 금리 오를까",
+   "firstSeen": "2026-12-04T22:57:00.000Z",
+   "lastSeen": "2026-12-06T01:06:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
-    "trade"
+    "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "젠슨 황의 청문회 증언, 엔비디아에 부메랑 되나… 美 주주 집단소송 확...",
-     "link": "https://biz.chosun.com/international/international_general/2026/12/06/RVBSRLDOFFBVLNUZKVCECNFMA4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-06T01:46:00.000Z"
+     "title": "[이번주 경제]경상수지 또 신기록 세우나…성장률·美 금리도 주목",
+     "link": "https://www.news1.kr/economy/trend/6377395",
+     "host": "news1.kr",
+     "at": "2026-12-06T01:06:00.000Z"
     },
     {
-     "title": "\"젠슨 황 청문회는 노다지\"…美 주주 집단소송 변호인들 '쾌재'",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090361",
-     "host": "jnilbo.com",
-     "at": "2026-12-06T01:21:00.000Z"
+     "title": "[N위크] 경상수지 흑자 신기록 이어갈까…美연준 또 금리 오를까",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209498",
+     "host": "tfmedia.co.kr",
+     "at": "2026-12-05T10:14:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 21,
+    "spike": 0.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.01,
+     "unit": "%",
+     "z": -1.6,
+     "date": "2026-12-04"
     },
+    "why": [
+     "코스피 −5.01%"
+    ]
+   }
+  },
+  {
+   "id": "1h0yzx1",
+   "title": "5700선 넘보던 코스피, 하루 만에 5200선…美 반도체 급락에 반등 시험대...",
+   "firstSeen": "2026-12-05T00:01:00.000Z",
+   "lastSeen": "2026-12-06T00:26:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "market"
+   ],
+   "critical": [],
+   "links": [
     {
-     "title": "\"젠슨 황 청문회는 노다지\"…집단소송에 불리한 증언 '우수수'",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01282486645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "title": "코스피 반등 탄력 시험대…젠슨 황 후폭풍·FOMC 주목[주간증시전망]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01246406645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "host": "edaily.co.kr",
-     "at": "2026-12-06T00:46:00.000Z"
+     "at": "2026-12-06T00:26:00.000Z"
+    },
+    {
+     "title": "5700선 넘보던 코스피, 하루 만에 5200선…美 반도체 급락에 반등 시험대...",
+     "link": "https://www.sedaily.com/article/20123158?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-05T22:01:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.01,
-     "unit": "%",
-     "z": -1.6,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "코스피 −5.01%"
-    ]
-   }
-  },
-  {
-   "id": "gqze1j",
-   "title": "엔비디아, 대만발 AI 반도체 공급망 재조사…중국 우회 수출 의혹에 공...",
-   "firstSeen": "2026-12-05T23:20:00.000Z",
-   "lastSeen": "2026-12-06T01:22:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "韓 반도체 수출 14% 베트남…아세안 공급망 거점으로 부상",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/06/5ICAAYCTXREEJPJ6DNEZQDQQUM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-06T01:22:00.000Z"
-    },
-    {
-     "title": "반도체 공급망 재편 속 베트남 부상…韓 수출 비중 14% 넘어",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612060017",
-     "host": "sentv.co.kr",
-     "at": "2026-12-06T01:20:00.000Z"
-    },
-    {
-     "title": "엔비디아, 대만발 AI 반도체 공급망 재조사…중국 우회 수출 의혹에 공...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850301",
-     "host": "jemin.com",
-     "at": "2026-12-06T01:08:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 22,
-    "spike": 0.5,
+    "score": 21,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -934,6 +940,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-06T02:18:56.696Z",
+   "id": "amu5c8",
+   "level": "caution",
+   "title": "[금융 직썰] 연준 긴축 시계 더 길어지나…한은, 금리·시장 조달비용 ...",
+   "why": [
+    "큰 사건 단어 '빅스텝'",
+    "코스피 −5.01%"
+   ],
+   "link": "https://news.bizwatch.co.kr/article/finance/2026/12/01/0052",
+   "delivered": false
+  },
   {
    "at": "2026-12-05T23:26:52.953Z",
    "id": "gemsrt",
@@ -1160,18 +1178,6 @@
     "코스피 −5.01%"
    ],
    "link": "https://www.seoulfn.com/news/articleView.html?idxno=644996",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-04T07:30:09.549Z",
-   "id": "n2uyu5",
-   "level": "caution",
-   "title": "[정진황 칼럼] 집권세력이 냉정히 돌아봐야 할 내란 2년",
-   "why": [
-    "큰 사건 단어 '계엄'",
-    "금 −2.85%"
-   ],
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730111&ref=A",
    "delivered": false
   }
  ],
