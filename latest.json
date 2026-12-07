@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-07T04:33:03.448Z",
+ "updatedAt": "2026-12-07T04:47:20.357Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,12 +10,11 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 5225.2,
-   "change": -0.31,
-   "z": -0.1,
+   "last": 5234.81982421875,
+   "change": -0.13,
+   "z": 0,
    "sd": 3.198596136643012,
-   "source": "네이버 현재가",
-   "live": true,
+   "source": "Yahoo",
    "checked": true
   },
   {
@@ -24,9 +23,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 708.989990234375,
-   "change": -0.34,
-   "z": -0.1,
+   "last": 707.9500122070312,
+   "change": -0.48,
+   "z": -0.2,
    "sd": 3.191673061151822,
    "source": "Yahoo",
    "checked": true
@@ -63,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 1314.1800537109375,
-   "change": -0.17,
-   "z": -0.3,
+   "last": 1314.4300537109375,
+   "change": -0.15,
+   "z": -0.2,
    "sd": 0.6217043434335678,
    "source": "Yahoo"
   },
@@ -75,9 +74,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-06",
-   "last": 84.4000015258789,
-   "change": 1.5,
-   "z": 0.5,
+   "last": 84.44000244140625,
+   "change": 1.55,
+   "z": 0.6,
    "sd": 2.7867819356496155,
    "source": "Yahoo"
   },
@@ -87,9 +86,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-06",
-   "last": 3791.89990234375,
-   "change": 0.23,
-   "z": 0.1,
+   "last": 3793.10009765625,
+   "change": 0.26,
+   "z": 0.2,
    "sd": 1.6037045942479604,
    "source": "Yahoo"
   },
@@ -120,25 +119,25 @@
   }
  ],
  "spikes": {
-  "war": 0.7,
-  "politics": 3.7,
+  "war": 0.5,
+  "politics": 2.8,
   "rates": 0.5,
-  "trade": 0.3,
-  "fx": 0.8,
+  "trade": 0.5,
+  "fx": 0.2,
   "energy": -0.4,
-  "market": 1,
+  "market": 0.8,
   "credit": -0.2,
   "disaster": -0.1,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 1.1,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 5.3,
+   "rate": 4.3,
    "saturated": 0,
    "queries": 3
   },
@@ -148,12 +147,12 @@
    "queries": 3
   },
   "trade": {
-   "rate": 3.5,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 2
   },
   "fx": {
-   "rate": 0.7,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 1
   },
@@ -163,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 3.9,
+   "rate": 3.6,
    "saturated": 1,
    "queries": 3
   },
@@ -215,8 +214,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 61,
-    "spike": 3.7,
+    "score": 58,
+    "spike": 2.8,
     "news": true,
     "reaction": {
      "symbol": "^VIX",
@@ -228,7 +227,6 @@
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "기사 급증",
      "공포지수(VIX) +17.39%"
     ]
    }
@@ -272,11 +270,11 @@
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 50,
-    "spike": 3.7,
-    "news": true,
+    "level": "watch",
+    "label": "참고",
+    "score": 47,
+    "spike": 2.8,
+    "news": false,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
@@ -286,7 +284,6 @@
      "date": "2026-12-04"
     },
     "why": [
-     "기사 급증",
      "공포지수(VIX) +17.39%"
     ]
    }
@@ -315,8 +312,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 41,
-    "spike": 1,
+    "score": 39,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -370,11 +367,11 @@
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 40,
-    "spike": 3.7,
-    "news": true,
+    "level": "watch",
+    "label": "참고",
+    "score": 37,
+    "spike": 2.8,
+    "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
@@ -384,8 +381,101 @@
      "date": "2026-12-04"
     },
     "why": [
-     "기사 급증",
      "S&P500 −1.47%"
+    ]
+   }
+  },
+  {
+   "id": "vyy67k",
+   "title": "\"이란 수출품 이제 테러만 남을 것\"…CIA국장, 경제 압박 효과 자신",
+   "firstSeen": "2026-12-06T06:42:00.000Z",
+   "lastSeen": "2026-12-06T06:42:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "disaster"
+   ],
+   "critical": [
+    "disaster"
+   ],
+   "links": [
+    {
+     "title": "\"이란 수출품 이제 테러만 남을 것\"…CIA국장, 경제 압박 효과 자신",
+     "link": "https://www.news1.kr/world/middleeast-africa/6377576",
+     "host": "news1.kr",
+     "at": "2026-12-06T06:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 37,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 17.39,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "큰 사건 단어 '테러'",
+     "공포지수(VIX) +17.39%"
+    ]
+   }
+  },
+  {
+   "id": "1e02ja",
+   "title": "[이주의 관전포인트]5% 급락한 코스피, 연준 결정 뒤 되오를까",
+   "firstSeen": "2026-12-06T20:50:00.000Z",
+   "lastSeen": "2026-12-07T03:04:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics",
+    "rates",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프, 연준에 대폭 금리 인하 압박...FOMC 앞두고 통화정책 충돌",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330173",
+     "host": "thepublic.kr",
+     "at": "2026-12-07T03:04:00.000Z"
+    },
+    {
+     "title": "美 지수선물, AI 투자 우려·연준 금리 결정 앞두고 약세",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448317",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-07T02:54:00.000Z"
+    },
+    {
+     "title": "[이주의 관전포인트]5% 급락한 코스피, 연준 결정 뒤 되오를까",
+     "link": "http://www.newskr.kr/news/articleView.html?idxno=108594",
+     "host": "newskr.kr",
+     "at": "2026-12-06T20:50:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 36,
+    "spike": 2.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 17.39,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "공포지수(VIX) +17.39%"
     ]
    }
   },
@@ -422,52 +512,10 @@
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 39,
-    "spike": 3.7,
-    "news": true,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": 17.39,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "기사 급증",
-     "공포지수(VIX) +17.39%"
-    ]
-   }
-  },
-  {
-   "id": "vyy67k",
-   "title": "\"이란 수출품 이제 테러만 남을 것\"…CIA국장, 경제 압박 효과 자신",
-   "firstSeen": "2026-12-06T06:42:00.000Z",
-   "lastSeen": "2026-12-06T06:42:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "disaster"
-   ],
-   "critical": [
-    "disaster"
-   ],
-   "links": [
-    {
-     "title": "\"이란 수출품 이제 테러만 남을 것\"…CIA국장, 경제 압박 효과 자신",
-     "link": "https://www.news1.kr/world/middleeast-africa/6377576",
-     "host": "news1.kr",
-     "at": "2026-12-06T06:42:00.000Z"
-    }
-   ],
-   "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 0.7,
+    "score": 36,
+    "spike": 2.8,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -478,7 +526,6 @@
      "date": "2026-12-04"
     },
     "why": [
-     "큰 사건 단어 '테러'",
      "공포지수(VIX) +17.39%"
     ]
    }
@@ -512,202 +559,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 36,
-    "spike": 3.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": 17.39,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "기사 급증",
-     "공포지수(VIX) +17.39%"
-    ]
-   }
-  },
-  {
-   "id": "wxfrfx",
-   "title": "李 지지율 35.3%, 2주 연속↓…호남서도 긍·부정평가 '팽팽'[리얼미터]",
-   "firstSeen": "2026-12-06T21:34:00.000Z",
-   "lastSeen": "2026-12-07T02:03:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "李 대통령 지지율 2주 연속 하락 ‘35.3%’ …정당지지 국힘, 민주당에 ...",
-     "link": "https://www.kwnews.co.kr/article/20261207500027",
-     "host": "kwnews.co.kr",
-     "at": "2026-12-07T02:03:00.000Z"
-    },
-    {
-     "title": "李 지지율 35.3%, 2주 연속↓…호남서도 긍·부정평가 '팽팽'[리얼미터]",
-     "link": "https://www.fnnews.com/news/202612071018475878",
-     "host": "fnnews.com",
-     "at": "2026-12-07T01:33:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 3.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "기사 급증",
-     "S&P500 −1.47%"
-    ]
-   }
-  },
-  {
-   "id": "16t7r7e",
-   "title": "[이재명 지지율] 호남서 부정과 긍정평가 격차 '0.6%P'",
-   "firstSeen": "2026-12-07T01:40:00.000Z",
-   "lastSeen": "2026-12-07T01:56:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "李대통령 지지율 35.3%…호남 긍정평가 48.6%",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251128",
-     "host": "sisunnews.co.kr",
-     "at": "2026-12-07T01:56:00.000Z"
-    },
-    {
-     "title": "[이재명 지지율] 호남서 부정과 긍정평가 격차 '0.6%P'",
-     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239374",
-     "host": "sisaweek.com",
-     "at": "2026-12-07T01:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 3.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "기사 급증",
-     "S&P500 −1.47%"
-    ]
-   }
-  },
-  {
-   "id": "1cvnk88",
-   "title": "[오늘 트럼프는]\"연준, 금리 대폭 낮춰야…인플레 아닌 디플레\"",
-   "firstSeen": "2026-12-07T02:35:00.000Z",
-   "lastSeen": "2026-12-07T03:04:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프, 연준에 대폭 금리 인하 압박...FOMC 앞두고 통화정책 충돌",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330173",
-     "host": "thepublic.kr",
-     "at": "2026-12-07T03:04:00.000Z"
-    },
-    {
-     "title": "[오늘 트럼프는]\"연준, 금리 대폭 낮춰야…인플레 아닌 디플레\"",
-     "link": "https://www.news1.kr/world/usa-canada/6378190",
-     "host": "news1.kr",
-     "at": "2026-12-07T02:35:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 3.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "기사 급증",
-     "S&P500 −1.47%"
-    ]
-   }
-  },
-  {
-   "id": "nz4bd4",
-   "title": "코스피 1.9% 상승 출발 뒤 하락 전환…코스닥도 보합",
-   "firstSeen": "2026-12-07T00:45:00.000Z",
-   "lastSeen": "2026-12-07T04:28:00.000Z",
-   "count": 14,
-   "sources": 14,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 장중 등락 거듭하며 5260선 공방…삼전닉스 하락 전환",
-     "link": "https://www.etoday.co.kr/news/view/2657709",
-     "host": "etoday.co.kr",
-     "at": "2026-12-07T04:28:00.000Z"
-    },
-    {
-     "title": "코스피 장중 하락 전환 5,190선…외국인 3천억 순매도",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888369",
-     "host": "gokorea.kr",
-     "at": "2026-12-07T03:22:00.000Z"
-    },
-    {
-     "title": "[개장 시황] 코스피, 1.9% 상승 출발 후 외국인 매도에 하락 반전…삼성...",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283053",
-     "host": "businesskorea.co.kr",
-     "at": "2026-12-07T03:14:00.000Z"
-    },
-    {
-     "title": "코스피, 장중 하락 전환했다 1%대 반등…코스닥은 한때 700선 하회",
-     "link": "https://biz.chosun.com/stock/stock_general/2026/12/07/4IVUSBZQP5EZ3ANLGVWKGFWMG4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-07T03:09:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
     "score": 33,
-    "spike": 1,
+    "spike": 2.8,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -764,6 +617,151 @@
    }
   },
   {
+   "id": "nz4bd4",
+   "title": "코스피 1.9% 상승 출발 뒤 하락 전환…코스닥도 보합",
+   "firstSeen": "2026-12-07T00:45:00.000Z",
+   "lastSeen": "2026-12-07T04:28:00.000Z",
+   "count": 15,
+   "sources": 15,
+   "topics": [
+    "rates",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피, 장중 등락 거듭하며 5260선 공방…삼전닉스 하락 전환",
+     "link": "https://www.etoday.co.kr/news/view/2657709",
+     "host": "etoday.co.kr",
+     "at": "2026-12-07T04:28:00.000Z"
+    },
+    {
+     "title": "코스피 장중 하락 전환 5,190선…외국인 3천억 순매도",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888369",
+     "host": "gokorea.kr",
+     "at": "2026-12-07T03:22:00.000Z"
+    },
+    {
+     "title": "[개장 시황] 코스피, 1.9% 상승 출발 후 외국인 매도에 하락 반전…삼성...",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283053",
+     "host": "businesskorea.co.kr",
+     "at": "2026-12-07T03:14:00.000Z"
+    },
+    {
+     "title": "AI 우려 부각..장중 삼성전자·SK하이닉스 '하락', 코스피는 '반등'",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173837",
+     "host": "choicenews.co.kr",
+     "at": "2026-12-07T02:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 0.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 17.39,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "공포지수(VIX) +17.39%"
+    ]
+   }
+  },
+  {
+   "id": "wxfrfx",
+   "title": "李 지지율 35.3%, 2주 연속↓…호남서도 긍·부정평가 '팽팽'[리얼미터]",
+   "firstSeen": "2026-12-06T21:34:00.000Z",
+   "lastSeen": "2026-12-07T02:03:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "李 대통령 지지율 2주 연속 하락 ‘35.3%’ …정당지지 국힘, 민주당에 ...",
+     "link": "https://www.kwnews.co.kr/article/20261207500027",
+     "host": "kwnews.co.kr",
+     "at": "2026-12-07T02:03:00.000Z"
+    },
+    {
+     "title": "李 지지율 35.3%, 2주 연속↓…호남서도 긍·부정평가 '팽팽'[리얼미터]",
+     "link": "https://www.fnnews.com/news/202612071018475878",
+     "host": "fnnews.com",
+     "at": "2026-12-07T01:33:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 2.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -1.47,
+     "unit": "%",
+     "z": -1.2,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "S&P500 −1.47%"
+    ]
+   }
+  },
+  {
+   "id": "16t7r7e",
+   "title": "[이재명 지지율] 호남서 부정과 긍정평가 격차 '0.6%P'",
+   "firstSeen": "2026-12-07T01:40:00.000Z",
+   "lastSeen": "2026-12-07T01:56:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "李대통령 지지율 35.3%…호남 긍정평가 48.6%",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251128",
+     "host": "sisunnews.co.kr",
+     "at": "2026-12-07T01:56:00.000Z"
+    },
+    {
+     "title": "[이재명 지지율] 호남서 부정과 긍정평가 격차 '0.6%P'",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239374",
+     "host": "sisaweek.com",
+     "at": "2026-12-07T01:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 2.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -1.47,
+     "unit": "%",
+     "z": -1.2,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "S&P500 −1.47%"
+    ]
+   }
+  },
+  {
    "id": "noenqq",
    "title": "푸틴, 마이애미 G20 정상회의 불참... 5회 연속 불참",
    "firstSeen": "2026-12-06T18:24:00.000Z",
@@ -786,8 +784,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 3.7,
+    "score": 30,
+    "spike": 2.8,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -798,7 +796,6 @@
      "date": "2026-12-04"
     },
     "why": [
-     "기사 급증",
      "공포지수(VIX) +17.39%"
     ]
    }
@@ -826,8 +823,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 3.7,
+    "score": 30,
+    "spike": 2.8,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -838,7 +835,6 @@
      "date": "2026-12-04"
     },
     "why": [
-     "기사 급증",
      "공포지수(VIX) +17.39%"
     ]
    }
@@ -866,8 +862,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 3.7,
+    "score": 30,
+    "spike": 2.8,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -878,7 +874,6 @@
      "date": "2026-12-04"
     },
     "why": [
-     "기사 급증",
      "공포지수(VIX) +17.39%"
     ]
    }
