@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-07T13:47:37.262Z",
+ "updatedAt": "2026-12-07T14:15:26.826Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -35,12 +35,13 @@
    "label": "S&P500",
    "unit": "%",
    "available": true,
-   "date": "2026-12-04",
-   "last": 7297.06982421875,
-   "change": -1.47,
-   "z": -1.2,
+   "date": "2026-12-07",
+   "last": 7297.07,
+   "change": 0,
+   "z": 0,
    "sd": 1.2773799835578128,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -48,12 +49,13 @@
    "label": "나스닥",
    "unit": "%",
    "available": true,
-   "date": "2026-12-04",
-   "last": 24186.779296875,
-   "change": -2.37,
-   "z": -1.3,
+   "date": "2026-12-07",
+   "last": 24186.78,
+   "change": 0,
+   "z": 0,
    "sd": 1.787600388047849,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -62,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 1313.030029296875,
-   "change": -0.26,
-   "z": -0.4,
+   "last": 1312.469970703125,
+   "change": -0.3,
+   "z": -0.5,
    "sd": 0.6217043434335678,
    "source": "Yahoo"
   },
@@ -74,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 83.4800033569336,
-   "change": 0.4,
+   "last": 83.33999633789062,
+   "change": 0.23,
    "z": 0.1,
    "sd": 2.7867819356496155,
    "source": "Yahoo"
@@ -86,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 3779.300048828125,
-   "change": -0.11,
-   "z": -0.1,
+   "last": 3780.60009765625,
+   "change": -0.07,
+   "z": 0,
    "sd": 1.6037045942479604,
    "source": "Yahoo"
   },
@@ -98,8 +100,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 22.739999771118164,
-   "change": 4.94,
+   "last": 22.860000610351562,
+   "change": 5.49,
    "z": 0.4,
    "sd": 13.309414669746895,
    "source": "Yahoo",
@@ -119,36 +121,36 @@
   }
  ],
  "spikes": {
-  "war": -0.5,
-  "politics": -0.7,
-  "rates": -0.7,
-  "trade": -0.3,
+  "war": -0.8,
+  "politics": -0.9,
+  "rates": -0.8,
+  "trade": 0.1,
   "fx": -0.2,
   "energy": -0.8,
-  "market": -0.4,
+  "market": 0.1,
   "credit": -0.2,
   "disaster": -0.1,
   "policy": -0.5
  },
  "rates": {
   "war": {
-   "rate": 0.3,
+   "rate": 0.1,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.3,
+   "rate": 0,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 1.4,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3,
-   "saturated": 0,
+   "rate": 3.3,
+   "saturated": 1,
    "queries": 2
   },
   "fx": {
@@ -162,7 +164,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 2,
+   "rate": 2.6,
    "saturated": 0,
    "queries": 3
   },
@@ -225,55 +227,14 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.26,
+     "change": -0.3,
      "unit": "%",
-     "z": -0.4,
+     "z": -0.5,
      "date": "2026-12-07"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "달러 환율 −0.26%"
-    ]
-   }
-  },
-  {
-   "id": "vt0f7f",
-   "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘보안 차르’ 속도 내야",
-   "firstSeen": "2026-12-06T15:02:00.000Z",
-   "lastSeen": "2026-12-06T15:02:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "credit"
-   ],
-   "critical": [
-    "credit"
-   ],
-   "links": [
-    {
-     "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘보안 차르’ 속도 내야",
-     "link": "https://www.sedaily.com/article/20123367?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-06T15:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 31,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "큰 사건 단어 '뱅크런'",
-     "S&P500 −1.47%"
+     "달러 환율 −0.3%"
     ]
    }
   },
@@ -301,20 +262,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
-    "spike": 0,
+    "score": 29,
+    "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 5.49,
      "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
+     "z": 0.4,
+     "date": "2026-12-07"
     },
     "why": [
      "큰 사건 단어 '사이드카'",
-     "S&P500 −1.47%"
+     "공포지수(VIX) +5.49%"
     ]
    }
   },
@@ -342,20 +303,61 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
-    "spike": 0,
+    "score": 29,
+    "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 5.49,
      "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
+     "z": 0.4,
+     "date": "2026-12-07"
     },
     "why": [
      "큰 사건 단어 '대폭락'",
-     "S&P500 −1.47%"
+     "공포지수(VIX) +5.49%"
+    ]
+   }
+  },
+  {
+   "id": "vt0f7f",
+   "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘보안 차르’ 속도 내야",
+   "firstSeen": "2026-12-06T15:02:00.000Z",
+   "lastSeen": "2026-12-06T15:02:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "credit"
+   ],
+   "critical": [
+    "credit"
+   ],
+   "links": [
+    {
+     "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘보안 차르’ 속도 내야",
+     "link": "https://www.sedaily.com/article/20123367?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-06T15:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 5.49,
+     "unit": "%",
+     "z": 0.4,
+     "date": "2026-12-07"
+    },
+    "why": [
+     "큰 사건 단어 '뱅크런'",
+     "공포지수(VIX) +5.49%"
     ]
    }
   },
@@ -389,14 +391,70 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.26,
+     "change": -0.3,
      "unit": "%",
-     "z": -0.4,
+     "z": -0.5,
      "date": "2026-12-07"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "달러 환율 −0.26%"
+     "달러 환율 −0.3%"
+    ]
+   }
+  },
+  {
+   "id": "75tlul",
+   "title": "테슬라·스페이스X 합병 논의 결렬…\"기업가치 평가 등 이견\"",
+   "firstSeen": "2026-12-07T12:12:00.000Z",
+   "lastSeen": "2026-12-07T14:09:00.000Z",
+   "count": 11,
+   "sources": 9,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "테슬라·스페이스X 초대형 합병 협상 결렬…기업가치 놓고 이견",
+     "link": "https://www.imaeil.com/page/view/2026120722390044110",
+     "host": "imaeil.com",
+     "at": "2026-12-07T14:09:00.000Z"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 논의 결렬…\"기업가치 평가 등 이견\"(종합)",
+     "link": "https://www.news1.kr/world/usa-canada/6379013",
+     "host": "news1.kr",
+     "at": "2026-12-07T14:08:00.000Z"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 결렬…기업가치 산정 이견",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123653",
+     "host": "4th.kr",
+     "at": "2026-12-07T13:50:00.000Z"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 논의 결렬…“기업가치 평가 등 이견”",
+     "link": "https://www.seoul.co.kr/news/international/2026/12/07/20261207500278?wlog_tag3=naver",
+     "host": "seoul.co.kr",
+     "at": "2026-12-07T12:59:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 21,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 5.49,
+     "unit": "%",
+     "z": 0.4,
+     "date": "2026-12-07"
+    },
+    "why": [
+     "공포지수(VIX) +5.49%"
     ]
    }
   },
@@ -440,19 +498,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 23,
+    "score": 20,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.3,
      "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
+     "z": -0.5,
+     "date": "2026-12-07"
     },
     "why": [
-     "S&P500 −1.47%"
+     "달러 환율 −0.3%"
     ]
    }
   },
@@ -496,75 +554,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
+    "score": 19,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": -1.2,
+     "unit": "bp",
+     "z": -0.2,
+     "date": "2026-12-07"
     },
     "why": [
-     "S&P500 −1.47%"
-    ]
-   }
-  },
-  {
-   "id": "75tlul",
-   "title": "테슬라·스페이스X 합병 논의 결렬…\"기업가치 평가 등 이견\"",
-   "firstSeen": "2026-12-07T12:12:00.000Z",
-   "lastSeen": "2026-12-07T12:59:00.000Z",
-   "count": 8,
-   "sources": 7,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "테슬라·스페이스X 합병 논의 결렬…“기업가치 평가 등 이견”",
-     "link": "https://www.seoul.co.kr/news/international/2026/12/07/20261207500278?wlog_tag3=naver",
-     "host": "seoul.co.kr",
-     "at": "2026-12-07T12:59:00.000Z"
-    },
-    {
-     "title": "테슬라·스페이스X '합병 무산' 소식에…테슬라 장외서 9% 급락",
-     "link": "https://www.mt.co.kr/world/2026/12/07/2026120721140039123",
-     "host": "mt.co.kr",
-     "at": "2026-12-07T12:51:00.000Z"
-    },
-    {
-     "title": "테슬라·스페이스X 합병 결국 무산…기업가치 이견 못 좁혀",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04208246645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-07T12:48:00.000Z"
-    },
-    {
-     "title": "테슬라·스페이스X 합병 협상 결렬…‘몸값’에 막힌 머스크의 4700조원...",
-     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/07/20261207500276?wlog_tag3=naver",
-     "host": "seoul.co.kr",
-     "at": "2026-12-07T12:42:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "S&P500 −1.47%"
+     "미국 10년 금리 −0.01%p"
     ]
    }
   },
@@ -572,7 +574,7 @@
    "id": "8sqv3f",
    "title": "[속보]코스피, 반등 시도 끝 약보합 마감…외인·기관 ‘팔자’",
    "firstSeen": "2026-12-07T06:37:00.000Z",
-   "lastSeen": "2026-12-07T12:28:00.000Z",
+   "lastSeen": "2026-12-07T14:01:00.000Z",
    "count": 7,
    "sources": 7,
    "topics": [
@@ -580,6 +582,12 @@
    ],
    "critical": [],
    "links": [
+    {
+     "title": "코스피 5,220선 후퇴…개인·외인·기관 '팔자'",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261207225959Sp2",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-07T14:01:00.000Z"
+    },
     {
      "title": "코스피, 외인·기관 순매도세에 약보합마감",
      "link": "https://www.betanews.net/article/view/beta202612070140",
@@ -597,86 +605,24 @@
      "link": "https://www.goodnews1.com/news/articleView.html?idxno=467122",
      "host": "goodnews1.com",
      "at": "2026-12-07T09:54:00.000Z"
-    },
-    {
-     "title": "코스피, 등락 끝에 소폭 하락…5,200선 마감",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261207183436Q2S",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-07T09:35:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 20,
+    "score": 17,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": -1.2,
+     "unit": "bp",
+     "z": -0.2,
+     "date": "2026-12-07"
     },
     "why": [
-     "S&P500 −1.47%"
-    ]
-   }
-  },
-  {
-   "id": "mc322t",
-   "title": "[경제쏙] 미국 나스닥 23시간 문 연다‥야간 거래 주의점은?",
-   "firstSeen": "2026-12-07T06:16:00.000Z",
-   "lastSeen": "2026-12-07T11:42:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美 나스닥 23시간 거래 체제로…韓 증시 영향 촉각",
-     "link": "https://www.fntimes.com/html/view.php?ud=202612072022551568179ad43907_18",
-     "host": "fntimes.com",
-     "at": "2026-12-07T11:42:00.000Z"
-    },
-    {
-     "title": "미 증시 ‘23시간 거래’ 첫날…서학개미 투자 늘었다",
-     "link": "https://www.khan.co.kr/article/202612072018015",
-     "host": "khan.co.kr",
-     "at": "2026-12-07T11:18:00.000Z"
-    },
-    {
-     "title": "[시사플랫폼] “나스닥 1일 23시간 거래…글로벌 투자자금 유입과 시장...",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732161&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-07T10:31:00.000Z"
-    },
-    {
-     "title": "미 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다",
-     "link": "https://www.bbc.com/korean/articles/cmwy4j0nv943o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
-     "host": "bbc.com",
-     "at": "2026-12-07T08:24:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 19,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "S&P500 −1.47%"
+     "미국 10년 금리 −0.01%p"
     ]
    }
   },
@@ -720,19 +666,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 19,
-    "spike": 0,
+    "score": 17,
+    "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 5.49,
      "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
+     "z": 0.4,
+     "date": "2026-12-07"
     },
     "why": [
-     "S&P500 −1.47%"
+     "공포지수(VIX) +5.49%"
     ]
    }
   },
@@ -741,8 +687,8 @@
    "title": "AI 투심 위축 속 코스피 5220선 마감…코스닥도 0.58% 하락",
    "firstSeen": "2026-12-07T06:52:00.000Z",
    "lastSeen": "2026-12-07T10:20:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "count": 6,
+   "sources": 6,
    "topics": [
     "market"
    ],
@@ -767,28 +713,84 @@
      "at": "2026-12-07T07:51:00.000Z"
     },
     {
-     "title": "[마감시황] 코스피·코스닥, 상승 출발 후 동반 하락...반도체주 약세",
-     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80122",
-     "host": "hanyangeconomy.com",
+     "title": "코스닥 '하락'...안랩·엑스게이트·지니언스·한국정보인증 '껑충'",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173846",
+     "host": "choicenews.co.kr",
      "at": "2026-12-07T07:30:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
+    "score": 17,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 5.49,
+     "unit": "%",
+     "z": 0.4,
+     "date": "2026-12-07"
+    },
+    "why": [
+     "공포지수(VIX) +5.49%"
+    ]
+   }
+  },
+  {
+   "id": "mc322t",
+   "title": "[경제쏙] 미국 나스닥 23시간 문 연다‥야간 거래 주의점은?",
+   "firstSeen": "2026-12-07T06:16:00.000Z",
+   "lastSeen": "2026-12-07T11:42:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美 나스닥 23시간 거래 체제로…韓 증시 영향 촉각",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612072022551568179ad43907_18",
+     "host": "fntimes.com",
+     "at": "2026-12-07T11:42:00.000Z"
+    },
+    {
+     "title": "미 증시 ‘23시간 거래’ 첫날…서학개미 투자 늘었다",
+     "link": "https://www.khan.co.kr/article/202612072018015",
+     "host": "khan.co.kr",
+     "at": "2026-12-07T11:18:00.000Z"
+    },
+    {
+     "title": "[시사플랫폼] “나스닥 1일 23시간 거래…글로벌 투자자금 유입과 시장...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732161&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-07T10:31:00.000Z"
+    },
+    {
+     "title": "미 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다",
+     "link": "https://www.bbc.com/korean/articles/cmwy4j0nv943o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
+     "host": "bbc.com",
+     "at": "2026-12-07T08:24:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 16,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.3,
      "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
+     "z": -0.5,
+     "date": "2026-12-07"
     },
     "why": [
-     "S&P500 −1.47%"
+     "달러 환율 −0.3%"
     ]
    }
   },
@@ -838,69 +840,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.26,
+     "change": -0.3,
      "unit": "%",
-     "z": -0.4,
+     "z": -0.5,
      "date": "2026-12-07"
     },
     "why": [
-     "달러 환율 −0.26%"
-    ]
-   }
-  },
-  {
-   "id": "p6b44y",
-   "title": "10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담",
-   "firstSeen": "2026-12-07T03:32:00.000Z",
-   "lastSeen": "2026-12-07T07:28:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "10대 그룹 올해 공모 회사채 15.6조 원 순상환...회사채 대신 은행 대출...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404056",
-     "host": "fntoday.co.kr",
-     "at": "2026-12-07T07:28:00.000Z"
-    },
-    {
-     "title": "금리 상승에 10대 그룹사 중 9곳 올해 회사채 16조 순상환",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83025",
-     "host": "newsfc.co.kr",
-     "at": "2026-12-07T07:26:00.000Z"
-    },
-    {
-     "title": "금리 상승 부담에 10대 그룹 중 9곳, 회사채 발행보다 상환 나서",
-     "link": "https://www.joongang.co.kr/article/25485302",
-     "host": "joongang.co.kr",
-     "at": "2026-12-07T06:42:00.000Z"
-    },
-    {
-     "title": "10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담",
-     "link": "https://www.yna.co.kr/view/AKR20261207083700008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-07T03:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 15,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "S&P500 −1.47%"
+     "달러 환율 −0.3%"
     ]
    }
   },
@@ -945,19 +891,75 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 15,
+    "score": 13,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 5.49,
+     "unit": "%",
+     "z": 0.4,
+     "date": "2026-12-07"
+    },
+    "why": [
+     "공포지수(VIX) +5.49%"
+    ]
+   }
+  },
+  {
+   "id": "p6b44y",
+   "title": "10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담",
+   "firstSeen": "2026-12-07T03:32:00.000Z",
+   "lastSeen": "2026-12-07T07:28:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "10대 그룹 올해 공모 회사채 15.6조 원 순상환...회사채 대신 은행 대출...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=404056",
+     "host": "fntoday.co.kr",
+     "at": "2026-12-07T07:28:00.000Z"
+    },
+    {
+     "title": "금리 상승에 10대 그룹사 중 9곳 올해 회사채 16조 순상환",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83025",
+     "host": "newsfc.co.kr",
+     "at": "2026-12-07T07:26:00.000Z"
+    },
+    {
+     "title": "금리 상승 부담에 10대 그룹 중 9곳, 회사채 발행보다 상환 나서",
+     "link": "https://www.joongang.co.kr/article/25485302",
+     "host": "joongang.co.kr",
+     "at": "2026-12-07T06:42:00.000Z"
+    },
+    {
+     "title": "10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담",
+     "link": "https://www.yna.co.kr/view/AKR20261207083700008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-07T03:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 12,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": -1.2,
+     "unit": "bp",
+     "z": -0.2,
+     "date": "2026-12-07"
     },
     "why": [
-     "S&P500 −1.47%"
+     "미국 10년 금리 −0.01%p"
     ]
    }
   }
