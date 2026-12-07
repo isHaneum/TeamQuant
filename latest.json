@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-07T11:13:51.886Z",
+ "updatedAt": "2026-12-07T11:27:06.904Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 1312.489990234375,
-   "change": -0.3,
-   "z": -0.5,
+   "last": 1311.280029296875,
+   "change": -0.39,
+   "z": -0.6,
    "sd": 0.6217043434335678,
    "source": "Yahoo"
   },
@@ -74,8 +74,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 83.54000091552734,
-   "change": 0.47,
+   "last": 83.5999984741211,
+   "change": 0.54,
    "z": 0.2,
    "sd": 2.7867819356496155,
    "source": "Yahoo"
@@ -86,8 +86,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 3793.89990234375,
-   "change": 0.28,
+   "last": 3795.89990234375,
+   "change": 0.33,
    "z": 0.2,
    "sd": 1.6037045942479604,
    "source": "Yahoo"
@@ -98,9 +98,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 22.110000610351562,
-   "change": 2.03,
-   "z": 0.2,
+   "last": 22.100000381469727,
+   "change": 1.98,
+   "z": 0.1,
    "sd": 13.309414669746895,
    "source": "Yahoo",
    "checked": true
@@ -119,35 +119,35 @@
   }
  ],
  "spikes": {
-  "war": 0.1,
-  "politics": 0.7,
-  "rates": 0.4,
-  "trade": 0.5,
+  "war": 0.2,
+  "politics": 0.5,
+  "rates": 0.3,
+  "trade": 0.3,
   "fx": -0.2,
   "energy": -0.7,
-  "market": 0.1,
+  "market": -0.2,
   "credit": -0.2,
   "disaster": -0.1,
   "policy": -0.5
  },
  "rates": {
   "war": {
-   "rate": 0.7,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 1.9,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.2,
+   "rate": 3,
    "saturated": 1,
    "queries": 3
   },
   "trade": {
-   "rate": 3.7,
+   "rate": 3.5,
    "saturated": 1,
    "queries": 2
   },
@@ -162,8 +162,8 @@
    "queries": 1
   },
   "market": {
-   "rate": 2.7,
-   "saturated": 1,
+   "rate": 2.3,
+   "saturated": 0,
    "queries": 3
   },
   "credit": {
@@ -183,6 +183,47 @@
   }
  },
  "issues": [
+  {
+   "id": "vt0f7f",
+   "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘보안 차르’ 속도 내야",
+   "firstSeen": "2026-12-06T15:02:00.000Z",
+   "lastSeen": "2026-12-06T15:02:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "credit"
+   ],
+   "critical": [
+    "credit"
+   ],
+   "links": [
+    {
+     "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘보안 차르’ 속도 내야",
+     "link": "https://www.sedaily.com/article/20123367?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-06T15:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -1.47,
+     "unit": "%",
+     "z": -1.2,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "큰 사건 단어 '뱅크런'",
+     "S&P500 −1.47%"
+    ]
+   }
+  },
   {
    "id": "1yztxwu",
    "title": "\"사이드카 발동, 코스피 5% 출렁\"…코스피 1~2주 조정뒤 산타랠리 재개",
@@ -207,8 +248,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 0.1,
+    "score": 31,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -248,8 +289,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 0.1,
+    "score": 31,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -289,8 +330,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 0.1,
+    "score": 31,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -307,43 +348,84 @@
    }
   },
   {
-   "id": "vt0f7f",
-   "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘보안 차르’ 속도 내야",
-   "firstSeen": "2026-12-06T15:02:00.000Z",
-   "lastSeen": "2026-12-06T15:02:00.000Z",
+   "id": "8bhgzk",
+   "title": "이란 외무 \"전쟁·외교 모두 준비돼…美 요구 수용시 호르무즈 개방\"",
+   "firstSeen": "2026-12-07T00:22:00.000Z",
+   "lastSeen": "2026-12-07T00:22:00.000Z",
    "count": 1,
    "sources": 1,
    "topics": [
-    "credit"
+    "war"
    ],
    "critical": [
-    "credit"
+    "energy"
    ],
    "links": [
     {
-     "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘보안 차르’ 속도 내야",
-     "link": "https://www.sedaily.com/article/20123367?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-06T15:02:00.000Z"
+     "title": "이란 외무 \"전쟁·외교 모두 준비돼…美 요구 수용시 호르무즈 개방\"",
+     "link": "https://www.news1.kr/world/middleeast-africa/6377869",
+     "host": "news1.kr",
+     "at": "2026-12-07T00:22:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
-    "spike": 0,
+    "score": 30,
+    "spike": 0.2,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.39,
      "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
+     "z": -0.6,
+     "date": "2026-12-07"
     },
     "why": [
-     "큰 사건 단어 '뱅크런'",
-     "S&P500 −1.47%"
+     "큰 사건 단어 '호르무즈'",
+     "달러 환율 −0.39%"
+    ]
+   }
+  },
+  {
+   "id": "656hov",
+   "title": "이란 외무장관 \"미국과 협상 테이블 지킬 것\"…호르무즈 재개방엔 조건",
+   "firstSeen": "2026-12-07T07:42:00.000Z",
+   "lastSeen": "2026-12-07T07:42:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "이란 외무장관 \"미국과 협상 테이블 지킬 것\"…호르무즈 재개방엔 조건",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790199.html",
+     "host": "news.tvchosun.com",
+     "at": "2026-12-07T07:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.39,
+     "unit": "%",
+     "z": -0.6,
+     "date": "2026-12-07"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "달러 환율 −0.39%"
     ]
    }
   },
@@ -387,8 +469,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
-    "spike": 0.7,
+    "score": 27,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -400,88 +482,6 @@
     },
     "why": [
      "S&P500 −1.47%"
-    ]
-   }
-  },
-  {
-   "id": "8bhgzk",
-   "title": "이란 외무 \"전쟁·외교 모두 준비돼…美 요구 수용시 호르무즈 개방\"",
-   "firstSeen": "2026-12-07T00:22:00.000Z",
-   "lastSeen": "2026-12-07T00:22:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "이란 외무 \"전쟁·외교 모두 준비돼…美 요구 수용시 호르무즈 개방\"",
-     "link": "https://www.news1.kr/world/middleeast-africa/6377869",
-     "host": "news1.kr",
-     "at": "2026-12-07T00:22:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 29,
-    "spike": 0.1,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.3,
-     "unit": "%",
-     "z": -0.5,
-     "date": "2026-12-07"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "달러 환율 −0.3%"
-    ]
-   }
-  },
-  {
-   "id": "656hov",
-   "title": "이란 외무장관 \"미국과 협상 테이블 지킬 것\"…호르무즈 재개방엔 조건",
-   "firstSeen": "2026-12-07T07:42:00.000Z",
-   "lastSeen": "2026-12-07T07:42:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "이란 외무장관 \"미국과 협상 테이블 지킬 것\"…호르무즈 재개방엔 조건",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790199.html",
-     "host": "news.tvchosun.com",
-     "at": "2026-12-07T07:42:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 29,
-    "spike": 0.1,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.3,
-     "unit": "%",
-     "z": -0.5,
-     "date": "2026-12-07"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "달러 환율 −0.3%"
     ]
    }
   },
@@ -525,8 +525,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 25,
-    "spike": 0.4,
+    "score": 24,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -581,8 +581,64 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
-    "spike": 0.4,
+    "score": 21,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -1.47,
+     "unit": "%",
+     "z": -1.2,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "S&P500 −1.47%"
+    ]
+   }
+  },
+  {
+   "id": "mc322t",
+   "title": "[경제쏙] 미국 나스닥 23시간 문 연다‥야간 거래 주의점은?",
+   "firstSeen": "2026-12-07T06:16:00.000Z",
+   "lastSeen": "2026-12-07T11:18:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미 증시 ‘23시간 거래’ 첫날…서학개미 투자 늘었다",
+     "link": "https://www.khan.co.kr/article/202612072018015",
+     "host": "khan.co.kr",
+     "at": "2026-12-07T11:18:00.000Z"
+    },
+    {
+     "title": "[시사플랫폼] “나스닥 1일 23시간 거래…글로벌 투자자금 유입과 시장...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732161&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-07T10:31:00.000Z"
+    },
+    {
+     "title": "나스닥 하루 23시간 거래 시대... 韓 반도체주 변동성 더 커지나",
+     "link": "https://www.fnnews.com/news/202612071825097335",
+     "host": "fnnews.com",
+     "at": "2026-12-07T09:26:00.000Z"
+    },
+    {
+     "title": "롤러코스피 또 출렁…나스닥 23시간에 국장 '촉각'",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351278?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-07T09:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -637,64 +693,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 21,
-    "spike": 0.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "S&P500 −1.47%"
-    ]
-   }
-  },
-  {
-   "id": "mc322t",
-   "title": "[경제쏙] 미국 나스닥 23시간 문 연다‥야간 거래 주의점은?",
-   "firstSeen": "2026-12-07T06:16:00.000Z",
-   "lastSeen": "2026-12-07T10:31:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[시사플랫폼] “나스닥 1일 23시간 거래…글로벌 투자자금 유입과 시장...",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732161&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-07T10:31:00.000Z"
-    },
-    {
-     "title": "나스닥 하루 23시간 거래 시대... 韓 반도체주 변동성 더 커지나",
-     "link": "https://www.fnnews.com/news/202612071825097335",
-     "host": "fnnews.com",
-     "at": "2026-12-07T09:26:00.000Z"
-    },
-    {
-     "title": "롤러코스피 또 출렁…나스닥 23시간에 국장 '촉각'",
-     "link": "https://biz.sbs.co.kr/article_hub/20000351278?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-07T09:08:00.000Z"
-    },
-    {
-     "title": "미 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다",
-     "link": "https://www.bbc.com/korean/articles/cmwy4j0nv943o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
-     "host": "bbc.com",
-     "at": "2026-12-07T08:24:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
     "score": 20,
-    "spike": 0.1,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -749,8 +749,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 20,
-    "spike": 0.1,
+    "score": 19,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -805,8 +805,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 0.4,
+    "score": 17,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -861,8 +861,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 0.4,
+    "score": 17,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -911,8 +911,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 0.7,
+    "score": 16,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
