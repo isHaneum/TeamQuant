@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-07T01:15:51.218Z",
+ "updatedAt": "2026-12-07T01:28:09.032Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,9 +10,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 5156.02,
-   "change": -1.63,
-   "z": -0.5,
+   "last": 5176.84,
+   "change": -1.23,
+   "z": -0.4,
    "sd": 3.198596136643012,
    "source": "네이버 현재가",
    "live": true,
@@ -24,8 +24,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 702.51,
-   "change": -1.25,
+   "last": 703.23,
+   "change": -1.15,
    "z": -0.4,
    "sd": 3.191673061151822,
    "source": "네이버 현재가",
@@ -64,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-07",
-   "last": 1317.0799560546875,
-   "change": 0.05,
-   "z": 0.1,
+   "last": 1315.3800048828125,
+   "change": -0.08,
+   "z": -0.1,
    "sd": 0.6217043434335678,
    "source": "Yahoo"
   },
@@ -76,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-06",
-   "last": 83.16999816894531,
-   "change": 0.02,
-   "z": 0,
+   "last": 83.51000213623047,
+   "change": 0.43,
+   "z": 0.2,
    "sd": 2.7867819356496155,
    "source": "Yahoo"
   },
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-06",
-   "last": 3820.699951171875,
-   "change": 0.99,
-   "z": 0.6,
+   "last": 3793.89990234375,
+   "change": 0.28,
+   "z": 0.2,
    "sd": 1.6037045942479604,
    "source": "Yahoo"
   },
@@ -121,20 +121,20 @@
   }
  ],
  "spikes": {
-  "war": 0.8,
+  "war": 1,
   "politics": 3.9,
   "rates": 0.7,
-  "trade": 0.2,
+  "trade": 0.4,
   "fx": 0.8,
   "energy": 0,
   "market": 1.4,
-  "credit": 0.9,
-  "disaster": 0.4,
+  "credit": 0.6,
+  "disaster": 0.9,
   "policy": -0.3
  },
  "rates": {
   "war": {
-   "rate": 1.2,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
@@ -149,7 +149,7 @@
    "queries": 3
   },
   "trade": {
-   "rate": 3.5,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 2
   },
@@ -169,12 +169,12 @@
    "queries": 3
   },
   "credit": {
-   "rate": 0.7,
+   "rate": 0.5,
    "saturated": 0,
    "queries": 2
   },
   "disaster": {
-   "rate": 0.3,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   },
@@ -235,46 +235,104 @@
    }
   },
   {
+   "id": "1o80dzv",
+   "title": "이 대통령 지지율 소폭 내린 35.3%… 민주 32.2%·국힘 42.7%",
+   "firstSeen": "2026-12-06T23:00:00.000Z",
+   "lastSeen": "2026-12-07T01:20:00.000Z",
+   "count": 9,
+   "sources": 9,
+   "topics": [
+    "politics",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "李 지지율 35.3% 2주 연속 하락…호남·4050 이탈",
+     "link": "https://www.ekn.kr/web/view.php?key=20261207026509515",
+     "host": "ekn.kr",
+     "at": "2026-12-07T01:20:00.000Z"
+    },
+    {
+     "title": "李 지지율 35.3%, 2주 연속 하락…한준호 논란 일파만파 [리얼미터]",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=396523",
+     "host": "sisajournal.com",
+     "at": "2026-12-07T01:19:00.000Z"
+    },
+    {
+     "title": "李대통령 지지율, 1.0%p 하락 35.3%…민주 32.2%·국힘 42.7%",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294247",
+     "host": "goodkyung.com",
+     "at": "2026-12-07T01:00:00.000Z"
+    },
+    {
+     "title": "李대통령 지지율, 1.0%p 하락 35.3%···민주 32.2%·국힘 42.7% 4주연속...",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161662",
+     "host": "smartbizn.com",
+     "at": "2026-12-07T00:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 49,
+    "spike": 3.9,
+    "news": true,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 17.39,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "기사 급증",
+     "공포지수(VIX) +17.39%"
+    ]
+   }
+  },
+  {
    "id": "j6j6rf",
-   "title": "[속보]李대통령 지지율 35.3%…호남서도 과반 무너져-리얼미터",
+   "title": "이 대통령 지지율 호남서 48.6%...취임 후 첫 과반 붕괴[리얼미터]",
    "firstSeen": "2026-12-06T23:05:00.000Z",
-   "lastSeen": "2026-12-07T00:54:00.000Z",
-   "count": 7,
-   "sources": 7,
+   "lastSeen": "2026-12-07T01:25:00.000Z",
+   "count": 9,
+   "sources": 9,
    "topics": [
     "politics"
    ],
    "critical": [],
    "links": [
     {
+     "title": "이 대통령, 호남서도 지지율 절반 아래로 떨어졌다⋯긍정 평가 35.3% [리...",
+     "link": "http://www.inews24.com/view/2034483",
+     "host": "inews24.com",
+     "at": "2026-12-07T01:25:00.000Z"
+    },
+    {
+     "title": "[여론조사] '이재명 지지율' 또 하락, 호남서도 과반 붕괴...30%대도 흔들",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=133672",
+     "host": "pennmike.com",
+     "at": "2026-12-07T01:24:00.000Z"
+    },
+    {
+     "title": "이재명 대통령 지지율 35.3%로 하락…국민의힘·민주당 격차 10.5%p",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=325173",
+     "host": "ppss.kr",
+     "at": "2026-12-07T01:20:00.000Z"
+    },
+    {
      "title": "호남서도 50% 밑으로…이대통령 지지율 2주째 하락",
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=60491",
      "host": "weekly.chosun.com",
      "at": "2026-12-07T00:54:00.000Z"
-    },
-    {
-     "title": "이재명 대통령 지지율 35.3%로 하락... 호남도 절반 밑으로",
-     "link": "https://www.insight.co.kr/news/585049",
-     "host": "insight.co.kr",
-     "at": "2026-12-07T00:42:00.000Z"
-    },
-    {
-     "title": "李 대통령 지지율, 35.3%로 하락…호남서도 50%선 붕괴",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=922654",
-     "host": "kgnews.co.kr",
-     "at": "2026-12-07T00:40:00.000Z"
-    },
-    {
-     "title": "믿었던 호남마저…李대통령 지지율 과반 붕괴, 11%p '털썩'",
-     "link": "https://www.imaeil.com/page/view/2026120709363412536",
-     "host": "imaeil.com",
-     "at": "2026-12-07T00:37:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 45,
+    "score": 47,
     "spike": 3.9,
     "news": true,
     "reaction": {
@@ -333,63 +391,6 @@
    }
   },
   {
-   "id": "1o80dzv",
-   "title": "이 대통령 지지율 소폭 내린 35.3%… 민주 32.2%·국힘 42.7%",
-   "firstSeen": "2026-12-06T23:00:00.000Z",
-   "lastSeen": "2026-12-07T01:00:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "李대통령 지지율, 1.0%p 하락 35.3%…민주 32.2%·국힘 42.7%",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294247",
-     "host": "goodkyung.com",
-     "at": "2026-12-07T01:00:00.000Z"
-    },
-    {
-     "title": "李대통령 지지율, 1.0%p 하락 35.3%···민주 32.2%·국힘 42.7% 4주연속...",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161662",
-     "host": "smartbizn.com",
-     "at": "2026-12-07T00:56:00.000Z"
-    },
-    {
-     "title": "국힘 42.7% 민주 32.2%...李 지지율 1.0%p 하락 35.3%",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=732570",
-     "host": "hidomin.com",
-     "at": "2026-12-07T00:54:00.000Z"
-    },
-    {
-     "title": "李 지지율 35.3%‥민주 32.2%·국힘 42.7% 4주 연속 오차 밖 [리얼미터]",
-     "link": "https://imnews.imbc.com/news/2026/politics/article/6871439_36911.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-07T00:34:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 43,
-    "spike": 3.9,
-    "news": true,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "기사 급증",
-     "S&P500 −1.47%"
-    ]
-   }
-  },
-  {
    "id": "312b9e",
    "title": "[글로벌 리스크 예측] 호르무즈 정상화 확률 5%p 하락…내년 6월 12%",
    "firstSeen": "2026-12-06T04:10:00.000Z",
@@ -420,8 +421,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 0.8,
+    "score": 42,
+    "spike": 1,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -433,99 +434,6 @@
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "공포지수(VIX) +17.39%"
-    ]
-   }
-  },
-  {
-   "id": "vt0f7f",
-   "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘보안 차르’ 속도 내야",
-   "firstSeen": "2026-12-06T15:02:00.000Z",
-   "lastSeen": "2026-12-06T15:02:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "credit"
-   ],
-   "critical": [
-    "credit"
-   ],
-   "links": [
-    {
-     "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘보안 차르’ 속도 내야",
-     "link": "https://www.sedaily.com/article/20123367?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-06T15:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 40,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": 17.39,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "큰 사건 단어 '뱅크런'",
-     "공포지수(VIX) +17.39%"
-    ]
-   }
-  },
-  {
-   "id": "wxfrfx",
-   "title": "李 지지율 35.3%로 2주 연속 하락…민생 악화·인사 논란 겹쳐",
-   "firstSeen": "2026-12-06T21:34:00.000Z",
-   "lastSeen": "2026-12-07T00:50:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "politics",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[속보] '호남에서 11% 급락'…李대통령 지지율 35.3%로 2주 연속↓",
-     "link": "https://www.nocutnews.co.kr/news/6617810?utm_source=naver&utm_medium=article&utm_campaign=20261207094935",
-     "host": "nocutnews.co.kr",
-     "at": "2026-12-07T00:50:00.000Z"
-    },
-    {
-     "title": "이 대통령 지지율 35.3%…2주 연속 하락 [리얼미터]",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2089606",
-     "host": "kado.net",
-     "at": "2026-12-07T00:30:00.000Z"
-    },
-    {
-     "title": "李 지지율 35.3%로 2주 연속 하락…민생 악화·인사 논란 겹쳐",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1432698",
-     "host": "daily.hankooki.com",
-     "at": "2026-12-07T00:12:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 39,
-    "spike": 3.9,
-    "news": true,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": 17.39,
-     "unit": "%",
-     "z": 1.3,
-     "date": "2026-12-04"
-    },
-    "why": [
-     "기사 급증",
      "공포지수(VIX) +17.39%"
     ]
    }
@@ -554,8 +462,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
-    "spike": 0.8,
+    "score": 41,
+    "spike": 1,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -596,8 +504,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
-    "spike": 0.8,
+    "score": 41,
+    "spike": 1,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -609,6 +517,99 @@
     },
     "why": [
      "큰 사건 단어 '테러'",
+     "공포지수(VIX) +17.39%"
+    ]
+   }
+  },
+  {
+   "id": "1ipr6h4",
+   "title": "물가 3.7% 뛰었는데 \"디플레'라며 금리 인하 주장한 트럼프",
+   "firstSeen": "2026-12-07T00:48:00.000Z",
+   "lastSeen": "2026-12-07T01:23:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프 \"금리 높은 건 연준 탓…대폭 내려야\" FOMC 앞두고 압박",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01876166645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-07T01:23:00.000Z"
+    },
+    {
+     "title": "트럼프, FOMC 앞두고 연준에 '대폭 금리 인하' 압박",
+     "link": "https://news.tf.co.kr/read/world/2397480.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-07T01:12:00.000Z"
+    },
+    {
+     "title": "물가 3.7% 뛰었는데 \"디플레'라며 금리 인하 주장한 트럼프",
+     "link": "https://monthly.chosun.com/news/articleView.html?idxno=72207",
+     "host": "monthly.chosun.com",
+     "at": "2026-12-07T00:48:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 37,
+    "spike": 3.9,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -1.47,
+     "unit": "%",
+     "z": -1.2,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "기사 급증",
+     "S&P500 −1.47%"
+    ]
+   }
+  },
+  {
+   "id": "vt0f7f",
+   "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘보안 차르’ 속도 내야",
+   "firstSeen": "2026-12-06T15:02:00.000Z",
+   "lastSeen": "2026-12-06T15:02:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "credit"
+   ],
+   "critical": [
+    "credit"
+   ],
+   "links": [
+    {
+     "title": "[사설] AI발 해킹 이어 뱅크런 경고까지…‘보안 차르’ 속도 내야",
+     "link": "https://www.sedaily.com/article/20123367?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-06T15:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 37,
+    "spike": 0.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 17.39,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-04"
+    },
+    "why": [
+     "큰 사건 단어 '뱅크런'",
      "공포지수(VIX) +17.39%"
     ]
    }
@@ -655,28 +656,29 @@
    }
   },
   {
-   "id": "1cy19od",
-   "title": "[주간증시전망] 엔비디아 악재, 외국인 매도 전환···코스피 5200선 지...",
-   "firstSeen": "2026-12-06T11:00:00.000Z",
-   "lastSeen": "2026-12-07T01:14:00.000Z",
-   "count": 11,
-   "sources": 11,
+   "id": "1t8zxvk",
+   "title": "코스피, 美 기술주 급락에도 강보합···5300선 상승 출발",
+   "firstSeen": "2026-12-06T23:44:00.000Z",
+   "lastSeen": "2026-12-07T01:20:00.000Z",
+   "count": 13,
+   "sources": 13,
    "topics": [
+    "fx",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "코스피, 외국인 매도에 5100선 후퇴…반도체주 약세",
-     "link": "https://www.mediapen.com/news/view/1142803",
-     "host": "mediapen.com",
-     "at": "2026-12-07T01:14:00.000Z"
+     "title": "코스피, 상승 출발했지만…다시 하락 전환",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261207101957Sur",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-07T01:20:00.000Z"
     },
     {
-     "title": "기세 좋게 출발했는데…코스피, 외국인 매도에 뒷걸음질",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070053&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-07T01:11:00.000Z"
+     "title": "코스피, 강세 출발후 하락 전환 5,100선…삼전닉스 2~3% 내려",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95475",
+     "host": "seouleconews.com",
+     "at": "2026-12-07T01:12:00.000Z"
     },
     {
      "title": "코스피, 1.9% 상승 출발 뒤 하락…외국인 매도에 반등 제동",
@@ -685,10 +687,10 @@
      "at": "2026-12-07T01:08:00.000Z"
     },
     {
-     "title": "코스피, 장중 하락 전환해 5,100대로 밀려…외국인 3천억 순매도",
-     "link": "https://www.yna.co.kr/view/AKR20261207049500008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-07T00:58:00.000Z"
+     "title": "코스피, 1.9% 상승 출발 후 하락 전환…美 AI 수익성 우려 재부각",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=202612071002371609be44c0aacd_30",
+     "host": "beyondpost.co.kr",
+     "at": "2026-12-07T01:06:00.000Z"
     }
    ],
    "assess": {
@@ -711,41 +713,40 @@
    }
   },
   {
-   "id": "1t8zxvk",
-   "title": "코스피, 美 기술주 급락에도 강보합···5300선 상승 출발",
-   "firstSeen": "2026-12-06T23:44:00.000Z",
-   "lastSeen": "2026-12-07T01:12:00.000Z",
-   "count": 11,
-   "sources": 11,
+   "id": "1cy19od",
+   "title": "[주간증시전망] 엔비디아 악재, 외국인 매도 전환···코스피 5200선 지...",
+   "firstSeen": "2026-12-06T11:00:00.000Z",
+   "lastSeen": "2026-12-07T01:23:00.000Z",
+   "count": 12,
+   "sources": 12,
    "topics": [
-    "fx",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "코스피, 강세 출발후 하락 전환 5,100선…삼전닉스 2~3% 내려",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95475",
-     "host": "seouleconews.com",
-     "at": "2026-12-07T01:12:00.000Z"
+     "title": "엔비디아에 또 발목 잡힌 코스피…외국인 반도체 팔자에 하락",
+     "link": "https://news.bizwatch.co.kr/article/market/2026/12/07/0010",
+     "host": "news.bizwatch.co.kr",
+     "at": "2026-12-07T01:23:00.000Z"
     },
     {
-     "title": "코스피, 1.9% 상승 출발 뒤 하락 전환···5200선 이탈",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=269089",
-     "host": "finomy.com",
-     "at": "2026-12-07T01:06:00.000Z"
+     "title": "[심층분석] 코스피 17% 반등 뒤 하루 새 5% 급락…개인 인버스·외국인 ...",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294244",
+     "host": "goodkyung.com",
+     "at": "2026-12-07T01:20:00.000Z"
     },
     {
-     "title": "코스피, 1.9% 상승 출발 후 하락 전환…美 AI 수익성 우려 재부각",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=202612071002371609be44c0aacd_30",
-     "host": "beyondpost.co.kr",
-     "at": "2026-12-07T01:06:00.000Z"
+     "title": "코스피, 외국인 매도세에 하락 전환…장중 5100선대로 밀려",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090625",
+     "host": "jnilbo.com",
+     "at": "2026-12-07T01:19:00.000Z"
     },
     {
-     "title": "[KDF 시황] 코스피, 5340대 강세 출발 후 하락 전환… 삼성전자·SK하이닉...",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=191887",
-     "host": "kdfnews.com",
-     "at": "2026-12-07T01:02:00.000Z"
+     "title": "AI 우려에 외국인 3000억 넘게 매도 … 코스피 5140선으로 밀려 하락 전...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750083.html",
+     "host": "biz.newdaily.co.kr",
+     "at": "2026-12-07T01:18:00.000Z"
     }
    ],
    "assess": {
@@ -814,10 +815,10 @@
    }
   },
   {
-   "id": "sfdqaw",
-   "title": "4.2% vs 2.9%…내년 한국 경제, 어떻게 될까",
-   "firstSeen": "2026-12-06T19:31:00.000Z",
-   "lastSeen": "2026-12-07T00:12:00.000Z",
+   "id": "67qwq2",
+   "title": "엔비디아 CEO 젠슨 황, 미 의회 조사서 \"기억장애 있느냐\" 질문 받아…\"...",
+   "firstSeen": "2026-12-06T01:47:00.000Z",
+   "lastSeen": "2026-12-07T01:10:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
@@ -826,16 +827,16 @@
    "critical": [],
    "links": [
     {
-     "title": "李대통령 국정지지율 35.3%…與 32.2% vs 국힘 42.7%",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202612070015",
-     "host": "ikbc.co.kr",
-     "at": "2026-12-07T00:12:00.000Z"
+     "title": "美법무 \"엔비디아·젠슨 황 범죄혐의 조사 아냐\"...의회와 온도차",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569299",
+     "host": "joongangenews.com",
+     "at": "2026-12-07T01:10:00.000Z"
     },
     {
-     "title": "4.2% vs 2.9%…내년 한국 경제, 어떻게 될까",
-     "link": "https://www.nocutnews.co.kr/news/6617695?utm_source=naver&utm_medium=article&utm_campaign=20261207063935",
-     "host": "nocutnews.co.kr",
-     "at": "2026-12-06T19:31:00.000Z"
+     "title": "엔비디아 CEO 젠슨 황, 미 의회 조사서 \"기억장애 있느냐\" 질문 받아…\"...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=403934",
+     "host": "fntoday.co.kr",
+     "at": "2026-12-07T00:56:00.000Z"
     }
    ],
    "assess": {
@@ -859,53 +860,59 @@
    }
   },
   {
-   "id": "1ipr6h4",
-   "title": "물가 3.7% 뛰었는데 \"디플레'라며 금리 인하 주장한 트럼프",
-   "firstSeen": "2026-12-07T00:48:00.000Z",
-   "lastSeen": "2026-12-07T01:12:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "noenqq",
+   "title": "푸틴, 마이애미 G20 정상회의 불참... 5회 연속 불참",
+   "firstSeen": "2026-12-06T18:24:00.000Z",
+   "lastSeen": "2026-12-06T18:24:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "politics",
-    "rates"
+    "war",
+    "politics"
    ],
    "critical": [],
    "links": [
     {
-     "title": "트럼프, FOMC 앞두고 연준에 '대폭 금리 인하' 압박",
-     "link": "https://news.tf.co.kr/read/world/2397480.htm",
-     "host": "news.tf.co.kr",
-     "at": "2026-12-07T01:12:00.000Z"
-    },
-    {
-     "title": "물가 3.7% 뛰었는데 \"디플레'라며 금리 인하 주장한 트럼프",
-     "link": "https://monthly.chosun.com/news/articleView.html?idxno=72207",
-     "host": "monthly.chosun.com",
-     "at": "2026-12-07T00:48:00.000Z"
+     "title": "푸틴, 마이애미 G20 정상회의 불참... 5회 연속 불참",
+     "link": "https://www.g-enews.com/view.php?ud=20261207032131628720990b2dc5_1",
+     "host": "g-enews.com",
+     "at": "2026-12-06T18:24:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 34,
+    "score": 33,
     "spike": 3.9,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.47,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 17.39,
      "unit": "%",
-     "z": -1.2,
+     "z": 1.3,
      "date": "2026-12-04"
     },
     "why": [
      "기사 급증",
-     "S&P500 −1.47%"
+     "공포지수(VIX) +17.39%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-07T01:28:09.032Z",
+   "id": "1ipr6h4",
+   "level": "caution",
+   "title": "물가 3.7% 뛰었는데 \"디플레'라며 금리 인하 주장한 트럼프",
+   "why": [
+    "기사 급증",
+    "S&P500 −1.47%"
+   ],
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01876166645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "delivered": false
+  },
   {
    "at": "2026-12-07T00:57:03.128Z",
    "id": "nvpg7d",
@@ -1133,18 +1140,6 @@
     "코스피 −5.01%"
    ],
    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731172&ref=A",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-06T02:18:56.696Z",
-   "id": "amu5c8",
-   "level": "caution",
-   "title": "[금융 직썰] 연준 긴축 시계 더 길어지나…한은, 금리·시장 조달비용 ...",
-   "why": [
-    "큰 사건 단어 '빅스텝'",
-    "코스피 −5.01%"
-   ],
-   "link": "https://news.bizwatch.co.kr/article/finance/2026/12/01/0052",
    "delivered": false
   }
  ],
