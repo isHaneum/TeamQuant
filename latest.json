@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-08T13:47:49.220Z",
+ "updatedAt": "2026-12-08T14:14:07.613Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -35,12 +35,13 @@
    "label": "S&P500",
    "unit": "%",
    "available": true,
-   "date": "2026-12-07",
-   "last": 7222.5400390625,
-   "change": -1.02,
-   "z": -0.8,
+   "date": "2026-12-08",
+   "last": 7222.54,
+   "change": 0,
+   "z": 0,
    "sd": 1.2888147994919075,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -48,12 +49,13 @@
    "label": "나스닥",
    "unit": "%",
    "available": true,
-   "date": "2026-12-07",
-   "last": 23826.0390625,
-   "change": -1.49,
-   "z": -0.8,
+   "date": "2026-12-08",
+   "last": 23826.04,
+   "change": 0,
+   "z": 0,
    "sd": 1.810431199692098,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -62,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-08",
-   "last": 1318.81005859375,
-   "change": 0.22,
-   "z": 0.4,
+   "last": 1319.9300537109375,
+   "change": 0.31,
+   "z": 0.5,
    "sd": 0.621008543842337,
    "source": "Yahoo"
   },
@@ -74,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-08",
-   "last": 82.5199966430664,
-   "change": 1.14,
-   "z": 0.4,
+   "last": 81.94000244140625,
+   "change": 0.43,
+   "z": 0.2,
    "sd": 2.781300489534891,
    "source": "Yahoo"
   },
@@ -86,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-08",
-   "last": 3789.699951171875,
-   "change": 0.13,
-   "z": 0.1,
+   "last": 3797.699951171875,
+   "change": 0.34,
+   "z": 0.2,
    "sd": 1.603714462881829,
    "source": "Yahoo"
   },
@@ -98,8 +100,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-08",
-   "last": 22.549999237060547,
-   "change": -3.05,
+   "last": 22.690000534057617,
+   "change": -2.45,
    "z": -0.2,
    "sd": 13.30440721469728,
    "source": "Yahoo",
@@ -111,43 +113,43 @@
    "unit": "bp",
    "available": true,
    "date": "2026-12-08",
-   "last": 4.997000217437744,
-   "change": -0.7,
+   "last": 4.995999813079834,
+   "change": -0.8,
    "z": -0.1,
    "sd": 5.885760998862395,
    "source": "Yahoo"
   }
  ],
  "spikes": {
-  "war": -0.5,
-  "politics": 0.3,
-  "rates": -0.2,
-  "trade": 0.3,
+  "war": -0.6,
+  "politics": -0.1,
+  "rates": -0.3,
+  "trade": 0.1,
   "fx": -0.1,
   "energy": -0.8,
-  "market": -0.2,
+  "market": -1,
   "credit": -0.1,
   "disaster": -0.1,
   "policy": -0.3
  },
  "rates": {
   "war": {
-   "rate": 0.3,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 1.6,
+   "rate": 1.1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.2,
+   "rate": 2,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3.5,
+   "rate": 3.3,
    "saturated": 1,
    "queries": 2
   },
@@ -162,7 +164,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 2.4,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
@@ -209,20 +211,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 0.3,
+    "score": 29,
+    "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
      "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
+     "z": 0.6,
+     "date": "2026-12-08"
     },
     "why": [
      "큰 사건 단어 '관세 폭탄'",
-     "S&P500 −1.02%"
+     "코스피 +2%"
     ]
    }
   },
@@ -254,16 +256,16 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
      "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
+     "z": 0.6,
+     "date": "2026-12-08"
     },
     "why": [
      "큰 사건 단어 '사이드카'",
-     "S&P500 −1.02%"
+     "코스피 +2%"
     ]
    }
   },
@@ -295,16 +297,16 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
      "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
+     "z": 0.6,
+     "date": "2026-12-08"
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "S&P500 −1.02%"
+     "코스피 +2%"
     ]
    }
   },
@@ -336,16 +338,16 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
      "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
+     "z": 0.6,
+     "date": "2026-12-08"
     },
     "why": [
      "큰 사건 단어 '테러'",
-     "S&P500 −1.02%"
+     "코스피 +2%"
     ]
    }
   },
@@ -389,75 +391,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 20,
-    "spike": 0.3,
+    "score": 18,
+    "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
      "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
+     "z": 0.6,
+     "date": "2026-12-08"
     },
     "why": [
-     "S&P500 −1.02%"
-    ]
-   }
-  },
-  {
-   "id": "mcvyoj",
-   "title": "성남시, 재산세 한시 경감 최종 부결... 민생 ‘실종’ 성토",
-   "firstSeen": "2026-12-08T06:12:00.000Z",
-   "lastSeen": "2026-12-08T08:01:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "성남시 1주택 재산세 한시 감면, 시의회 문턱 좌절",
-     "link": "https://www.sidae.com/article/2026120816465933537",
-     "host": "sidae.com",
-     "at": "2026-12-08T08:01:00.000Z"
-    },
-    {
-     "title": "성남시, 재산세 경감 부결 유감…민주당 \"무주택자와 형평성 어긋나\"",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338875",
-     "host": "incheonilbo.com",
-     "at": "2026-12-08T07:26:00.000Z"
-    },
-    {
-     "title": "성남시, 재산세 경감 조례부결 '유감'…민주당 \"법적·조세 형평성 우려...",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900654",
-     "host": "newsis.com",
-     "at": "2026-12-08T07:11:00.000Z"
-    },
-    {
-     "title": "성남시, 1주택자 재산세 경감 조례안 시의회 부결에 유감 표명…“91억...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081509581800463",
-     "host": "dnews.co.kr",
-     "at": "2026-12-08T07:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 19,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
-     "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
-    },
-    "why": [
-     "S&P500 −1.02%"
+     "코스피 +2%"
     ]
    }
   },
@@ -505,71 +451,71 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
      "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
+     "z": 0.6,
+     "date": "2026-12-08"
     },
     "why": [
-     "S&P500 −1.02%"
+     "코스피 +2%"
     ]
    }
   },
   {
-   "id": "1kmtw1q",
-   "title": "코스피, 장중 하락 딛고 2% 올라 5300선 회복...코스닥 3%대 급등",
-   "firstSeen": "2026-12-08T07:16:00.000Z",
-   "lastSeen": "2026-12-08T11:02:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "id": "mcvyoj",
+   "title": "성남시, 재산세 한시 경감 최종 부결... 민생 ‘실종’ 성토",
+   "firstSeen": "2026-12-08T06:12:00.000Z",
+   "lastSeen": "2026-12-08T08:01:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
-    "market"
+    "politics"
    ],
    "critical": [],
    "links": [
     {
-     "title": "삼성전자·하이닉스 반등…코스피, 급락 딛고 5300선 회복",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49602",
-     "host": "newstopkorea.com",
-     "at": "2026-12-08T11:02:00.000Z"
+     "title": "성남시 1주택 재산세 한시 감면, 시의회 문턱 좌절",
+     "link": "https://www.sidae.com/article/2026120816465933537",
+     "host": "sidae.com",
+     "at": "2026-12-08T08:01:00.000Z"
     },
     {
-     "title": "코스피, 장중 급락 딛고 5300선 마감",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502132",
-     "host": "enewstoday.co.kr",
-     "at": "2026-12-08T07:55:00.000Z"
+     "title": "성남시, 재산세 경감 부결 유감…민주당 \"무주택자와 형평성 어긋나\"",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338875",
+     "host": "incheonilbo.com",
+     "at": "2026-12-08T07:26:00.000Z"
     },
     {
-     "title": "코스피, 5,300선 탈환…코스닥도 3%대 상승",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261208164529d39",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-08T07:46:00.000Z"
+     "title": "성남시, 재산세 경감 조례부결 '유감'…민주당 \"법적·조세 형평성 우려...",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900654",
+     "host": "newsis.com",
+     "at": "2026-12-08T07:11:00.000Z"
     },
     {
-     "title": "코스피, 하락 출발 딛고 2% 반등···5328 마감, 코스닥 3% 급등",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94140",
-     "host": "thereport.co.kr",
-     "at": "2026-12-08T07:24:00.000Z"
+     "title": "성남시, 1주택자 재산세 경감 조례안 시의회 부결에 유감 표명…“91억...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081509581800463",
+     "host": "dnews.co.kr",
+     "at": "2026-12-08T07:02:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 16,
+    "score": 17,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
      "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
+     "z": 0.6,
+     "date": "2026-12-08"
     },
     "why": [
-     "S&P500 −1.02%"
+     "코스피 +2%"
     ]
    }
   },
@@ -617,15 +563,71 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
      "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
+     "z": 0.6,
+     "date": "2026-12-08"
     },
     "why": [
-     "S&P500 −1.02%"
+     "코스피 +2%"
+    ]
+   }
+  },
+  {
+   "id": "1kmtw1q",
+   "title": "코스피, 장중 하락 딛고 2% 올라 5300선 회복...코스닥 3%대 급등",
+   "firstSeen": "2026-12-08T07:16:00.000Z",
+   "lastSeen": "2026-12-08T11:02:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "삼성전자·하이닉스 반등…코스피, 급락 딛고 5300선 회복",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49602",
+     "host": "newstopkorea.com",
+     "at": "2026-12-08T11:02:00.000Z"
+    },
+    {
+     "title": "코스피, 장중 급락 딛고 5300선 마감",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502132",
+     "host": "enewstoday.co.kr",
+     "at": "2026-12-08T07:55:00.000Z"
+    },
+    {
+     "title": "코스피, 5,300선 탈환…코스닥도 3%대 상승",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261208164529d39",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-08T07:46:00.000Z"
+    },
+    {
+     "title": "코스피, 하락 출발 딛고 2% 반등···5328 마감, 코스닥 3% 급등",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94140",
+     "host": "thereport.co.kr",
+     "at": "2026-12-08T07:24:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 15,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
+     "unit": "%",
+     "z": 0.6,
+     "date": "2026-12-08"
+    },
+    "why": [
+     "코스피 +2%"
     ]
    }
   },
@@ -673,72 +675,71 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
      "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
+     "z": 0.6,
+     "date": "2026-12-08"
     },
     "why": [
-     "S&P500 −1.02%"
+     "코스피 +2%"
     ]
    }
   },
   {
-   "id": "rm1nc8",
-   "title": "美 연준 12월 금리 인상 전망 굳어져…월가 \"시장 긴축 이미 과도\"",
-   "firstSeen": "2026-12-08T01:23:00.000Z",
-   "lastSeen": "2026-12-08T08:30:00.000Z",
-   "count": 4,
+   "id": "nl6x1s",
+   "title": "[미국증시 전망] 나스닥 선물 반등…엔비디아·FOMC가 좌우할 상승 지속...",
+   "firstSeen": "2026-12-08T11:48:00.000Z",
+   "lastSeen": "2026-12-08T14:11:00.000Z",
+   "count": 5,
    "sources": 4,
    "topics": [
-    "rates",
-    "market"
+    "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "비트코인, 나스닥·테슬라 폭락에도 버텼다…연준 금리 인상 충격도 이...",
-     "link": "http://coinreaders.com/276983",
-     "host": "coinreaders.com",
-     "at": "2026-12-08T08:30:00.000Z"
+     "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 등 반도체주 동반 반...",
+     "link": "https://www.newspim.com/news/view/20261208001237",
+     "host": "newspim.com",
+     "at": "2026-12-08T14:11:00.000Z"
     },
     {
-     "title": "[기획] 12월 FOMC…금리 인상보다 점도표 주목",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669611",
-     "host": "kfenews.co.kr",
-     "at": "2026-12-08T08:30:00.000Z"
+     "title": "뉴욕증시 선물 일제히 반등…엔비디아·AI 반도체주 회복 속 연준 금리...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=850866",
+     "host": "jemin.com",
+     "at": "2026-12-08T13:06:00.000Z"
     },
     {
-     "title": "美 금리 인상 유력…이미 6% 넘긴 변동형 주담대 더 오를까",
-     "link": "https://www.ajunews.com/view/20261208151506992",
-     "host": "ajunews.com",
-     "at": "2026-12-08T06:46:00.000Z"
+     "title": "뉴욕증시 프리뷰, AI 관련주 반등에 주가 선물 상승…연준 내년 금리 경...",
+     "link": "https://www.newspim.com/news/view/20261208001215",
+     "host": "newspim.com",
+     "at": "2026-12-08T13:01:00.000Z"
     },
     {
-     "title": "美 연준 12월 금리 인상 전망 굳어져…월가 \"시장 긴축 이미 과도\"",
-     "link": "https://www.news1.kr/world/international-economy/6379411",
-     "host": "news1.kr",
-     "at": "2026-12-08T01:23:00.000Z"
+     "title": "뉴욕증시 선물 상승…AI주 반등·FOMC 주목",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96985",
+     "host": "thefairnews.co.kr",
+     "at": "2026-12-08T12:12:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 12,
+    "score": 13,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
      "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
+     "z": 0.6,
+     "date": "2026-12-08"
     },
     "why": [
-     "S&P500 −1.02%"
+     "코스피 +2%"
     ]
    }
   },
@@ -786,71 +787,15 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
      "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
+     "z": 0.6,
+     "date": "2026-12-08"
     },
     "why": [
-     "S&P500 −1.02%"
-    ]
-   }
-  },
-  {
-   "id": "nl6x1s",
-   "title": "[미국증시 전망] 나스닥 선물 반등…엔비디아·FOMC가 좌우할 상승 지속...",
-   "firstSeen": "2026-12-08T11:48:00.000Z",
-   "lastSeen": "2026-12-08T13:06:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시 선물 일제히 반등…엔비디아·AI 반도체주 회복 속 연준 금리...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850866",
-     "host": "jemin.com",
-     "at": "2026-12-08T13:06:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 프리뷰, AI 관련주 반등에 주가 선물 상승…연준 내년 금리 경...",
-     "link": "https://www.newspim.com/news/view/20261208001215",
-     "host": "newspim.com",
-     "at": "2026-12-08T13:01:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 선물 상승…AI주 반등·FOMC 주목",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96985",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-08T12:12:00.000Z"
-    },
-    {
-     "title": "[미국증시 전망] 나스닥 선물 반등…엔비디아·FOMC가 좌우할 상승 지속...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296829",
-     "host": "topstarnews.net",
-     "at": "2026-12-08T11:48:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 12,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
-     "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
-    },
-    "why": [
-     "S&P500 −1.02%"
+     "코스피 +2%"
     ]
    }
   },
@@ -900,13 +845,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.22,
+     "change": 0.31,
      "unit": "%",
-     "z": 0.4,
+     "z": 0.5,
      "date": "2026-12-08"
     },
     "why": [
-     "달러 환율 +0.22%"
+     "달러 환율 +0.31%"
     ]
    }
   },
@@ -948,15 +893,66 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.02,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
      "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-07"
+     "z": 0.6,
+     "date": "2026-12-08"
     },
     "why": [
-     "S&P500 −1.02%"
+     "코스피 +2%"
+    ]
+   }
+  },
+  {
+   "id": "t82pac",
+   "title": "신현송 한은 총재 \"韓 물가 2% 수렴 확신까지 긴축 유지\"",
+   "firstSeen": "2026-12-08T05:38:00.000Z",
+   "lastSeen": "2026-12-08T13:11:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "신현송 “한국 경제, 극명한 K자형…금리 인상 따른 원화 강세가 격차 ...",
+     "link": "https://www.khan.co.kr/article/202612082211001",
+     "host": "khan.co.kr",
+     "at": "2026-12-08T13:11:00.000Z"
+    },
+    {
+     "title": "신현송 한은 총재 \"韓 경제, K자형 극명한 사례…물가 2% 수렴까지 긴축...",
+     "link": "https://www.ajunews.com/view/20261208211136968",
+     "host": "ajunews.com",
+     "at": "2026-12-08T12:14:00.000Z"
+    },
+    {
+     "title": "신현송 한은 총재 \"韓 물가 2% 수렴 확신까지 긴축 유지\"",
+     "link": "https://view.asiae.co.kr/article/2026120821023978036",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-08T12:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 9,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2,
+     "unit": "%",
+     "z": 0.6,
+     "date": "2026-12-08"
+    },
+    "why": [
+     "코스피 +2%"
     ]
    }
   }
