@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-08T22:47:41.493Z",
+ "updatedAt": "2026-12-08T23:12:12.943Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -9,10 +9,10 @@
    "label": "코스피",
    "unit": "%",
    "available": true,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "last": 5328.41,
-   "change": 2,
-   "z": 0.6,
+   "change": 0,
+   "z": 0,
    "sd": 3.2259871987754036,
    "source": "네이버 현재가",
    "live": false,
@@ -23,10 +23,10 @@
    "label": "코스닥",
    "unit": "%",
    "available": true,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "last": 729.53,
-   "change": 3.15,
-   "z": 1,
+   "change": 0,
+   "z": 0,
    "sd": 3.2159897706754177,
    "source": "네이버 현재가",
    "live": false,
@@ -64,7 +64,7 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-08",
-   "last": 1317.989990234375,
+   "last": 1318.010009765625,
    "change": 0.16,
    "z": 0.3,
    "sd": 0.621008543842337,
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-08",
-   "last": 82.27999877929688,
-   "change": 0.85,
+   "last": 82.16000366210938,
+   "change": 0.7,
    "z": 0.3,
    "sd": 2.781300489534891,
    "source": "Yahoo"
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-08",
-   "last": 3783.60009765625,
-   "change": -0.03,
-   "z": 0,
+   "last": 3779.699951171875,
+   "change": -0.13,
+   "z": -0.1,
    "sd": 1.603714462881829,
    "source": "Yahoo"
   },
@@ -121,35 +121,35 @@
   }
  ],
  "spikes": {
-  "war": 0.5,
-  "politics": 1.5,
-  "rates": 0.4,
-  "trade": 1.2,
+  "war": 0.8,
+  "politics": 1.6,
+  "rates": 0.7,
+  "trade": 0.9,
   "fx": -0.1,
-  "energy": 1.4,
-  "market": 1,
+  "energy": 1.9,
+  "market": 1.1,
   "credit": 0.3,
   "disaster": -0.1,
-  "policy": 0.2
+  "policy": -0.3
  },
  "rates": {
   "war": {
-   "rate": 1,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 3.2,
+   "rate": 3.3,
    "saturated": 1,
    "queries": 3
   },
   "rates": {
-   "rate": 3.2,
+   "rate": 3.6,
    "saturated": 1,
    "queries": 3
   },
   "trade": {
-   "rate": 4.2,
+   "rate": 4,
    "saturated": 1,
    "queries": 2
   },
@@ -159,12 +159,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 4.7,
+   "rate": 5.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 4.1,
+   "rate": 4.3,
    "saturated": 1,
    "queries": 3
   },
@@ -179,7 +179,7 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0.3,
+   "rate": 0,
    "saturated": 0,
    "queries": 1
   }
@@ -211,29 +211,29 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 1.5,
+    "score": 41,
+    "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -6.15,
      "unit": "%",
-     "z": 0.6,
+     "z": -0.5,
      "date": "2026-12-08"
     },
     "why": [
      "큰 사건 단어 '관세 폭탄'",
-     "코스피 +2%"
+     "공포지수(VIX) −6.15%"
     ]
    }
   },
   {
-   "id": "1k5r3yn",
-   "title": "뉴욕증시, 기술주 강세 힘입어 상승⋯애플 1%대, MS 2%대 상승-스페이스...",
-   "firstSeen": "2026-12-08T15:00:00.000Z",
-   "lastSeen": "2026-12-08T22:44:00.000Z",
-   "count": 9,
+   "id": "1kd72p1",
+   "title": "[투자 노하우] 현지시간 7일 뉴욕증시 3대지수 일제히 하락",
+   "firstSeen": "2026-12-08T07:59:00.000Z",
+   "lastSeen": "2026-12-08T23:06:00.000Z",
+   "count": 10,
    "sources": 9,
    "topics": [
     "rates",
@@ -242,46 +242,103 @@
    "critical": [],
    "links": [
     {
-     "title": "뉴욕증시, FOMC 앞두고 기술주 반등에 일제히 상승…나스닥 0.84%↑ [투자...",
-     "link": "https://biz.heraldcorp.com/article/10963263?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-08T22:44:00.000Z"
+     "title": "금리 결정 앞두고 뉴욕증시 반등...나스닥 0.84%↑",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82444",
+     "host": "issuenbiz.com",
+     "at": "2026-12-08T23:06:00.000Z"
     },
     {
-     "title": "기술주 강세에 뉴욕증시 상승…나스닥 0.8%↑",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367250",
-     "host": "smedaily.co.kr",
-     "at": "2026-12-08T22:42:00.000Z"
+     "title": "[속보] 뉴욕증시, 소프트웨어 반등에 날개 … 반도체 주춤, 삼전닉스 프...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950030.html",
+     "host": "biz.newdaily.co.kr",
+     "at": "2026-12-08T23:02:00.000Z"
     },
     {
-     "title": "뉴욕증시, 기술주 강세에 일제히 상승 마감...나스닥 0.8% 올라",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581367&class=53&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-12-08T22:41:00.000Z"
+     "title": "뉴욕증시, 금리 인상 경계에도 일제히 반등···국제유가도 상승 전환",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=161883",
+     "host": "smartbizn.com",
+     "at": "2026-12-08T22:48:00.000Z"
     },
     {
-     "title": "뉴욕증시, 기술주 강세에 상승 나스닥 0.84%↑...국제유가 WTI 0.86%↑",
-     "link": "https://www.public25.com/news/articleView.html?idxno=59948",
-     "host": "public25.com",
-     "at": "2026-12-08T22:32:00.000Z"
+     "title": "뉴욕증시, 기술주 반등에 3대 지수 상승…FOMC 주목",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091355",
+     "host": "jnilbo.com",
+     "at": "2026-12-08T22:40:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 1.4,
+    "score": 35,
+    "spike": 1.9,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.48,
      "unit": "%",
-     "z": 0.6,
+     "z": 0.4,
      "date": "2026-12-08"
     },
     "why": [
-     "코스피 +2%"
+     "S&P500 +0.48%"
+    ]
+   }
+  },
+  {
+   "id": "1k5r3yn",
+   "title": "뉴욕증시, 기술주 강세 힘입어 상승⋯애플 1%대, MS 2%대 상승-스페이스...",
+   "firstSeen": "2026-12-08T15:00:00.000Z",
+   "lastSeen": "2026-12-08T23:10:00.000Z",
+   "count": 10,
+   "sources": 9,
+   "topics": [
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[미국증시] 반도체 약세에도 소프트웨어 강세…나스닥 0.84%↑",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092871",
+     "host": "shinailbo.co.kr",
+     "at": "2026-12-08T23:10:00.000Z"
+    },
+    {
+     "title": "[3분증시] 뉴욕증시, 기술주 강세에 사흘만에 반등 마감",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261209075249QgB",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-08T22:53:00.000Z"
+    },
+    {
+     "title": "뉴욕 3대 증시, 기술주 강세 힘입어 반등…나스닥 0.8% 상승",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884009&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-08T22:51:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 기술주 반등에 나스닥 0.84%↑⋯FOMC에 촉각 [종합]",
+     "link": "https://www.etoday.co.kr/news/view/2658511",
+     "host": "etoday.co.kr",
+     "at": "2026-12-08T22:48:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 35,
+    "spike": 1.9,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.48,
+     "unit": "%",
+     "z": 0.4,
+     "date": "2026-12-08"
+    },
+    "why": [
+     "S&P500 +0.48%"
     ]
    }
   },
@@ -313,72 +370,38 @@
     "spike": 0.3,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -6.15,
      "unit": "%",
-     "z": 0.6,
+     "z": -0.5,
      "date": "2026-12-08"
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "코스피 +2%"
-    ]
-   }
-  },
-  {
-   "id": "1set3i1",
-   "title": "코나아이·오브젠·파인텍 공매도 과열종목 지정…9일 공매도 금지",
-   "firstSeen": "2026-12-08T15:28:00.000Z",
-   "lastSeen": "2026-12-08T15:28:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "policy"
-   ],
-   "critical": [
-    "policy"
-   ],
-   "links": [
-    {
-     "title": "코나아이·오브젠·파인텍 공매도 과열종목 지정…9일 공매도 금지",
-     "link": "http://www.kjdaily.com/article.php?aid=1796743354694919276",
-     "host": "kjdaily.com",
-     "at": "2026-12-08T15:28:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
-     "unit": "%",
-     "z": 0.6,
-     "date": "2026-12-08"
-    },
-    "why": [
-     "큰 사건 단어 '공매도 금지'",
-     "코스피 +2%"
+     "공포지수(VIX) −6.15%"
     ]
    }
   },
   {
    "id": "iadw38",
-   "title": "美 하원, 셧다운 막을 임시예산안 9일 표결…내년 3월까지 예산 연장 추...",
+   "title": "美하원, 셧다운 방지용 임시예산안 마련…내년 3월까지 연장 추진",
    "firstSeen": "2026-12-08T19:39:00.000Z",
-   "lastSeen": "2026-12-08T22:35:00.000Z",
+   "lastSeen": "2026-12-08T22:56:00.000Z",
    "count": 6,
    "sources": 6,
    "topics": [
+    "war",
     "politics"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "美 셧다운 위기 재점화...하원, 내년 3월까지 임시예산안 추진",
+     "link": "https://www.m-economynews.com/news/article.html?no=74160",
+     "host": "m-economynews.com",
+     "at": "2026-12-08T22:56:00.000Z"
+    },
     {
      "title": "\"내년 3월까지\" 美 하원, '셧다운 방지' 임시예산안 마련…9일 표결",
      "link": "https://www.mt.co.kr/world/2026/12/09/2026120906565981174",
@@ -396,30 +419,76 @@
      "link": "https://biz.chosun.com/international/international_general/2026/12/09/FBOHVU3INNAO3JEOE2LFYWQ6DE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "host": "biz.chosun.com",
      "at": "2026-12-08T22:14:00.000Z"
-    },
-    {
-     "title": "美하원, 셧다운 방지용 임시예산안 마련…내년 3월까지 연장 추진",
-     "link": "https://view.asiae.co.kr/article/2026120906503549429",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-08T21:50:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 1.5,
+    "score": 29,
+    "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -6.15,
      "unit": "%",
-     "z": 0.6,
+     "z": -0.5,
      "date": "2026-12-08"
     },
     "why": [
-     "코스피 +2%"
+     "공포지수(VIX) −6.15%"
+    ]
+   }
+  },
+  {
+   "id": "1xbkzv9",
+   "title": "美 셧다운 쟁점은 '이란 전쟁 예산'…시장 변수는 유가·부채한도",
+   "firstSeen": "2026-12-08T05:46:00.000Z",
+   "lastSeen": "2026-12-08T22:52:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "politics",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美경유값, 내년에도 이란 전쟁 이전보다 25% 비쌀 전망",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01813846645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-08T22:52:00.000Z"
+    },
+    {
+     "title": "美민주 \"트럼프 행정부와 이란 전쟁 예산 절충안 합의 거의 근접\"",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901092",
+     "host": "newsis.com",
+     "at": "2026-12-08T22:40:00.000Z"
+    },
+    {
+     "title": "美 셧다운 쟁점은 '이란 전쟁 예산'…시장 변수는 유가·부채한도",
+     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38817",
+     "host": "junggi.co.kr",
+     "at": "2026-12-08T05:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 24,
+    "spike": 1.9,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -6.15,
+     "unit": "%",
+     "z": -0.5,
+     "date": "2026-12-08"
+    },
+    "why": [
+     "공포지수(VIX) −6.15%"
     ]
    }
   },
@@ -464,127 +533,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
-    "spike": 1,
+    "score": 23,
+    "spike": 1.1,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -6.15,
      "unit": "%",
-     "z": 0.6,
+     "z": -0.5,
      "date": "2026-12-08"
     },
     "why": [
-     "코스피 +2%"
-    ]
-   }
-  },
-  {
-   "id": "tz23u0",
-   "title": "뉴욕증시, 연준 회의 결과 주목하며 상승 마감…나스닥 0.84%↑",
-   "firstSeen": "2026-12-08T21:17:00.000Z",
-   "lastSeen": "2026-12-08T22:40:00.000Z",
-   "count": 6,
-   "sources": 5,
-   "topics": [
-    "rates",
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시, 기술주 반등에 3대 지수 상승…FOMC 주목",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091355",
-     "host": "jnilbo.com",
-     "at": "2026-12-08T22:40:00.000Z"
-    },
-    {
-     "title": "[채권/외환] 미 국채 금리 혼조·달러화 강세…연준 금리 결정에 촉각",
-     "link": "https://www.newspim.com/news/view/20261209000045",
-     "host": "newspim.com",
-     "at": "2026-12-08T22:36:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 반등에 삼성전자·SK하이닉스 주목…코스피 상승 이어갈까",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=94815",
-     "host": "the-today.com",
-     "at": "2026-12-08T22:14:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 기술주 반등에 3대 지수 상승…연준 금리 결정 주목",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102855",
-     "host": "newsian.co.kr",
-     "at": "2026-12-08T21:48:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 19,
-    "spike": 0.4,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
-     "unit": "%",
-     "z": 0.6,
-     "date": "2026-12-08"
-    },
-    "why": [
-     "코스피 +2%"
-    ]
-   }
-  },
-  {
-   "id": "lbo04x",
-   "title": "[뉴욕증시] 반도체 빠진 기술주 반등, 엔비디아 '반토막'···하이퍼스케...",
-   "firstSeen": "2026-12-08T21:59:00.000Z",
-   "lastSeen": "2026-12-08T22:20:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "trade",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "AMD, 뉴욕증시 반등에도 약세…대중국 AI 반도체 수출 규제 부담",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=850884",
-     "host": "jemin.com",
-     "at": "2026-12-08T22:20:00.000Z"
-    },
-    {
-     "title": "대형 기술주·소프트웨어 강세에 뉴욕증시 반등···반도체는 약세",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42126",
-     "host": "globale.co.kr",
-     "at": "2026-12-08T22:16:00.000Z"
-    },
-    {
-     "title": "[뉴욕증시] 반도체 빠진 기술주 반등, 엔비디아 '반토막'···하이퍼스케...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645294",
-     "host": "seoulfn.com",
-     "at": "2026-12-08T21:59:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 19,
-    "spike": 1.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
-     "unit": "%",
-     "z": 0.6,
-     "date": "2026-12-08"
-    },
-    "why": [
-     "코스피 +2%"
+     "공포지수(VIX) −6.15%"
     ]
    }
   },
@@ -629,65 +590,210 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 0.4,
+    "score": 21,
+    "spike": 0.7,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.48,
      "unit": "%",
-     "z": 0.6,
+     "z": 0.4,
      "date": "2026-12-08"
     },
     "why": [
-     "코스피 +2%"
+     "S&P500 +0.48%"
     ]
    }
   },
   {
-   "id": "1xbkzv9",
-   "title": "美 셧다운 쟁점은 '이란 전쟁 예산'…시장 변수는 유가·부채한도",
-   "firstSeen": "2026-12-08T05:46:00.000Z",
-   "lastSeen": "2026-12-08T22:40:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "1nvcs3q",
+   "title": "코스피 야간선물 0.85% 하락…삼성전자·SK하이닉스 전망",
+   "firstSeen": "2026-12-08T11:52:00.000Z",
+   "lastSeen": "2026-12-08T23:10:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
-    "war",
-    "politics",
-    "energy"
+    "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "美민주 \"트럼프 행정부와 이란 전쟁 예산 절충안 합의 거의 근접\"",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901092",
-     "host": "newsis.com",
-     "at": "2026-12-08T22:40:00.000Z"
+     "title": "[전날 애프터마켓] 삼성전자·SK하이닉스 상승폭 축소⋯대형주 주춤",
+     "link": "https://www.etoday.co.kr/news/view/2658530",
+     "host": "etoday.co.kr",
+     "at": "2026-12-08T23:10:00.000Z"
     },
     {
-     "title": "美 셧다운 쟁점은 '이란 전쟁 예산'…시장 변수는 유가·부채한도",
-     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38817",
-     "host": "junggi.co.kr",
-     "at": "2026-12-08T05:46:00.000Z"
+     "title": "삼성전자, 프리마켓서 약보합…SK하이닉스 1%↓",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901157",
+     "host": "newsis.com",
+     "at": "2026-12-08T23:05:00.000Z"
+    },
+    {
+     "title": "엔비디아 두 달 새 46% 폭락…삼성전자·SK하이닉스까지 불똥 튀나",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512331",
+     "host": "pinpointnews.co.kr",
+     "at": "2026-12-08T22:56:00.000Z"
+    },
+    {
+     "title": "코스피 야간선물 0.85% 하락…삼성전자·SK하이닉스 전망",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296931",
+     "host": "topstarnews.net",
+     "at": "2026-12-08T22:24:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 1.5,
+    "score": 21,
+    "spike": 1.1,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -6.15,
      "unit": "%",
-     "z": 0.6,
+     "z": -0.5,
      "date": "2026-12-08"
     },
     "why": [
-     "코스피 +2%"
+     "공포지수(VIX) −6.15%"
+    ]
+   }
+  },
+  {
+   "id": "1yprzac",
+   "title": "금시세·금값 8일",
+   "firstSeen": "2026-12-08T00:08:00.000Z",
+   "lastSeen": "2026-12-08T22:54:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "숨 고른 국제 금값…국내 금시세는?",
+     "link": "https://www.etoday.co.kr/news/view/2658519",
+     "host": "etoday.co.kr",
+     "at": "2026-12-08T22:54:00.000Z"
+    },
+    {
+     "title": "금시세·금값 8일",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612080111",
+     "host": "bntnews.co.kr",
+     "at": "2026-12-08T00:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 21,
+    "spike": 1.9,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 0.7,
+     "unit": "%",
+     "z": 0.3,
+     "date": "2026-12-08"
+    },
+    "why": [
+     "유가(WTI) +0.7%"
+    ]
+   }
+  },
+  {
+   "id": "nl6x1s",
+   "title": "나스닥 0.84%·다우 0.63% 상승…소프트웨어주 반등 견인",
+   "firstSeen": "2026-12-08T11:48:00.000Z",
+   "lastSeen": "2026-12-08T22:57:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "fx",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "소프트웨어주 반등에 나스닥 0.84% 올라…엔비디아는 5일째 ↓[뉴스새벽...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01826966645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-08T22:57:00.000Z"
+    },
+    {
+     "title": "나스닥 0.84%·다우 0.63% 상승…소프트웨어주 반등 견인",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156267",
+     "host": "ziksir.com",
+     "at": "2026-12-08T22:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 21,
+    "spike": 1.9,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -6.15,
+     "unit": "%",
+     "z": -0.5,
+     "date": "2026-12-08"
+    },
+    "why": [
+     "공포지수(VIX) −6.15%"
+    ]
+   }
+  },
+  {
+   "id": "1txnh7",
+   "title": "[사사건건] 조희대 탄핵안 내일 발의, 탄핵 사유 뜯어보니…",
+   "firstSeen": "2026-12-08T06:59:00.000Z",
+   "lastSeen": "2026-12-08T23:08:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[오늘의 신문] 조희대 탄핵안 발의·촉법소년 13세 미만 추진·트럼프 해...",
+     "link": "http://kor.theasian.asia/archives/424475",
+     "host": "kor.theasian.asia",
+     "at": "2026-12-08T23:08:00.000Z"
+    },
+    {
+     "title": "[사사건건] 조희대 탄핵안 내일 발의, 탄핵 사유 뜯어보니…",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733100&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-08T06:59:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 19,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.48,
+     "unit": "%",
+     "z": 0.4,
+     "date": "2026-12-08"
+    },
+    "why": [
+     "S&P500 +0.48%"
     ]
    }
   },
@@ -719,19 +825,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 1.5,
+    "score": 19,
+    "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.48,
      "unit": "%",
-     "z": 0.6,
+     "z": 0.4,
      "date": "2026-12-08"
     },
     "why": [
-     "코스피 +2%"
+     "S&P500 +0.48%"
     ]
    }
   },
@@ -763,108 +869,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 1.5,
+    "score": 19,
+    "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.48,
      "unit": "%",
-     "z": 0.6,
+     "z": 0.4,
      "date": "2026-12-08"
     },
     "why": [
-     "코스피 +2%"
-    ]
-   }
-  },
-  {
-   "id": "1xkp844",
-   "title": "G20 앞두고 위성락 방미...\"핵잠 추동력 만들 것\"",
-   "firstSeen": "2026-12-08T20:50:00.000Z",
-   "lastSeen": "2026-12-08T22:47:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "방미 위성락 \"핵잠·핵연료 진전 추동력 만들 것\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261209074646UzT",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-08T22:47:00.000Z"
-    },
-    {
-     "title": "G20 앞두고 위성락 방미...\"핵잠 추동력 만들 것\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612090705124036",
-     "host": "ytn.co.kr",
-     "at": "2026-12-08T22:05:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 18,
-    "spike": 1.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
-     "unit": "%",
-     "z": 0.6,
-     "date": "2026-12-08"
-    },
-    "why": [
-     "코스피 +2%"
-    ]
-   }
-  },
-  {
-   "id": "1qwaw8g",
-   "title": "엔비디아 닷새째 하락…젠슨황 복귀 상승분 89% 반납",
-   "firstSeen": "2026-12-08T22:19:00.000Z",
-   "lastSeen": "2026-12-08T22:39:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "엔비디아 5일째 하락…젠슨 황 복귀 상승분 89% 반납",
-     "link": "https://biz.sbs.co.kr/article_hub/20000351607?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-08T22:39:00.000Z"
-    },
-    {
-     "title": "엔비디아 닷새째 하락…젠슨황 복귀 상승분 89% 반납",
-     "link": "https://www.yna.co.kr/view/AKR20261209014900009?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-08T22:19:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 18,
-    "spike": 1.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
-     "unit": "%",
-     "z": 0.6,
-     "date": "2026-12-08"
-    },
-    "why": [
-     "코스피 +2%"
+     "S&P500 +0.48%"
     ]
    }
   },
@@ -902,19 +919,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 17,
-    "spike": 1,
+    "score": 18,
+    "spike": 1.1,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 2,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -6.15,
      "unit": "%",
-     "z": 0.6,
+     "z": -0.5,
      "date": "2026-12-08"
     },
     "why": [
-     "코스피 +2%"
+     "공포지수(VIX) −6.15%"
     ]
    }
   }
