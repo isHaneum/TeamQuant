@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-09T13:47:28.765Z",
+ "updatedAt": "2026-12-09T14:16:44.423Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -35,12 +35,13 @@
    "label": "S&P500",
    "unit": "%",
    "available": true,
-   "date": "2026-12-08",
-   "last": 7257.080078125,
-   "change": 0.48,
-   "z": 0.4,
+   "date": "2026-12-09",
+   "last": 7257.08,
+   "change": 0,
+   "z": 0,
    "sd": 1.28899530789444,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -48,12 +49,13 @@
    "label": "나스닥",
    "unit": "%",
    "available": true,
-   "date": "2026-12-08",
-   "last": 24026.109375,
-   "change": 0.84,
-   "z": 0.5,
+   "date": "2026-12-09",
+   "last": 24026.11,
+   "change": 0,
+   "z": 0,
    "sd": 1.8135086967280967,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -62,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-09",
-   "last": 1319.239990234375,
-   "change": 0.57,
-   "z": 0.9,
+   "last": 1319.6400146484375,
+   "change": 0.6,
+   "z": 1,
    "sd": 0.6219281286123661,
    "source": "Yahoo"
   },
@@ -74,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-09",
-   "last": 82.58000183105469,
-   "change": 0.35,
-   "z": 0.1,
+   "last": 82.98999786376953,
+   "change": 0.85,
+   "z": 0.3,
    "sd": 2.777180380326281,
    "source": "Yahoo"
   },
@@ -86,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-09",
-   "last": 3808.39990234375,
-   "change": 0.3,
-   "z": 0.2,
+   "last": 3805,
+   "change": 0.21,
+   "z": 0.1,
    "sd": 1.5993306678241197,
    "source": "Yahoo"
   },
@@ -98,9 +100,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-09",
-   "last": 22.040000915527344,
-   "change": 0.96,
-   "z": 0.1,
+   "last": 21.93000030517578,
+   "change": 0.46,
+   "z": 0,
    "sd": 13.338642952226317,
    "source": "Yahoo",
    "checked": true
@@ -120,13 +122,13 @@
  ],
  "spikes": {
   "war": -0.1,
-  "politics": -0.1,
-  "rates": -0.3,
-  "trade": -1.4,
-  "fx": 0.3,
+  "politics": 0,
+  "rates": -0.1,
+  "trade": -0.9,
+  "fx": -0.2,
   "energy": -0.8,
-  "market": -1.2,
-  "credit": 0.2,
+  "market": -1.4,
+  "credit": 0.1,
   "disaster": -0.1,
   "policy": -0.2
  },
@@ -137,22 +139,22 @@
    "queries": 3
   },
   "politics": {
-   "rate": 1.2,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.1,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 2,
+   "rate": 2.5,
    "saturated": 0,
    "queries": 2
   },
   "fx": {
-   "rate": 0.3,
+   "rate": 0,
    "saturated": 0,
    "queries": 1
   },
@@ -162,12 +164,12 @@
    "queries": 1
   },
   "market": {
-   "rate": 0.9,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
   "credit": {
-   "rate": 0.3,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 2
   },
@@ -213,14 +215,14 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.57,
+     "change": 0.6,
      "unit": "%",
-     "z": 0.9,
+     "z": 1,
      "date": "2026-12-09"
     },
     "why": [
      "큰 사건 단어 '탄핵소추'",
-     "달러 환율 +0.57%"
+     "달러 환율 +0.6%"
     ]
    }
   },
@@ -310,13 +312,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.57,
+     "change": 0.6,
      "unit": "%",
-     "z": 0.9,
+     "z": 1,
      "date": "2026-12-09"
     },
     "why": [
-     "달러 환율 +0.57%"
+     "달러 환율 +0.6%"
     ]
    }
   },
@@ -434,64 +436,6 @@
    }
   },
   {
-   "id": "awox4b",
-   "title": "[뉴욕마켓워치] 올해 마지막 FOMC 앞두고 탐색전…주식·달러↑채권 혼...",
-   "firstSeen": "2026-12-08T23:42:00.000Z",
-   "lastSeen": "2026-12-09T08:48:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "rates",
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "원·달러 환율, 美연준 금리 결정 앞두고 소폭 하락...1319.9원 마감",
-     "link": "https://www.betanews.net/article/view/beta202612090137",
-     "host": "betanews.net",
-     "at": "2026-12-09T08:48:00.000Z"
-    },
-    {
-     "title": "원/달러 환율, 외국인 매매에 장중 급등 후 하락…1,319.9원 마감",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=405330",
-     "host": "fntoday.co.kr",
-     "at": "2026-12-09T08:30:00.000Z"
-    },
-    {
-     "title": "환율 1319.9원…미국 금리 결정 앞두고 소폭 하락",
-     "link": "https://biz.sbs.co.kr/article_hub/20000351765?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-09T07:28:00.000Z"
-    },
-    {
-     "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
-     "link": "https://www.yna.co.kr/view/AKR20261209143600002?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-09T07:13:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 18,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.57,
-     "unit": "%",
-     "z": 0.9,
-     "date": "2026-12-09"
-    },
-    "why": [
-     "달러 환율 +0.57%"
-    ]
-   }
-  },
-  {
    "id": "1w9n6i3",
    "title": "코스피, 장 초반 1% 내려 5270대...삼성전자·SK하이닉스 동반 하락",
    "firstSeen": "2026-12-09T00:24:00.000Z",
@@ -604,6 +548,64 @@
    }
   },
   {
+   "id": "awox4b",
+   "title": "[뉴욕마켓워치] 올해 마지막 FOMC 앞두고 탐색전…주식·달러↑채권 혼...",
+   "firstSeen": "2026-12-08T23:42:00.000Z",
+   "lastSeen": "2026-12-09T08:48:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "rates",
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "원·달러 환율, 美연준 금리 결정 앞두고 소폭 하락...1319.9원 마감",
+     "link": "https://www.betanews.net/article/view/beta202612090137",
+     "host": "betanews.net",
+     "at": "2026-12-09T08:48:00.000Z"
+    },
+    {
+     "title": "원/달러 환율, 외국인 매매에 장중 급등 후 하락…1,319.9원 마감",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=405330",
+     "host": "fntoday.co.kr",
+     "at": "2026-12-09T08:30:00.000Z"
+    },
+    {
+     "title": "환율 1319.9원…미국 금리 결정 앞두고 소폭 하락",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351765?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-09T07:28:00.000Z"
+    },
+    {
+     "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+     "link": "https://www.yna.co.kr/view/AKR20261209143600002?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-09T07:13:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 16,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.6,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-09"
+    },
+    "why": [
+     "달러 환율 +0.6%"
+    ]
+   }
+  },
+  {
    "id": "12880ju",
    "title": "[굿모닝 美 증시] 뉴욕증시, 기술주 반등에 일제히 상승…연준 금리가 ...",
    "firstSeen": "2026-12-08T21:42:00.000Z",
@@ -705,13 +707,70 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.57,
+     "change": 0.6,
      "unit": "%",
-     "z": 0.9,
+     "z": 1,
      "date": "2026-12-09"
     },
     "why": [
-     "달러 환율 +0.57%"
+     "달러 환율 +0.6%"
+    ]
+   }
+  },
+  {
+   "id": "3p7ilw",
+   "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
+   "firstSeen": "2026-12-09T00:38:00.000Z",
+   "lastSeen": "2026-12-09T13:48:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885751&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-09T13:48:00.000Z"
+    },
+    {
+     "title": "트럼프, 연준 이사들에 이메일…“세계서 가장 낮은 금리 유지해야”",
+     "link": "https://www.joongang.co.kr/article/25486137",
+     "host": "joongang.co.kr",
+     "at": "2026-12-09T13:42:00.000Z"
+    },
+    {
+     "title": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은...",
+     "link": "https://www.khan.co.kr/article/202612092147001",
+     "host": "khan.co.kr",
+     "at": "2026-12-09T12:47:00.000Z"
+    },
+    {
+     "title": "\"美금리, 세계 최저여야\"…트럼프, 연준에 이메일 뛰웠다",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090204&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-09T12:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 15,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.6,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-09"
+    },
+    "why": [
+     "달러 환율 +0.6%"
     ]
    }
   },
@@ -755,8 +814,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 14,
-    "spike": 0.2,
+    "score": 13,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -828,63 +887,6 @@
    }
   },
   {
-   "id": "3p7ilw",
-   "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
-   "firstSeen": "2026-12-09T00:38:00.000Z",
-   "lastSeen": "2026-12-09T13:42:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프, 연준 이사들에 이메일…“세계서 가장 낮은 금리 유지해야”",
-     "link": "https://www.joongang.co.kr/article/25486137",
-     "host": "joongang.co.kr",
-     "at": "2026-12-09T13:42:00.000Z"
-    },
-    {
-     "title": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은...",
-     "link": "https://www.khan.co.kr/article/202612092147001",
-     "host": "khan.co.kr",
-     "at": "2026-12-09T12:47:00.000Z"
-    },
-    {
-     "title": "\"美금리, 세계 최저여야\"…트럼프, 연준에 이메일 뛰웠다",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090204&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-09T12:42:00.000Z"
-    },
-    {
-     "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261209053551071?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-09T12:16:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 12,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.57,
-     "unit": "%",
-     "z": 0.9,
-     "date": "2026-12-09"
-    },
-    "why": [
-     "달러 환율 +0.57%"
-    ]
-   }
-  },
-  {
    "id": "wsjmbz",
    "title": "美 셧다운 넘겨도 증시 '안심 못 해' … 이란 전쟁·부채한도가 뇌관",
    "firstSeen": "2026-12-09T00:42:00.000Z",
@@ -898,15 +900,15 @@
    "critical": [],
    "links": [
     {
-     "title": "美 민주당 \"백악관과 이란 전쟁 예산 차단 합의 임박\"…셧다운 방지 협...",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=94849",
-     "host": "the-today.com",
-     "at": "2026-12-09T10:02:00.000Z"
-    },
-    {
      "title": "이란, 연료난·독감 유행에 긴급 셧다운…\"美 하이브리드 전쟁 탓\"",
      "link": "https://www.news1.kr/world/middleeast-africa/6381727",
      "host": "news1.kr",
+     "at": "2026-12-09T10:02:00.000Z"
+    },
+    {
+     "title": "美 민주당 \"백악관과 이란 전쟁 예산 차단 합의 임박\"…셧다운 방지 협...",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94849",
+     "host": "the-today.com",
      "at": "2026-12-09T10:02:00.000Z"
     },
     {
@@ -925,13 +927,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.57,
+     "change": 0.6,
      "unit": "%",
-     "z": 0.9,
+     "z": 1,
      "date": "2026-12-09"
     },
     "why": [
-     "달러 환율 +0.57%"
+     "달러 환율 +0.6%"
     ]
    }
   },
