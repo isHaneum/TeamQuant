@@ -1,7 +1,7 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-09T23:32:12.947Z",
- "mode": "briefing",
+ "updatedAt": "2026-12-09T23:48:10.769Z",
+ "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
   {
@@ -64,7 +64,7 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-09",
-   "last": 1317.699951171875,
+   "last": 1317.77001953125,
    "change": 0.46,
    "z": 0.7,
    "sd": 0.6219281286123661,
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-09",
-   "last": 82.31999969482422,
-   "change": 0.04,
+   "last": 82.30999755859375,
+   "change": 0.02,
    "z": 0,
    "sd": 2.777180380326281,
    "source": "Yahoo"
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-09",
-   "last": 3854.60009765625,
-   "change": 1.51,
-   "z": 0.9,
+   "last": 3862.300048828125,
+   "change": 1.72,
+   "z": 1.1,
    "sd": 1.5993306678241197,
    "source": "Yahoo"
   },
@@ -121,31 +121,31 @@
   }
  ],
  "spikes": {
-  "war": 1,
-  "politics": 1.1,
-  "rates": 2.8,
+  "war": 0.9,
+  "politics": 1.2,
+  "rates": 3,
   "trade": 0.6,
   "fx": -0.2,
   "energy": 3,
-  "market": 0.2,
+  "market": 0.3,
   "credit": 0.5,
   "disaster": -0.1,
   "policy": 0.2
  },
  "rates": {
   "war": {
-   "rate": 1.4,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 2.8,
+   "rate": 2.9,
    "saturated": 1,
    "queries": 3
   },
   "rates": {
-   "rate": 6.4,
-   "saturated": 2,
+   "rate": 6.7,
+   "saturated": 3,
    "queries": 3
   },
   "trade": {
@@ -164,7 +164,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 2.9,
+   "rate": 3.1,
    "saturated": 1,
    "queries": 3
   },
@@ -186,12 +186,71 @@
  },
  "issues": [
   {
+   "id": "on26yj",
+   "title": "뉴욕증시 혼조 마감…매파 연준에도 장 막판 반등-[글로벌 마감 시황]",
+   "firstSeen": "2026-12-09T21:19:00.000Z",
+   "lastSeen": "2026-12-09T23:40:00.000Z",
+   "count": 17,
+   "sources": 17,
+   "topics": [
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "뉴욕증시, 연준 추가 긴축 예고에 '출렁'⋯3대 지수 혼조세",
+     "link": "http://www.inews24.com/view/2035819",
+     "host": "inews24.com",
+     "at": "2026-12-09T23:40:00.000Z"
+    },
+    {
+     "title": "[해외시황] 뉴욕증시, 연준 금리 인상·추가 긴축 예고에 '혼조'…나스닥...",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=758560",
+     "host": "newsprime.co.kr",
+     "at": "2026-12-09T23:38:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 매파 연준에 출렁…낙폭 만회하며 보합권 마감",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546620",
+     "host": "obsnews.co.kr",
+     "at": "2026-12-09T23:36:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, FOMC 매파적 점도표 소화 혼조 마감···마이크론 11% 급등",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42157",
+     "host": "globale.co.kr",
+     "at": "2026-12-09T23:34:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 46,
+    "spike": 3,
+    "news": true,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 1.72,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-09"
+    },
+    "why": [
+     "기사 급증",
+     "금 +1.72%"
+    ]
+   }
+  },
+  {
    "id": "3p7ilw",
    "title": "트럼프 '인하 압박'에도 금리 올리는 연준…내년 추가 인상 '촉각'",
    "firstSeen": "2026-12-09T00:38:00.000Z",
-   "lastSeen": "2026-12-09T23:29:00.000Z",
-   "count": 16,
-   "sources": 14,
+   "lastSeen": "2026-12-09T23:46:00.000Z",
+   "count": 15,
+   "sources": 15,
    "topics": [
     "war",
     "politics",
@@ -200,160 +259,47 @@
    "critical": [],
    "links": [
     {
-     "title": "현대차증권 \"연준, 내년 1분기 금리 한 차례 인상 후 동결 전망\"",
-     "link": "https://www.news1.kr/finance/general-stock/6381937",
-     "host": "news1.kr",
-     "at": "2026-12-09T23:29:00.000Z"
+     "title": "미 연준, 금리 0.25%p 인상…트럼프는 강력 반발",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892421",
+     "host": "hansbiz.co.kr",
+     "at": "2026-12-09T23:46:00.000Z"
     },
     {
-     "title": "연준, '물가 방어'에 0.25%p 인상…내년 2차례 추가 긴축 시그널",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026121008225340557cc35ccc5c_29",
-     "host": "globalepic.co.kr",
-     "at": "2026-12-09T23:28:00.000Z"
+     "title": "美 연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906168",
+     "host": "newsworks.co.kr",
+     "at": "2026-12-09T23:44:00.000Z"
     },
     {
-     "title": "미 연준, 기준금리 0.25%p 인상…고물가 압력 지속",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029272",
-     "host": "m-i.kr",
-     "at": "2026-12-09T23:26:00.000Z"
+     "title": "FOMC \"만장일치 통화 긴축\"…기준금리 4.00∼4.25%로 인상",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231025",
+     "host": "youthdaily.co.kr",
+     "at": "2026-12-09T23:44:00.000Z"
     },
     {
-     "title": "美연준, 기준금리 4%대로 인상…내년 두 차례 더 시사",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093390",
-     "host": "shinailbo.co.kr",
-     "at": "2026-12-09T23:24:00.000Z"
+     "title": "美 연준, 3개월 만에 추가 금리 인상…내년 말 전망치 4.6%로",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570084",
+     "host": "joongangenews.com",
+     "at": "2026-12-09T23:42:00.000Z"
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 44,
-    "spike": 2.8,
-    "news": false,
+    "level": "caution",
+    "label": "주의",
+    "score": 46,
+    "spike": 3,
+    "news": true,
     "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": -6.7,
-     "unit": "bp",
-     "z": -1.1,
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 1.72,
+     "unit": "%",
+     "z": 1.1,
      "date": "2026-12-09"
     },
     "why": [
-     "미국 10년 금리 −0.07%p"
-    ]
-   }
-  },
-  {
-   "id": "5vaif8",
-   "title": "뉴욕증시, 연준 금리 인상 충격 딛고 혼조 마감…마이크론 11%↑·MS 4%↓",
-   "firstSeen": "2026-12-09T20:02:00.000Z",
-   "lastSeen": "2026-12-09T23:22:00.000Z",
-   "count": 16,
-   "sources": 16,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시, 연준 추가 긴축 예고에도 혼조 마감",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82493",
-     "host": "issuenbiz.com",
-     "at": "2026-12-09T23:22:00.000Z"
-    },
-    {
-     "title": "[굿모닝! 글로벌 뉴욕증시] FOMC 금리 인상에도 매수세 유입되며 혼조 마...",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306823",
-     "host": "newsquest.co.kr",
-     "at": "2026-12-09T23:14:00.000Z"
-    },
-    {
-     "title": "FOMC 경계감에 뉴욕증시 혼조…다우 0.01%↓",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367311",
-     "host": "smedaily.co.kr",
-     "at": "2026-12-09T23:00:00.000Z"
-    },
-    {
-     "title": "[3분증시] ​​​​미 연준 금리 인상 여파…뉴욕증시 혼조 마감",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261210075903B7q",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-09T23:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 44,
-    "spike": 2.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": -6.7,
-     "unit": "bp",
-     "z": -1.1,
-     "date": "2026-12-09"
-    },
-    "why": [
-     "미국 10년 금리 −0.07%p"
-    ]
-   }
-  },
-  {
-   "id": "njoq6p",
-   "title": "[마켓 브리핑] 엔비디아 분기보고서 제출…브로드컴 호실적 공개",
-   "firstSeen": "2026-12-09T15:50:00.000Z",
-   "lastSeen": "2026-12-09T23:18:00.000Z",
-   "count": 8,
-   "sources": 8,
-   "topics": [
-    "rates",
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "엔비디아 보고서 제출…마이크론 덕 반도체 상승",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55739",
-     "host": "koreareport.co.kr",
-     "at": "2026-12-09T23:18:00.000Z"
-    },
-    {
-     "title": "엔비디아, 분기보고서 마감일에 극적 제출⋯젠슨 황 연봉은 1달러 [마켓...",
-     "link": "https://www.etoday.co.kr/news/view/2659080",
-     "host": "etoday.co.kr",
-     "at": "2026-12-09T23:14:00.000Z"
-    },
-    {
-     "title": "엔비디아, 젠슨 황 기본 연봉 1달러로 삭감…분기보고서 지연 제출",
-     "link": "https://news.mtn.co.kr/article/2026121008124266015",
-     "host": "news.mtn.co.kr",
-     "at": "2026-12-09T23:14:00.000Z"
-    },
-    {
-     "title": "엔비디아, 20년 만의 분기보고서(10-Q) 지연 제출…젠슨 황 '연봉 1달러...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69249",
-     "host": "newsroad.co.kr",
-     "at": "2026-12-09T23:12:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 42,
-    "spike": 2.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": -6.7,
-     "unit": "bp",
-     "z": -1.1,
-     "date": "2026-12-09"
-    },
-    "why": [
-     "미국 10년 금리 −0.07%p"
+     "기사 급증",
+     "금 +1.72%"
     ]
    }
   },
@@ -361,14 +307,26 @@
    "id": "1jcm5ji",
    "title": "한미 금리차 다시 1%p…한은 내년에도 긴축 기조 이어갈 듯",
    "firstSeen": "2026-12-09T21:49:00.000Z",
-   "lastSeen": "2026-12-09T23:18:00.000Z",
-   "count": 7,
-   "sources": 7,
+   "lastSeen": "2026-12-09T23:40:00.000Z",
+   "count": 9,
+   "sources": 9,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "한미 금리차 다시 1%p…한은, 다시 '호미' 드나",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731387",
+     "host": "cstimes.com",
+     "at": "2026-12-09T23:40:00.000Z"
+    },
+    {
+     "title": "한·미 금리차 1%p로 확대…美 두 차례 추가 금리 인상 시사에 한은 추가...",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/10/GGYXX2ZQGVAATP6UIR3TSOHRHE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-09T23:34:00.000Z"
+    },
     {
      "title": "한미 금리차 다시 1%p… 美 긴축에도 한은 보폭 맞추기 어려운 이유",
      "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733165",
@@ -380,186 +338,70 @@
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69248",
      "host": "newsroad.co.kr",
      "at": "2026-12-09T22:50:00.000Z"
-    },
-    {
-     "title": "한·미 금리차 1.00%p로 확대…한은 다음 '호미'는 언제",
-     "link": "https://www.newsis.com/view/NISX20261210_0003902862",
-     "host": "newsis.com",
-     "at": "2026-12-09T22:36:00.000Z"
-    },
-    {
-     "title": "미국 금리인상...한은, 내년에도 긴축 기조 지속할 듯",
-     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114471",
-     "host": "smarttoday.co.kr",
-     "at": "2026-12-09T22:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 41,
-    "spike": 2.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": -6.7,
-     "unit": "bp",
-     "z": -1.1,
-     "date": "2026-12-09"
-    },
-    "why": [
-     "미국 10년 금리 −0.07%p"
-    ]
-   }
-  },
-  {
-   "id": "1nqq1fz",
-   "title": "메모리 슈퍼사이클 균열 조짐… 삼성전자·SK하이닉스 다음 변수는 AI 투...",
-   "firstSeen": "2026-12-09T04:58:00.000Z",
-   "lastSeen": "2026-12-09T23:26:00.000Z",
-   "count": 6,
-   "sources": 5,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미국 10년물 금리 4.92%로 하락…삼성전자·SK하이닉스에는 호재일까",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512786",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-09T23:26:00.000Z"
-    },
-    {
-     "title": "美 반도체 급등…프리마켓 삼성전자 3%·SK하이닉스 5% 상승",
-     "link": "https://www.news1.kr/finance/general-stock/6381897",
-     "host": "news1.kr",
-     "at": "2026-12-09T23:14:00.000Z"
-    },
-    {
-     "title": "코스피 전망, 삼성전자·SK하이닉스 반등할까…네 마녀의 날 변수",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16297676",
-     "host": "topstarnews.net",
-     "at": "2026-12-09T22:06:00.000Z"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 ‘반토막’ 났는데…지금 팔면 늦었다고?",
-     "link": "https://www.segye.com/newsView/20261210501326?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-12-09T20:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 40,
-    "spike": 2.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": -6.7,
-     "unit": "bp",
-     "z": -1.1,
-     "date": "2026-12-09"
-    },
-    "why": [
-     "미국 10년 금리 −0.07%p"
-    ]
-   }
-  },
-  {
-   "id": "13a7fjd",
-   "title": "[뉴공 아카이브]정청래 더불어민주당 의원: 조희대 탄핵소추안 발의… ...",
-   "firstSeen": "2026-12-09T01:38:00.000Z",
-   "lastSeen": "2026-12-09T21:00:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics"
-   ],
-   "critical": [
-    "politics"
-   ],
-   "links": [
-    {
-     "title": "[출근길 브리핑-12월 10일] 범여권, 조희대 대법원장 탄핵안 공동 발의·...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906138",
-     "host": "newsworks.co.kr",
-     "at": "2026-12-09T21:00:00.000Z"
-    },
-    {
-     "title": "[뉴공 아카이브]정청래 더불어민주당 의원: 조희대 탄핵소추안 발의… ...",
-     "link": "http://www.ddanzi.com/901338472",
-     "host": "ddanzi.com",
-     "at": "2026-12-09T01:38:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 40,
-    "spike": 1.1,
+    "score": 45,
+    "spike": 3,
     "news": true,
     "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.46,
-     "unit": "%",
-     "z": 0.7,
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": -6.7,
+     "unit": "bp",
+     "z": -1.1,
      "date": "2026-12-09"
     },
     "why": [
-     "큰 사건 단어 '탄핵소추'",
-     "달러 환율 +0.46%"
+     "기사 급증",
+     "미국 10년 금리 −0.07%p"
     ]
    }
   },
   {
-   "id": "on26yj",
-   "title": "[뉴욕증시] 매파 연준에 출렁 '보합', 필리 3.3% 급등···브로드컴·어...",
-   "firstSeen": "2026-12-09T21:19:00.000Z",
-   "lastSeen": "2026-12-09T23:26:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "id": "njoq6p",
+   "title": "[마켓 브리핑] 엔비디아 분기보고서 제출…브로드컴 호실적 공개",
+   "firstSeen": "2026-12-09T15:50:00.000Z",
+   "lastSeen": "2026-12-09T23:41:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
     "rates",
-    "energy",
-    "market"
+    "fx"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[굿모닝 마켓] 뉴욕증시, 매파 연준에 출렁…낙폭 만회하며 보합권 마감",
-     "link": "https://biz.sbs.co.kr/article_hub/20000351874?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-09T23:26:00.000Z"
+     "title": "뉴욕증시 선물 상승…연준 긴축에도 엔비디아·브로드컴 시간외 강세",
+     "link": "https://www.news1.kr/world/international-economy/6381962",
+     "host": "news1.kr",
+     "at": "2026-12-09T23:41:00.000Z"
     },
     {
-     "title": "매파 연준에 출렁...워시 발언에 낙폭 줄이며 혼조 [뉴욕증시]",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029265",
-     "host": "m-i.kr",
-     "at": "2026-12-09T23:24:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 매파 연준에 출렁 보합 마감...국제유가, 하락",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892392",
-     "host": "hansbiz.co.kr",
+     "title": "엔비디아, 상장폐지 위기 일단 넘겨... 젠슨 황 연봉 1달러로 삭감",
+     "link": "https://www.insight.co.kr/news/585521",
+     "host": "insight.co.kr",
      "at": "2026-12-09T23:18:00.000Z"
     },
     {
-     "title": "[뉴욕증시] 매파 연준에 출렁 '보합', 필리 3.3% 급등···브로드컴·어...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645412",
-     "host": "seoulfn.com",
-     "at": "2026-12-09T21:59:00.000Z"
+     "title": "엔비디아 보고서 제출…마이크론 덕 반도체 상승",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55739",
+     "host": "koreareport.co.kr",
+     "at": "2026-12-09T23:18:00.000Z"
+    },
+    {
+     "title": "엔비디아, 젠슨 황 기본 연봉 1달러로 삭감…분기보고서 지연 제출",
+     "link": "https://news.mtn.co.kr/article/2026121008124266015",
+     "host": "news.mtn.co.kr",
+     "at": "2026-12-09T23:14:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 38,
+    "score": 43,
     "spike": 3,
     "news": true,
     "reaction": {
@@ -616,11 +458,11 @@
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 36,
-    "spike": 2.8,
-    "news": false,
+    "level": "caution",
+    "label": "주의",
+    "score": 38,
+    "spike": 3,
+    "news": true,
     "reaction": {
      "symbol": "^TNX",
      "label": "미국 10년 금리",
@@ -630,15 +472,57 @@
      "date": "2026-12-09"
     },
     "why": [
+     "기사 급증",
      "미국 10년 금리 −0.07%p"
     ]
    }
   },
   {
-   "id": "fjgo96",
-   "title": "[뉴욕증시 전략] 12월 FOMC '인상' 전망 우세…올해 들어 두 번째",
-   "firstSeen": "2026-12-09T07:51:00.000Z",
-   "lastSeen": "2026-12-09T19:54:00.000Z",
+   "id": "13a7fjd",
+   "title": "[뉴공 아카이브]정청래 더불어민주당 의원: 조희대 탄핵소추안 발의… ...",
+   "firstSeen": "2026-12-09T01:38:00.000Z",
+   "lastSeen": "2026-12-09T01:38:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "politics"
+   ],
+   "critical": [
+    "politics"
+   ],
+   "links": [
+    {
+     "title": "[뉴공 아카이브]정청래 더불어민주당 의원: 조희대 탄핵소추안 발의… ...",
+     "link": "http://www.ddanzi.com/901338472",
+     "host": "ddanzi.com",
+     "at": "2026-12-09T01:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.46,
+     "unit": "%",
+     "z": 0.7,
+     "date": "2026-12-09"
+    },
+    "why": [
+     "큰 사건 단어 '탄핵소추'",
+     "달러 환율 +0.46%"
+    ]
+   }
+  },
+  {
+   "id": "1ikk19h",
+   "title": "미 증시 반등에도 비트코인은 왜 부진할까?…알레아 리서치, 긴축·자금...",
+   "firstSeen": "2026-12-09T04:22:00.000Z",
+   "lastSeen": "2026-12-09T23:36:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
@@ -648,30 +532,30 @@
    "critical": [],
    "links": [
     {
-     "title": "12월 FOMC, 금리 인상…韓美 금리차 확대에 환율·금리 부담",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317359",
-     "host": "straightnews.co.kr",
-     "at": "2026-12-09T19:54:00.000Z"
+     "title": "비트코인 5만 달러선 회복…美 금리 인상에도 반등 [디센터 시황]",
+     "link": "https://www.decenter.kr/article/20124945?ref=naverdc",
+     "host": "decenter.kr",
+     "at": "2026-12-09T23:36:00.000Z"
     },
     {
-     "title": "美 연준 12월 금리 인상 전망 우세…국내 증시·한은 통화정책 영향은",
-     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80155",
-     "host": "hanyangeconomy.com",
-     "at": "2026-12-09T13:58:00.000Z"
+     "title": "[아주경제 코이너스 브리핑] 비트코인 6% 가까이 반등…5만달러 회복",
+     "link": "https://www.ajunews.com/view/20261210075526557",
+     "host": "ajunews.com",
+     "at": "2026-12-09T23:16:00.000Z"
     },
     {
-     "title": "[뉴욕증시 전략] 12월 FOMC '인상' 전망 우세…올해 들어 두 번째",
-     "link": "https://biz.sbs.co.kr/article_hub/20000351774?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-09T07:51:00.000Z"
+     "title": "미 증시 반등에도 비트코인은 왜 부진할까?…알레아 리서치, 긴축·자금...",
+     "link": "https://www.tokenpost.kr/news/insights/451885",
+     "host": "tokenpost.kr",
+     "at": "2026-12-09T04:22:00.000Z"
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 2.8,
-    "news": false,
+    "level": "caution",
+    "label": "주의",
+    "score": 35,
+    "spike": 3,
+    "news": true,
     "reaction": {
      "symbol": "^TNX",
      "label": "미국 10년 금리",
@@ -681,15 +565,16 @@
      "date": "2026-12-09"
     },
     "why": [
+     "기사 급증",
      "미국 10년 금리 −0.07%p"
     ]
    }
   },
   {
-   "id": "zbq1ww",
-   "title": "미연준 0.25%p 기준금리 인상. \"내년에 두차례 더\"",
-   "firstSeen": "2026-12-09T11:04:00.000Z",
-   "lastSeen": "2026-12-09T23:18:00.000Z",
+   "id": "3p7ilw",
+   "title": "[증시전략] 점도표상 내년에 추가 두 차례 인상…고금리 이어지나?",
+   "firstSeen": "2026-12-09T00:38:00.000Z",
+   "lastSeen": "2026-12-09T23:36:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
@@ -698,30 +583,30 @@
    "critical": [],
    "links": [
     {
-     "title": "[잠든 사이 월가] 연준 기준금리 0.25%P 인상…내년 두차례 인상 예고",
-     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38837",
-     "host": "junggi.co.kr",
-     "at": "2026-12-09T23:18:00.000Z"
+     "title": "미 연준 내년 두 차례 추가 인상 시사…반도체 착시 속 한은 통화정책 ...",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89123",
+     "host": "pointe.co.kr",
+     "at": "2026-12-09T23:36:00.000Z"
     },
     {
-     "title": "美 금리 4%대 진입, 내년 두차례 더 올린다…한은 셈법 복잡",
-     "link": "https://www.news1.kr/economy/trend/6381862",
-     "host": "news1.kr",
-     "at": "2026-12-09T22:32:00.000Z"
+     "title": "[굿모닝! 글로벌 뉴욕증시] Fed 내년 두 차례 추가 인상 예고…반도체 ...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306823",
+     "host": "newsquest.co.kr",
+     "at": "2026-12-09T23:14:00.000Z"
     },
     {
-     "title": "미연준 0.25%p 기준금리 인상. \"내년에 두차례 더\"",
-     "link": "https://www.viewsnnews.com/article?q=240256",
-     "host": "viewsnnews.com",
-     "at": "2026-12-09T21:02:00.000Z"
+     "title": "[증시전략] 점도표상 내년에 추가 두 차례 인상…고금리 이어지나?",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351849?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-09T21:58:00.000Z"
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 2.8,
-    "news": false,
+    "level": "caution",
+    "label": "주의",
+    "score": 35,
+    "spike": 3,
+    "news": true,
     "reaction": {
      "symbol": "^TNX",
      "label": "미국 10년 금리",
@@ -731,6 +616,58 @@
      "date": "2026-12-09"
     },
     "why": [
+     "기사 급증",
+     "미국 10년 금리 −0.07%p"
+    ]
+   }
+  },
+  {
+   "id": "hs04k6",
+   "title": "금리 올린 연준에 출렁인 뉴욕증시…반도체株 반등에 낙폭 만회[투자36...",
+   "firstSeen": "2026-12-09T21:20:00.000Z",
+   "lastSeen": "2026-12-09T23:44:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[마켓 프리뷰] 美 매파 FOMC에도 낙폭 만회…반도체株 강세에 코스피 반...",
+     "link": "https://www.ajunews.com/view/20261210084040701",
+     "host": "ajunews.com",
+     "at": "2026-12-09T23:44:00.000Z"
+    },
+    {
+     "title": "美 금리 인상에도 뉴욕증시 낙폭 만회…반도체주 뒷심",
+     "link": "https://www.donga.com/news/Inter/article/all/20261210/135173930/2",
+     "host": "donga.com",
+     "at": "2026-12-09T23:16:00.000Z"
+    },
+    {
+     "title": "금리 올린 연준에 출렁인 뉴욕증시…반도체株 반등에 낙폭 만회[투자36...",
+     "link": "https://biz.heraldcorp.com/article/10964840?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-09T22:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 35,
+    "spike": 3,
+    "news": true,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": -6.7,
+     "unit": "bp",
+     "z": -1.1,
+     "date": "2026-12-09"
+    },
+    "why": [
+     "기사 급증",
      "미국 10년 금리 −0.07%p"
     ]
    }
@@ -767,11 +704,11 @@
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 2.8,
-    "news": false,
+    "level": "caution",
+    "label": "주의",
+    "score": 35,
+    "spike": 3,
+    "news": true,
     "reaction": {
      "symbol": "^TNX",
      "label": "미국 10년 금리",
@@ -781,6 +718,7 @@
      "date": "2026-12-09"
     },
     "why": [
+     "기사 급증",
      "미국 10년 금리 −0.07%p"
     ]
    }
@@ -813,8 +751,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 2.8,
+    "score": 32,
+    "spike": 3,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -825,15 +763,16 @@
      "date": "2026-12-09"
     },
     "why": [
+     "기사 급증",
      "미국 10년 금리 −0.07%p"
     ]
    }
   },
   {
-   "id": "1v6p7pv",
-   "title": "뉴욕증시 프리뷰, 美 국채 수익률·주가지수 선물 동반 하락…연준 올해...",
-   "firstSeen": "2026-12-09T11:55:00.000Z",
-   "lastSeen": "2026-12-09T23:09:00.000Z",
+   "id": "fjgo96",
+   "title": "[뉴욕증시 전략] 12월 FOMC '인상' 전망 우세…올해 들어 두 번째",
+   "firstSeen": "2026-12-09T07:51:00.000Z",
+   "lastSeen": "2026-12-09T13:58:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
@@ -842,10 +781,56 @@
    "critical": [],
    "links": [
     {
-     "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
-     "link": "https://www.yna.co.kr/view/AKR20261210031900009?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-09T23:09:00.000Z"
+     "title": "美 연준 12월 금리 인상 전망 우세…국내 증시·한은 통화정책 영향은",
+     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80155",
+     "host": "hanyangeconomy.com",
+     "at": "2026-12-09T13:58:00.000Z"
+    },
+    {
+     "title": "[뉴욕증시 전략] 12월 FOMC '인상' 전망 우세…올해 들어 두 번째",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351774?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-09T07:51:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 32,
+    "spike": 3,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": -6.7,
+     "unit": "bp",
+     "z": -1.1,
+     "date": "2026-12-09"
+    },
+    "why": [
+     "기사 급증",
+     "미국 10년 금리 −0.07%p"
+    ]
+   }
+  },
+  {
+   "id": "1v6p7pv",
+   "title": "뉴욕증시 프리뷰, 美 국채 수익률·주가지수 선물 동반 하락…연준 올해...",
+   "firstSeen": "2026-12-09T11:55:00.000Z",
+   "lastSeen": "2026-12-09T23:38:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "연준은 매파적이었는데…미 국채금리·달러 동반 하락",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734315",
+     "host": "ebn.co.kr",
+     "at": "2026-12-09T23:38:00.000Z"
     },
     {
      "title": "뉴욕증시 프리뷰, 美 국채 수익률·주가지수 선물 동반 하락…연준 올해...",
@@ -857,8 +842,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 2.8,
+    "score": 32,
+    "spike": 3,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -869,6 +854,7 @@
      "date": "2026-12-09"
     },
     "why": [
+     "기사 급증",
      "미국 10년 금리 −0.07%p"
     ]
    }
@@ -902,8 +888,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 2.8,
+    "score": 32,
+    "spike": 3,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -914,15 +900,16 @@
      "date": "2026-12-09"
     },
     "why": [
+     "기사 급증",
      "미국 10년 금리 −0.07%p"
     ]
    }
   },
   {
-   "id": "hs04k6",
-   "title": "금리 올린 연준에 출렁인 뉴욕증시…반도체株 반등에 낙폭 만회[투자36...",
-   "firstSeen": "2026-12-09T21:20:00.000Z",
-   "lastSeen": "2026-12-09T23:16:00.000Z",
+   "id": "3p7ilw",
+   "title": "美 연준, 내년 1월 추가 인상 논의…AI 투자 열풍에 물가 압력(종합)",
+   "firstSeen": "2026-12-09T00:38:00.000Z",
+   "lastSeen": "2026-12-09T23:42:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
@@ -931,23 +918,23 @@
    "critical": [],
    "links": [
     {
-     "title": "美 금리 인상에도 뉴욕증시 낙폭 만회…반도체주 뒷심",
-     "link": "https://www.donga.com/news/Inter/article/all/20261210/135173930/2",
-     "host": "donga.com",
-     "at": "2026-12-09T23:16:00.000Z"
+     "title": "\"FOMC 시장 예상 부합…내년 상반기 물가 안정에 추가 인상 우려 완화\"",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448877",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-09T23:42:00.000Z"
     },
     {
-     "title": "금리 올린 연준에 출렁인 뉴욕증시…반도체株 반등에 낙폭 만회[투자36...",
-     "link": "https://biz.heraldcorp.com/article/10964840?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-09T22:52:00.000Z"
+     "title": "美 연준, 내년 1월 추가 인상 논의…AI 투자 열풍에 물가 압력(종합)",
+     "link": "https://www.newsis.com/view/NISX20261210_0003902808",
+     "host": "newsis.com",
+     "at": "2026-12-09T20:09:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 2.8,
+    "score": 32,
+    "spike": 3,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -958,12 +945,97 @@
      "date": "2026-12-09"
     },
     "why": [
+     "기사 급증",
      "미국 10년 금리 −0.07%p"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-09T23:48:10.769Z",
+   "id": "3p7ilw",
+   "level": "caution",
+   "title": "트럼프 '인하 압박'에도 금리 올리는 연준…내년 추가 인상 '촉각'",
+   "why": [
+    "기사 급증",
+    "금 +1.72%"
+   ],
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892421",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-09T23:48:10.769Z",
+   "id": "1ikk19h",
+   "level": "caution",
+   "title": "미 증시 반등에도 비트코인은 왜 부진할까?…알레아 리서치, 긴축·자금...",
+   "why": [
+    "기사 급증",
+    "미국 10년 금리 −0.07%p"
+   ],
+   "link": "https://www.decenter.kr/article/20124945?ref=naverdc",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-09T23:48:10.769Z",
+   "id": "139yxrt",
+   "level": "caution",
+   "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+   "why": [
+    "기사 급증",
+    "미국 10년 금리 −0.07%p"
+   ],
+   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=405330",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-09T23:48:10.769Z",
+   "id": "1jcm5ji",
+   "level": "caution",
+   "title": "한미 금리차 다시 1%p…한은 내년에도 긴축 기조 이어갈 듯",
+   "why": [
+    "기사 급증",
+    "미국 10년 금리 −0.07%p"
+   ],
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=731387",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-09T23:48:10.769Z",
+   "id": "njoq6p",
+   "level": "caution",
+   "title": "[마켓 브리핑] 엔비디아 분기보고서 제출…브로드컴 호실적 공개",
+   "why": [
+    "기사 급증",
+    "미국 10년 금리 −0.07%p"
+   ],
+   "link": "https://www.news1.kr/world/international-economy/6381962",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-09T23:48:10.769Z",
+   "id": "hs04k6",
+   "level": "caution",
+   "title": "금리 올린 연준에 출렁인 뉴욕증시…반도체株 반등에 낙폭 만회[투자36...",
+   "why": [
+    "기사 급증",
+    "미국 10년 금리 −0.07%p"
+   ],
+   "link": "https://www.ajunews.com/view/20261210084040701",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-09T23:48:10.769Z",
+   "id": "12tu22h",
+   "level": "caution",
+   "title": "\"매파적 FOMC에도 불확실성 완화…반도체 중심 코스피 회복 기대\"",
+   "why": [
+    "기사 급증",
+    "미국 10년 금리 −0.07%p"
+   ],
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01977846645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "delivered": false
+  },
   {
    "at": "2026-12-09T23:32:12.947Z",
    "id": "13a7fjd",
@@ -1118,90 +1190,6 @@
     "유가(WTI) −2.39%"
    ],
    "link": "https://www.ytn.co.kr/_ln/0134_202612080924068244",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-07T23:12:26.784Z",
-   "id": "656hov",
-   "level": "caution",
-   "title": "이란 외무장관 \"미국과 협상 테이블 지킬 것\"…호르무즈 재개방엔 조건",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "유가(WTI) −2.31%"
-   ],
-   "link": "https://www.goodnews1.com/news/articleView.html?idxno=467125",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-07T14:29:21.285Z",
-   "id": "4d0g0y",
-   "level": "caution",
-   "title": "사우디 수도 리야드 랜드마크 '파이살리아 타워' 드론 피격",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "달러 환율 −0.21%"
-   ],
-   "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546291",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-07T13:29:12.811Z",
-   "id": "4d0g0y",
-   "level": "caution",
-   "title": "사우디 수도 리야드 랜드마크 '파이살리아 타워' 드론 피격",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "달러 환율 −0.27%"
-   ],
-   "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546291",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-07T12:19:56.773Z",
-   "id": "4d0g0y",
-   "level": "caution",
-   "title": "사우디 수도 리야드 랜드마크 '파이살리아 타워' 드론 피격",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "달러 환율 −0.28%"
-   ],
-   "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546291",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-07T05:16:10.647Z",
-   "id": "pzw6d1",
-   "level": "caution",
-   "title": "셧다운 시한 코앞… 美 민주당 '이란 전쟁 제동·우크라 지원' 요구",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "공포지수(VIX) +17.39%"
-   ],
-   "link": "https://www.news1.kr/world/middleeast-africa/6377869",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-07T04:33:03.448Z",
-   "id": "qhwp97",
-   "level": "caution",
-   "title": "사이버 공격에 LG엔솔 배터리 공장 셧다운..제조업 생산망 비상",
-   "why": [
-    "기사 급증",
-    "S&P500 −1.47%"
-   ],
-   "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308273",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-07T04:17:54.122Z",
-   "id": "16t7r7e",
-   "level": "caution",
-   "title": "[이재명 지지율] 호남서 부정과 긍정평가 격차 '0.6%P'",
-   "why": [
-    "기사 급증",
-    "공포지수(VIX) +17.39%"
-   ],
-   "link": "https://www.thepublic.kr/news/articleView.html?idxno=330202",
    "delivered": false
   }
  ],
