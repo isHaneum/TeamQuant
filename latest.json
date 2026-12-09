@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-09T03:51:36.776Z",
+ "updatedAt": "2026-12-09T04:18:34.833Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,8 +10,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-09",
-   "last": 5276.1201171875,
-   "change": -0.98,
+   "last": 5284.56982421875,
+   "change": -0.82,
    "z": -0.3,
    "sd": 3.20531828700623,
    "source": "Yahoo",
@@ -23,11 +23,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-09",
-   "last": 727.3699951171875,
-   "change": -0.3,
-   "z": -0.1,
+   "last": 724.73,
+   "change": -0.66,
+   "z": -0.2,
    "sd": 3.20235939069794,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": true,
    "checked": true
   },
   {
@@ -62,9 +63,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-09",
-   "last": 1317.4599609375,
-   "change": 0.44,
-   "z": 0.7,
+   "last": 1319.1099853515625,
+   "change": 0.56,
+   "z": 0.9,
    "sd": 0.6219281286123661,
    "source": "Yahoo"
   },
@@ -86,9 +87,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-08",
-   "last": 3798.5,
-   "change": 0.04,
-   "z": 0,
+   "last": 3803.699951171875,
+   "change": 0.17,
+   "z": 0.1,
    "sd": 1.5993306678241197,
    "source": "Yahoo"
   },
@@ -119,30 +120,30 @@
   }
  ],
  "spikes": {
-  "war": -0.1,
-  "politics": 1.3,
-  "rates": 0.6,
+  "war": 0.4,
+  "politics": 1.5,
+  "rates": 0.5,
   "trade": 0.6,
   "fx": -0.1,
-  "energy": -0.3,
-  "market": 0.4,
-  "credit": 0.6,
+  "energy": -0.5,
+  "market": 0.3,
+  "credit": 0.8,
   "disaster": -0.1,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 0.6,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 3,
+   "rate": 3.2,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.4,
+   "rate": 3.2,
    "saturated": 1,
    "queries": 3
   },
@@ -157,17 +158,17 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 3.3,
+   "rate": 3.1,
    "saturated": 1,
    "queries": 3
   },
   "credit": {
-   "rate": 0.5,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 2
   },
@@ -219,20 +220,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 44,
-    "spike": 1.3,
+    "score": 46,
+    "spike": 1.5,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.44,
+     "change": 0.56,
      "unit": "%",
-     "z": 0.7,
+     "z": 0.9,
      "date": "2026-12-09"
     },
     "why": [
      "큰 사건 단어 '탄핵소추'",
-     "달러 환율 +0.44%"
+     "달러 환율 +0.56%"
     ]
    }
   },
@@ -240,16 +241,22 @@
    "id": "1ue7s5d",
    "title": "[오전시황] 상한가 4개…삼성공조·한국전자인증·자이언트스텝 이유는",
    "firstSeen": "2026-12-09T03:22:00.000Z",
-   "lastSeen": "2026-12-09T03:22:00.000Z",
-   "count": 1,
-   "sources": 1,
+   "lastSeen": "2026-12-09T03:52:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
-    "rates"
+    "market"
    ],
    "critical": [
     "rates"
    ],
    "links": [
+    {
+     "title": "삼성공조 상한가·케이엔솔 20% 급등…냉각주 강세",
+     "link": "http://www.kjdaily.com/article.php?aid=1796787321694935276",
+     "host": "kjdaily.com",
+     "at": "2026-12-09T03:52:00.000Z"
+    },
     {
      "title": "[오전시황] 상한가 4개…삼성공조·한국전자인증·자이언트스텝 이유는",
      "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38833",
@@ -258,22 +265,22 @@
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
+    "level": "caution",
+    "label": "주의",
     "score": 33,
-    "spike": 0.6,
-    "news": false,
+    "spike": 0.3,
+    "news": true,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.48,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -6.15,
      "unit": "%",
-     "z": 0.4,
+     "z": -0.5,
      "date": "2026-12-08"
     },
     "why": [
      "큰 사건 단어 '자이언트스텝'",
-     "S&P500 +0.48%"
+     "공포지수(VIX) −6.15%"
     ]
    }
   },
@@ -282,8 +289,8 @@
    "title": "[채권/외환] 미 국채 금리 혼조·달러화 강세…연준 금리 결정에 촉각",
    "firstSeen": "2026-12-08T22:36:00.000Z",
    "lastSeen": "2026-12-09T03:20:00.000Z",
-   "count": 9,
-   "sources": 9,
+   "count": 5,
+   "sources": 5,
    "topics": [
     "politics",
     "rates",
@@ -304,34 +311,34 @@
      "at": "2026-12-09T02:58:00.000Z"
     },
     {
-     "title": "트럼프 \"美 금리 세계 최저여야…GDP 20~25% 성장해야\"(상보)",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448744",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-09T02:46:00.000Z"
-    },
-    {
      "title": "트럼프, 금리 결정 앞둔 연준 압박…\"美 금리, 세계서 가장 낮아야\"",
      "link": "https://www.newsis.com/view/NISX20261209_0003901680",
      "host": "newsis.com",
      "at": "2026-12-09T02:45:00.000Z"
+    },
+    {
+     "title": "트럼프 '인하 압박'에도 금리 올리는 연준…내년 추가 인상 '촉각'",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306760",
+     "host": "newsquest.co.kr",
+     "at": "2026-12-09T00:38:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
-    "spike": 1.3,
+    "score": 27,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.44,
+     "change": 0.56,
      "unit": "%",
-     "z": 0.7,
+     "z": 0.9,
      "date": "2026-12-09"
     },
     "why": [
-     "달러 환율 +0.44%"
+     "달러 환율 +0.56%"
     ]
    }
   },
@@ -376,8 +383,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 25,
-    "spike": 0.6,
+    "score": 24,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -396,14 +403,20 @@
    "id": "ol7c9w",
    "title": "[속보]'FOMC 경계감' 코스피 1.6%대 하락 5243선…코스닥도 1.65%↓",
    "firstSeen": "2026-12-08T07:16:00.000Z",
-   "lastSeen": "2026-12-09T02:28:00.000Z",
+   "lastSeen": "2026-12-09T04:06:00.000Z",
    "count": 9,
-   "sources": 9,
+   "sources": 8,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "코스피 하락 속 국고채 금리 혼조…매파 FOMC 경계",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448765",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-09T04:06:00.000Z"
+    },
     {
      "title": "코스피 5200선, FOMC 경계감에 하락 출발…외국인·기관 '팔자'",
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91131",
@@ -417,12 +430,6 @@
      "at": "2026-12-09T02:12:00.000Z"
     },
     {
-     "title": "[증시 오늘(9일) 주요 특징주] FOMC 경계감에 흔들린 양대 지수, 개별 모...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97043",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-09T01:22:00.000Z"
-    },
-    {
      "title": "코스피, FOMC 경계감 속 5,290선 하락…삼성전자·SK하이닉스도 약세",
      "link": "https://www.news2day.co.kr/article/20261209500075",
      "host": "news2day.co.kr",
@@ -432,233 +439,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 0.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.48,
-     "unit": "%",
-     "z": 0.4,
-     "date": "2026-12-08"
-    },
-    "why": [
-     "S&P500 +0.48%"
-    ]
-   }
-  },
-  {
-   "id": "vutcst",
-   "title": "코스피, 장중 5,227선 추락 후 5,300선 회복…반도체 약세에 변동성 확대",
-   "firstSeen": "2026-12-09T00:52:00.000Z",
-   "lastSeen": "2026-12-09T03:46:00.000Z",
-   "count": 8,
-   "sources": 7,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 장중 5,200선 후반대…코스닥은 소폭 반등",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261209124534e92",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-09T03:46:00.000Z"
-    },
-    {
-     "title": "삼전닉스 2% 하락, 코스피 5280선…코스닥 상승 전환[장중시황]",
-     "link": "https://www.news1.kr/finance/general-stock/6381038",
-     "host": "news1.kr",
-     "at": "2026-12-09T02:41:00.000Z"
-    },
-    {
-     "title": "[장중시황] 코스피 5270선 약세 속 코스닥 상승 전환⋯자동차부품주 강...",
-     "link": "https://www.viva100.com/article/20261209500020",
-     "host": "viva100.com",
-     "at": "2026-12-09T02:40:00.000Z"
-    },
-    {
-     "title": "코스피, 장중 낙폭 줄여 5290선 회복…코스닥 상승 전환",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091533",
-     "host": "jnilbo.com",
-     "at": "2026-12-09T02:21:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 0.4,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -6.15,
-     "unit": "%",
-     "z": -0.5,
-     "date": "2026-12-08"
-    },
-    "why": [
-     "공포지수(VIX) −6.15%"
-    ]
-   }
-  },
-  {
-   "id": "13uqme9",
-   "title": "[N2 모닝 경제 브리핑-12월 9일] 美 증시, 3대 지수 동반 상승…반도체주...",
-   "firstSeen": "2026-12-08T21:34:00.000Z",
-   "lastSeen": "2026-12-09T02:37:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "rates",
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피 5300 밑으로…미 FOMC 경계·반도체주 부진",
-     "link": "https://biz.sbs.co.kr/article_hub/20000351675?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-09T02:37:00.000Z"
-    },
-    {
-     "title": "[외환] FOMC 경계에 숏커버…1,320원대 초반으로 상승",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448735",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-09T02:18:00.000Z"
-    },
-    {
-     "title": "환율, FOMC 경계 속 1320원대 초반 상승…반도체주 약세에 외국인 이탈 ...",
-     "link": "https://www.ajunews.com/view/20261209091930639",
-     "host": "ajunews.com",
-     "at": "2026-12-09T00:56:00.000Z"
-    },
-    {
-     "title": "삼전닉스 2%대 동반 하락…5300선 하루 만에 내줬다 [마켓시그널]",
-     "link": "https://www.sedaily.com/article/20124483?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-09T00:50:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 0.6,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.44,
-     "unit": "%",
-     "z": 0.7,
-     "date": "2026-12-09"
-    },
-    "why": [
-     "달러 환율 +0.44%"
-    ]
-   }
-  },
-  {
-   "id": "u2lb0f",
-   "title": "[오늘 증시 전망] 코스피 5,300선 회복했지만 외국인 1조원 매도…오늘...",
-   "firstSeen": "2026-12-08T22:17:00.000Z",
-   "lastSeen": "2026-12-09T03:02:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "외국인·기관 쌍매도에…코스피 1.03% 하락세 이어져",
-     "link": "https://biz.chosun.com/stock/stock_general/2026/12/09/XCYHKVKSLND2ZATAJRU3MZJ6UI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-09T03:02:00.000Z"
-    },
-    {
-     "title": "[개장 시황] 코스피, 美 금리 결정 앞두고 5,300선 붕괴…외국인·기관 ...",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283277",
-     "host": "businesskorea.co.kr",
-     "at": "2026-12-09T02:42:00.000Z"
-    },
-    {
-     "title": "코스피 장중 '외국인·기관 매도'에 5260선 약세, 코스닥은 720선 약보합",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454042",
-     "host": "businesspost.co.kr",
-     "at": "2026-12-09T02:24:00.000Z"
-    },
-    {
-     "title": "[오늘의 증시] 코스피 5260선 하락…외국인·기관 동반 매도",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=243979",
-     "host": "job-post.co.kr",
-     "at": "2026-12-09T01:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 0.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.48,
-     "unit": "%",
-     "z": 0.4,
-     "date": "2026-12-08"
-    },
-    "why": [
-     "S&P500 +0.48%"
-    ]
-   }
-  },
-  {
-   "id": "1wh01f1",
-   "title": "간밤 뉴욕증시 반도체 약세에 코스피 장 초반 1.4%대 하락",
-   "firstSeen": "2026-12-09T00:10:00.000Z",
-   "lastSeen": "2026-12-09T02:51:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, FOMC 앞두고 관망 심리에 장 초반 약세",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612091151257624",
-     "host": "ytn.co.kr",
-     "at": "2026-12-09T02:51:00.000Z"
-    },
-    {
-     "title": "[위클리오늘] 코스피 5200선 하락 출발···美 반도체 0.65%↓",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805050",
-     "host": "weeklytoday.com",
-     "at": "2026-12-09T02:48:00.000Z"
-    },
-    {
-     "title": "코스피, 장 초반 약보합세...5300선 하회",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731216",
-     "host": "cstimes.com",
-     "at": "2026-12-09T00:58:00.000Z"
-    },
-    {
-     "title": "코스피, 장 초반 1% 내려 5270대...삼성전자·SK하이닉스 동반 하락",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512389",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-09T00:24:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 0.6,
+    "score": 23,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -707,19 +489,188 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 19,
-    "spike": 1.3,
+    "score": 21,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.44,
+     "change": 0.56,
      "unit": "%",
-     "z": 0.7,
+     "z": 0.9,
      "date": "2026-12-09"
     },
     "why": [
-     "달러 환율 +0.44%"
+     "달러 환율 +0.56%"
+    ]
+   }
+  },
+  {
+   "id": "vutcst",
+   "title": "코스피, 장중 5,227선 추락 후 5,300선 회복…반도체 약세에 변동성 확대",
+   "firstSeen": "2026-12-09T00:52:00.000Z",
+   "lastSeen": "2026-12-09T03:46:00.000Z",
+   "count": 8,
+   "sources": 7,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피, 장중 5,200선 후반대…코스닥은 소폭 반등",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261209124534e92",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-09T03:46:00.000Z"
+    },
+    {
+     "title": "삼전닉스 2% 하락, 코스피 5280선…코스닥 상승 전환[장중시황]",
+     "link": "https://www.news1.kr/finance/general-stock/6381038",
+     "host": "news1.kr",
+     "at": "2026-12-09T02:41:00.000Z"
+    },
+    {
+     "title": "[장중시황] 코스피 5270선 약세 속 코스닥 상승 전환⋯자동차부품주 강...",
+     "link": "https://www.viva100.com/article/20261209500020",
+     "host": "viva100.com",
+     "at": "2026-12-09T02:40:00.000Z"
+    },
+    {
+     "title": "코스피, 장중 낙폭 줄여 5290선 회복…코스닥 상승 전환",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000091533",
+     "host": "jnilbo.com",
+     "at": "2026-12-09T02:21:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -6.15,
+     "unit": "%",
+     "z": -0.5,
+     "date": "2026-12-08"
+    },
+    "why": [
+     "공포지수(VIX) −6.15%"
+    ]
+   }
+  },
+  {
+   "id": "u2lb0f",
+   "title": "[오늘 증시 전망] 코스피 5,300선 회복했지만 외국인 1조원 매도…오늘...",
+   "firstSeen": "2026-12-08T22:17:00.000Z",
+   "lastSeen": "2026-12-09T03:02:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "외국인·기관 쌍매도에…코스피 1.03% 하락세 이어져",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/09/XCYHKVKSLND2ZATAJRU3MZJ6UI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-09T03:02:00.000Z"
+    },
+    {
+     "title": "[개장 시황] 코스피, 美 금리 결정 앞두고 5,300선 붕괴…외국인·기관 ...",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283277",
+     "host": "businesskorea.co.kr",
+     "at": "2026-12-09T02:42:00.000Z"
+    },
+    {
+     "title": "코스피 장중 '외국인·기관 매도'에 5260선 약세, 코스닥은 720선 약보합",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454042",
+     "host": "businesspost.co.kr",
+     "at": "2026-12-09T02:24:00.000Z"
+    },
+    {
+     "title": "[오늘의 증시] 코스피 5260선 하락…외국인·기관 동반 매도",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=243979",
+     "host": "job-post.co.kr",
+     "at": "2026-12-09T01:30:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.48,
+     "unit": "%",
+     "z": 0.4,
+     "date": "2026-12-08"
+    },
+    "why": [
+     "S&P500 +0.48%"
+    ]
+   }
+  },
+  {
+   "id": "13uqme9",
+   "title": "[N2 모닝 경제 브리핑-12월 9일] 美 증시, 3대 지수 동반 상승…반도체주...",
+   "firstSeen": "2026-12-08T21:34:00.000Z",
+   "lastSeen": "2026-12-09T02:37:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "rates",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피 5300 밑으로…미 FOMC 경계·반도체주 부진",
+     "link": "https://biz.sbs.co.kr/article_hub/20000351675?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-09T02:37:00.000Z"
+    },
+    {
+     "title": "환율, FOMC 경계 속 1320원대 초반 상승…반도체주 약세에 외국인 이탈 ...",
+     "link": "https://www.ajunews.com/view/20261209091930639",
+     "host": "ajunews.com",
+     "at": "2026-12-09T00:56:00.000Z"
+    },
+    {
+     "title": "삼전닉스 2%대 동반 하락…5300선 하루 만에 내줬다 [마켓시그널]",
+     "link": "https://www.sedaily.com/article/20124483?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-09T00:50:00.000Z"
+    },
+    {
+     "title": "[특징주] 삼전닉스, 2%대 동반 약세…미 반도체주 하락·슈퍼위크 경계",
+     "link": "https://www.etoday.co.kr/news/view/2658629",
+     "host": "etoday.co.kr",
+     "at": "2026-12-09T00:24:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 19,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.56,
+     "unit": "%",
+     "z": 0.9,
+     "date": "2026-12-09"
+    },
+    "why": [
+     "달러 환율 +0.56%"
     ]
    }
   },
@@ -772,13 +723,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.44,
+     "change": 0.56,
      "unit": "%",
-     "z": 0.7,
+     "z": 0.9,
      "date": "2026-12-09"
     },
     "why": [
-     "달러 환율 +0.44%"
+     "달러 환율 +0.56%"
     ]
    }
   },
@@ -810,19 +761,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 16,
-    "spike": 1.3,
+    "score": 18,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.44,
+     "change": 0.56,
      "unit": "%",
-     "z": 0.7,
+     "z": 0.9,
      "date": "2026-12-09"
     },
     "why": [
-     "달러 환율 +0.44%"
+     "달러 환율 +0.56%"
     ]
    }
   },
@@ -854,19 +805,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 16,
-    "spike": 1.3,
+    "score": 18,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.44,
+     "change": 0.56,
      "unit": "%",
-     "z": 0.7,
+     "z": 0.9,
      "date": "2026-12-09"
     },
     "why": [
-     "달러 환율 +0.44%"
+     "달러 환율 +0.56%"
     ]
    }
   },
@@ -899,69 +850,126 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 16,
-    "spike": 1.3,
+    "score": 18,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.44,
+     "change": 0.56,
      "unit": "%",
-     "z": 0.7,
+     "z": 0.9,
      "date": "2026-12-09"
     },
     "why": [
-     "달러 환율 +0.44%"
+     "달러 환율 +0.56%"
     ]
    }
   },
   {
-   "id": "5sx2aq",
-   "title": "美 하원, 내년 3월까지 임시예산 추진...셧다운 막을까",
-   "firstSeen": "2026-12-09T00:54:00.000Z",
-   "lastSeen": "2026-12-09T01:34:00.000Z",
+   "id": "1wh01f1",
+   "title": "코스피, 미 반도체 삭풍에 하락 출발…5200선 등락",
+   "firstSeen": "2026-12-09T00:12:00.000Z",
+   "lastSeen": "2026-12-09T02:48:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
     "politics",
-    "policy"
+    "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "美 셧다운 시한 임박…공화당 내 하원 '임시예산'·상원 '패키지 법안' ...",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448717",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-09T01:34:00.000Z"
+     "title": "[위클리오늘] 코스피 5200선 하락 출발···美 반도체 0.65%↓",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805050",
+     "host": "weeklytoday.com",
+     "at": "2026-12-09T02:48:00.000Z"
     },
     {
-     "title": "美 하원, 내년 3월까지 임시예산 추진...셧다운 막을까",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=569849",
-     "host": "joongangenews.com",
-     "at": "2026-12-09T00:54:00.000Z"
+     "title": "코스피, 미 반도체 삭풍에 하락 출발…5200선 등락",
+     "link": "https://www.hankyung.com/article/2026120982486",
+     "host": "hankyung.com",
+     "at": "2026-12-09T00:12:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 16,
-    "spike": 1.3,
+    "score": 18,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.44,
+     "change": 0.56,
      "unit": "%",
-     "z": 0.7,
+     "z": 0.9,
      "date": "2026-12-09"
     },
     "why": [
-     "달러 환율 +0.44%"
+     "달러 환율 +0.56%"
+    ]
+   }
+  },
+  {
+   "id": "1va9vyh",
+   "title": "이란전 예산이 美 셧다운 협상 가장 큰 걸림돌…민주당 “승인 없인 공...",
+   "firstSeen": "2026-12-09T01:40:00.000Z",
+   "lastSeen": "2026-12-09T02:35:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美 셧다운 사흘 앞두고 임시예산안 공개…이란전 예산에 상원 통과 불투...",
+     "link": "https://www.dailian.co.kr/news/view/1724869/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-09T02:35:00.000Z"
+    },
+    {
+     "title": "이란전 예산이 美 셧다운 협상 가장 큰 걸림돌…민주당 “승인 없인 공...",
+     "link": "https://www.wikitree.co.kr/articles/1181657",
+     "host": "wikitree.co.kr",
+     "at": "2026-12-09T01:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 1.5,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.56,
+     "unit": "%",
+     "z": 0.9,
+     "date": "2026-12-09"
+    },
+    "why": [
+     "달러 환율 +0.56%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-09T04:18:34.833Z",
+   "id": "1ue7s5d",
+   "level": "caution",
+   "title": "[오전시황] 상한가 4개…삼성공조·한국전자인증·자이언트스텝 이유는",
+   "why": [
+    "큰 사건 단어 '자이언트스텝'",
+    "공포지수(VIX) −6.15%"
+   ],
+   "link": "http://www.kjdaily.com/article.php?aid=1796787321694935276",
+   "delivered": false
+  },
   {
    "at": "2026-12-09T03:51:36.776Z",
    "id": "1txnh7",
@@ -1189,18 +1197,6 @@
     "S&P500 −1.47%"
    ],
    "link": "https://www.thepublic.kr/news/articleView.html?idxno=330173",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-07T03:32:47.349Z",
-   "id": "qhwp97",
-   "level": "caution",
-   "title": "사이버 공격에 LG엔솔 배터리 공장 셧다운..제조업 생산망 비상",
-   "why": [
-    "기사 급증",
-    "S&P500 −1.47%"
-   ],
-   "link": "https://www.bzeronews.com/news/articleView.html?idxno=826429",
    "delivered": false
   }
  ],
