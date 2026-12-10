@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-10T22:48:19.946Z",
+ "updatedAt": "2026-12-10T23:15:33.426Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -9,10 +9,10 @@
    "label": "코스피",
    "unit": "%",
    "available": true,
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "last": 5351.09,
-   "change": 1.71,
-   "z": 0.5,
+   "change": 0,
+   "z": 0,
    "sd": 3.2327594398922224,
    "source": "네이버 현재가",
    "live": false,
@@ -23,10 +23,10 @@
    "label": "코스닥",
    "unit": "%",
    "available": true,
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "last": 733.78,
-   "change": 1.26,
-   "z": 0.4,
+   "change": 0,
+   "z": 0,
    "sd": 3.227377706381497,
    "source": "네이버 현재가",
    "live": false,
@@ -64,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-10",
-   "last": 1330.239990234375,
-   "change": 0.99,
-   "z": 1.6,
+   "last": 1328.02001953125,
+   "change": 0.82,
+   "z": 1.4,
    "sd": 0.5984523205672313,
    "source": "Yahoo"
   },
@@ -76,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-10",
-   "last": 81.37000274658203,
-   "change": -0.78,
-   "z": -0.3,
+   "last": 81.13999938964844,
+   "change": -1.06,
+   "z": -0.4,
    "sd": 2.7081287896012665,
    "source": "Yahoo"
   },
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-10",
-   "last": 3705.39990234375,
-   "change": -2.54,
-   "z": -1.6,
+   "last": 3710.199951171875,
+   "change": -2.41,
+   "z": -1.5,
    "sd": 1.5996416766942478,
    "source": "Yahoo"
   },
@@ -121,35 +121,35 @@
   }
  ],
  "spikes": {
-  "war": 2,
-  "politics": 1,
-  "rates": 0.8,
-  "trade": 1.3,
+  "war": 2.4,
+  "politics": 1.3,
+  "rates": 0.7,
+  "trade": 1.7,
   "fx": 0.2,
-  "energy": 0.4,
-  "market": 1.1,
+  "energy": 0.6,
+  "market": 1.4,
   "credit": -0.2,
   "disaster": -0.1,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 2.1,
+   "rate": 2.4,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 2.8,
+   "rate": 3.3,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.9,
+   "rate": 3.8,
    "saturated": 1,
    "queries": 3
   },
   "trade": {
-   "rate": 4.3,
+   "rate": 4.7,
    "saturated": 1,
    "queries": 2
   },
@@ -159,13 +159,13 @@
    "queries": 1
   },
   "energy": {
-   "rate": 2,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 4.1,
-   "saturated": 1,
+   "rate": 4.6,
+   "saturated": 2,
    "queries": 3
   },
   "credit": {
@@ -185,6 +185,54 @@
   }
  },
  "issues": [
+  {
+   "id": "1s3gpuf",
+   "title": "미국증시 전망, 나스닥 선물 약세…AI 데이터센터 자금난·CPI 변수",
+   "firstSeen": "2026-12-10T12:10:00.000Z",
+   "lastSeen": "2026-12-10T22:54:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "market"
+   ],
+   "critical": [
+    "market"
+   ],
+   "links": [
+    {
+     "title": "다우·나스닥 대폭락…엔비디아발 AI 데이터센터 자금난·연준 금리 공포",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778893",
+     "host": "gukjenews.com",
+     "at": "2026-12-10T22:54:00.000Z"
+    },
+    {
+     "title": "미국증시 전망, 나스닥 선물 약세…AI 데이터센터 자금난·CPI 변수",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298416",
+     "host": "topstarnews.net",
+     "at": "2026-12-10T13:22:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 62,
+    "spike": 1.4,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -2.91,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-10"
+    },
+    "why": [
+     "큰 사건 단어 '대폭락'",
+     "S&P500 −2.91%(평소의 2.3배)"
+    ]
+   }
+  },
   {
    "id": "1uanagr",
    "title": "[천지일보 이슈종합] 헌정사 첫 대법원장 탄핵안 가결·美 연준 '고금리...",
@@ -216,8 +264,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 59,
-    "spike": 1,
+    "score": 61,
+    "spike": 1.3,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
@@ -234,12 +282,130 @@
    }
   },
   {
+   "id": "vaz2a9",
+   "title": "트럼프 \"내년 1월 만료 미중 무역휴전 연장…워시, 이사회와 안 맞서\"(종...",
+   "firstSeen": "2026-12-10T14:37:00.000Z",
+   "lastSeen": "2026-12-10T23:14:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "war",
+    "politics",
+    "trade",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프, 내년 1월 만료 미중 무역휴전에 \"연장할 것\"",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148199",
+     "host": "opinionnews.co.kr",
+     "at": "2026-12-10T23:14:00.000Z"
+    },
+    {
+     "title": "트럼프, 시진핑 회담 앞두고 “미ㆍ중 무역휴전 연장할 것”",
+     "link": "https://www.etoday.co.kr/news/view/2659656",
+     "host": "etoday.co.kr",
+     "at": "2026-12-10T23:06:00.000Z"
+    },
+    {
+     "title": "미, 고물가·긴축 우려에 뉴욕증시 급락...트럼프 \"미중 무역휴전 연장...",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612110724098499",
+     "host": "ytn.co.kr",
+     "at": "2026-12-10T22:24:00.000Z"
+    },
+    {
+     "title": "트럼프, 내년 1월 10일 만료 미·중 무역휴전 \"연장할 것\"",
+     "link": "https://www.newspim.com/news/view/20261211000015",
+     "host": "newspim.com",
+     "at": "2026-12-10T18:18:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 54,
+    "spike": 2.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -2.91,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-10"
+    },
+    "why": [
+     "S&P500 −2.91%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "5m39xm",
+   "title": "[종합] 美 11월 CPI 3.7% 상승·근원물가 2.9%로 가속…연준 추가 긴축 전...",
+   "firstSeen": "2026-12-10T13:59:00.000Z",
+   "lastSeen": "2026-12-10T23:12:00.000Z",
+   "count": 11,
+   "sources": 10,
+   "topics": [
+    "rates",
+    "fx",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[굿모닝! 글로벌 뉴욕증시] AI 자금조달 우려 및 Fed 추가 금리인상 우려...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306914",
+     "host": "newsquest.co.kr",
+     "at": "2026-12-10T23:12:00.000Z"
+    },
+    {
+     "title": "뉴욕증시 3% 급락에 AI 투자 경고등…美 긴축·재정 부담도 확대[뉴스새...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01807286645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-10T23:05:00.000Z"
+    },
+    {
+     "title": "[속보] 연준 추가 긴축·AI 자금난 이중고 … 뉴욕증시 3%대 급락, 삼전...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150025.html",
+     "host": "biz.newdaily.co.kr",
+     "at": "2026-12-10T23:02:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 추가 긴축 경계감·AI 투자 불안에 3%대 급락",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352127?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-10T23:01:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 51,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -2.91,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-10"
+    },
+    "why": [
+     "S&P500 −2.91%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
    "id": "3vh2kc",
-   "title": "미 FBI 국장, 트럼프 관세유예 날 '반도체X3 레버리지' 베팅",
+   "title": "미 FBI 국장, 트럼프 관세유예 당일 '고위험 ETF' 대거 매입",
    "firstSeen": "2026-12-10T05:56:00.000Z",
    "lastSeen": "2026-12-10T11:28:00.000Z",
-   "count": 9,
-   "sources": 9,
+   "count": 8,
+   "sources": 8,
    "topics": [
     "politics",
     "trade",
@@ -275,8 +441,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 49,
-    "spike": 1.3,
+    "score": 51,
+    "spike": 1.7,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -333,8 +499,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 2,
+    "score": 51,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -350,105 +516,49 @@
    }
   },
   {
-   "id": "e7j6r7",
-   "title": "'이란 전쟁 예산 갈등' 미 의회, 셧다운 방지용 임시예산 처리 선회",
-   "firstSeen": "2026-12-10T16:30:00.000Z",
-   "lastSeen": "2026-12-10T19:29:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "id": "19lsej9",
+   "title": "[N2 모닝 경제 브리핑-12월 11일] 美 증시, 고물가·AI 투자 불안에 3대 ...",
+   "firstSeen": "2026-12-10T21:22:00.000Z",
+   "lastSeen": "2026-12-10T23:12:00.000Z",
+   "count": 8,
+   "sources": 7,
    "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "'이란전 예산 갈등' 미 의회, 임시예산안으로 셧다운 방지",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352085?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-10T19:29:00.000Z"
-    },
-    {
-     "title": "‘이란전 예산 갈등’ 미국 의회, 셧다운 방지용 임시예산 처리 선회",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736000&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-10T17:25:00.000Z"
-    },
-    {
-     "title": "'이란戰 예산 갈등' 美의회, 셧다운 방지용 임시예산 처리 선회",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261211013617vJp",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-10T16:37:00.000Z"
-    },
-    {
-     "title": "'이란 전쟁 예산 갈등' 미 의회, 셧다운 방지용 임시예산 처리 선회",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612110130418493",
-     "host": "ytn.co.kr",
-     "at": "2026-12-10T16:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 48,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1t0w0e9",
-   "title": "다우·나스닥 동반 급락...연준 긴축 정책·AI 인프라 자금 조달 우려-[...",
-   "firstSeen": "2026-12-10T21:46:00.000Z",
-   "lastSeen": "2026-12-10T22:47:00.000Z",
-   "count": 9,
-   "sources": 9,
-   "topics": [
+    "politics",
     "rates",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "뉴욕증시 급락…추가 긴축 우려·AI 투자 불안",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5235770",
-     "host": "mbn.mk.co.kr",
-     "at": "2026-12-10T22:47:00.000Z"
+     "title": "뉴욕증시, 금리·AI 투자 불안에 반도체주 급락",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82536",
+     "host": "issuenbiz.com",
+     "at": "2026-12-10T23:12:00.000Z"
     },
     {
-     "title": "뉴욕증시, AI 데이터센터 자금난에 금리 인상 우려 겹쳐 3% 안팎 급락",
-     "link": "https://biz.chosun.com/international/international_general/2026/12/11/WSB77WFPDNELNG76T5KEBHNJNM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-10T22:45:00.000Z"
+     "title": "美 AI 불안에 프리마켓서 삼전 3%↓닉스 5%↓",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904670",
+     "host": "newsis.com",
+     "at": "2026-12-10T23:07:00.000Z"
     },
     {
-     "title": "뉴욕증시, AI 불안·긴축 우려에 일제히 급락‥다우 3.1%↓",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6872624_37012.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-10T22:42:00.000Z"
+     "title": "AI 자금 불안에 뉴욕증시 하락…나스닥 3%↓",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367371",
+     "host": "smedaily.co.kr",
+     "at": "2026-12-10T23:02:00.000Z"
     },
     {
-     "title": "[속보]미국 뉴욕증시 3% 안팎 급락…다우 1586포인트 추락, 나스닥도 '휘...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635341",
-     "host": "cbci.co.kr",
-     "at": "2026-12-10T22:36:00.000Z"
+     "title": "뉴욕증시, AI 자금조달 불안·긴축 경계에 3%대 급락",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42184",
+     "host": "globale.co.kr",
+     "at": "2026-12-10T22:56:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 47,
-    "spike": 1.1,
+    "score": 49,
+    "spike": 1.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -464,100 +574,47 @@
    }
   },
   {
-   "id": "vaz2a9",
-   "title": "트럼프 \"내년 1월 만료 미중 무역휴전 연장…워시, 이사회와 안 맞서\"(종...",
-   "firstSeen": "2026-12-10T14:37:00.000Z",
-   "lastSeen": "2026-12-10T22:24:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "76cgdg",
+   "title": "이 대통령 \"주식시장 조정 국면…저평가 원인 제거하면 정상화될 것\"",
+   "firstSeen": "2026-12-10T11:05:00.000Z",
+   "lastSeen": "2026-12-10T22:50:00.000Z",
+   "count": 5,
+   "sources": 5,
    "topics": [
-    "war",
-    "politics",
-    "trade",
-    "market"
+    "politics"
    ],
    "critical": [],
    "links": [
     {
-     "title": "미, 고물가·긴축 우려에 뉴욕증시 급락...트럼프 \"미중 무역휴전 연장...",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612110724098499",
-     "host": "ytn.co.kr",
-     "at": "2026-12-10T22:24:00.000Z"
+     "title": "李대통령 “코스피 5000, 임기 말 목표였는데…너무 빨리 올라 조정 국면...",
+     "link": "https://www.segye.com/newsView/20261211502637?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-10T22:50:00.000Z"
     },
     {
-     "title": "트럼프, 내년 1월 10일 만료 미·중 무역휴전 \"연장할 것\"",
-     "link": "https://www.newspim.com/news/view/20261211000015",
-     "host": "newspim.com",
-     "at": "2026-12-10T18:18:00.000Z"
+     "title": "李대통령 \"우리 주식시장 이제 조정 국면...선진 시장 환경 조성할 것\"",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209653",
+     "host": "tfmedia.co.kr",
+     "at": "2026-12-10T19:08:00.000Z"
     },
     {
-     "title": "트럼프 \"내년 1월 만료 미중 무역휴전 연장…워시, 이사회와 안 맞서\"(종...",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449067",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-10T17:24:00.000Z"
+     "title": "李대통령 \"코스피 너무 빨리 올라 불안했다…여전히 저평가 상태\"",
+     "link": "https://www.imaeil.com/page/view/2026121100123335279",
+     "host": "imaeil.com",
+     "at": "2026-12-10T15:37:00.000Z"
+    },
+    {
+     "title": "李대통령 “주식시장 너무 급격하게 많이 올라…이제 조정 국면”",
+     "link": "https://www.joongang.co.kr/article/25486513",
+     "host": "joongang.co.kr",
+     "at": "2026-12-10T11:59:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 45,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "6bmshs",
-   "title": "코스피, 美 반도체 훈풍에 1.71% 올라…5350선 회복",
-   "firstSeen": "2026-12-10T02:06:00.000Z",
-   "lastSeen": "2026-12-10T22:26:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "삼성전자·SK하이닉스 주가 전망, 미국증시 3% 급락에 코스피 야간선물...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298511",
-     "host": "topstarnews.net",
-     "at": "2026-12-10T22:26:00.000Z"
-    },
-    {
-     "title": "코스피, 美 증시 급락에 하락 출발 전망…삼성전자·SK하이닉스 주목",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=788913",
-     "host": "slist.kr",
-     "at": "2026-12-10T22:18:00.000Z"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 레버리지 상품 최대 6.86%·6.47%↑",
-     "link": "http://www.kjdaily.com/article.php?aid=1796916504695085276",
-     "host": "kjdaily.com",
-     "at": "2026-12-10T15:30:00.000Z"
-    },
-    {
-     "title": "코스피 1.71% 상승 5,351…삼성전자 2.4%·SK하이닉스 1.9% 상승",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635262",
-     "host": "cbci.co.kr",
-     "at": "2026-12-10T15:26:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 44,
-    "spike": 1.1,
+    "spike": 1.3,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -612,8 +669,110 @@
    "assess": {
     "level": "watch",
     "label": "참고",
+    "score": 45,
+    "spike": 1.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -2.91,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-10"
+    },
+    "why": [
+     "S&P500 −2.91%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "e7j6r7",
+   "title": "‘이란전 예산 갈등’ 미국 의회, 셧다운 방지용 임시예산 처리 선회",
+   "firstSeen": "2026-12-10T16:30:00.000Z",
+   "lastSeen": "2026-12-10T19:29:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "'이란전 예산 갈등' 미 의회, 임시예산안으로 셧다운 방지",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352085?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-10T19:29:00.000Z"
+    },
+    {
+     "title": "‘이란전 예산 갈등’ 미국 의회, 셧다운 방지용 임시예산 처리 선회",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736000&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-10T17:25:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 2.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -2.91,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-10"
+    },
+    "why": [
+     "S&P500 −2.91%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "1fbjqtt",
+   "title": "美 물가·긴축 공포에 뉴욕증시 급락…코스피 하방압력",
+   "firstSeen": "2026-12-10T20:50:00.000Z",
+   "lastSeen": "2026-12-10T23:00:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[굿모닝 오늘의 증시] 엔스케일 악재에 반도체 급락, 물가·금리 ‘이중...",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005981630",
+     "host": "mbnmoney.mbn.co.kr",
+     "at": "2026-12-10T23:00:00.000Z"
+    },
+    {
+     "title": "AI 자금난·긴축 우려에 뉴욕증시 3% 안팎 급락…반도체지수 4.69%↓[투자...",
+     "link": "https://biz.heraldcorp.com/article/10966264?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-10T22:49:00.000Z"
+    },
+    {
+     "title": "'물가 쇼크·AI 자금난' 이중 악재···뉴욕증시, 3%대 급락",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156607",
+     "host": "ziksir.com",
+     "at": "2026-12-10T22:14:00.000Z"
+    },
+    {
+     "title": "美 물가·긴축 공포에 뉴욕증시 급락…코스피 하방압력",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734384",
+     "host": "ebn.co.kr",
+     "at": "2026-12-10T20:50:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
     "score": 43,
-    "spike": 1,
+    "spike": 1.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -630,11 +789,11 @@
   },
   {
    "id": "12aggpv",
-   "title": "\"우크라 전후 10년간 방위 비용 최대 1천190조원 전망\"",
+   "title": "외신 \"우크라 전후 10년간 방위비 최대 1천190조 원 전망\"",
    "firstSeen": "2026-12-10T13:32:00.000Z",
    "lastSeen": "2026-12-10T14:09:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "count": 3,
+   "sources": 3,
    "topics": [
     "war"
    ],
@@ -657,19 +816,13 @@
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887770&plink=ORI&cooper=NAVER",
      "host": "news.sbs.co.kr",
      "at": "2026-12-10T13:53:00.000Z"
-    },
-    {
-     "title": "\"우크라 전후 10년간 방위 비용 최대 1천190조원 전망\"",
-     "link": "https://www.yna.co.kr/view/AKR20261210202600085?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-10T13:32:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 43,
-    "spike": 2,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -681,279 +834,6 @@
     },
     "why": [
      "공포지수(VIX) +26.53%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "940p0j",
-   "title": "증시 '최악 시나리오'…전쟁·한미 금리차·반도체 낙수효과",
-   "firstSeen": "2026-12-10T22:03:00.000Z",
-   "lastSeen": "2026-12-10T22:06:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美 연준, 만장일치 금리 0.25%p 인상…한미 금리차 다시 1.00%p·국내 리츠...",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065564097629447",
-     "host": "megaeconomy.co.kr",
-     "at": "2026-12-10T22:06:00.000Z"
-    },
-    {
-     "title": "증시 '최악 시나리오'…전쟁·한미 금리차·반도체 낙수효과",
-     "link": "https://www.dailian.co.kr/news/view/1725856/?sc=Naver",
-     "host": "dailian.co.kr",
-     "at": "2026-12-10T22:03:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 42,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "dllly4",
-   "title": "한은, 외화 지급준비금 이자지급 내년 6월 종료키로",
-   "firstSeen": "2026-12-10T02:15:00.000Z",
-   "lastSeen": "2026-12-10T06:50:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "rates",
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "한은, 외화 초과지준 이자 지급 내년 6월 종료…6개월 유예",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758708",
-     "host": "newsprime.co.kr",
-     "at": "2026-12-10T06:50:00.000Z"
-    },
-    {
-     "title": "한은, 외화 지급준비금 이자 지급 내년 6월 종료",
-     "link": "http://www.inews24.com/view/2035951",
-     "host": "inews24.com",
-     "at": "2026-12-10T06:08:00.000Z"
-    },
-    {
-     "title": "한은, 환율 하락에 외화 지급준비금 이자지급 종료",
-     "link": "https://biz.sbs.co.kr/article_hub/20000351985?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-10T05:11:00.000Z"
-    },
-    {
-     "title": "한은, 외화예금 초과지준 이자지급 내년 6월 끝낸다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02725686645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-10T02:33:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 41,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "76cgdg",
-   "title": "이 대통령 \"주식시장 조정 국면…저평가 원인 제거하면 정상화될 것\"",
-   "firstSeen": "2026-12-10T11:05:00.000Z",
-   "lastSeen": "2026-12-10T19:08:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "李대통령 \"우리 주식시장 이제 조정 국면...선진 시장 환경 조성할 것\"",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209653",
-     "host": "tfmedia.co.kr",
-     "at": "2026-12-10T19:08:00.000Z"
-    },
-    {
-     "title": "李대통령 \"코스피 너무 빨리 올라 불안했다…여전히 저평가 상태\"",
-     "link": "https://www.imaeil.com/page/view/2026121100123335279",
-     "host": "imaeil.com",
-     "at": "2026-12-10T15:37:00.000Z"
-    },
-    {
-     "title": "李대통령 “주식시장 너무 급격하게 많이 올라…이제 조정 국면”",
-     "link": "https://www.joongang.co.kr/article/25486513",
-     "host": "joongang.co.kr",
-     "at": "2026-12-10T11:59:00.000Z"
-    },
-    {
-     "title": "이 대통령 \"주식시장 조정 국면…저평가 원인 제거하면 정상화될 것\"",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904466",
-     "host": "newsis.com",
-     "at": "2026-12-10T11:05:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 40,
-    "spike": 1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "16odxs5",
-   "title": "트럼프도 연준 맹비난…뉴욕증시 급락에 국내 AI·반도체주 시험대",
-   "firstSeen": "2026-12-10T19:52:00.000Z",
-   "lastSeen": "2026-12-10T22:41:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "politics",
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시, 금리인상 우려·AI 투자 불안에 하락...트럼프도 비판",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=581574&class=53&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-12-10T22:41:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 3%대 급락…트럼프 \"금리 정책 미쳤다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887998&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-10T22:30:00.000Z"
-    },
-    {
-     "title": "\"연준 금리정책 미쳤다\" 트럼프 격앙…AI 투자 불안에 뉴욕증시 2%대 급...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69327",
-     "host": "newsroad.co.kr",
-     "at": "2026-12-10T22:06:00.000Z"
-    },
-    {
-     "title": "트럼프도 연준 맹비난…뉴욕증시 급락에 국내 AI·반도체주 시험대",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513164",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-10T19:52:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 40,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "19lsej9",
-   "title": "[N2 모닝 경제 브리핑-12월 11일] 美 증시, 고물가·AI 투자 불안에 3대 ...",
-   "firstSeen": "2026-12-10T21:22:00.000Z",
-   "lastSeen": "2026-12-10T22:32:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[오늘의 증시]AI 불안·긴축 공포에 美 증시 급락…코스피 변동성 커지...",
-     "link": "https://www.newsis.com/view/NISX20261211_0003904614",
-     "host": "newsis.com",
-     "at": "2026-12-10T22:32:00.000Z"
-    },
-    {
-     "title": "[오늘의 이슈] AI 자금 불안에 뉴욕 3% 급락...반도체 수출 우려 커져",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=108772",
-     "host": "newskr.kr",
-     "at": "2026-12-10T22:32:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 금리 인상 공포에 AI 불안까지…3대 지수 급락",
-     "link": "https://www.segye.com/newsView/20261211502497?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-12-10T22:29:00.000Z"
-    },
-    {
-     "title": "[N2 모닝 경제 브리핑-12월 11일] 美 증시, 고물가·AI 투자 불안에 3대 ...",
-     "link": "https://www.news2day.co.kr/article/20261210500062",
-     "host": "news2day.co.kr",
-     "at": "2026-12-10T21:22:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 40,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
     ]
    }
   },
@@ -981,8 +861,86 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
-    "spike": 2,
+    "score": 42,
+    "spike": 2.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -2.91,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-10"
+    },
+    "why": [
+     "S&P500 −2.91%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "1n84e6",
+   "title": "‘인플레와 전쟁’ 美, 금리 또 인상… 글로벌 긴축 움직임 확산",
+   "firstSeen": "2026-12-10T08:56:00.000Z",
+   "lastSeen": "2026-12-10T08:56:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "‘인플레와 전쟁’ 美, 금리 또 인상… 글로벌 긴축 움직임 확산",
+     "link": "https://www.segye.com/newsView/20261210516233?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-10T08:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 42,
+    "spike": 2.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -2.91,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-10"
+    },
+    "why": [
+     "S&P500 −2.91%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "9ybowl",
+   "title": "지금 팔면 늦었다…삼성전자·SK하이닉스, 내년에 무슨 일이",
+   "firstSeen": "2026-12-10T12:06:00.000Z",
+   "lastSeen": "2026-12-10T12:06:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "지금 팔면 늦었다…삼성전자·SK하이닉스, 내년에 무슨 일이",
+     "link": "https://www.wikitree.co.kr/articles/1182173",
+     "host": "wikitree.co.kr",
+     "at": "2026-12-10T12:06:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 42,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -999,6 +957,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-10T23:15:33.426Z",
+   "id": "1s3gpuf",
+   "level": "caution",
+   "title": "미국증시 전망, 나스닥 선물 약세…AI 데이터센터 자금난·CPI 변수",
+   "why": [
+    "큰 사건 단어 '대폭락'",
+    "S&P500 −2.91%(평소의 2.3배)"
+   ],
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778893",
+   "delivered": false
+  },
   {
    "at": "2026-12-10T22:48:19.946Z",
    "id": "1uanagr",
@@ -1225,18 +1195,6 @@
     "미국 10년 금리 −0.07%p"
    ],
    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635049",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-10T01:22:40.635Z",
-   "id": "1jcm5ji",
-   "level": "caution",
-   "title": "한은 \"미국 당분간 긴축 기조 이어갈 듯\"…금융·외환시장 점검 강화",
-   "why": [
-    "기사 급증",
-    "미국 10년 금리 −0.07%p"
-   ],
-   "link": "http://www.srtimes.kr/news/articleView.html?idxno=219938",
    "delivered": false
   }
  ],
