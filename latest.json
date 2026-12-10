@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-10T15:30:05.853Z",
+ "updatedAt": "2026-12-10T15:50:15.635Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -38,9 +38,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-10",
-   "last": 7153.41015625,
-   "change": -1.44,
-   "z": -1.1,
+   "last": 7160.77001953125,
+   "change": -1.34,
+   "z": -1,
    "sd": 1.2890837407438653,
    "source": "Yahoo",
    "checked": true
@@ -51,9 +51,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-10",
-   "last": 23773.0078125,
-   "change": -1.21,
-   "z": -0.7,
+   "last": 23787.900390625,
+   "change": -1.14,
+   "z": -0.6,
    "sd": 1.815463168316213,
    "source": "Yahoo",
    "checked": true
@@ -64,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-10",
-   "last": 1324.7900390625,
-   "change": 0.57,
-   "z": 1,
+   "last": 1326.6199951171875,
+   "change": 0.71,
+   "z": 1.2,
    "sd": 0.5984523205672313,
    "source": "Yahoo"
   },
@@ -76,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-10",
-   "last": 82.30999755859375,
-   "change": 0.37,
-   "z": 0.1,
+   "last": 81.91999816894531,
+   "change": -0.11,
+   "z": 0,
    "sd": 2.7081287896012665,
    "source": "Yahoo"
   },
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-10",
-   "last": 3775.5,
-   "change": -0.69,
-   "z": -0.4,
+   "last": 3773,
+   "change": -0.76,
+   "z": -0.5,
    "sd": 1.5996416766942478,
    "source": "Yahoo"
   },
@@ -100,9 +100,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-10",
-   "last": 21.649999618530273,
-   "change": 4.44,
-   "z": 0.3,
+   "last": 23.350000381469727,
+   "change": 12.64,
+   "z": 0.9,
    "sd": 13.360280799274932,
    "source": "Yahoo",
    "checked": true
@@ -113,24 +113,24 @@
    "unit": "bp",
    "available": true,
    "date": "2026-12-10",
-   "last": 4.953000068664551,
-   "change": 1.6,
-   "z": 0.3,
+   "last": 4.934999942779541,
+   "change": -0.2,
+   "z": 0,
    "sd": 5.92914293022071,
    "source": "Yahoo"
   }
  ],
  "spikes": {
   "war": -0.1,
-  "politics": 0.1,
-  "rates": 0,
+  "politics": 0.3,
+  "rates": 0.1,
   "trade": 0.3,
   "fx": -0.2,
   "energy": -0.6,
   "market": -0.9,
   "credit": -0.2,
   "disaster": -0.1,
-  "policy": -0.2
+  "policy": 0.2
  },
  "rates": {
   "war": {
@@ -139,12 +139,12 @@
    "queries": 3
   },
   "politics": {
-   "rate": 1.6,
+   "rate": 1.8,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.7,
+   "rate": 2.8,
    "saturated": 1,
    "queries": 3
   },
@@ -179,7 +179,7 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 1
   }
@@ -215,20 +215,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 31,
+    "score": 34,
     "spike": 0,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.57,
+     "change": 0.71,
      "unit": "%",
-     "z": 1,
+     "z": 1.2,
      "date": "2026-12-10"
     },
     "why": [
      "큰 사건 단어 '개전'",
-     "달러 환율 +0.57%"
+     "달러 환율 +0.71%"
     ]
    }
   },
@@ -257,20 +257,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
+    "score": 31,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.44,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.71,
      "unit": "%",
-     "z": -1.1,
+     "z": 1.2,
      "date": "2026-12-10"
     },
     "why": [
      "큰 사건 단어 '빅스텝'",
-     "S&P500 −1.44%"
+     "달러 환율 +0.71%"
     ]
    }
   },
@@ -298,8 +298,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 0,
+    "score": 30,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -339,8 +339,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 0,
+    "score": 30,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -360,9 +360,9 @@
    "id": "vaz2a9",
    "title": "[속보] 트럼프, ‘내년 1월 만료’ 미중 무역휴전에 “연장할 것”",
    "firstSeen": "2026-12-10T14:37:00.000Z",
-   "lastSeen": "2026-12-10T15:27:00.000Z",
-   "count": 11,
-   "sources": 11,
+   "lastSeen": "2026-12-10T15:32:00.000Z",
+   "count": 12,
+   "sources": 12,
    "topics": [
     "war",
     "politics",
@@ -370,6 +370,12 @@
    ],
    "critical": [],
    "links": [
+    {
+     "title": "내년 1월 만료 미·중 무역 휴전…트럼프 \"연장할 것\"",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630908",
+     "host": "mdtoday.co.kr",
+     "at": "2026-12-10T15:32:00.000Z"
+    },
     {
      "title": "트럼프, 시진핑 만남 앞두고 \"미중 무역휴전 연장될것\"",
      "link": "https://www.newsis.com/view/NISX20261210_0003904559",
@@ -387,30 +393,24 @@
      "link": "https://www.ekn.kr/web/view.php?key=20261211027111751",
      "host": "ekn.kr",
      "at": "2026-12-10T15:12:00.000Z"
-    },
-    {
-     "title": "트럼프, ‘내년 1월 만료’ 미중 무역휴전에 “연장할 것”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735987&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-10T15:09:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
+    "score": 25,
     "spike": 0.3,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.44,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.71,
      "unit": "%",
-     "z": -1.1,
+     "z": 1.2,
      "date": "2026-12-10"
     },
     "why": [
-     "S&P500 −1.44%"
+     "달러 환율 +0.71%"
     ]
    }
   },
@@ -456,75 +456,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 23,
+    "score": 24,
     "spike": 0.3,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.44,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.71,
      "unit": "%",
-     "z": -1.1,
+     "z": 1.2,
      "date": "2026-12-10"
     },
     "why": [
-     "S&P500 −1.44%"
-    ]
-   }
-  },
-  {
-   "id": "1l9gpxb",
-   "title": "기준금리 올랐지만 장기 국고채 금리는 하락…11월 개인 채권 순매수 3조...",
-   "firstSeen": "2026-12-10T02:02:00.000Z",
-   "lastSeen": "2026-12-10T14:36:00.000Z",
-   "count": 10,
-   "sources": 10,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "기준금리 3개월만에 또 인상",
-     "link": "https://www.koreatimes.com/article/11634802?utm_source=naver",
-     "host": "koreatimes.com",
-     "at": "2026-12-10T14:36:00.000Z"
-    },
-    {
-     "title": "미국 기준금리 인상…한은, 추가 긴축 나서나",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261210211821ZVI",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-10T12:19:00.000Z"
-    },
-    {
-     "title": "기준금리 인상에도 장기금리 하락…11월 개인 채권 매수↑",
-     "link": "https://www.dailian.co.kr/news/view/1725783/?sc=Naver",
-     "host": "dailian.co.kr",
-     "at": "2026-12-10T06:13:00.000Z"
-    },
-    {
-     "title": "한은 금리 인상에도 장기 국채 금리 하락…개인, 채권 3.2조 순매수",
-     "link": "https://www.news2day.co.kr/article/20261210500225",
-     "host": "news2day.co.kr",
-     "at": "2026-12-10T05:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 22,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.44,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −1.44%"
+     "달러 환율 +0.71%"
     ]
    }
   },
@@ -532,14 +476,20 @@
    "id": "76cgdg",
    "title": "李대통령 “주식시장 너무 급격하게 많이 올라…이제 조정 국면”",
    "firstSeen": "2026-12-10T11:05:00.000Z",
-   "lastSeen": "2026-12-10T13:58:00.000Z",
-   "count": 8,
-   "sources": 8,
+   "lastSeen": "2026-12-10T15:37:00.000Z",
+   "count": 9,
+   "sources": 9,
    "topics": [
     "politics"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "李대통령 \"코스피 너무 빨리 올라 불안했다…여전히 저평가 상태\"",
+     "link": "https://www.imaeil.com/page/view/2026121100123335279",
+     "host": "imaeil.com",
+     "at": "2026-12-10T15:37:00.000Z"
+    },
     {
      "title": "이재명 대통령 \"한국 증시 여전히 저평가…지금은 조정 국면\"",
      "link": "https://www.the-today.com/news/articleView.html?idxno=94915",
@@ -557,12 +507,62 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000352077?division=NAVER",
      "host": "biz.sbs.co.kr",
      "at": "2026-12-10T13:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 24,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.71,
+     "unit": "%",
+     "z": 1.2,
+     "date": "2026-12-10"
+    },
+    "why": [
+     "달러 환율 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1l9gpxb",
+   "title": "기준금리 올랐지만 장기 국고채 금리는 하락…11월 개인 채권 순매수 3조...",
+   "firstSeen": "2026-12-10T02:02:00.000Z",
+   "lastSeen": "2026-12-10T12:19:00.000Z",
+   "count": 9,
+   "sources": 9,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미국 기준금리 인상…한은, 추가 긴축 나서나",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261210211821ZVI",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-10T12:19:00.000Z"
     },
     {
-     "title": "李대통령 “주가 너무 빨리 올라 불안···조정 국면”",
-     "link": "https://magazine.hankyung.com/business/article/202612103069b",
-     "host": "magazine.hankyung.com",
-     "at": "2026-12-10T13:07:00.000Z"
+     "title": "기준금리 인상에도 장기금리 하락…11월 개인 채권 매수↑",
+     "link": "https://www.dailian.co.kr/news/view/1725783/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-10T06:13:00.000Z"
+    },
+    {
+     "title": "한은 금리 인상에도 장기 국채 금리 하락…개인, 채권 3.2조 순매수",
+     "link": "https://www.news2day.co.kr/article/20261210500225",
+     "host": "news2day.co.kr",
+     "at": "2026-12-10T05:46:00.000Z"
+    },
+    {
+     "title": "기준금리 인상에도 장기채 금리 하락···개인, 11월 채권 3.2조 순매수",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645463",
+     "host": "seoulfn.com",
+     "at": "2026-12-10T04:55:00.000Z"
     }
    ],
    "assess": {
@@ -574,13 +574,13 @@
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": -1.44,
+     "change": -1.34,
      "unit": "%",
-     "z": -1.1,
+     "z": -1,
      "date": "2026-12-10"
     },
     "why": [
-     "S&P500 −1.44%"
+     "S&P500 −1.34%"
     ]
    }
   },
@@ -625,187 +625,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 17,
-    "spike": 0,
+    "score": 19,
+    "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.44,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.71,
      "unit": "%",
-     "z": -1.1,
+     "z": 1.2,
      "date": "2026-12-10"
     },
     "why": [
-     "S&P500 −1.44%"
-    ]
-   }
-  },
-  {
-   "id": "395q4z",
-   "title": "\"미국 11월 소비자물가지수(CPI) 발표 시간에 쏠리는 눈\"",
-   "firstSeen": "2026-12-10T11:04:00.000Z",
-   "lastSeen": "2026-12-10T15:26:00.000Z",
-   "count": 6,
-   "sources": 3,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[속보] 미국 11월 CPI 전월 대비 하락에도 동월 대비 3.7% 상승…엔비디...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635296",
-     "host": "cbci.co.kr",
-     "at": "2026-12-10T15:26:00.000Z"
-    },
-    {
-     "title": "[속보]미국 증시, 11월 CPI 상승 속 방향성은 …브로드컴·마이크론 강세",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635294",
-     "host": "cbci.co.kr",
-     "at": "2026-12-10T15:02:00.000Z"
-    },
-    {
-     "title": "美 11월 소비자물가 전년 比 3.7% 상승… 근원물가도 2.9% 올라",
-     "link": "https://biz.chosun.com/international/international_economy/2026/12/10/YWARGQTHONE6BMIO6E2FJ5D6M4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-10T13:47:00.000Z"
-    },
-    {
-     "title": "[속보] 미국 11월 CPI 전년 동월 대비 3.7%↑ 근원 CPI 2.9%↑…연준 금리...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635247",
-     "host": "cbci.co.kr",
-     "at": "2026-12-10T13:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 14,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.44,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −1.44%"
-    ]
-   }
-  },
-  {
-   "id": "5b3koa",
-   "title": "뉴욕증시 혼조 마감…매파 연준에도 장 막판 반등-[글로벌 마감 시황]",
-   "firstSeen": "2026-12-09T21:55:00.000Z",
-   "lastSeen": "2026-12-10T15:08:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시, CPI·브로드컴 실적 소화하며 혼조 출발",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449058",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-10T15:08:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 고물가·긴축 우려 속 혼조…나스닥 반등",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97279",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-10T15:00:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 매파 연준에 S&P500·나스닥 장중 1%대↓...워시 발언에 낙폭...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330838",
-     "host": "thepublic.kr",
-     "at": "2026-12-10T03:00:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 혼조 마감…매파 연준에도 장 막판 반등-[글로벌 마감 시황]",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100010&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-09T21:55:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 14,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.44,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −1.44%"
-    ]
-   }
-  },
-  {
-   "id": "1feyhlp",
-   "title": "'슈퍼 목요일' 개막···美 반도체 훈풍에 코스피 반등 기대",
-   "firstSeen": "2026-12-10T02:40:00.000Z",
-   "lastSeen": "2026-12-10T09:12:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "매파 연준과 AI 훈풍…‘슈퍼 목요일’ 후 코스피 향방은",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612100109",
-     "host": "sentv.co.kr",
-     "at": "2026-12-10T09:12:00.000Z"
-    },
-    {
-     "title": "코스피, 반도체주 강세에 1.71% 올라 5350선 회복...삼성전자·SK하이닉스...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513027",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-10T07:16:00.000Z"
-    },
-    {
-     "title": "코스피, 美 반도체 훈풍에 1.71% 올라…5350선 회복",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317371",
-     "host": "straightnews.co.kr",
-     "at": "2026-12-10T06:40:00.000Z"
-    },
-    {
-     "title": "'슈퍼 목요일' 개막···美 반도체 훈풍에 코스피 반등 기대",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410001",
-     "host": "todaykorea.co.kr",
-     "at": "2026-12-10T02:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 14,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.44,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −1.44%"
+     "달러 환율 +0.71%"
     ]
    }
   },
@@ -850,19 +682,183 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 14,
+    "score": 16,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.71,
+     "unit": "%",
+     "z": 1.2,
+     "date": "2026-12-10"
+    },
+    "why": [
+     "달러 환율 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "12aggpv",
+   "title": "\"우크라 전후 10년간 방위 비용 최대 1천190조원 전망\"",
+   "firstSeen": "2026-12-10T13:32:00.000Z",
+   "lastSeen": "2026-12-10T14:09:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"우크라 전후 10년간 방위 비용 최대 천조 원대 전망\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612102309284729",
+     "host": "ytn.co.kr",
+     "at": "2026-12-10T14:09:00.000Z"
+    },
+    {
+     "title": "“우크라이나 전후 10년간 방위 비용 최대 1천190조 원 전망”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735951&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-10T13:54:00.000Z"
+    },
+    {
+     "title": "외신 \"우크라 전후 10년간 방위비 최대 1천190조 원 전망\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887770&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-10T13:53:00.000Z"
+    },
+    {
+     "title": "\"우크라 전후 10년간 방위 비용 최대 1천190조원 전망\"",
+     "link": "https://www.yna.co.kr/view/AKR20261210202600085?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-10T13:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 15,
     "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.71,
+     "unit": "%",
+     "z": 1.2,
+     "date": "2026-12-10"
+    },
+    "why": [
+     "달러 환율 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1wjk58g",
+   "title": "[채권마감] 최근 강세 되돌림, 레벨부담+증시 상승",
+   "firstSeen": "2026-12-10T08:44:00.000Z",
+   "lastSeen": "2026-12-10T15:02:00.000Z",
+   "count": 5,
+   "sources": 4,
+   "topics": [
+    "rates",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[속보]미국 증시, 11월 CPI 상승 속 방향성은 …브로드컴·마이크론 강세",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635294",
+     "host": "cbci.co.kr",
+     "at": "2026-12-10T15:02:00.000Z"
+    },
+    {
+     "title": "패션 혼조, 섬유·화학 상승 우세, 뷰티 제조주 강세",
+     "link": "https://okfashion.co.kr/detail.php?number=64518&thread=62r04",
+     "host": "okfashion.co.kr",
+     "at": "2026-12-10T14:38:00.000Z"
+    },
+    {
+     "title": "[亞증시-종합] 반도체주 강세에 대부분 상승…홍콩은 혼조",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449054",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-10T10:26:00.000Z"
+    },
+    {
+     "title": "[채권-마감] 코스피 상승·강세 되돌림…10년 선물 20틱↓",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449043",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-10T09:58:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 14,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": -1.44,
+     "change": -1.34,
      "unit": "%",
-     "z": -1.1,
+     "z": -1,
      "date": "2026-12-10"
     },
     "why": [
-     "S&P500 −1.44%"
+     "S&P500 −1.34%"
+    ]
+   }
+  },
+  {
+   "id": "1hk80fq",
+   "title": "젤렌스키 \"트럼프 행정부, 우크라이나의 러시아 승리 원하지 않아\"",
+   "firstSeen": "2026-12-09T21:42:00.000Z",
+   "lastSeen": "2026-12-10T11:35:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "젤렌스키 “美, 우크라 승리 원치 않아”…루비오 “배은망덕”",
+     "link": "https://www.donga.com/news/Inter/article/all/20261210/135176060/1",
+     "host": "donga.com",
+     "at": "2026-12-10T11:35:00.000Z"
+    },
+    {
+     "title": "젤렌스키 “트럼프 행정부, 우크라 승리 원치 않아”…루비오는 “배은...",
+     "link": "https://www.wikitree.co.kr/articles/1182211",
+     "host": "wikitree.co.kr",
+     "at": "2026-12-10T08:40:00.000Z"
+    },
+    {
+     "title": "젤렌스키 \"트럼프 행정부, 우크라이나의 러시아 승리 원하지 않아\"",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=405405",
+     "host": "fntoday.co.kr",
+     "at": "2026-12-10T00:58:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 14,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.71,
+     "unit": "%",
+     "z": 1.2,
+     "date": "2026-12-10"
+    },
+    "why": [
+     "달러 환율 +0.71%"
     ]
    }
   },
@@ -870,14 +866,20 @@
    "id": "aeojlr",
    "title": "[서학개미 레이더] 마이크론 주가 11% 폭등…SK하이닉스 4.4% 반등",
    "firstSeen": "2026-12-10T06:10:00.000Z",
-   "lastSeen": "2026-12-10T15:26:00.000Z",
-   "count": 4,
+   "lastSeen": "2026-12-10T15:30:00.000Z",
+   "count": 5,
    "sources": 4,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "삼성전자·SK하이닉스 레버리지 상품 최대 6.86%·6.47%↑",
+     "link": "http://www.kjdaily.com/article.php?aid=1796916504695085276",
+     "host": "kjdaily.com",
+     "at": "2026-12-10T15:30:00.000Z"
+    },
     {
      "title": "코스피 1.71% 상승 5,351…삼성전자 2.4%·SK하이닉스 1.9% 상승",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635262",
@@ -895,38 +897,32 @@
      "link": "http://www.kjdaily.com/article.php?aid=1796901706695151276",
      "host": "kjdaily.com",
      "at": "2026-12-10T11:46:00.000Z"
-    },
-    {
-     "title": "[서학개미 레이더] 마이크론 주가 11% 폭등…SK하이닉스 4.4% 반등",
-     "link": "http://coinreaders.com/277667",
-     "host": "coinreaders.com",
-     "at": "2026-12-10T06:10:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 14,
+    "score": 13,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": -1.44,
+     "change": -1.34,
      "unit": "%",
-     "z": -1.1,
+     "z": -1,
      "date": "2026-12-10"
     },
     "why": [
-     "S&P500 −1.44%"
+     "S&P500 −1.34%"
     ]
    }
   },
   {
-   "id": "1vzwrp2",
-   "title": "FOMC 넘긴 美증시, 시선은 오늘 CPI로…연준 긴축 경로 검증대",
-   "firstSeen": "2026-12-10T07:00:00.000Z",
-   "lastSeen": "2026-12-10T15:25:00.000Z",
+   "id": "5b3koa",
+   "title": "뉴욕증시 혼조 마감…매파 연준에도 장 막판 반등-[글로벌 마감 시황]",
+   "firstSeen": "2026-12-09T21:55:00.000Z",
+   "lastSeen": "2026-12-10T15:08:00.000Z",
    "count": 4,
    "sources": 4,
    "topics": [
@@ -935,46 +931,46 @@
    "critical": [],
    "links": [
     {
-     "title": "[뉴욕증시]美 CPI 여전히 3%대에 추가 긴축 우려…일제히 하락세",
-     "link": "https://view.asiae.co.kr/article/2026121100253471549",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-10T15:25:00.000Z"
+     "title": "뉴욕증시, CPI·브로드컴 실적 소화하며 혼조 출발",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449058",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-10T15:08:00.000Z"
     },
     {
-     "title": "[종합] 美 11월 CPI 3.7% 상승·근원물가 2.9%로 가속…연준 추가 긴축 전...",
-     "link": "https://www.newspim.com/news/view/20261210001502",
-     "host": "newspim.com",
-     "at": "2026-12-10T13:59:00.000Z"
+     "title": "뉴욕증시, 고물가·긴축 우려 속 혼조…나스닥 반등",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97279",
+     "host": "thefairnews.co.kr",
+     "at": "2026-12-10T15:00:00.000Z"
     },
     {
-     "title": "[증시 인사이트] 연준 금리인상에도 코스피 상승…시선은 미 CPI로?",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352024?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-10T07:43:00.000Z"
+     "title": "뉴욕증시, 매파 연준에 S&P500·나스닥 장중 1%대↓...워시 발언에 낙폭...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=330838",
+     "host": "thepublic.kr",
+     "at": "2026-12-10T03:00:00.000Z"
     },
     {
-     "title": "FOMC 넘긴 美증시, 시선은 오늘 CPI로…연준 긴축 경로 검증대",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903699",
-     "host": "newsis.com",
-     "at": "2026-12-10T07:00:00.000Z"
+     "title": "뉴욕증시 혼조 마감…매파 연준에도 장 막판 반등-[글로벌 마감 시황]",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100010&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-09T21:55:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 14,
-    "spike": 0,
+    "score": 13,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": -1.44,
+     "change": -1.34,
      "unit": "%",
-     "z": -1.1,
+     "z": -1,
      "date": "2026-12-10"
     },
     "why": [
-     "S&P500 −1.44%"
+     "S&P500 −1.34%"
     ]
    }
   }
