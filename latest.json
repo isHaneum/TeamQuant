@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-11T13:48:23.215Z",
+ "updatedAt": "2026-12-11T14:17:07.620Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -35,12 +35,13 @@
    "label": "S&P500",
    "unit": "%",
    "available": true,
-   "date": "2026-12-10",
-   "last": 7046.56982421875,
-   "change": -2.91,
-   "z": -2.3,
+   "date": "2026-12-11",
+   "last": 7046.57,
+   "change": 0,
+   "z": 0,
    "sd": 1.2890837407438653,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -48,12 +49,13 @@
    "label": "나스닥",
    "unit": "%",
    "available": true,
-   "date": "2026-12-10",
-   "last": 23334.33984375,
-   "change": -3.03,
-   "z": -1.7,
+   "date": "2026-12-11",
+   "last": 23334.34,
+   "change": 0,
+   "z": 0,
    "sd": 1.815463168316213,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -62,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-11",
-   "last": 1325.3499755859375,
-   "change": 0.63,
-   "z": 1.1,
+   "last": 1325.949951171875,
+   "change": 0.67,
+   "z": 1.2,
    "sd": 0.5835884651042575,
    "source": "Yahoo"
   },
@@ -74,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-11",
-   "last": 77.61000061035156,
-   "change": -5.25,
+   "last": 77.4800033569336,
+   "change": -5.41,
    "z": -2,
    "sd": 2.6827550731278067,
    "source": "Yahoo"
@@ -86,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-11",
-   "last": 3751,
-   "change": 0.14,
-   "z": 0.1,
+   "last": 3740.10009765625,
+   "change": -0.15,
+   "z": -0.1,
    "sd": 1.596085306563496,
    "source": "Yahoo"
   },
@@ -98,9 +100,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-11",
-   "last": 25.84000015258789,
-   "change": -1.49,
-   "z": -0.1,
+   "last": 26.15999984741211,
+   "change": -0.27,
+   "z": 0,
    "sd": 13.632242567284685,
    "source": "Yahoo",
    "checked": true
@@ -111,43 +113,43 @@
    "unit": "bp",
    "available": true,
    "date": "2026-12-11",
-   "last": 4.89900016784668,
-   "change": -3,
-   "z": -0.5,
+   "last": 4.890999794006348,
+   "change": -3.8,
+   "z": -0.6,
    "sd": 5.9280450256663215,
    "source": "Yahoo"
   }
  ],
  "spikes": {
-  "war": -0.8,
-  "politics": -0.7,
-  "rates": -1.3,
-  "trade": 0.3,
+  "war": -0.7,
+  "politics": -0.6,
+  "rates": -1.2,
+  "trade": 0.5,
   "fx": -0.2,
-  "energy": -0.4,
-  "market": -0.1,
+  "energy": -0.7,
+  "market": 0.1,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 0.2,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.7,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 0.9,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3.5,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 2
   },
@@ -157,12 +159,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 0.7,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 2.4,
+   "rate": 2.7,
    "saturated": 0,
    "queries": 3
   },
@@ -226,20 +228,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 63,
-    "spike": 0,
+    "score": 54,
+    "spike": 0.1,
     "news": true,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
      "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
+     "z": -1.7,
+     "date": "2026-12-11"
     },
     "why": [
      "큰 사건 단어 '사이드카'",
-     "S&P500 −2.91%(평소의 2.3배)"
+     "코스피 −5.36%"
     ]
    }
   },
@@ -278,151 +280,22 @@
     }
    ],
    "assess": {
-    "level": "urgent",
-    "label": "긴급",
-    "score": 54,
+    "level": "caution",
+    "label": "주의",
+    "score": 45,
     "spike": 0,
     "news": true,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
      "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
+     "z": -1.7,
+     "date": "2026-12-11"
     },
     "why": [
      "큰 사건 단어 '디폴트'",
-     "S&P500 −2.91%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1m1pl7j",
-   "title": "코스피 4.01% 폭락…214포인트 추락하며 5,200선 붕괴",
-   "firstSeen": "2026-12-11T00:18:00.000Z",
-   "lastSeen": "2026-12-11T07:07:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "사이드카 올해만 107회…코스피 5%대 폭락, 5000선 붕괴 위기",
-     "link": "https://news.tf.co.kr/read/economy/2400142.htm",
-     "host": "news.tf.co.kr",
-     "at": "2026-12-11T07:07:00.000Z"
-    },
-    {
-     "title": "코스피 4.01% 폭락…214포인트 추락하며 5,200선 붕괴",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851256",
-     "host": "jemin.com",
-     "at": "2026-12-11T00:18:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 51,
-    "spike": 0,
-    "news": true,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "큰 사건 단어 '사이드카'",
-     "S&P500 −2.91%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1xvmzdz",
-   "title": "文·尹 8년 사이드카 25회→李 1년 반 만에 109회…증시 안정성 '붕괴'",
-   "firstSeen": "2026-12-11T05:10:00.000Z",
-   "lastSeen": "2026-12-11T05:10:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "文·尹 8년 사이드카 25회→李 1년 반 만에 109회…증시 안정성 '붕괴'",
-     "link": "https://news.tf.co.kr/read/economy/2400060.htm",
-     "host": "news.tf.co.kr",
-     "at": "2026-12-11T05:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 48,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "큰 사건 단어 '사이드카'",
-     "S&P500 −2.91%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1ijmcvu",
-   "title": "코스피 5.36% 급락해 5064···외국인 2.7조 '팔자'에 매도 사이드카",
-   "firstSeen": "2026-12-11T07:10:00.000Z",
-   "lastSeen": "2026-12-11T07:10:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "코스피 5.36% 급락해 5064···외국인 2.7조 '팔자'에 매도 사이드카",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94290",
-     "host": "thereport.co.kr",
-     "at": "2026-12-11T07:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 48,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "큰 사건 단어 '사이드카'",
-     "S&P500 −2.91%(평소의 2.3배)"
+     "코스피 −5.36%"
     ]
    }
   },
@@ -457,14 +330,14 @@
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": -5.25,
+     "change": -5.41,
      "unit": "%",
      "z": -2,
      "date": "2026-12-11"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "유가(WTI) −5.25%(평소의 2배)"
+     "유가(WTI) −5.41%(평소의 2배)"
     ]
    }
   },
@@ -498,70 +371,315 @@
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": -5.25,
+     "change": -5.41,
      "unit": "%",
      "z": -2,
      "date": "2026-12-11"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "유가(WTI) −5.25%(평소의 2배)"
+     "유가(WTI) −5.41%(평소의 2배)"
     ]
    }
   },
   {
-   "id": "1rtslqy",
-   "title": "美무역대표, \"한국이 중국산 부품 세탁…미국에 해 끼쳐\"",
-   "firstSeen": "2026-12-11T11:44:00.000Z",
-   "lastSeen": "2026-12-11T13:39:00.000Z",
-   "count": 10,
-   "sources": 10,
+   "id": "1m1pl7j",
+   "title": "코스피 4.01% 폭락…214포인트 추락하며 5,200선 붕괴",
+   "firstSeen": "2026-12-11T00:18:00.000Z",
+   "lastSeen": "2026-12-11T07:07:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
-    "trade"
+    "market"
    ],
-   "critical": [],
+   "critical": [
+    "market"
+   ],
    "links": [
     {
-     "title": "미국 무역대표 \"한국 기업이 중국산 부품 '세탁'해 수출”",
-     "link": "https://news.jtbc.co.kr/article/NB12332647?influxDiv=NAVER",
-     "host": "news.jtbc.co.kr",
-     "at": "2026-12-11T13:39:00.000Z"
+     "title": "사이드카 올해만 107회…코스피 5%대 폭락, 5000선 붕괴 위기",
+     "link": "https://news.tf.co.kr/read/economy/2400142.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-11T07:07:00.000Z"
     },
     {
-     "title": "美무역대표 \"韓, 중국산 부품 수입해 세탁…美기업에 피해\" 주장",
-     "link": "https://www.news1.kr/world/usa-canada/6384578",
-     "host": "news1.kr",
-     "at": "2026-12-11T13:03:00.000Z"
+     "title": "코스피 4.01% 폭락…214포인트 추락하며 5,200선 붕괴",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851256",
+     "host": "jemin.com",
+     "at": "2026-12-11T00:18:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 42,
+    "spike": 0.1,
+    "news": true,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
+     "unit": "%",
+     "z": -1.7,
+     "date": "2026-12-11"
     },
+    "why": [
+     "큰 사건 단어 '사이드카'",
+     "코스피 −5.36%"
+    ]
+   }
+  },
+  {
+   "id": "1xvmzdz",
+   "title": "文·尹 8년 사이드카 25회→李 1년 반 만에 109회…증시 안정성 '붕괴'",
+   "firstSeen": "2026-12-11T05:10:00.000Z",
+   "lastSeen": "2026-12-11T05:10:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "market"
+   ],
+   "critical": [
+    "market"
+   ],
+   "links": [
     {
-     "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
-     "link": "https://www.hankyung.com/article/2026121153867",
-     "host": "hankyung.com",
-     "at": "2026-12-11T12:40:00.000Z"
-    },
-    {
-     "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트...",
-     "link": "https://www.khan.co.kr/article/202612112136001",
-     "host": "khan.co.kr",
-     "at": "2026-12-11T12:36:00.000Z"
+     "title": "文·尹 8년 사이드카 25회→李 1년 반 만에 109회…증시 안정성 '붕괴'",
+     "link": "https://news.tf.co.kr/read/economy/2400060.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-11T05:10:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 0.3,
+    "score": 39,
+    "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
      "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
+     "z": -1.7,
+     "date": "2026-12-11"
     },
     "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
+     "큰 사건 단어 '사이드카'",
+     "코스피 −5.36%"
+    ]
+   }
+  },
+  {
+   "id": "1ijmcvu",
+   "title": "코스피 5.36% 급락해 5064···외국인 2.7조 '팔자'에 매도 사이드카",
+   "firstSeen": "2026-12-11T07:10:00.000Z",
+   "lastSeen": "2026-12-11T07:10:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "market"
+   ],
+   "critical": [
+    "market"
+   ],
+   "links": [
+    {
+     "title": "코스피 5.36% 급락해 5064···외국인 2.7조 '팔자'에 매도 사이드카",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94290",
+     "host": "thereport.co.kr",
+     "at": "2026-12-11T07:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 39,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
+     "unit": "%",
+     "z": -1.7,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "큰 사건 단어 '사이드카'",
+     "코스피 −5.36%"
+    ]
+   }
+  },
+  {
+   "id": "1xr5mr",
+   "title": "트럼프 시진핑과 회담 앞두고 \"중국과 무역 휴전 연장할 것\" : 양국 간 무...",
+   "firstSeen": "2026-12-10T23:56:00.000Z",
+   "lastSeen": "2026-12-11T13:51:00.000Z",
+   "count": 8,
+   "sources": 8,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미·중 올해 4번째 정상회담...무역은 '휴전'? 군사 충돌은?",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612112251084345",
+     "host": "ytn.co.kr",
+     "at": "2026-12-11T13:51:00.000Z"
+    },
+    {
+     "title": "\"무역 휴전 더\" 중국에 관대한 트럼프…동맹국은 '홀대'",
+     "link": "https://news.jtbc.co.kr/article/NB12332610?influxDiv=NAVER",
+     "host": "news.jtbc.co.kr",
+     "at": "2026-12-11T11:46:00.000Z"
+    },
+    {
+     "title": "시진핑, G20 참석차 13~16일 訪美… 트럼프 “무역전쟁 휴전 연장할 것”",
+     "link": "https://www.dailian.co.kr/news/view/1726501/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-11T10:35:00.000Z"
+    },
+    {
+     "title": "시진핑, G20 참석차 13~16일 방미… 트럼프 \"무역 휴전 연장할 것\"",
+     "link": "https://www.hankookilbo.com/news/article/A2026121116080001847?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-11T07:22:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 37,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.41,
+     "unit": "%",
+     "z": -2,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.41%(평소의 2배)"
+    ]
+   }
+  },
+  {
+   "id": "1rtslqy",
+   "title": "美 무역대표 “한국 車, 중국산 부품 출처 세탁”…관세 확정 앞두고 압...",
+   "firstSeen": "2026-12-11T11:44:00.000Z",
+   "lastSeen": "2026-12-11T13:59:00.000Z",
+   "count": 11,
+   "sources": 11,
+   "topics": [
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장",
+     "link": "https://www.hankookilbo.com/news/article/A2026121122260000935?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-11T13:59:00.000Z"
+    },
+    {
+     "title": "\"한국 車업체, 중국산 부품 세탁\"",
+     "link": "https://www.mk.co.kr/article/12232384",
+     "host": "mk.co.kr",
+     "at": "2026-12-11T13:52:00.000Z"
+    },
+    {
+     "title": "미 무역대표 \"한국이 중국산 부품 세탁...미국에 해 끼쳐\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612112250032442",
+     "host": "ytn.co.kr",
+     "at": "2026-12-11T13:50:00.000Z"
+    },
+    {
+     "title": "미국 무역대표 \"한국 기업이 중국산 부품 '세탁'해 수출”",
+     "link": "https://news.jtbc.co.kr/article/NB12332647?influxDiv=NAVER",
+     "host": "news.jtbc.co.kr",
+     "at": "2026-12-11T13:39:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 35,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
+     "unit": "%",
+     "z": -1.7,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "코스피 −5.36%"
+    ]
+   }
+  },
+  {
+   "id": "13zbx6x",
+   "title": "네타냐후 실각에 국제유가 하락…삼성전자·SK하이닉스 급락 속 수혜주...",
+   "firstSeen": "2026-12-11T04:40:00.000Z",
+   "lastSeen": "2026-12-11T14:12:00.000Z",
+   "count": 6,
+   "sources": 5,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "삼성전자·SK하이닉스 급락에 전문가 투자 조언도 엇갈려",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299197",
+     "host": "topstarnews.net",
+     "at": "2026-12-11T14:12:00.000Z"
+    },
+    {
+     "title": "코스피, 5%대 낙폭에 5000선 위태...삼성전기, SK하이닉스 등 하락",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448545",
+     "host": "econonews.co.kr",
+     "at": "2026-12-11T12:30:00.000Z"
+    },
+    {
+     "title": "삼성전자·SK하이닉스 거래대금 6.4조…28.7% 감소",
+     "link": "http://www.kjdaily.com/article.php?aid=1796989733695183276",
+     "host": "kjdaily.com",
+     "at": "2026-12-11T11:50:00.000Z"
+    },
+    {
+     "title": "코스피 5.36% 급락 마감…삼성전자·SK하이닉스 하락",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=420249",
+     "host": "vegannews.co.kr",
+     "at": "2026-12-11T09:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 32,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.41,
+     "unit": "%",
+     "z": -2,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.41%(평소의 2배)"
     ]
    }
   },
@@ -608,19 +726,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 0,
+    "score": 31,
+    "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
      "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
+     "z": -1.7,
+     "date": "2026-12-11"
     },
     "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
+     "코스피 −5.36%"
     ]
    }
   },
@@ -628,14 +746,26 @@
    "id": "eq5w3j",
    "title": "\"금리 오르냐\" 최태원 돌발 질문에 신현송 \"집무실에 호미 뒀다\"",
    "firstSeen": "2026-12-11T07:51:00.000Z",
-   "lastSeen": "2026-12-11T11:01:00.000Z",
-   "count": 9,
-   "sources": 9,
+   "lastSeen": "2026-12-11T14:08:00.000Z",
+   "count": 11,
+   "sources": 11,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "최태원 '금리 인상 속도' 돌발 질문에…신현송 \"집무실에 호미 갖다 놔...",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436610",
+     "host": "dailysportshankook.co.kr",
+     "at": "2026-12-11T14:08:00.000Z"
+    },
+    {
+     "title": "신현송 한은 총재 \"금리 인상 속도 유연 대응\"·최태원 회장 \"AI 수요 지...",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092563",
+     "host": "jnilbo.com",
+     "at": "2026-12-11T11:41:00.000Z"
+    },
     {
      "title": "최태원 \"주요국 금리 따라가나\" 질문에…신현송 \"기계적 대응 안 해\"",
      "link": "http://www.joseilbo.com/news/news_read.php?uid=581652&class=1&grp=",
@@ -647,151 +777,24 @@
      "link": "https://www.fnnews.com/news/202612111828211637",
      "host": "fnnews.com",
      "at": "2026-12-11T09:45:00.000Z"
-    },
-    {
-     "title": "신현송 한은 총재 \"집무실에 호미 갖다 놔…선제 대응한 만큼 재량 확보...",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190259.html",
-     "host": "news.tvchosun.com",
-     "at": "2026-12-11T09:36:00.000Z"
-    },
-    {
-     "title": "한은 총재, 금리 인상 질문에 \"집무실에 호미 마련\"",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612111828435685",
-     "host": "ytn.co.kr",
-     "at": "2026-12-11T09:28:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
+    "score": 31,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
      "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
+     "z": -1.7,
+     "date": "2026-12-11"
     },
     "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1xr5mr",
-   "title": "트럼프 시진핑과 회담 앞두고 \"중국과 무역 휴전 연장할 것\" : 양국 간 무...",
-   "firstSeen": "2026-12-10T23:56:00.000Z",
-   "lastSeen": "2026-12-11T11:46:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "\"무역 휴전 더\" 중국에 관대한 트럼프…동맹국은 '홀대'",
-     "link": "https://news.jtbc.co.kr/article/NB12332610?influxDiv=NAVER",
-     "host": "news.jtbc.co.kr",
-     "at": "2026-12-11T11:46:00.000Z"
-    },
-    {
-     "title": "시진핑, G20 참석차 13~16일 訪美… 트럼프 “무역전쟁 휴전 연장할 것”",
-     "link": "https://www.dailian.co.kr/news/view/1726501/?sc=Naver",
-     "host": "dailian.co.kr",
-     "at": "2026-12-11T10:35:00.000Z"
-    },
-    {
-     "title": "시진핑, G20 참석차 13~16일 방미… 트럼프 \"무역 휴전 연장할 것\"",
-     "link": "https://www.hankookilbo.com/news/article/A2026121116080001847?did=NA",
-     "host": "hankookilbo.com",
-     "at": "2026-12-11T07:22:00.000Z"
-    },
-    {
-     "title": "중국, 트럼프와 정상회담 앞두고 '무역 균형' 선언…첨단 제조업 육성은...",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004729",
-     "host": "asiatoday.co.kr",
-     "at": "2026-12-11T05:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "13zbx6x",
-   "title": "네타냐후 실각에 국제유가 하락…삼성전자·SK하이닉스 급락 속 수혜주...",
-   "firstSeen": "2026-12-11T04:40:00.000Z",
-   "lastSeen": "2026-12-11T12:30:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 5%대 낙폭에 5000선 위태...삼성전기, SK하이닉스 등 하락",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448545",
-     "host": "econonews.co.kr",
-     "at": "2026-12-11T12:30:00.000Z"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 거래대금 6.4조…28.7% 감소",
-     "link": "http://www.kjdaily.com/article.php?aid=1796989733695183276",
-     "host": "kjdaily.com",
-     "at": "2026-12-11T11:50:00.000Z"
-    },
-    {
-     "title": "코스피 5.36% 급락 마감…삼성전자·SK하이닉스 하락",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=420249",
-     "host": "vegannews.co.kr",
-     "at": "2026-12-11T09:00:00.000Z"
-    },
-    {
-     "title": "코스피 5.36% 급락, 5100 깨고 5064 마감…삼성전자·SK하이닉스 동반 추...",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789107",
-     "host": "slist.kr",
-     "at": "2026-12-11T06:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 35,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
-    },
-    "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
+     "코스피 −5.36%"
     ]
    }
   },
@@ -836,136 +839,134 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 35,
-    "spike": 0,
+    "score": 26,
+    "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
      "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
+     "z": -1.7,
+     "date": "2026-12-11"
     },
     "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
+     "코스피 −5.36%"
     ]
    }
   },
   {
-   "id": "3y5zth",
-   "title": "AI투자 불안에 또 '검은 금요일'…코스피 5,000선 턱걸이",
+   "id": "lyimzk",
+   "title": "석유 최고가격 6개월 만에 인하… 휘발유·경유·등유 L당 60원씩",
    "firstSeen": "2026-12-11T09:07:00.000Z",
-   "lastSeen": "2026-12-11T12:14:00.000Z",
-   "count": 5,
-   "sources": 4,
+   "lastSeen": "2026-12-11T09:38:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
+    "war",
+    "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736741&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-11T12:14:00.000Z"
+     "title": "석유 최고가격 반년 만에 60원 인하…휘발유 리터당 '1724원'",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906469",
+     "host": "newsworks.co.kr",
+     "at": "2026-12-11T09:38:00.000Z"
     },
     {
-     "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736626&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-11T10:13:00.000Z"
+     "title": "정부, 석유 최고가격 60원 인하…휘발유 1724원·경유 1713원",
+     "link": "https://www.ddaily.co.kr/page/view/2026121118300855315",
+     "host": "ddaily.co.kr",
+     "at": "2026-12-11T09:31:00.000Z"
     },
     {
-     "title": "코스피, 5%대 급락…5,000대까지 밀려",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612111823429M9",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-11T09:24:00.000Z"
-    },
-    {
-     "title": "'검은 금요일' 코스피 5.36% 급락…5,064선까지 밀려",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888993",
-     "host": "gokorea.kr",
-     "at": "2026-12-11T09:20:00.000Z"
+     "title": "석유 최고가격 6개월 만에 인하… 휘발유·경유·등유 L당 60원씩",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/11/R5AMMHIE4RAZTBFGTOATEPVXGY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-11T09:07:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 0,
+    "score": 25,
+    "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.41,
      "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
+     "z": -2,
+     "date": "2026-12-11"
     },
     "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
+     "유가(WTI) −5.41%(평소의 2배)"
     ]
    }
   },
   {
-   "id": "16zvc7v",
-   "title": "유승민 \"증시 '조정국면' 발언은 유체이탈 화법…집 팔고 주식 사라 부...",
-   "firstSeen": "2026-12-10T21:28:00.000Z",
-   "lastSeen": "2026-12-11T05:37:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "id": "1jja32q",
+   "title": "트럼프·시진핑 내주 회담…무역휴전 넘어 북미대화 중재에 쏠린 눈",
+   "firstSeen": "2026-12-11T02:45:00.000Z",
+   "lastSeen": "2026-12-11T09:54:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
-    "politics"
+    "war",
+    "politics",
+    "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "李대통령 \"증시에 가슴 콱 막혀\" 발언에...유승민 \"유체이탈 화법 구사...",
-     "link": "https://economist.co.kr/article/view/ecn202612110032",
-     "host": "economist.co.kr",
-     "at": "2026-12-11T05:37:00.000Z"
-    },
-    {
-     "title": "유승민 “李 ‘증시 조정 국면’ 발언은 유체이탈 화법”",
-     "link": "https://biz.heraldcorp.com/article/10966741?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-11T02:42:00.000Z"
-    },
-    {
-     "title": "유승민 \"李 증시 '조정국면' 발언, 유체이탈 화법…나라가 미쳐 돌아가...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02410806645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "title": "시진핑 또 미국 간다, G20 정상회의 계기 트럼프와 회담",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03968806645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "host": "edaily.co.kr",
-     "at": "2026-12-11T01:46:00.000Z"
+     "at": "2026-12-11T09:54:00.000Z"
     },
     {
-     "title": "유승민 \"증시 '조정국면' 발언은 유체이탈 화법…집 팔고 주식 사라 부...",
-     "link": "https://www.newsis.com/view/NISX20261211_0003904595",
-     "host": "newsis.com",
-     "at": "2026-12-10T21:28:00.000Z"
+     "title": "트럼프·시진핑 내주 회담…무역휴전 넘어 북미대화 중재에 쏠린 눈",
+     "link": "https://www.news1.kr/world/northeast-asia/6383861",
+     "host": "news1.kr",
+     "at": "2026-12-11T02:45:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
-    "spike": 0,
+    "score": 25,
+    "spike": 0.5,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -2.91,
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.41,
      "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-10"
+     "z": -2,
+     "date": "2026-12-11"
     },
     "why": [
-     "S&P500 −2.91%(평소의 2.3배)"
+     "유가(WTI) −5.41%(평소의 2배)"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-11T14:17:07.620Z",
+   "id": "gnhxd6",
+   "level": "caution",
+   "title": "금리 오르고 엔비디아 몸 사리고…AI 생태계 곳곳서 '경고음'",
+   "why": [
+    "큰 사건 단어 '디폴트'",
+    "코스피 −5.36%"
+   ],
+   "link": "https://www.mt.co.kr/world/2026/12/11/2026121115043937421",
+   "delivered": false
+  },
   {
    "at": "2026-12-11T13:33:01.997Z",
    "id": "1ub8dow",
@@ -1198,18 +1199,6 @@
     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
    ],
    "link": "http://www.queen.co.kr/news/articleView.html?idxno=467844",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-11T09:17:25.057Z",
-   "id": "1poukut",
-   "level": "caution",
-   "title": "[증시 인사이트] 국내증시 동반 급락…코스피 장중 매도 사이드카",
-   "why": [
-    "큰 사건 단어 '사이드카'",
-    "S&P500 −2.91%(평소의 2.3배)"
-   ],
-   "link": "https://www.news2day.co.kr/article/20261211500258",
    "delivered": false
   }
  ],
