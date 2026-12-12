@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-12T10:48:17.711Z",
+ "updatedAt": "2026-12-12T11:13:04.932Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,35 +119,35 @@
   }
  ],
  "spikes": {
-  "war": -0.3,
-  "politics": -1.1,
-  "rates": -1.6,
-  "trade": -2.2,
+  "war": 0,
+  "politics": -1.3,
+  "rates": -1.5,
+  "trade": -2.6,
   "fx": -0.2,
   "energy": -0.5,
-  "market": -1.4,
+  "market": -1.3,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 0.7,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.3,
+   "rate": 0.1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 0.3,
+   "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 1,
+   "rate": 0.5,
    "saturated": 0,
    "queries": 2
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 0.6,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
@@ -183,6 +183,48 @@
   }
  },
  "issues": [
+  {
+   "id": "12mrdwm",
+   "title": "'트럼프 중재' 러·우 임시휴전 합의…직전까지 이어진 키이우 공습",
+   "firstSeen": "2026-12-12T11:05:00.000Z",
+   "lastSeen": "2026-12-12T11:05:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "'트럼프 중재' 러·우 임시휴전 합의…직전까지 이어진 키이우 공습",
+     "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236047",
+     "host": "mbn.co.kr",
+     "at": "2026-12-12T11:05:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
   {
    "id": "xwcvto",
    "title": "美 AI 신용위기 우려에 코스피 5.36% 급락…매도 사이드카 발동",
@@ -330,15 +372,14 @@
    }
   },
   {
-   "id": "12pepki",
-   "title": "트럼프 \"푸틴, 연말 휴전 동의\"…젤렌스키도 동의",
-   "firstSeen": "2026-12-11T17:46:00.000Z",
+   "id": "1gi88ps",
+   "title": "러-우크라 연말·새해 휴전 동의... 젤렌스키 \"전쟁 멈출 기회\"",
+   "firstSeen": "2026-12-11T23:01:00.000Z",
    "lastSeen": "2026-12-12T07:57:00.000Z",
-   "count": 13,
-   "sources": 13,
+   "count": 6,
+   "sources": 6,
    "topics": [
-    "war",
-    "politics"
+    "war"
    ],
    "critical": [],
    "links": [
@@ -347,6 +388,63 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000352383?division=NAVER",
      "host": "biz.sbs.co.kr",
      "at": "2026-12-12T07:57:00.000Z"
+    },
+    {
+     "title": "젤렌스키도 성탄·새해 휴전 동의…\"지속적인 평화 협상 기회\"",
+     "link": "http://www.ifs.or.kr/bbs/board.php?bo_table=news_board&wr_id=57635",
+     "host": "ifs.or.kr",
+     "at": "2026-12-12T03:00:00.000Z"
+    },
+    {
+     "title": "러·우크라, 새해·성탄절 휴전 추진… \"전쟁 멈출 좋은 기회\"",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456908",
+     "host": "newscj.com",
+     "at": "2026-12-12T02:54:00.000Z"
+    },
+    {
+     "title": "성탄절·새해 총성 멎을까…젤렌스키도 휴전 지지",
+     "link": "https://www.metroseoul.co.kr/article/20261212500017",
+     "host": "metroseoul.co.kr",
+     "at": "2026-12-12T02:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 33,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "flhq67",
+   "title": "푸틴·트럼프 연말 휴전 논의…러시아·우크라이나 종전 협상 새 국면 맞...",
+   "firstSeen": "2026-12-11T23:28:00.000Z",
+   "lastSeen": "2026-12-12T10:58:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "우크라이나-러시아, 연말연시 휴전에 합의",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546914",
+     "host": "obsnews.co.kr",
+     "at": "2026-12-12T10:58:00.000Z"
     },
     {
      "title": "트럼프 \"러·우 연말연초 휴전\"…종전 협상 물꼬 트일까",
@@ -361,16 +459,16 @@
      "at": "2026-12-12T03:45:00.000Z"
     },
     {
-     "title": "젤렌스키도 성탄·새해 휴전 동의…\"지속적인 평화 협상 기회\"",
-     "link": "http://www.ifs.or.kr/bbs/board.php?bo_table=news_board&wr_id=57635",
-     "host": "ifs.or.kr",
+     "title": "'연말 휴전 성사될까?', 우크라이나와 러시아, 트럼프 휴전안에 지지 표...",
+     "link": "https://www.bbc.com/korean/articles/cmjwjx280xgvo?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
+     "host": "bbc.com",
      "at": "2026-12-12T03:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
+    "score": 33,
     "spike": 0,
     "news": false,
     "reaction": {
@@ -557,62 +655,6 @@
    }
   },
   {
-   "id": "5r0l7j",
-   "title": "최태원 \"주요국 금리 따라가나\" 질문에…신현송 \"기계적 대응 안 해\"",
-   "firstSeen": "2026-12-11T10:18:00.000Z",
-   "lastSeen": "2026-12-12T04:44:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "최태원 금리 인상 질문에 신현송 \"선제 대응으로 정책 여력 확보\"",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198586",
-     "host": "weekly.hankooki.com",
-     "at": "2026-12-12T04:44:00.000Z"
-    },
-    {
-     "title": "신현송 금리 인상 속도 조절 시사…한국·미국·일본 기준금리 전망",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299201",
-     "host": "topstarnews.net",
-     "at": "2026-12-11T14:44:00.000Z"
-    },
-    {
-     "title": "최태원 '금리 인상 속도' 돌발 질문에…신현송 \"집무실에 호미 갖다 놔...",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436610",
-     "host": "dailysportshankook.co.kr",
-     "at": "2026-12-11T14:08:00.000Z"
-    },
-    {
-     "title": "신현송 한은 총재 \"금리 인상 속도 유연 대응\"·최태원 회장 \"AI 수요 지...",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092563",
-     "host": "jnilbo.com",
-     "at": "2026-12-11T11:41:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 26,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.36,
-     "unit": "%",
-     "z": -1.7,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "코스피 −5.36%"
-    ]
-   }
-  },
-  {
    "id": "1lrr3kv",
    "title": "네타냐후 퇴진에 기름값 '뚝'…4개월 만에 최저",
    "firstSeen": "2026-12-11T21:27:00.000Z",
@@ -664,29 +706,40 @@
    }
   },
   {
-   "id": "l86msx",
-   "title": "'불사조' 네타냐후 꺾은 '원칙주의자'…이스라엘 아이젠코트 시대 개막",
-   "firstSeen": "2026-12-11T21:30:00.000Z",
-   "lastSeen": "2026-12-12T02:02:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "5r0l7j",
+   "title": "신현송 한은 총재 \"금리 인상 속도 유연 대응\"·최태원 회장 \"AI 수요 지...",
+   "firstSeen": "2026-12-11T10:18:00.000Z",
+   "lastSeen": "2026-12-12T04:44:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
-    "war",
-    "politics"
+    "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "네타냐후에 지친 트럼프 \"아이젠코트 신임 이스라엘 총리에 기대감\" CNN",
-     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285620",
-     "host": "womennews.co.kr",
-     "at": "2026-12-12T02:02:00.000Z"
+     "title": "최태원 금리 인상 질문에 신현송 \"선제 대응으로 정책 여력 확보\"",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198586",
+     "host": "weekly.hankooki.com",
+     "at": "2026-12-12T04:44:00.000Z"
     },
     {
-     "title": "'불사조' 네타냐후 꺾은 '원칙주의자'…이스라엘 아이젠코트 시대 개막",
-     "link": "https://www.mt.co.kr/world/2026/12/12/2026121111403649009",
-     "host": "mt.co.kr",
-     "at": "2026-12-11T21:30:00.000Z"
+     "title": "신현송 금리 인상 속도 조절 시사…한국·미국·일본 기준금리 전망",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299201",
+     "host": "topstarnews.net",
+     "at": "2026-12-11T14:44:00.000Z"
+    },
+    {
+     "title": "최태원 '금리 인상 속도' 돌발 질문에…신현송 \"집무실에 호미 갖다 놔...",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436610",
+     "host": "dailysportshankook.co.kr",
+     "at": "2026-12-11T14:08:00.000Z"
+    },
+    {
+     "title": "신현송 한은 총재 \"금리 인상 속도 유연 대응\"·최태원 회장 \"AI 수요 지...",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092563",
+     "host": "jnilbo.com",
+     "at": "2026-12-11T11:41:00.000Z"
     }
    ],
    "assess": {
@@ -696,60 +749,15 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
      "unit": "%",
-     "z": -2.1,
+     "z": -1.7,
      "date": "2026-12-11"
     },
     "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "m4no9h",
-   "title": "[김대호 진단] 국제유가 돌연 급락...왜?",
-   "firstSeen": "2026-12-11T14:46:00.000Z",
-   "lastSeen": "2026-12-12T01:46:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "국제유가 급락에 미국 항공주 강세…유나이티드·델타항공 주목",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851343",
-     "host": "jemin.com",
-     "at": "2026-12-12T01:46:00.000Z"
-    },
-    {
-     "title": "[김대호 진단] 국제유가 돌연 급락...왜?",
-     "link": "https://www.g-enews.com/view.php?ud=202612120937475396906806b77b_1",
-     "host": "g-enews.com",
-     "at": "2026-12-12T00:44:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 23,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
+     "코스피 −5.36%"
     ]
    }
   },
@@ -856,10 +864,10 @@
    }
   },
   {
-   "id": "104i47a",
-   "title": "[이번주 증시는?]반등 기대 꺾은 '검은 금요일'…다음 주도 AI 불안감 지...",
-   "firstSeen": "2026-12-11T08:46:00.000Z",
-   "lastSeen": "2026-12-12T05:50:00.000Z",
+   "id": "1kb0hvy",
+   "title": "美 반도체주 훈풍...미국증시 나스닥 '활짝'",
+   "firstSeen": "2026-12-11T21:46:00.000Z",
+   "lastSeen": "2026-12-12T00:32:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
@@ -868,22 +876,22 @@
    "critical": [],
    "links": [
     {
-     "title": "[분석]코스피 5% 폭락 개미 2조3천억 받아낸 '검은 금요일' 대출이자까지...",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086669",
-     "host": "newsclaim.co.kr",
-     "at": "2026-12-12T05:50:00.000Z"
+     "title": "[마켓펄스] 기술주 되살아난 월가...마이크론 6%대 급등에 나스닥 반등",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131630",
+     "host": "ntoday.co.kr",
+     "at": "2026-12-12T00:32:00.000Z"
     },
     {
-     "title": "산타 오기 전 '검은 금요일'…한 달 새 1100p '롤러코스피'",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103090",
-     "host": "newsian.co.kr",
-     "at": "2026-12-11T21:50:00.000Z"
+     "title": "미국증시 혼조 마감, 나스닥 1.09%↑…브로드컴·마이크론 급등",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299303",
+     "host": "topstarnews.net",
+     "at": "2026-12-11T22:06:00.000Z"
     },
     {
-     "title": "[이번주 증시는?]반등 기대 꺾은 '검은 금요일'…다음 주도 AI 불안감 지...",
-     "link": "https://www.fnnews.com/news/202612111602009042",
-     "host": "fnnews.com",
-     "at": "2026-12-11T21:01:00.000Z"
+     "title": "美 반도체주 훈풍...미국증시 나스닥 '활짝'",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173979",
+     "host": "choicenews.co.kr",
+     "at": "2026-12-11T21:46:00.000Z"
     }
    ],
    "assess": {
