@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-12T01:01:32.938Z",
+ "updatedAt": "2026-12-12T01:20:22.262Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -122,11 +122,11 @@
  ],
  "spikes": {
   "war": 3.1,
-  "politics": 0.1,
-  "rates": 0.8,
+  "politics": 0,
+  "rates": 0.7,
   "trade": 0.3,
-  "fx": 0.2,
-  "energy": 3,
+  "fx": -0.2,
+  "energy": 2.9,
   "market": 1.2,
   "credit": 0.1,
   "disaster": 0,
@@ -139,12 +139,12 @@
    "queries": 3
   },
   "politics": {
-   "rate": 1.7,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.9,
+   "rate": 3.8,
    "saturated": 1,
    "queries": 3
   },
@@ -154,7 +154,7 @@
    "queries": 2
   },
   "fx": {
-   "rate": 0.3,
+   "rate": 0,
    "saturated": 0,
    "queries": 1
   },
@@ -185,54 +185,6 @@
   }
  },
  "issues": [
-  {
-   "id": "soeshs",
-   "title": "아이젠코트 시대 개막...호르무즈 불안은 계속",
-   "firstSeen": "2026-12-11T01:12:00.000Z",
-   "lastSeen": "2026-12-11T21:30:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "'불사조' 네타냐후 꺾은 '원칙주의자'…이스라엘 아이젠코트 시대 개막",
-     "link": "https://www.mt.co.kr/world/2026/12/12/2026121111403649009",
-     "host": "mt.co.kr",
-     "at": "2026-12-11T21:30:00.000Z"
-    },
-    {
-     "title": "아이젠코트 시대 개막...호르무즈 불안은 계속",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108782",
-     "host": "00news.co.kr",
-     "at": "2026-12-11T01:12:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 75,
-    "spike": 3.1,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -6.06,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "기사 급증",
-     "유가(WTI) −6.06%(평소의 2.3배)"
-    ]
-   }
-  },
   {
    "id": "qeyyq8",
    "title": "사우디 공습에 후티 보복 경고...이란은 가스난에 또 '셧다운'",
@@ -280,9 +232,9 @@
    "id": "m4no9h",
    "title": "뉴욕증시 반등 국제유가 6.2% 급락…나스닥 1.4% 상승",
    "firstSeen": "2026-12-11T14:46:00.000Z",
-   "lastSeen": "2026-12-12T00:40:00.000Z",
+   "lastSeen": "2026-12-12T01:14:00.000Z",
    "count": 27,
-   "sources": 25,
+   "sources": 24,
    "topics": [
     "fx",
     "energy",
@@ -290,6 +242,18 @@
    ],
    "critical": [],
    "links": [
+    {
+     "title": "뉴욕증시 혼조 마감…반도체주 반등에 나스닥 1.09% 상승, 다우 4만9000선...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635715",
+     "host": "cbci.co.kr",
+     "at": "2026-12-12T01:14:00.000Z"
+    },
+    {
+     "title": "[서울데이터랩]나스닥 1%대 상승 마감…반도체 급등에 기술주 강세",
+     "link": "https://www.seoul.co.kr/news/economy/securities/2026/12/12/20261212500008?wlog_tag3=naver",
+     "host": "seoul.co.kr",
+     "at": "2026-12-12T01:08:00.000Z"
+    },
     {
      "title": "[외환] 유가 급락·기술주 반등에 1,320원 중반대 마감",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449292",
@@ -301,25 +265,70 @@
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42207",
      "host": "globale.co.kr",
      "at": "2026-12-12T00:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 63,
+    "spike": 2.9,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -6.06,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −6.06%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "12pepki",
+   "title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"",
+   "firstSeen": "2026-12-11T17:46:00.000Z",
+   "lastSeen": "2026-12-12T01:12:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프·푸틴·젤렌스키, 연말연초 휴전 동의···포로 교환도 예정",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42210",
+     "host": "globale.co.kr",
+     "at": "2026-12-12T01:12:00.000Z"
     },
     {
-     "title": "뉴욕증시 혼조 마감…반도체 웃고 네오클라우드 울었다",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2090851",
+     "title": "우크라·러시아 성탄·새해 휴전 합의…포로 3040명 교환",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2090855",
      "host": "kado.net",
-     "at": "2026-12-12T00:32:00.000Z"
+     "at": "2026-12-12T01:10:00.000Z"
     },
     {
-     "title": "[마켓펄스] 기술주 되살아난 월가...마이크론 6%대 급등에 나스닥 반등",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131630",
-     "host": "ntoday.co.kr",
-     "at": "2026-12-12T00:32:00.000Z"
+     "title": "트럼프 \"푸틴, 연말연시 두 차례 휴전 동의…포로 교환도 확정\"",
+     "link": "https://news.tf.co.kr/read/world/2400274.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-12T01:00:00.000Z"
+    },
+    {
+     "title": "트럼프 \"푸틴, 러시아·우크라이나 두 차례 휴전에 동의\"…포로 3,404명 ...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406437",
+     "host": "fntoday.co.kr",
+     "at": "2026-12-12T00:36:00.000Z"
     }
    ],
    "assess": {
     "level": "urgent",
     "label": "긴급",
-    "score": 64,
-    "spike": 3,
+    "score": 61,
+    "spike": 3.1,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -378,8 +387,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 61,
-    "spike": 0.8,
+    "score": 60,
+    "spike": 0.7,
     "news": true,
     "reaction": {
      "symbol": "^KS11",
@@ -396,69 +405,10 @@
    }
   },
   {
-   "id": "12pepki",
-   "title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"",
-   "firstSeen": "2026-12-11T17:46:00.000Z",
-   "lastSeen": "2026-12-12T01:00:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프 \"푸틴, 연말연시 두 차례 휴전 동의…포로 교환도 확정\"",
-     "link": "https://news.tf.co.kr/read/world/2400274.htm",
-     "host": "news.tf.co.kr",
-     "at": "2026-12-12T01:00:00.000Z"
-    },
-    {
-     "title": "젤렌스키, 트럼프 제안 '연말연시 휴전' 수용 표명",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612120010",
-     "host": "sentv.co.kr",
-     "at": "2026-12-12T00:48:00.000Z"
-    },
-    {
-     "title": "젤렌스키, 美 중재 연말연초 휴전 제안 수용…전쟁 포로 3040명 교환",
-     "link": "https://www.newspim.com/news/view/20261212000030",
-     "host": "newspim.com",
-     "at": "2026-12-12T00:44:00.000Z"
-    },
-    {
-     "title": "트럼프 \"푸틴, 러시아·우크라이나 두 차례 휴전에 동의\"…포로 3,404명 ...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406437",
-     "host": "fntoday.co.kr",
-     "at": "2026-12-12T00:36:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 61,
-    "spike": 3.1,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -6.06,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "기사 급증",
-     "유가(WTI) −6.06%(평소의 2.3배)",
-     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-    ]
-   }
-  },
-  {
    "id": "1gi88ps",
-   "title": "젤렌스키 “성탄·새해 휴전 동의…지속적인 평화 협상 기회”",
+   "title": "젤렌스키 \"성탄·새해 휴전 동의…지속적인 평화 협상 기회\"",
    "firstSeen": "2026-12-11T23:01:00.000Z",
-   "lastSeen": "2026-12-12T00:41:00.000Z",
+   "lastSeen": "2026-12-12T01:08:00.000Z",
    "count": 6,
    "sources": 6,
    "topics": [
@@ -467,6 +417,18 @@
    ],
    "critical": [],
    "links": [
+    {
+     "title": "젤렌스키도 성탄·새해 휴전 동의…'연말 연초 휴전' 급물살",
+     "link": "https://www.nocutnews.co.kr/news/6620766?utm_source=naver&utm_medium=article&utm_campaign=20261212100736",
+     "host": "nocutnews.co.kr",
+     "at": "2026-12-12T01:08:00.000Z"
+    },
+    {
+     "title": "푸틴 이어 젤렌스키도 연말연시 휴전 동의… “전쟁 멈출 좋은 기회”",
+     "link": "https://www.chosun.com/international/international_general/2026/12/12/R72CAFMX4FE75HFB7N5HSQ22WI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-12T01:03:00.000Z"
+    },
     {
      "title": "젤렌스키도 성탄·새해 휴전 동의 “지속적 평화 협상 기회”",
      "link": "https://www.busan.com/view/busan/view.php?code=2026121209402251892",
@@ -478,18 +440,6 @@
      "link": "https://www.news1.kr/world/northeast-asia/6384643",
      "host": "news1.kr",
      "at": "2026-12-12T00:31:00.000Z"
-    },
-    {
-     "title": "젤렌스키 \"성탄·새해 휴전 동의…지속적 평화 협상 기회\"",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5235959",
-     "host": "mbn.mk.co.kr",
-     "at": "2026-12-12T00:27:00.000Z"
-    },
-    {
-     "title": "젤렌스키 \"성탄·새해 휴전 동의…지속적인 평화 협상 기회\"",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890482",
-     "host": "getnews.co.kr",
-     "at": "2026-12-11T23:48:00.000Z"
     }
    ],
    "assess": {
@@ -514,94 +464,35 @@
    }
   },
   {
-   "id": "13zbx6x",
-   "title": "네타냐후 실각에 국제유가 하락…삼성전자·SK하이닉스 급락 속 수혜주...",
-   "firstSeen": "2026-12-11T04:40:00.000Z",
-   "lastSeen": "2026-12-12T00:02:00.000Z",
-   "count": 6,
-   "sources": 3,
-   "topics": [
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "필라델피아 반도체 지수란? 삼성전자·SK하이닉스 투자자가 주목해야 하...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299378",
-     "host": "topstarnews.net",
-     "at": "2026-12-12T00:02:00.000Z"
-    },
-    {
-     "title": "한국증시 주간 전망, 삼성전자·SK하이닉스 외국인 매도 계속될까",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299318",
-     "host": "topstarnews.net",
-     "at": "2026-12-11T22:20:00.000Z"
-    },
-    {
-     "title": "코스피 5.36% 급락 5,064…삼성전자 4.0%·SK하이닉스 5.8% 하락",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635663",
-     "host": "cbci.co.kr",
-     "at": "2026-12-11T15:36:00.000Z"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 급락에 전문가 투자 조언도 엇갈려",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299197",
-     "host": "topstarnews.net",
-     "at": "2026-12-11T14:12:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 56,
-    "spike": 3,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -6.06,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "기사 급증",
-     "유가(WTI) −6.06%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
    "id": "flhq67",
    "title": "러시아 우크라이나 전쟁, 연말 휴전이 종전으로 이어질까",
    "firstSeen": "2026-12-11T23:28:00.000Z",
-   "lastSeen": "2026-12-12T00:19:00.000Z",
+   "lastSeen": "2026-12-12T00:48:00.000Z",
    "count": 4,
    "sources": 4,
    "topics": [
     "war",
-    "politics",
-    "disaster"
+    "politics"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "젤렌스키, 트럼프 제안 '연말연시 휴전' 수용 표명",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612120010",
+     "host": "sentv.co.kr",
+     "at": "2026-12-12T00:48:00.000Z"
+    },
+    {
+     "title": "젤렌스키, 美 중재 연말연초 휴전 제안 수용…전쟁 포로 3040명 교환",
+     "link": "https://www.newspim.com/news/view/20261212000030",
+     "host": "newspim.com",
+     "at": "2026-12-12T00:44:00.000Z"
+    },
     {
      "title": "우크라이나·러시아, 트럼프 美 대통령 중재에 연말연초 휴전 수용",
      "link": "https://view.asiae.co.kr/article/2026121209190204423",
      "host": "view.asiae.co.kr",
      "at": "2026-12-12T00:19:00.000Z"
-    },
-    {
-     "title": "러·우 연말 휴전 합의…키이우 폭발 변수",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906478",
-     "host": "newsworks.co.kr",
-     "at": "2026-12-12T00:08:00.000Z"
-    },
-    {
-     "title": "트럼프 중재로 연말 휴전 급물살…우크라이나도 동의",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092590",
-     "host": "jnilbo.com",
-     "at": "2026-12-11T23:31:00.000Z"
     },
     {
      "title": "러시아 우크라이나 전쟁, 연말 휴전이 종전으로 이어질까",
@@ -628,6 +519,63 @@
      "기사 급증",
      "유가(WTI) −6.06%(평소의 2.3배)",
      "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+    ]
+   }
+  },
+  {
+   "id": "13zbx6x",
+   "title": "네타냐후 실각에 국제유가 하락…삼성전자·SK하이닉스 급락 속 수혜주...",
+   "firstSeen": "2026-12-11T04:40:00.000Z",
+   "lastSeen": "2026-12-11T22:20:00.000Z",
+   "count": 5,
+   "sources": 3,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한국증시 주간 전망, 삼성전자·SK하이닉스 외국인 매도 계속될까",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299318",
+     "host": "topstarnews.net",
+     "at": "2026-12-11T22:20:00.000Z"
+    },
+    {
+     "title": "코스피 5.36% 급락 5,064…삼성전자 4.0%·SK하이닉스 5.8% 하락",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635663",
+     "host": "cbci.co.kr",
+     "at": "2026-12-11T15:36:00.000Z"
+    },
+    {
+     "title": "삼성전자·SK하이닉스 급락에 전문가 투자 조언도 엇갈려",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299197",
+     "host": "topstarnews.net",
+     "at": "2026-12-11T14:12:00.000Z"
+    },
+    {
+     "title": "코스피 5.36% 급락, 5100 깨고 5064 마감…삼성전자·SK하이닉스 동반 추...",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789107",
+     "host": "slist.kr",
+     "at": "2026-12-11T06:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 54,
+    "spike": 2.9,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -6.06,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −6.06%(평소의 2.3배)"
     ]
    }
   },
@@ -668,8 +616,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 51,
-    "spike": 0.8,
+    "score": 50,
+    "spike": 0.7,
     "news": true,
     "reaction": {
      "symbol": "^KS11",
@@ -682,99 +630,6 @@
     "why": [
      "큰 사건 단어 '디폴트'",
      "코스피 −5.36%"
-    ]
-   }
-  },
-  {
-   "id": "kk3gr5",
-   "title": "유가 급락·AI 우려 완화 속...달러 가치 '약세', 엔화 환율 '하락'",
-   "firstSeen": "2026-12-11T20:38:00.000Z",
-   "lastSeen": "2026-12-11T23:00:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "fx",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "원화는 뛰고 엔화는 추락…환율 공식 뒤집혔다[환율 대반전①]",
-     "link": "https://www.newsis.com/view/NISX20261211_0003906103",
-     "host": "newsis.com",
-     "at": "2026-12-11T23:00:00.000Z"
-    },
-    {
-     "title": "유가 급락·AI 우려 완화 속...달러 가치 '약세', 엔화 환율 '하락'",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173978",
-     "host": "choicenews.co.kr",
-     "at": "2026-12-11T20:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 50,
-    "spike": 3,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -6.06,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "기사 급증",
-     "유가(WTI) −6.06%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "edqyx8",
-   "title": "[美증시 특징주] 국제유가 급락에 항공주 폭등…연료비 부담 완화 기대...",
-   "firstSeen": "2026-12-11T21:10:00.000Z",
-   "lastSeen": "2026-12-12T00:44:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[김대호 진단] 국제유가 돌연 급락...왜?",
-     "link": "https://www.g-enews.com/view.php?ud=202612120937475396906806b77b_1",
-     "host": "g-enews.com",
-     "at": "2026-12-12T00:44:00.000Z"
-    },
-    {
-     "title": "[美증시 특징주] 국제유가 급락에 항공주 폭등…연료비 부담 완화 기대...",
-     "link": "https://www.mediapen.com/news/view/1144341",
-     "host": "mediapen.com",
-     "at": "2026-12-11T21:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 50,
-    "spike": 3,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -6.06,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "기사 급증",
-     "유가(WTI) −6.06%(평소의 2.3배)"
     ]
    }
   },
@@ -825,27 +680,28 @@
   },
   {
    "id": "1kb0hvy",
-   "title": "美 반도체주 훈풍...미국증시 나스닥 '활짝'",
+   "title": "너무 떨어졌나…반도체주 반등에 나스닥 1.09%↑[뉴욕마감]",
    "firstSeen": "2026-12-11T21:46:00.000Z",
    "lastSeen": "2026-12-11T21:46:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
     "war",
-    "politics"
+    "energy",
+    "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "너무 떨어졌나…반도체주 반등에 나스닥 1.09%↑[뉴욕마감]",
-     "link": "https://news.mtn.co.kr/article/2026121206444323638",
-     "host": "news.mtn.co.kr",
-     "at": "2026-12-11T21:46:00.000Z"
-    },
-    {
      "title": "美 반도체주 훈풍...미국증시 나스닥 '활짝'",
      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173979",
      "host": "choicenews.co.kr",
+     "at": "2026-12-11T21:46:00.000Z"
+    },
+    {
+     "title": "너무 떨어졌나…반도체주 반등에 나스닥 1.09%↑[뉴욕마감]",
+     "link": "https://news.mtn.co.kr/article/2026121206444323638",
+     "host": "news.mtn.co.kr",
      "at": "2026-12-11T21:46:00.000Z"
     }
    ],
@@ -854,52 +710,6 @@
     "label": "참고",
     "score": 50,
     "spike": 3.1,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -6.06,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "기사 급증",
-     "유가(WTI) −6.06%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1e1yhnm",
-   "title": "뉴욕 증시, 기술주 중심 매수 유입되며 혼조 마감",
-   "firstSeen": "2026-12-11T22:35:00.000Z",
-   "lastSeen": "2026-12-11T22:54:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]",
-     "link": "https://www.hankyung.com/article/2026121255377",
-     "host": "hankyung.com",
-     "at": "2026-12-11T22:54:00.000Z"
-    },
-    {
-     "title": "뉴욕 증시, 기술주 중심 매수 유입되며 혼조 마감",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612120735215571",
-     "host": "ytn.co.kr",
-     "at": "2026-12-11T22:35:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 50,
-    "spike": 3,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -960,9 +770,204 @@
      "유가(WTI) −6.06%(평소의 2.3배)"
     ]
    }
+  },
+  {
+   "id": "1xvmzdz",
+   "title": "文·尹 8년 사이드카 25회→李 1년 반 만에 109회…증시 안정성 '붕괴'",
+   "firstSeen": "2026-12-11T05:10:00.000Z",
+   "lastSeen": "2026-12-11T07:07:00.000Z",
+   "count": 2,
+   "sources": 1,
+   "topics": [
+    "market"
+   ],
+   "critical": [
+    "market"
+   ],
+   "links": [
+    {
+     "title": "사이드카 올해만 107회…코스피 5%대 폭락, 5000선 붕괴 위기",
+     "link": "https://news.tf.co.kr/read/economy/2400142.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-11T07:07:00.000Z"
+    },
+    {
+     "title": "文·尹 8년 사이드카 25회→李 1년 반 만에 109회…증시 안정성 '붕괴'",
+     "link": "https://news.tf.co.kr/read/economy/2400060.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-11T05:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 49,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
+     "unit": "%",
+     "z": -1.7,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "큰 사건 단어 '사이드카'",
+     "코스피 −5.36%"
+    ]
+   }
+  },
+  {
+   "id": "kk3gr5",
+   "title": "유가 급락·AI 우려 완화 속...달러 가치 '약세', 엔화 환율 '하락'",
+   "firstSeen": "2026-12-11T20:38:00.000Z",
+   "lastSeen": "2026-12-11T23:00:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "fx",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "원화는 뛰고 엔화는 추락…환율 공식 뒤집혔다[환율 대반전①]",
+     "link": "https://www.newsis.com/view/NISX20261211_0003906103",
+     "host": "newsis.com",
+     "at": "2026-12-11T23:00:00.000Z"
+    },
+    {
+     "title": "유가 급락·AI 우려 완화 속...달러 가치 '약세', 엔화 환율 '하락'",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173978",
+     "host": "choicenews.co.kr",
+     "at": "2026-12-11T20:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 49,
+    "spike": 2.9,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -6.06,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −6.06%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "edqyx8",
+   "title": "[美증시 특징주] 국제유가 급락에 항공주 폭등…연료비 부담 완화 기대...",
+   "firstSeen": "2026-12-11T21:10:00.000Z",
+   "lastSeen": "2026-12-12T00:44:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[김대호 진단] 국제유가 돌연 급락...왜?",
+     "link": "https://www.g-enews.com/view.php?ud=202612120937475396906806b77b_1",
+     "host": "g-enews.com",
+     "at": "2026-12-12T00:44:00.000Z"
+    },
+    {
+     "title": "[美증시 특징주] 국제유가 급락에 항공주 폭등…연료비 부담 완화 기대...",
+     "link": "https://www.mediapen.com/news/view/1144341",
+     "host": "mediapen.com",
+     "at": "2026-12-11T21:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 49,
+    "spike": 2.9,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -6.06,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −6.06%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "1r5o7f6",
+   "title": "[美증시] 유가급락·반도체 반등 나스닥 상승…에너지주 폭락 다우는 조...",
+   "firstSeen": "2026-12-11T21:42:00.000Z",
+   "lastSeen": "2026-12-11T23:14:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "뉴욕증시, 반도체 저가매수에 나스닥 1%↑…다우는 약보합",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612120002",
+     "host": "sentv.co.kr",
+     "at": "2026-12-11T23:14:00.000Z"
+    },
+    {
+     "title": "[美증시] 유가급락·반도체 반등 나스닥 상승…에너지주 폭락 다우는 조...",
+     "link": "https://www.mediapen.com/news/view/1144343",
+     "host": "mediapen.com",
+     "at": "2026-12-11T21:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 49,
+    "spike": 2.9,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -6.06,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −6.06%(평소의 2.3배)"
+    ]
+   }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-12T01:20:22.262Z",
+   "id": "12pepki",
+   "level": "urgent",
+   "title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"",
+   "why": [
+    "기사 급증",
+    "유가(WTI) −6.06%(평소의 2.3배)"
+   ],
+   "link": "https://www.globale.co.kr/news/articleView.html?idxno=42210",
+   "delivered": false
+  },
   {
    "at": "2026-12-12T00:38:13.239Z",
    "id": "soeshs",
@@ -1199,18 +1204,6 @@
     "코스피 −5.36%"
    ],
    "link": "https://www.mt.co.kr/world/2026/12/11/2026121115043937421",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-11T23:15:06.617Z",
-   "id": "13zbx6x",
-   "level": "caution",
-   "title": "네타냐후 실각에 국제유가 하락…삼성전자·SK하이닉스 급락 속 수혜주...",
-   "why": [
-    "기사 급증",
-    "유가(WTI) −6.06%(평소의 2.3배)"
-   ],
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299318",
    "delivered": false
   }
  ],
