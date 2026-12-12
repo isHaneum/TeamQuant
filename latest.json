@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-12T12:36:01.318Z",
+ "updatedAt": "2026-12-12T12:50:09.318Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,35 +119,35 @@
   }
  ],
  "spikes": {
-  "war": -0.1,
-  "politics": -1.2,
-  "rates": -1.5,
-  "trade": -2.3,
+  "war": 0.1,
+  "politics": -1.1,
+  "rates": -1.4,
+  "trade": -2.4,
   "fx": -0.2,
   "energy": -0.8,
-  "market": -1.5,
+  "market": -1.3,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 0.9,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.2,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 0.4,
+   "rate": 0.6,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 0.8,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 2
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 0.4,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
@@ -209,7 +209,7 @@
     "level": "watch",
     "label": "참고",
     "score": 45,
-    "spike": 0,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -318,8 +318,8 @@
    "title": "뉴욕증시 반등 국제유가 6.2% 급락…나스닥 1.4% 상승",
    "firstSeen": "2026-12-11T14:46:00.000Z",
    "lastSeen": "2026-12-12T02:42:00.000Z",
-   "count": 20,
-   "sources": 18,
+   "count": 19,
+   "sources": 17,
    "topics": [
     "fx",
     "energy",
@@ -375,15 +375,21 @@
    "id": "flhq67",
    "title": "푸틴·트럼프 연말 휴전 논의…러시아·우크라이나 종전 협상 새 국면 맞...",
    "firstSeen": "2026-12-11T23:28:00.000Z",
-   "lastSeen": "2026-12-12T11:23:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "lastSeen": "2026-12-12T12:42:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
     "war",
     "politics"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "러시아·우크라이나, 연말연시 두 차례 휴전 합의했지만…발표 날에도 ...",
+     "link": "https://www.wikitree.co.kr/articles/1182719",
+     "host": "wikitree.co.kr",
+     "at": "2026-12-12T12:42:00.000Z"
+    },
     {
      "title": "\"승리는 시간문제\"라던 푸틴, 하루 만에 휴전 제안‥종전 가능성은?",
      "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000107_37004.html",
@@ -401,19 +407,70 @@
      "link": "http://www.inews24.com/view/2036683",
      "host": "inews24.com",
      "at": "2026-12-12T05:45:00.000Z"
-    },
-    {
-     "title": "'연말 휴전 성사될까?', 우크라이나와 러시아, 트럼프 휴전안에 지지 표...",
-     "link": "https://www.bbc.com/korean/articles/cmjwjx280xgvo?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
-     "host": "bbc.com",
-     "at": "2026-12-12T03:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 0,
+    "score": 34,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "i4qhmt",
+   "title": "미국 정부 셧다운 위기 모면…임시 예산안 막판 통과",
+   "firstSeen": "2026-12-12T04:45:00.000Z",
+   "lastSeen": "2026-12-12T12:46:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "연방정부 셧다운 위기 넘겼다…상원, 임시 예산안 통과",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512438",
+     "host": "radiokorea.com",
+     "at": "2026-12-12T12:46:00.000Z"
+    },
+    {
+     "title": "미 정부 셧다운 모면...임시예산안 상원 통과",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124380",
+     "host": "news.bbsi.co.kr",
+     "at": "2026-12-12T07:18:00.000Z"
+    },
+    {
+     "title": "미 정부 셧다운 위기 모면…임시 예산안 상원 통과",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546898",
+     "host": "obsnews.co.kr",
+     "at": "2026-12-12T06:46:00.000Z"
+    },
+    {
+     "title": "美 셧다운 위기 모면…상원, 임시예산안 82대 14 통과",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889049",
+     "host": "gokorea.kr",
+     "at": "2026-12-12T06:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 34,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -470,64 +527,7 @@
     "level": "watch",
     "label": "참고",
     "score": 32,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1v3mjso",
-   "title": "셧다운 코앞서 예산안 통과…美, 트럼프 서명만 남았다",
-   "firstSeen": "2026-12-12T04:11:00.000Z",
-   "lastSeen": "2026-12-12T06:46:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미 정부 셧다운 위기 모면…임시 예산안 상원 통과",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546898",
-     "host": "obsnews.co.kr",
-     "at": "2026-12-12T06:46:00.000Z"
-    },
-    {
-     "title": "미, '이란전쟁 자금 제한' 제외 임시예산안 통과…셧다운 모면·3월 갈등...",
-     "link": "https://news.jtbc.co.kr/article/NB12332696?influxDiv=NAVER",
-     "host": "news.jtbc.co.kr",
-     "at": "2026-12-12T06:29:00.000Z"
-    },
-    {
-     "title": "미 정부 셧다운 위기 모면…임시예산안 막판 통과",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212151832Sdj",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-12T06:19:00.000Z"
-    },
-    {
-     "title": "미국 정부 셧다운 위기 모면…임시 예산안 막판 통과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889902&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-12T06:06:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 32,
-    "spike": 0,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -547,8 +547,8 @@
    "title": "美 셧다운 벼랑 끝서 피했다…상원, 임시예산안 82대 14 통과",
    "firstSeen": "2026-12-11T13:06:00.000Z",
    "lastSeen": "2026-12-12T07:50:00.000Z",
-   "count": 12,
-   "sources": 12,
+   "count": 10,
+   "sources": 10,
    "topics": [
     "politics"
    ],
@@ -567,16 +567,16 @@
      "at": "2026-12-12T07:44:00.000Z"
     },
     {
-     "title": "미 정부 셧다운 모면...임시예산안 상원 통과",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124380",
-     "host": "news.bbsi.co.kr",
-     "at": "2026-12-12T07:18:00.000Z"
-    },
-    {
      "title": "美 정부 셧다운 피했다…임시예산안 상원 통과",
      "link": "https://news.mtn.co.kr/article/2026121216135277478",
      "host": "news.mtn.co.kr",
      "at": "2026-12-12T07:14:00.000Z"
+    },
+    {
+     "title": "美 연방정부 셧다운 피했다···상원, 임시예산안 처리",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780006",
+     "host": "gukjenews.com",
+     "at": "2026-12-12T07:06:00.000Z"
     }
    ],
    "assess": {
@@ -752,50 +752,6 @@
    }
   },
   {
-   "id": "5lru58",
-   "title": "젤렌스키, 美 중재 연말연초 휴전 동의...러·우크라 일시 휴전 추진",
-   "firstSeen": "2026-12-12T00:44:00.000Z",
-   "lastSeen": "2026-12-12T10:30:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "러 공격에 민간인 26명 사망…미 중재로 '일시 휴전' 논의",
-     "link": "https://news.jtbc.co.kr/article/NB12332713?influxDiv=NAVER",
-     "host": "news.jtbc.co.kr",
-     "at": "2026-12-12T10:30:00.000Z"
-    },
-    {
-     "title": "젤렌스키, 美 중재 연말연초 휴전 동의...러·우크라 일시 휴전 추진",
-     "link": "https://www.m-economynews.com/news/article.html?no=74328",
-     "host": "m-economynews.com",
-     "at": "2026-12-12T02:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 23,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
    "id": "128kzxh",
    "title": "시진핑 13일 마이애미 방문, 트럼프는 “휴전 연장” 장담했지만 중국은...",
    "firstSeen": "2026-12-12T04:38:00.000Z",
@@ -826,7 +782,7 @@
     "level": "watch",
     "label": "참고",
     "score": 23,
-    "spike": 0,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -926,6 +882,56 @@
      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436610",
      "host": "dailysportshankook.co.kr",
      "at": "2026-12-11T14:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
+     "unit": "%",
+     "z": -1.7,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "코스피 −5.36%"
+    ]
+   }
+  },
+  {
+   "id": "bkggdd",
+   "title": "산타 오기 전 '검은 금요일'…한 달 새 1100p '롤러코스피'",
+   "firstSeen": "2026-12-11T21:50:00.000Z",
+   "lastSeen": "2026-12-12T11:07:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "2주 연속 '검은 금요일'…코스피 반등 열쇠는",
+     "link": "https://news.jtbc.co.kr/article/NB12332701?influxDiv=NAVER",
+     "host": "news.jtbc.co.kr",
+     "at": "2026-12-12T11:07:00.000Z"
+    },
+    {
+     "title": "[분석]코스피 5% 폭락 개미 2조3천억 받아낸 '검은 금요일' 대출이자까지...",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086669",
+     "host": "newsclaim.co.kr",
+     "at": "2026-12-12T05:50:00.000Z"
+    },
+    {
+     "title": "산타 오기 전 '검은 금요일'…한 달 새 1100p '롤러코스피'",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103090",
+     "host": "newsian.co.kr",
+     "at": "2026-12-11T21:50:00.000Z"
     }
    ],
    "assess": {
