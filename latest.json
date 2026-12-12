@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-12T05:47:53.378Z",
+ "updatedAt": "2026-12-12T06:24:34.423Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -111,7 +111,7 @@
    "unit": "bp",
    "available": true,
    "date": "2026-12-11",
-   "last": 4.883000373840332,
+   "last": 4.882999897003174,
    "change": -4.6,
    "z": -0.8,
    "sd": 5.9280450256663215,
@@ -119,25 +119,25 @@
   }
  ],
  "spikes": {
-  "war": 1,
-  "politics": 0.5,
+  "war": 0,
+  "politics": 0.7,
   "rates": -1,
   "trade": -1.5,
   "fx": -0.2,
-  "energy": 0.1,
-  "market": -0.2,
+  "energy": -0.3,
+  "market": -0.8,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 1.7,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 2.3,
+   "rate": 2.6,
    "saturated": 1,
    "queries": 3
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1.7,
+   "rate": 1,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 2.3,
+   "rate": 1.4,
    "saturated": 0,
    "queries": 3
   },
@@ -184,12 +184,111 @@
  },
  "issues": [
   {
+   "id": "19ntjxx",
+   "title": "[PPSS 진단] 다시 대자보 붙이는 대학생들…대법원장 탄핵소추 이후 심...",
+   "firstSeen": "2026-12-12T02:44:00.000Z",
+   "lastSeen": "2026-12-12T02:44:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "politics"
+   ],
+   "critical": [
+    "politics"
+   ],
+   "links": [
+    {
+     "title": "[PPSS 진단] 다시 대자보 붙이는 대학생들…대법원장 탄핵소추 이후 심...",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326277",
+     "host": "ppss.kr",
+     "at": "2026-12-12T02:44:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 44,
+    "spike": 0.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
+     "unit": "%",
+     "z": -1.7,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "큰 사건 단어 '탄핵소추'",
+     "코스피 −5.36%"
+    ]
+   }
+  },
+  {
+   "id": "133hrlq",
+   "title": "美 연방정부 셧다운 피했다…상원, 임시예산안 82대 14 가결",
+   "firstSeen": "2026-12-11T13:06:00.000Z",
+   "lastSeen": "2026-12-12T06:22:00.000Z",
+   "count": 19,
+   "sources": 17,
+   "topics": [
+    "war",
+    "politics",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미국 정부 셧다운 막을 임시예산안, 마감 시한 직전 상원 통과",
+     "link": "https://www.hankookilbo.com/news/article/A2026121211580001451?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-12T06:22:00.000Z"
+    },
+    {
+     "title": "미 정부 셧다운 위기 모면…임시예산안 막판 통과",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212151832Sdj",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-12T06:19:00.000Z"
+    },
+    {
+     "title": "미국 정부 셧다운 위기 피했다…상원 임시예산안 가결",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228402",
+     "host": "newspost.kr",
+     "at": "2026-12-12T06:08:00.000Z"
+    },
+    {
+     "title": "미국 정부 셧다운 위기 모면…임시 예산안 막판 통과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889902&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-12T06:06:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 42,
+    "spike": 0.7,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
    "id": "1gi88ps",
    "title": "젤렌스키도 연말연초 휴전 동의…\"평화 협상의 기회\"",
    "firstSeen": "2026-12-11T23:01:00.000Z",
    "lastSeen": "2026-12-12T05:45:00.000Z",
-   "count": 9,
-   "sources": 9,
+   "count": 10,
+   "sources": 10,
    "topics": [
     "war",
     "politics"
@@ -224,106 +323,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 44,
-    "spike": 1,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "19ntjxx",
-   "title": "[PPSS 진단] 다시 대자보 붙이는 대학생들…대법원장 탄핵소추 이후 심...",
-   "firstSeen": "2026-12-12T02:44:00.000Z",
-   "lastSeen": "2026-12-12T02:44:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "politics"
-   ],
-   "critical": [
-    "politics"
-   ],
-   "links": [
-    {
-     "title": "[PPSS 진단] 다시 대자보 붙이는 대학생들…대법원장 탄핵소추 이후 심...",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=326277",
-     "host": "ppss.kr",
-     "at": "2026-12-12T02:44:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 43,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.36,
-     "unit": "%",
-     "z": -1.7,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "큰 사건 단어 '탄핵소추'",
-     "코스피 −5.36%"
-    ]
-   }
-  },
-  {
-   "id": "12pepki",
-   "title": "러·우크라, 트럼프 중재로 연말연시 휴전 추진…포로 3404명 교환",
-   "firstSeen": "2026-12-11T17:46:00.000Z",
-   "lastSeen": "2026-12-12T03:45:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "젤렌스키, 트럼프 휴전 제안 지지…\"평화 협상할 좋은 기회\"",
-     "link": "https://news.tf.co.kr/read/world/2400287.htm",
-     "host": "news.tf.co.kr",
-     "at": "2026-12-12T03:45:00.000Z"
-    },
-    {
-     "title": "러·우크라, 새해·정교회 성탄절 휴전 추진… \"전쟁 멈출 좋은 기회\"",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456908",
-     "host": "newscj.com",
-     "at": "2026-12-12T02:54:00.000Z"
-    },
-    {
-     "title": "젤렌스키, 트럼프 제안 ‘연말연시 휴전’ 지지…“종전 협상의 기회”",
-     "link": "https://news-s.kr/view.html?id=L2612121130289a14",
-     "host": "news-s.kr",
-     "at": "2026-12-12T02:42:00.000Z"
-    },
-    {
-     "title": "성탄절·새해 총성 멎을까…젤렌스키도 휴전 지지",
-     "link": "https://www.metroseoul.co.kr/article/20261212500017",
-     "host": "metroseoul.co.kr",
-     "at": "2026-12-12T02:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
     "score": 42,
-    "spike": 1,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -427,12 +428,69 @@
    }
   },
   {
+   "id": "12pepki",
+   "title": "젤렌스키, 트럼프 ‘제안 성탄절·새해 휴전’ 지지…3404명 포로 교환 ...",
+   "firstSeen": "2026-12-11T17:46:00.000Z",
+   "lastSeen": "2026-12-12T03:45:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "젤렌스키, 트럼프 휴전 제안 지지…\"평화 협상할 좋은 기회\"",
+     "link": "https://news.tf.co.kr/read/world/2400287.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-12T03:45:00.000Z"
+    },
+    {
+     "title": "러·우크라, 새해·성탄절 휴전 추진… \"전쟁 멈출 좋은 기회\"",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456908",
+     "host": "newscj.com",
+     "at": "2026-12-12T02:54:00.000Z"
+    },
+    {
+     "title": "젤렌스키, 트럼프 제안 ‘연말연시 휴전’ 지지…“종전 협상의 기회”",
+     "link": "https://news-s.kr/view.html?id=L2612121130289a14",
+     "host": "news-s.kr",
+     "at": "2026-12-12T02:42:00.000Z"
+    },
+    {
+     "title": "성탄절·새해 총성 멎을까…젤렌스키도 휴전 지지",
+     "link": "https://www.metroseoul.co.kr/article/20261212500017",
+     "host": "metroseoul.co.kr",
+     "at": "2026-12-12T02:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 0.7,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
    "id": "m4no9h",
    "title": "뉴욕증시 반등 국제유가 6.2% 급락…나스닥 1.4% 상승",
    "firstSeen": "2026-12-11T14:46:00.000Z",
    "lastSeen": "2026-12-12T02:42:00.000Z",
-   "count": 23,
-   "sources": 22,
+   "count": 22,
+   "sources": 20,
    "topics": [
     "fx",
     "energy",
@@ -469,7 +527,7 @@
     "level": "watch",
     "label": "참고",
     "score": 37,
-    "spike": 0.1,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -481,63 +539,6 @@
     },
     "why": [
      "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "114qryd",
-   "title": "美 정부 셧다운 위기 모면 눈앞…트럼프 서명만 남았다",
-   "firstSeen": "2026-12-12T03:18:00.000Z",
-   "lastSeen": "2026-12-12T05:38:00.000Z",
-   "count": 17,
-   "sources": 17,
-   "topics": [
-    "politics",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "셧다운 시한 3시간 앞두고 미 상원 임시예산안 통과... 내년 3월까지 예...",
-     "link": "https://vop.co.kr/A00001698025.html",
-     "host": "vop.co.kr",
-     "at": "2026-12-12T05:38:00.000Z"
-    },
-    {
-     "title": "美 셧다운 벼랑 끝서 피했다…상원, 임시예산안 82대 14 통과",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026121213573467941",
-     "host": "newsway.co.kr",
-     "at": "2026-12-12T04:58:00.000Z"
-    },
-    {
-     "title": "미국 정부 셧다운 위기 모면…임시 예산안 막판 통과",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737092&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-12T04:56:00.000Z"
-    },
-    {
-     "title": "미국 셧다운 막을 임시 예산안 상원 통과...트럼프 곧 서명할 듯",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612121356313051",
-     "host": "ytn.co.kr",
-     "at": "2026-12-12T04:56:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 35,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.36,
-     "unit": "%",
-     "z": -1.7,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "코스피 −5.36%"
     ]
    }
   },
@@ -576,8 +577,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 34,
-    "spike": 1,
+    "score": 31,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -597,8 +598,8 @@
    "title": "연준 위원들 \"금리 더 올릴 수도\"…월러 \"트럼프 이메일, 읽고 지웠다\"",
    "firstSeen": "2026-12-11T20:32:00.000Z",
    "lastSeen": "2026-12-12T03:49:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "count": 4,
+   "sources": 4,
    "topics": [
     "politics",
     "rates"
@@ -624,17 +625,17 @@
      "at": "2026-12-12T00:28:00.000Z"
     },
     {
-     "title": "美연준 월러 \"트럼프 '금리 인하' 촉구 이메일 읽고 바로 삭제\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352350?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-12T00:13:00.000Z"
+     "title": "연준 위원들 \"금리 더 올릴 수도\"…월러 \"트럼프 이메일, 읽고 지웠다\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01207046645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-11T20:32:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
-    "spike": 0.5,
+    "score": 28,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -678,8 +679,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
-    "spike": 1,
+    "score": 28,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -696,11 +697,11 @@
   },
   {
    "id": "5r0l7j",
-   "title": "최태원 \"금리 오르냐\" 질문에...신현송 \"호미로 여력 확보\"",
-   "firstSeen": "2026-12-11T09:45:00.000Z",
+   "title": "최태원 “한국도 금리 올리나” 신현송 “선제적 대응했다”",
+   "firstSeen": "2026-12-11T10:18:00.000Z",
    "lastSeen": "2026-12-12T04:44:00.000Z",
-   "count": 7,
-   "sources": 7,
+   "count": 6,
+   "sources": 6,
    "topics": [
     "rates"
    ],
@@ -734,7 +735,7 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
+    "score": 27,
     "spike": 0,
     "news": false,
     "reaction": {
@@ -751,71 +752,42 @@
    }
   },
   {
-   "id": "1f0u7uv",
-   "title": "코스피 5000부터 검찰청 폐지까지…격동의 2026년",
-   "firstSeen": "2026-12-11T09:42:00.000Z",
-   "lastSeen": "2026-12-11T09:42:00.000Z",
-   "count": 1,
-   "sources": 1,
+   "id": "1lrr3kv",
+   "title": "네타냐후 퇴진에 기름값 '뚝'…4개월 만에 최저",
+   "firstSeen": "2026-12-11T21:27:00.000Z",
+   "lastSeen": "2026-12-12T03:29:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
-    "war",
     "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "코스피 5000부터 검찰청 폐지까지…격동의 2026년",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=923423",
-     "host": "kgnews.co.kr",
-     "at": "2026-12-11T09:42:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 1,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
+     "title": "나스닥 1.09% 반등, 다우는 하락…유가 4개월 만의 최저에 엇갈린 월가",
+     "link": "https://theopiniontimes.news/%eb%89%b4%ec%9a%95%ec%a6%9d%ec%8b%9c-%eb%b0%98%eb%8f%84%ec%b2%b4-%eb%b0%98%eb%93%b1-%eb%82%98%ec%8a%a4%eb%8b%a5-%ec%83%81%ec%8a%b9-%ec%9c%a0%ea%b0%80-%ea%b8%89%eb%9d%bd-%ed%95%ad%ea%b3%b5%ec%a3%bc/",
+     "host": "theopiniontimes.news",
+     "at": "2026-12-12T03:29:00.000Z"
     },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1jpswh5",
-   "title": "오늘부터 석유 공급가 상한 60원 인하… 연말 주유비 얼마나 줄어들까",
-   "firstSeen": "2026-12-12T00:05:00.000Z",
-   "lastSeen": "2026-12-12T00:05:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
     {
-     "title": "오늘부터 석유 공급가 상한 60원 인하… 연말 주유비 얼마나 줄어들까",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68556?feed=na",
-     "host": "jibs.co.kr",
-     "at": "2026-12-12T00:05:00.000Z"
+     "title": "뉴욕증시, 기술주 반등에 혼조…국제유가 6% 급락해 4개월 만에 최저",
+     "link": "http://www.segyebiz.com/newsView/20261212502748?OutUrl=naver",
+     "host": "segyebiz.com",
+     "at": "2026-12-12T02:18:00.000Z"
+    },
+    {
+     "title": "네타냐후 퇴진에 기름값 '뚝'…4개월 만에 최저",
+     "link": "https://www.mt.co.kr/world/2026/12/12/2026121206251921922",
+     "host": "mt.co.kr",
+     "at": "2026-12-11T21:27:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 1,
+    "score": 26,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -854,8 +826,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 1,
+    "score": 25,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -871,29 +843,71 @@
    }
   },
   {
-   "id": "q9nsju",
-   "title": "\"한미동맹의 틀에서 벗어나 자주외교로 민생경제 살려야\"",
-   "firstSeen": "2026-12-12T01:06:00.000Z",
-   "lastSeen": "2026-12-12T01:06:00.000Z",
+   "id": "1hb4jxb",
+   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+   "firstSeen": "2026-12-12T01:30:00.000Z",
+   "lastSeen": "2026-12-12T01:30:00.000Z",
    "count": 1,
    "sources": 1,
    "topics": [
-    "war"
+    "war",
+    "politics"
    ],
    "critical": [],
    "links": [
     {
-     "title": "\"한미동맹의 틀에서 벗어나 자주외교로 민생경제 살려야\"",
-     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218547",
-     "host": "tongilnews.com",
-     "at": "2026-12-12T01:06:00.000Z"
+     "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+     "link": "https://www.yna.co.kr/view/AKR20261212025000011?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-12T01:30:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 1,
+    "score": 25,
+    "spike": 0.7,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "kmi257",
+   "title": "래대팰 시세보다 11억↓…고가 아파트 경매로 ‘갈아타기’ 기회?",
+   "firstSeen": "2026-12-12T01:45:00.000Z",
+   "lastSeen": "2026-12-12T01:45:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "rates",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "래대팰 시세보다 11억↓…고가 아파트 경매로 ‘갈아타기’ 기회?",
+     "link": "https://www.sedaily.com/article/20125885?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-12T01:45:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 25,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
