@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-12T02:21:33.219Z",
+ "updatedAt": "2026-12-12T02:35:11.736Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,12 +10,11 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-11",
-   "last": 5064.32,
+   "last": 5064.31982421875,
    "change": -5.36,
    "z": -1.7,
-   "sd": 3.2298463706071043,
-   "source": "네이버 현재가",
-   "live": false,
+   "sd": 3.214078968363592,
+   "source": "Yahoo",
    "checked": true
   },
   {
@@ -24,12 +23,11 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-11",
-   "last": 707.88,
+   "last": 707.8800048828125,
    "change": -3.53,
    "z": -1.1,
-   "sd": 3.219625365388714,
-   "source": "네이버 현재가",
-   "live": false,
+   "sd": 3.1975003018866888,
+   "source": "Yahoo",
    "checked": true
   },
   {
@@ -122,11 +120,11 @@
  ],
  "spikes": {
   "war": 3.2,
-  "politics": 0.3,
-  "rates": 0,
-  "trade": 0.1,
+  "politics": 0.5,
+  "rates": -0.2,
+  "trade": -0.2,
   "fx": 0.2,
-  "energy": 1.9,
+  "energy": 1.8,
   "market": 1.2,
   "credit": 0.1,
   "disaster": 0,
@@ -139,18 +137,18 @@
    "queries": 3
   },
   "politics": {
-   "rate": 2,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.8,
+   "rate": 2.4,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3.3,
-   "saturated": 1,
+   "rate": 3,
+   "saturated": 0,
    "queries": 2
   },
   "fx": {
@@ -159,7 +157,7 @@
    "queries": 1
   },
   "energy": {
-   "rate": 5,
+   "rate": 4.7,
    "saturated": 0,
    "queries": 1
   },
@@ -186,61 +184,30 @@
  },
  "issues": [
   {
-   "id": "qeyyq8",
-   "title": "사우디 공습에 후티 보복 경고...이란은 가스난에 또 '셧다운'",
-   "firstSeen": "2026-12-11T21:15:00.000Z",
-   "lastSeen": "2026-12-11T21:15:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "사우디 공습에 후티 보복 경고...이란은 가스난에 또 '셧다운'",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612120615551573",
-     "host": "ytn.co.kr",
-     "at": "2026-12-11T21:15:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 73,
-    "spike": 3.2,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -6.06,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "기사 급증",
-     "유가(WTI) −6.06%(평소의 2.3배)"
-    ]
-   }
-  },
-  {
    "id": "12pepki",
    "title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"",
    "firstSeen": "2026-12-11T17:46:00.000Z",
-   "lastSeen": "2026-12-12T01:43:00.000Z",
-   "count": 7,
-   "sources": 6,
+   "lastSeen": "2026-12-12T02:32:00.000Z",
+   "count": 11,
+   "sources": 10,
    "topics": [
     "war",
     "politics"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "젤렌스키, 美 중재 연말연초 휴전 동의...러·우크라 일시 휴전 추진",
+     "link": "https://www.m-economynews.com/news/article.html?no=74328",
+     "host": "m-economynews.com",
+     "at": "2026-12-12T02:32:00.000Z"
+    },
+    {
+     "title": "러-우크라 연말·새해 휴전 동의... 젤렌스키 \"전쟁 멈출 기회\"",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293710&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "host": "ohmynews.com",
+     "at": "2026-12-12T02:11:00.000Z"
+    },
     {
      "title": "트럼프 \"푸틴, 연말 휴전 동의\"…젤렌스키도 동의",
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212104259WyE",
@@ -252,24 +219,12 @@
      "link": "https://www.hankookilbo.com/news/article/A2026121210070004640?did=NA",
      "host": "hankookilbo.com",
      "at": "2026-12-12T01:37:00.000Z"
-    },
-    {
-     "title": "트럼프·푸틴·젤렌스키, 연말연초 휴전 동의···포로 교환도 예정",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42210",
-     "host": "globale.co.kr",
-     "at": "2026-12-12T01:12:00.000Z"
-    },
-    {
-     "title": "푸틴 이어 젤렌스키도 연말연시 휴전 동의… “전쟁 멈출 좋은 기회”",
-     "link": "https://www.chosun.com/international/international_general/2026/12/12/R72CAFMX4FE75HFB7N5HSQ22WI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "host": "chosun.com",
-     "at": "2026-12-12T01:03:00.000Z"
     }
    ],
    "assess": {
     "level": "urgent",
     "label": "긴급",
-    "score": 62,
+    "score": 65,
     "spike": 3.2,
     "news": true,
     "reaction": {
@@ -318,74 +273,16 @@
      "at": "2026-12-12T01:26:00.000Z"
     },
     {
-     "title": "젤렌스키, 미국 중재 연말연초 휴전 동의",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124365",
-     "host": "news.bbsi.co.kr",
-     "at": "2026-12-12T01:26:00.000Z"
+     "title": "우크라·러시아 성탄·새해 휴전 합의…포로 3040명 교환",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2090855",
+     "host": "kado.net",
+     "at": "2026-12-12T01:10:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
     "score": 61,
-    "spike": 3.2,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -6.06,
-     "unit": "%",
-     "z": -2.3,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "기사 급증",
-     "유가(WTI) −6.06%(평소의 2.3배)",
-     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-    ]
-   }
-  },
-  {
-   "id": "1gi88ps",
-   "title": "젤렌스키도 성탄·새해 휴전 동의 “지속적 평화 협상 기회”",
-   "firstSeen": "2026-12-11T23:01:00.000Z",
-   "lastSeen": "2026-12-12T02:11:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "war"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "러-우크라 연말·새해 휴전 동의... 젤렌스키 \"전쟁 멈출 기회\"",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293710&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "host": "ohmynews.com",
-     "at": "2026-12-12T02:11:00.000Z"
-    },
-    {
-     "title": "젤렌스키도 연말연초 휴전 동의…\"평화 협상의 기회\"",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889032",
-     "host": "gokorea.kr",
-     "at": "2026-12-12T01:26:00.000Z"
-    },
-    {
-     "title": "우크라·러시아 성탄·새해 휴전 합의…포로 3040명 교환",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2090855",
-     "host": "kado.net",
-     "at": "2026-12-12T01:10:00.000Z"
-    },
-    {
-     "title": "젤렌스키도 성탄·새해 휴전 동의…'연말 연초 휴전' 급물살",
-     "link": "https://www.nocutnews.co.kr/news/6620766?utm_source=naver&utm_medium=article&utm_campaign=20261212100736",
-     "host": "nocutnews.co.kr",
-     "at": "2026-12-12T01:08:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 60,
     "spike": 3.2,
     "news": true,
     "reaction": {
@@ -446,8 +343,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 57,
-    "spike": 0.3,
+    "score": 59,
+    "spike": 0.5,
     "news": true,
     "reaction": {
      "symbol": "^KS11",
@@ -467,7 +364,7 @@
    "id": "m4no9h",
    "title": "뉴욕증시 반등 국제유가 6.2% 급락…나스닥 1.4% 상승",
    "firstSeen": "2026-12-11T14:46:00.000Z",
-   "lastSeen": "2026-12-12T01:52:00.000Z",
+   "lastSeen": "2026-12-12T02:28:00.000Z",
    "count": 29,
    "sources": 28,
    "topics": [
@@ -477,6 +374,12 @@
    ],
    "critical": [],
    "links": [
+    {
+     "title": "뉴욕증시, 반도체주 반등에 혼조 마감…나스닥 1.09% 상승",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96826",
+     "host": "mediafine.co.kr",
+     "at": "2026-12-12T02:28:00.000Z"
+    },
     {
      "title": "뉴욕증시, 반도체주 반등에 혼조 마감...AI 데이터센터 투자 우려 지속",
      "link": "https://www.m-economynews.com/news/article.html?no=74322",
@@ -494,19 +397,13 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635715",
      "host": "cbci.co.kr",
      "at": "2026-12-12T01:14:00.000Z"
-    },
-    {
-     "title": "[서울데이터랩]나스닥 1%대 상승 마감…반도체 급등에 기술주 강세",
-     "link": "https://www.seoul.co.kr/news/economy/securities/2026/12/12/20261212500008?wlog_tag3=naver",
-     "host": "seoul.co.kr",
-     "at": "2026-12-12T01:08:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 55,
-    "spike": 1.9,
+    "score": 54,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -591,6 +488,52 @@
      "link": "http://kor.theasian.asia/archives/424865",
      "host": "kor.theasian.asia",
      "at": "2026-12-11T23:26:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 51,
+    "spike": 3.2,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -6.06,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "기사 급증",
+     "유가(WTI) −6.06%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "flhq67",
+   "title": "러시아 우크라이나 전쟁, 연말 휴전이 종전으로 이어질까",
+   "firstSeen": "2026-12-11T23:28:00.000Z",
+   "lastSeen": "2026-12-12T02:34:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "푸틴·트럼프 연말 휴전 논의…러시아·우크라이나 종전 협상 새 국면 맞...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851346",
+     "host": "jemin.com",
+     "at": "2026-12-12T02:34:00.000Z"
+    },
+    {
+     "title": "러시아 우크라이나 전쟁, 연말 휴전이 종전으로 이어질까",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299349",
+     "host": "topstarnews.net",
+     "at": "2026-12-11T23:28:00.000Z"
     }
    ],
    "assess": {
@@ -857,10 +800,10 @@
    }
   },
   {
-   "id": "flhq67",
-   "title": "러시아 우크라이나 전쟁, 연말 휴전이 종전으로 이어질까",
-   "firstSeen": "2026-12-11T23:28:00.000Z",
-   "lastSeen": "2026-12-11T23:28:00.000Z",
+   "id": "1mop9b5",
+   "title": "[K-방산 AtoZ] 美 미사일 대체한 국산 '해궁'…세계 해상 방공시장 도전...",
+   "firstSeen": "2026-12-11T23:56:00.000Z",
+   "lastSeen": "2026-12-11T23:56:00.000Z",
    "count": 1,
    "sources": 1,
    "topics": [
@@ -869,10 +812,51 @@
    "critical": [],
    "links": [
     {
-     "title": "러시아 우크라이나 전쟁, 연말 휴전이 종전으로 이어질까",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299349",
-     "host": "topstarnews.net",
-     "at": "2026-12-11T23:28:00.000Z"
+     "title": "[K-방산 AtoZ] 美 미사일 대체한 국산 '해궁'…세계 해상 방공시장 도전...",
+     "link": "https://www.theguru.co.kr/news/article.html?no=110976",
+     "host": "theguru.co.kr",
+     "at": "2026-12-11T23:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 48,
+    "spike": 3.2,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -6.06,
+     "unit": "%",
+     "z": -2.3,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "기사 급증",
+     "유가(WTI) −6.06%(평소의 2.3배)"
+    ]
+   }
+  },
+  {
+   "id": "12v1x7k",
+   "title": "NDF, 1,324.20/ 1,324.60원…2.10원↓",
+   "firstSeen": "2026-12-12T00:42:00.000Z",
+   "lastSeen": "2026-12-12T00:42:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "NDF, 1,324.20/ 1,324.60원…2.10원↓",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449293",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-12T00:42:00.000Z"
     }
    ],
    "assess": {
