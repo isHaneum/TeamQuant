@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-12T21:28:59.297Z",
+ "updatedAt": "2026-12-12T21:47:57.610Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,10 +119,10 @@
   }
  ],
  "spikes": {
-  "war": 0.5,
-  "politics": -0.7,
-  "rates": -0.7,
-  "trade": -0.4,
+  "war": 1.2,
+  "politics": -0.6,
+  "rates": -0.6,
+  "trade": 0.1,
   "fx": -0.2,
   "energy": -0.5,
   "market": -0.6,
@@ -132,23 +132,23 @@
  },
  "rates": {
   "war": {
-   "rate": 1.3,
+   "rate": 1.8,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.9,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 1.6,
+   "rate": 1.8,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 2.7,
-   "saturated": 0,
+   "rate": 3.3,
+   "saturated": 1,
    "queries": 2
   },
   "fx": {
@@ -184,32 +184,31 @@
  },
  "issues": [
   {
-   "id": "12mrdwm",
-   "title": "'트럼프 중재' 러·우 임시휴전 합의…직전까지 이어진 키이우 공습",
-   "firstSeen": "2026-12-12T11:05:00.000Z",
-   "lastSeen": "2026-12-12T11:05:00.000Z",
+   "id": "12pepki",
+   "title": "'성탄 휴전·포로 교환' 발표했지만...공습 공방 속 불씨 여전",
+   "firstSeen": "2026-12-11T17:46:00.000Z",
+   "lastSeen": "2026-12-12T21:33:00.000Z",
    "count": 1,
    "sources": 1,
    "topics": [
-    "war",
-    "politics"
+    "war"
    ],
    "critical": [
     "war"
    ],
    "links": [
     {
-     "title": "'트럼프 중재' 러·우 임시휴전 합의…직전까지 이어진 키이우 공습",
-     "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236047",
-     "host": "mbn.co.kr",
-     "at": "2026-12-12T11:05:00.000Z"
+     "title": "'성탄 휴전·포로 교환' 발표했지만...공습 공방 속 불씨 여전",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612130633519792",
+     "host": "ytn.co.kr",
+     "at": "2026-12-12T21:33:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 49,
-    "spike": 0.5,
+    "score": 54,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -227,11 +226,11 @@
   },
   {
    "id": "1srv594",
-   "title": "트럼프, \"금리 내려라\" 메일 보냈지만…미 연준 이사 \"읽자마자 지웠다...",
+   "title": "美 연준 월러 이사 \"트럼프 '금리 인하' 이메일 읽고 바로 삭제\"",
    "firstSeen": "2026-12-11T20:32:00.000Z",
    "lastSeen": "2026-12-12T19:58:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "count": 3,
+   "sources": 3,
    "topics": [
     "politics",
     "rates"
@@ -257,18 +256,12 @@
      "link": "https://news.tf.co.kr/read/world/2400308.htm",
      "host": "news.tf.co.kr",
      "at": "2026-12-12T08:58:00.000Z"
-    },
-    {
-     "title": "트럼프, \"금리 내려라\" 메일 보냈지만…미 연준 이사 \"읽자마자 지웠다...",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236018",
-     "host": "mbn.mk.co.kr",
-     "at": "2026-12-12T07:05:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 48,
+    "score": 45,
     "spike": 0,
     "news": true,
     "reaction": {
@@ -282,6 +275,63 @@
     "why": [
      "큰 사건 단어 '빅스텝'",
      "코스피 −5.36%"
+    ]
+   }
+  },
+  {
+   "id": "67lnef",
+   "title": "\"트럼프, 젤렌스키와 통화서 '종전노력 방해한다' 언성 높여\"",
+   "firstSeen": "2026-12-12T18:38:00.000Z",
+   "lastSeen": "2026-12-12T21:29:00.000Z",
+   "count": 6,
+   "sources": 4,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프 “푸틴, 우크라이나 공세 중단할 것”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737250&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-12T21:29:00.000Z"
+    },
+    {
+     "title": "트럼프 \"푸틴 공세 중단할 것...젤렌스키 통화 분위기 좋았다\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612130558113770",
+     "host": "ytn.co.kr",
+     "at": "2026-12-12T20:58:00.000Z"
+    },
+    {
+     "title": "트럼프 \"푸틴 공세 중단할 것…젤렌스키 통화 분위기 좋았다\"",
+     "link": "https://www.yna.co.kr/view/AKR20261213003200071?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-12T20:36:00.000Z"
+    },
+    {
+     "title": "\"트럼프, 젤렌스키와 통화서 언성 높여…'종전 노력 방해' 비난\"",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906553",
+     "host": "newsis.com",
+     "at": "2026-12-12T20:20:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
     ]
    }
   },
@@ -368,12 +418,70 @@
    }
   },
   {
+   "id": "s16p0r",
+   "title": "거꾸로 된 무역 장벽...시진핑·트럼프 G20 담판",
+   "firstSeen": "2026-12-12T16:12:00.000Z",
+   "lastSeen": "2026-12-12T21:44:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프 리조트 G20 정상회담…美中 무역 휴전 연장 주목",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352390?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-12T21:44:00.000Z"
+    },
+    {
+     "title": "美 USTR 대표, G20 정상회의 앞두고 “中·韓 등 세계 무역 왜곡” 비난",
+     "link": "https://www.g-enews.com/view.php?ud=2026121221534120910c8c1c064d_1",
+     "host": "g-enews.com",
+     "at": "2026-12-12T21:26:00.000Z"
+    },
+    {
+     "title": "트럼프, 마이애미서 34개국과 G20 정상회의…시진핑과 무역 갈등 해법 모...",
+     "link": "https://www.voakorea.com/a/8234319.html",
+     "host": "voakorea.com",
+     "at": "2026-12-12T21:09:00.000Z"
+    },
+    {
+     "title": "거꾸로 된 무역 장벽...시진핑·트럼프 G20 담판",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612130112331070",
+     "host": "ytn.co.kr",
+     "at": "2026-12-12T16:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
    "id": "g51osi",
-   "title": "뉴욕증시, 반도체주 반등·국제유가 급락 속 혼조⋯나스닥 1.09% 상승",
+   "title": "뉴욕증시, 기술주 반등·에너지주 급락에 혼조⋯나스닥 1.1%↑ [종합]",
    "firstSeen": "2026-12-11T12:58:00.000Z",
-   "lastSeen": "2026-12-12T03:29:00.000Z",
-   "count": 17,
-   "sources": 16,
+   "lastSeen": "2026-12-12T02:42:00.000Z",
+   "count": 12,
+   "sources": 11,
    "topics": [
     "fx",
     "energy",
@@ -381,12 +489,6 @@
    ],
    "critical": [],
    "links": [
-    {
-     "title": "나스닥 1.09% 반등, 다우는 하락…유가 4개월 만의 최저에 엇갈린 월가",
-     "link": "https://theopiniontimes.news/%eb%89%b4%ec%9a%95%ec%a6%9d%ec%8b%9c-%eb%b0%98%eb%8f%84%ec%b2%b4-%eb%b0%98%eb%93%b1-%eb%82%98%ec%8a%a4%eb%8b%a5-%ec%83%81%ec%8a%b9-%ec%9c%a0%ea%b0%80-%ea%b8%89%eb%9d%bd-%ed%95%ad%ea%b3%b5%ec%a3%bc/",
-     "host": "theopiniontimes.news",
-     "at": "2026-12-12T03:29:00.000Z"
-    },
     {
      "title": "뉴욕증시, 반도체주 반등에 나스닥 1.1% 상승",
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55854",
@@ -404,6 +506,12 @@
      "link": "http://www.segyebiz.com/newsView/20261212502748?OutUrl=naver",
      "host": "segyebiz.com",
      "at": "2026-12-12T02:18:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 반도체주 반등에 혼조 마감...AI 데이터센터 투자 우려 지속",
+     "link": "https://www.m-economynews.com/news/article.html?no=74322",
+     "host": "m-economynews.com",
+     "at": "2026-12-12T01:52:00.000Z"
     }
    ],
    "assess": {
@@ -426,12 +534,12 @@
    }
   },
   {
-   "id": "1jja32q",
+   "id": "ssjrdv",
    "title": "트럼프, 시진핑 만남 앞두고 “미중 무역휴전 연장될것”",
-   "firstSeen": "2026-12-11T02:45:00.000Z",
-   "lastSeen": "2026-12-12T20:04:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "firstSeen": "2026-12-12T15:12:00.000Z",
+   "lastSeen": "2026-12-12T21:30:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
     "war",
     "politics",
@@ -440,35 +548,75 @@
    "critical": [],
    "links": [
     {
-     "title": "트럼프, G20 때 시진핑과 또 만찬 회동…현안 합의 발표는 없을 듯",
-     "link": "https://www.mt.co.kr/world/2026/12/13/2026121304560330610",
-     "host": "mt.co.kr",
-     "at": "2026-12-12T20:04:00.000Z"
-    },
-    {
-     "title": "트럼프, 'G20 방미' 시진핑과 15일 만찬…별도 발표는 없을 듯",
-     "link": "https://www.news1.kr/world/usa-canada/6384874",
-     "host": "news1.kr",
-     "at": "2026-12-12T18:13:00.000Z"
-    },
-    {
-     "title": "트럼프, G20서 15일 시진핑과 만찬…백악관 \"별도 발표 없다\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261213000551071?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-12T18:11:00.000Z"
-    },
-    {
-     "title": "백악관 \"트럼프·시진핑, G20서 15일 만찬\"…별도 발표는 없을 듯",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906550",
+     "title": "[마이애미 G20 D-1] 트럼프式 다자외교…미중 무역휴전 연장할까",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905642",
      "host": "newsis.com",
-     "at": "2026-12-12T17:48:00.000Z"
+     "at": "2026-12-12T21:30:00.000Z"
+    },
+    {
+     "title": "트럼프 호화 리조트 모이는 G20 정상…미중 무역휴전 연장 주목",
+     "link": "https://www.yna.co.kr/view/AKR20261212010200071?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-12T21:00:00.000Z"
+    },
+    {
+     "title": "트럼프, 시진핑 만남 앞두고 “미중 무역휴전 연장될것”",
+     "link": "https://www.munhwa.com/article/11638228?ref=naver",
+     "host": "munhwa.com",
+     "at": "2026-12-12T15:12:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 0.5,
+    "score": 35,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "v449ne",
+   "title": "‘19년 집권’ 네타냐후 실각…“유가·금리·증시 나비효과 주목” [투...",
+   "firstSeen": "2026-12-12T11:40:00.000Z",
+   "lastSeen": "2026-12-12T21:00:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[뉴시스 선정 2026 국제 10대뉴스①] 이란戰 발발…네타냐후 실각까지",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905421",
+     "host": "newsis.com",
+     "at": "2026-12-12T21:00:00.000Z"
+    },
+    {
+     "title": "‘19년 집권’ 네타냐후 실각…“유가·금리·증시 나비효과 주목” [투...",
+     "link": "https://biz.heraldcorp.com/article/10966974?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-12T11:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 32,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -540,146 +688,6 @@
    }
   },
   {
-   "id": "133hrlq",
-   "title": "美 정부 셧다운 피했다…임시예산안 상원 통과",
-   "firstSeen": "2026-12-11T13:06:00.000Z",
-   "lastSeen": "2026-12-12T21:00:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美 정부 셧다운 위기 모면…임시 예산안 막판 통과(종합)",
-     "link": "https://www.koreatimes.com/article/11635111?utm_source=naver",
-     "host": "koreatimes.com",
-     "at": "2026-12-12T21:00:00.000Z"
-    },
-    {
-     "title": "트럼프, 임시예산안 서명으로 연말 셧다운 위기 해소",
-     "link": "https://www.g-enews.com/view.php?ud=2026121300235712079a1f309431_1",
-     "host": "g-enews.com",
-     "at": "2026-12-12T16:02:00.000Z"
-    },
-    {
-     "title": "연방정부 셧다운 위기 넘겼다…상원, 임시 예산안 통과",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512438",
-     "host": "radiokorea.com",
-     "at": "2026-12-12T12:46:00.000Z"
-    },
-    {
-     "title": "미 상원, 셧다운 막을 임시예산안 가결…트럼프에 송부",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245868",
-     "host": "ngonews.kr",
-     "at": "2026-12-12T07:50:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.36,
-     "unit": "%",
-     "z": -1.7,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "코스피 −5.36%"
-    ]
-   }
-  },
-  {
-   "id": "v449ne",
-   "title": "‘19년 집권’ 네타냐후 실각…“유가·금리·증시 나비효과 주목” [투...",
-   "firstSeen": "2026-12-12T11:40:00.000Z",
-   "lastSeen": "2026-12-12T21:00:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "rates",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[뉴시스 선정 2026 국제 10대뉴스①] 이란戰 발발…네타냐후 실각까지",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905421",
-     "host": "newsis.com",
-     "at": "2026-12-12T21:00:00.000Z"
-    },
-    {
-     "title": "‘19년 집권’ 네타냐후 실각…“유가·금리·증시 나비효과 주목” [투...",
-     "link": "https://biz.heraldcorp.com/article/10966974?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-12T11:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 27,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "l86msx",
-   "title": "'불사조' 네타냐후 꺾은 '원칙주의자'…이스라엘 아이젠코트 시대 개막",
-   "firstSeen": "2026-12-11T21:30:00.000Z",
-   "lastSeen": "2026-12-11T21:30:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "'불사조' 네타냐후 꺾은 '원칙주의자'…이스라엘 아이젠코트 시대 개막",
-     "link": "https://www.mt.co.kr/world/2026/12/12/2026121111403649009",
-     "host": "mt.co.kr",
-     "at": "2026-12-11T21:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
    "id": "12v1x7k",
    "title": "NDF, 1,324.20/ 1,324.60원…2.10원↓",
    "firstSeen": "2026-12-12T00:42:00.000Z",
@@ -703,8 +711,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 0.5,
+    "score": 29,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -744,8 +752,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 0.5,
+    "score": 29,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -783,8 +791,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 0.5,
+    "score": 29,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -821,8 +829,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 0.5,
+    "score": 29,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -860,8 +868,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 0.5,
+    "score": 29,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
