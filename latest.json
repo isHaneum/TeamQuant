@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-13T01:22:59.552Z",
+ "updatedAt": "2026-12-13T01:34:22.170Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,12 +119,12 @@
   }
  ],
  "spikes": {
-  "war": 2.2,
+  "war": 2.4,
   "politics": -0.5,
-  "rates": 0.1,
-  "trade": 0.8,
+  "rates": 0.3,
+  "trade": 1,
   "fx": -0.2,
-  "energy": -0.5,
+  "energy": -0.3,
   "market": 0.3,
   "credit": 0.1,
   "disaster": 0,
@@ -132,7 +132,7 @@
  },
  "rates": {
   "war": {
-   "rate": 2.6,
+   "rate": 2.8,
    "saturated": 0,
    "queries": 3
   },
@@ -142,12 +142,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 2.9,
+   "rate": 3.1,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 4,
+   "rate": 4.2,
    "saturated": 1,
    "queries": 2
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 0.7,
+   "rate": 1,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 3,
+   "rate": 3.1,
    "saturated": 1,
    "queries": 3
   },
@@ -187,15 +187,21 @@
    "id": "67lnef",
    "title": "트럼프 \"푸틴 공세 중단할 것…젤렌스키 통화 분위기 좋았다\"",
    "firstSeen": "2026-12-12T18:38:00.000Z",
-   "lastSeen": "2026-12-13T01:13:00.000Z",
-   "count": 9,
-   "sources": 8,
+   "lastSeen": "2026-12-13T01:26:00.000Z",
+   "count": 10,
+   "sources": 9,
    "topics": [
     "war",
     "politics"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "트럼프 \"푸틴, 우크라이나 공격 멈출 것\"…젤렌스키에 종전 합의 압박",
+     "link": "https://news.tf.co.kr/read/world/2400339.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-13T01:26:00.000Z"
+    },
     {
      "title": "트럼프 \"푸틴 공세 중단할 것…젤렌스키 통화 분위기 좋았다\"",
      "link": "http://www.yonhapnewstv.co.kr/news/AKR202612131012220NH",
@@ -213,19 +219,13 @@
      "link": "https://www.g-enews.com/view.php?ud=202612130929233250ea13369bfa_1",
      "host": "g-enews.com",
      "at": "2026-12-13T00:36:00.000Z"
-    },
-    {
-     "title": "휴전·포로교환 이끈 트럼프 \"푸틴, 우크라전 확전 중단할 것\"",
-     "link": "https://www.mt.co.kr/world/2026/12/13/2026121308552571255",
-     "host": "mt.co.kr",
-     "at": "2026-12-13T00:29:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 53,
-    "spike": 2.2,
+    "score": 56,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -282,8 +282,106 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 53,
-    "spike": 2.2,
+    "score": 55,
+    "spike": 2.4,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "1x92w5a",
+   "title": "또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나",
+   "firstSeen": "2026-12-12T21:00:00.000Z",
+   "lastSeen": "2026-12-13T01:30:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美기술주 반등…코스피 저가매수 유입되나",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367452",
+     "host": "smedaily.co.kr",
+     "at": "2026-12-13T01:30:00.000Z"
+    },
+    {
+     "title": "5000선 턱걸이 코스피…美 반도체 반등에 되살아날까",
+     "link": "https://www.kbmaeil.com/article/20261213500012",
+     "host": "kbmaeil.com",
+     "at": "2026-12-12T21:14:00.000Z"
+    },
+    {
+     "title": "또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나",
+     "link": "https://www.yna.co.kr/view/AKR20261212029000008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-12T21:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 2.4,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "v449ne",
+   "title": "‘19년 집권’ 네타냐후 실각…“유가·금리·증시 나비효과 주목” [투...",
+   "firstSeen": "2026-12-12T11:40:00.000Z",
+   "lastSeen": "2026-12-12T21:00:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[뉴시스 선정 2026 국제 10대뉴스①] 이란戰 발발…네타냐후 실각까지",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905421",
+     "host": "newsis.com",
+     "at": "2026-12-12T21:00:00.000Z"
+    },
+    {
+     "title": "‘19년 집권’ 네타냐후 실각…“유가·금리·증시 나비효과 주목” [투...",
+     "link": "https://biz.heraldcorp.com/article/10966974?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-12T11:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 42,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -336,98 +434,6 @@
     "why": [
      "큰 사건 단어 '사이드카'",
      "코스피 −5.36%"
-    ]
-   }
-  },
-  {
-   "id": "v449ne",
-   "title": "‘19년 집권’ 네타냐후 실각…“유가·금리·증시 나비효과 주목” [투...",
-   "firstSeen": "2026-12-12T11:40:00.000Z",
-   "lastSeen": "2026-12-12T21:00:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "rates",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[뉴시스 선정 2026 국제 10대뉴스①] 이란戰 발발…네타냐후 실각까지",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905421",
-     "host": "newsis.com",
-     "at": "2026-12-12T21:00:00.000Z"
-    },
-    {
-     "title": "‘19년 집권’ 네타냐후 실각…“유가·금리·증시 나비효과 주목” [투...",
-     "link": "https://biz.heraldcorp.com/article/10966974?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-12T11:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 40,
-    "spike": 2.2,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1x92w5a",
-   "title": "또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나",
-   "firstSeen": "2026-12-12T21:00:00.000Z",
-   "lastSeen": "2026-12-12T21:14:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "5000선 턱걸이 코스피…美 반도체 반등에 되살아날까",
-     "link": "https://www.kbmaeil.com/article/20261213500012",
-     "host": "kbmaeil.com",
-     "at": "2026-12-12T21:14:00.000Z"
-    },
-    {
-     "title": "또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나",
-     "link": "https://www.yna.co.kr/view/AKR20261212029000008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-12T21:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 40,
-    "spike": 2.2,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
     ]
    }
   },
@@ -495,8 +501,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 2.2,
+    "score": 39,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -533,8 +539,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 2.2,
+    "score": 39,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -572,8 +578,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 2.2,
+    "score": 39,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -611,8 +617,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 2.2,
+    "score": 39,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -650,8 +656,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 2.2,
+    "score": 39,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -688,8 +694,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 2.2,
+    "score": 39,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -726,8 +732,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 2.2,
+    "score": 39,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -767,8 +773,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 2.2,
+    "score": 39,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -806,8 +812,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 2.2,
+    "score": 39,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
