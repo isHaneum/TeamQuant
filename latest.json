@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-13T03:51:23.891Z",
+ "updatedAt": "2026-12-13T04:18:17.584Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,9 +119,9 @@
   }
  ],
  "spikes": {
-  "war": 1.5,
-  "politics": -0.5,
-  "rates": 0.8,
+  "war": 1.8,
+  "politics": -0.4,
+  "rates": 0.4,
   "trade": 0.5,
   "fx": -0.2,
   "energy": -0.1,
@@ -132,17 +132,17 @@
  },
  "rates": {
   "war": {
-   "rate": 2.2,
+   "rate": 2.4,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 1.1,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.9,
+   "rate": 3.4,
    "saturated": 0,
    "queries": 3
   },
@@ -184,12 +184,70 @@
  },
  "issues": [
   {
+   "id": "s16p0r",
+   "title": "시진핑, G20 참석차 미국행…북중회담 2주 만에 트럼프와 대좌",
+   "firstSeen": "2026-12-12T16:12:00.000Z",
+   "lastSeen": "2026-12-13T04:07:00.000Z",
+   "count": 10,
+   "sources": 10,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "시진핑, G20 참석 위해 미국행…미·중 정상회담만 올해 네 번째",
+     "link": "https://www.sidae.com/article/2026121313043144793",
+     "host": "sidae.com",
+     "at": "2026-12-13T04:07:00.000Z"
+    },
+    {
+     "title": "시진핑, G20 참석차 미국행…무역휴전·북한 문제 주목",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261213122228QyG",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-13T03:23:00.000Z"
+    },
+    {
+     "title": "시진핑, G20 정상회의 참석차 미국행…트럼프와 올해 4번째 회동",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737314&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-13T03:15:00.000Z"
+    },
+    {
+     "title": "시진핑, G20 참석차 미국행‥트럼프와 올해 네 번째 회동",
+     "link": "https://imnews.imbc.com/news/2026/world/article/10000168_36925.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-13T03:15:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 51,
+    "spike": 1.8,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
    "id": "67lnef",
    "title": "트럼프 \"푸틴 공세 중단할 것…젤렌스키 통화 분위기 좋았다\"",
    "firstSeen": "2026-12-12T18:38:00.000Z",
    "lastSeen": "2026-12-13T02:46:00.000Z",
-   "count": 9,
-   "sources": 9,
+   "count": 8,
+   "sources": 8,
    "topics": [
     "war",
     "politics"
@@ -224,66 +282,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 1.5,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "s16p0r",
-   "title": "시진핑, G20 참석차 미국행…북중회담 2주 만에 트럼프와 대좌",
-   "firstSeen": "2026-12-12T16:12:00.000Z",
-   "lastSeen": "2026-12-13T03:23:00.000Z",
-   "count": 9,
-   "sources": 9,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "시진핑, G20 참석차 미국행…무역휴전·북한 문제 주목",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261213122228QyG",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-13T03:23:00.000Z"
-    },
-    {
-     "title": "시진핑, G20 참석차 미국행‥트럼프와 올해 네 번째 회동",
-     "link": "https://imnews.imbc.com/news/2026/world/article/10000168_36925.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-13T03:15:00.000Z"
-    },
-    {
-     "title": "시진핑, G20 정상회의 참석차 미국행…트럼프와 올해 4번째 회동",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737314&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-13T03:15:00.000Z"
-    },
-    {
-     "title": "시진핑, G20 참석차 미국행…15일 트럼프와 올해 네 번째 회동",
-     "link": "https://view.asiae.co.kr/article/2026121312030881269",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-13T03:03:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 48,
-    "spike": 1.5,
+    "score": 49,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -334,8 +334,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 1.5,
+    "score": 40,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -347,62 +347,6 @@
     },
     "why": [
      "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1l9l5pp",
-   "title": "가계부채 비율 80% 목표 조기 달성…반도체 특수 빼면 88%",
-   "firstSeen": "2026-12-12T20:50:00.000Z",
-   "lastSeen": "2026-12-13T02:42:00.000Z",
-   "count": 9,
-   "sources": 9,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "가계부채 비율 80.4%로 10년 만에 최저…반도체 특수 빼면 87.6%",
-     "link": "https://view.asiae.co.kr/article/2026121311425361011",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-13T02:42:00.000Z"
-    },
-    {
-     "title": "가계부채 비율 80%대 진입…반도체 빼면 아직 87.6%",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094354",
-     "host": "shinailbo.co.kr",
-     "at": "2026-12-13T01:46:00.000Z"
-    },
-    {
-     "title": "가계부채 비율 '80% 목표' 조기 달성…반도체 빼면 88%",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352416?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-13T01:44:00.000Z"
-    },
-    {
-     "title": "GDP 대비 가계부채 비율 10년 만에 최저…정부 목표 4년 앞당겼지만 반...",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/13/WPNI5HMYFNEC5DIPIQ3ZTIH5SY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "host": "chosun.com",
-     "at": "2026-12-13T01:43:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 36,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.36,
-     "unit": "%",
-     "z": -1.7,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "코스피 −5.36%"
     ]
    }
   },
@@ -436,8 +380,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 35,
-    "spike": 1.5,
+    "score": 37,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -474,8 +418,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 1.5,
+    "score": 34,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -513,8 +457,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 1.5,
+    "score": 34,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -552,8 +496,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 1.5,
+    "score": 34,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -591,8 +535,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 1.5,
+    "score": 34,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -629,8 +573,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 1.5,
+    "score": 34,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -667,8 +611,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 1.5,
+    "score": 34,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -708,8 +652,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 1.5,
+    "score": 34,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -747,8 +691,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 1.5,
+    "score": 34,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -785,8 +729,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 1.5,
+    "score": 34,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -823,8 +767,48 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 1.5,
+    "score": 34,
+    "spike": 1.8,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "j0ftp",
+   "title": "[뉴욕증시-주간전망] 산타 랠리 불씨 살리기…소매판매·마이크론 주목",
+   "firstSeen": "2026-12-13T00:02:00.000Z",
+   "lastSeen": "2026-12-13T00:02:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[뉴욕증시-주간전망] 산타 랠리 불씨 살리기…소매판매·마이크론 주목",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449315",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-13T00:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 34,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
