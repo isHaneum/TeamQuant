@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-13T20:15:07.464Z",
+ "updatedAt": "2026-12-13T20:31:05.927Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": -0.2,
+  "war": 0.1,
   "politics": -0.8,
   "rates": -1.3,
-  "trade": 0.1,
+  "trade": 0.3,
   "fx": -0.2,
-  "energy": -0.9,
-  "market": -1.2,
+  "energy": -0.7,
+  "market": -1,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 1,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 3
   },
@@ -147,8 +147,8 @@
    "queries": 3
   },
   "trade": {
-   "rate": 3.3,
-   "saturated": 0,
+   "rate": 3.5,
+   "saturated": 1,
    "queries": 2
   },
   "fx": {
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 0,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 0.8,
+   "rate": 1.1,
    "saturated": 0,
    "queries": 3
   },
@@ -183,6 +183,64 @@
   }
  },
  "issues": [
+  {
+   "id": "776ima",
+   "title": "[마이애미 G20 D-1] 트럼프·시진핑 올 4번째 대면…젠슨 황 발 갈등 재...",
+   "firstSeen": "2026-12-13T05:56:00.000Z",
+   "lastSeen": "2026-12-13T20:19:00.000Z",
+   "count": 17,
+   "sources": 14,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "시진핑, G20 참석차 美마이애미 도착…트럼프와 15일 만찬 주목",
+     "link": "https://www.joongang.co.kr/article/25487212",
+     "host": "joongang.co.kr",
+     "at": "2026-12-13T20:19:00.000Z"
+    },
+    {
+     "title": "시진핑, G20 참석차 마이애미 도착…트럼프와 15일 만찬",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236154",
+     "host": "mbn.mk.co.kr",
+     "at": "2026-12-13T20:16:00.000Z"
+    },
+    {
+     "title": "G20서 만찬 트럼프·시진핑, 북 관련 메시지 주고받을까",
+     "link": "https://www.seoul.co.kr/news/international/2026/12/14/20261214006003?wlog_tag3=naver",
+     "host": "seoul.co.kr",
+     "at": "2026-12-13T20:02:00.000Z"
+    },
+    {
+     "title": "시진핑, G20 열리는 美마이애미 도착…올해만 트럼프 4번째 만나",
+     "link": "https://www.nocutnews.co.kr/news/6620977?utm_source=naver&utm_medium=article&utm_campaign=20261214050058",
+     "host": "nocutnews.co.kr",
+     "at": "2026-12-13T20:01:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 39,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
   {
    "id": "ryum7t",
    "title": "한미반도체·NHN KCP 등 18종목 14일 공매도 금지",
@@ -221,64 +279,6 @@
     "why": [
      "큰 사건 단어 '공매도 금지'",
      "코스피 −5.36%"
-    ]
-   }
-  },
-  {
-   "id": "776ima",
-   "title": "[마이애미 G20 D-1] 트럼프·시진핑 올 4번째 대면…젠슨 황 발 갈등 재...",
-   "firstSeen": "2026-12-13T05:56:00.000Z",
-   "lastSeen": "2026-12-13T20:02:00.000Z",
-   "count": 16,
-   "sources": 13,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "G20서 만찬 트럼프·시진핑, 북 관련 메시지 주고받을까",
-     "link": "https://www.seoul.co.kr/news/international/2026/12/14/20261214006003?wlog_tag3=naver",
-     "host": "seoul.co.kr",
-     "at": "2026-12-13T20:02:00.000Z"
-    },
-    {
-     "title": "시진핑, G20 열리는 美마이애미 도착…올해만 트럼프 4번째 만나",
-     "link": "https://www.nocutnews.co.kr/news/6620977?utm_source=naver&utm_medium=article&utm_campaign=20261214050058",
-     "host": "nocutnews.co.kr",
-     "at": "2026-12-13T20:01:00.000Z"
-    },
-    {
-     "title": "시진핑, G20 참석차 마이애미 도착…트럼프와 15일 만찬, 무역 휴전 연장...",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512488",
-     "host": "radiokorea.com",
-     "at": "2026-12-13T19:40:00.000Z"
-    },
-    {
-     "title": "시진핑, G20 참석차 美 마이애미 도착…15일 트럼프와 만찬",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352440?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-13T19:13:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 0.1,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
     ]
    }
   },
@@ -324,6 +324,62 @@
     "label": "참고",
     "score": 28,
     "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
+     "unit": "%",
+     "z": -1.7,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "코스피 −5.36%"
+    ]
+   }
+  },
+  {
+   "id": "zi64rf",
+   "title": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
+   "firstSeen": "2026-12-13T15:56:00.000Z",
+   "lastSeen": "2026-12-13T20:08:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "USTR 대표 \"中 생산능력 확충 방치\"…韓 자동차 이어 반도체 겨냥",
+     "link": "https://view.asiae.co.kr/article/2026121405085702472",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-13T20:08:00.000Z"
+    },
+    {
+     "title": "美무역수장 \"바이든, 반도체 통제실패로 韓기업 中생산 확대 초래\"",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907019",
+     "host": "newsis.com",
+     "at": "2026-12-13T19:04:00.000Z"
+    },
+    {
+     "title": "美무역대표 \"바이든 정부, 중국서 韓기업의 칩생산 확충 방치\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352438?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-13T19:04:00.000Z"
+    },
+    {
+     "title": "미 무역대표 \"바이든 정부, 중국서 한국 기업의 칩생산 확충 방치\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890923&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-13T19:03:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -395,62 +451,6 @@
    }
   },
   {
-   "id": "zi64rf",
-   "title": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
-   "firstSeen": "2026-12-13T15:56:00.000Z",
-   "lastSeen": "2026-12-13T20:08:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "USTR 대표 \"中 생산능력 확충 방치\"…韓 자동차 이어 반도체 겨냥",
-     "link": "https://view.asiae.co.kr/article/2026121405085702472",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-13T20:08:00.000Z"
-    },
-    {
-     "title": "美무역대표 \"바이든 정부, 중국서 韓기업의 칩생산 확충 방치\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352438?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-13T19:04:00.000Z"
-    },
-    {
-     "title": "美무역수장 \"바이든, 반도체 통제실패로 韓기업 中생산 확대 초래\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907019",
-     "host": "newsis.com",
-     "at": "2026-12-13T19:04:00.000Z"
-    },
-    {
-     "title": "미 무역대표 \"바이든 정부, 중국서 한국 기업의 칩생산 확충 방치\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890923&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-13T19:03:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 26,
-    "spike": 0.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.36,
-     "unit": "%",
-     "z": -1.7,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "코스피 −5.36%"
-    ]
-   }
-  },
-  {
    "id": "j0ftp",
    "title": "[뉴욕증시-주간전망] 산타 랠리 불씨 살리기…소매판매·마이크론 주목",
    "firstSeen": "2026-12-13T00:02:00.000Z",
@@ -487,7 +487,7 @@
     "level": "watch",
     "label": "참고",
     "score": 26,
-    "spike": 0,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -533,7 +533,7 @@
     "level": "watch",
     "label": "참고",
     "score": 23,
-    "spike": 0,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -549,325 +549,310 @@
    }
   },
   {
-   "id": "1b2ahj3",
-   "title": "고점 대비 반토막 삼전닉스… 코스피 시총 비중 45% 붕괴",
-   "firstSeen": "2026-12-12T21:05:00.000Z",
-   "lastSeen": "2026-12-13T15:10:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "삼성전자·SK하이닉스 시총 비중 44%대로 추락…7개월 만에 최저",
-     "link": "http://www.kjdaily.com/article.php?aid=1797174431695215276",
-     "host": "kjdaily.com",
-     "at": "2026-12-13T15:10:00.000Z"
-    },
-    {
-     "title": "[이슈체크] 삼전닉스 시총 비중 45% 붕괴…반도체주 반등 언제?",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209710",
-     "host": "tfmedia.co.kr",
-     "at": "2026-12-13T13:38:00.000Z"
-    },
-    {
-     "title": "고점 대비 반토막 삼전닉스… 코스피 시총 비중 45% 붕괴",
-     "link": "https://www.dt.co.kr/article/12100271?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-12-12T23:49:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.36,
-     "unit": "%",
-     "z": -1.7,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "코스피 −5.36%"
-    ]
-   }
-  },
-  {
-   "id": "p80kpj",
-   "title": "강달러에도 원화 나홀로 강세···외국인 떠나도 넘치는 '칩 달러'",
-   "firstSeen": "2026-12-11T08:29:00.000Z",
-   "lastSeen": "2026-12-13T02:10:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "rates",
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[이번주 환율] AI 불안·강달러에 제동 걸린 원화 강세…日·유럽 금리 ...",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148275",
-     "host": "opinionnews.co.kr",
-     "at": "2026-12-13T02:10:00.000Z"
-    },
-    {
-     "title": "반도체에 원화 '나홀로 강세'… 1200원대 환율 전망도 나와",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457044",
-     "host": "newscj.com",
-     "at": "2026-12-13T02:04:00.000Z"
-    },
-    {
-     "title": "강달러에도 원화 나홀로 강세···외국인 떠나도 넘치는 '칩 달러'",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645643",
-     "host": "seoulfn.com",
-     "at": "2026-12-13T01:26:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.36,
-     "unit": "%",
-     "z": -1.7,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "코스피 −5.36%"
-    ]
-   }
-  },
-  {
-   "id": "59nm2w",
-   "title": "‘만스피’는 실종… 글로벌 IB들 내년 코스피 전망 ‘4000∼9000’",
-   "firstSeen": "2026-12-12T20:45:00.000Z",
-   "lastSeen": "2026-12-12T20:45:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "fx",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "‘만스피’는 실종… 글로벌 IB들 내년 코스피 전망 ‘4000∼9000’",
-     "link": "https://www.segye.com/newsView/20261211513771?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-12-12T20:45:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "13zbx6x",
-   "title": "[뉴시스 선정 2026 국제 10대뉴스①] 이란戰 발발…네타냐후 실각까지",
-   "firstSeen": "2026-12-11T04:40:00.000Z",
-   "lastSeen": "2026-12-12T21:00:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[뉴시스 선정 2026 국제 10대뉴스①] 이란戰 발발…네타냐후 실각까지",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905421",
-     "host": "newsis.com",
-     "at": "2026-12-12T21:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1ysklcf",
-   "title": "개미들 속 타는 연말 증시…반등 신호 켜졌다",
-   "firstSeen": "2026-12-12T22:28:00.000Z",
-   "lastSeen": "2026-12-12T22:28:00.000Z",
+   "id": "1v506o0",
+   "title": "트럼프·시진핑, G20서 무역휴전 연장·희토류 논의 전망",
+   "firstSeen": "2026-12-13T05:10:00.000Z",
+   "lastSeen": "2026-12-13T05:10:00.000Z",
    "count": 1,
    "sources": 1,
    "topics": [
     "war",
-    "fx",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프·시진핑, G20서 무역휴전 연장·희토류 논의 전망",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457045",
+     "host": "newscj.com",
+     "at": "2026-12-13T05:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "1qwm9pp",
+   "title": "[미리보는 이데일리 신문]슈퍼엔저 후폭풍···日제품에 설곳 잃는 韓 ...",
+   "firstSeen": "2026-12-13T11:09:00.000Z",
+   "lastSeen": "2026-12-13T11:09:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[미리보는 이데일리 신문]슈퍼엔저 후폭풍···日제품에 설곳 잃는 韓 ...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01866326645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-13T11:09:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "1g30edg",
+   "title": "[농정춘추] 다가오는 '붉은 양'의 해, 생명평화농업 원년이 되길",
+   "firstSeen": "2026-12-13T11:40:00.000Z",
+   "lastSeen": "2026-12-13T11:40:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[농정춘추] 다가오는 '붉은 양'의 해, 생명평화농업 원년이 되길",
+     "link": "http://www.ikpnews.net/news/articleView.html?idxno=72225",
+     "host": "ikpnews.net",
+     "at": "2026-12-13T11:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "1p0s78u",
+   "title": "미중 무역휴전·엔비디아 칩 규제·관세전쟁…G20 정상회의 관전 포인트...",
+   "firstSeen": "2026-12-13T11:55:00.000Z",
+   "lastSeen": "2026-12-13T11:55:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미중 무역휴전·엔비디아 칩 규제·관세전쟁…G20 정상회의 관전 포인트...",
+     "link": "https://biz.heraldcorp.com/article/10967976?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-13T11:55:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "1jk6j58",
+   "title": "[중국증시 주간 포인트] G20 미중 정상 회동, 中 11월 실물경제 지표, 해...",
+   "firstSeen": "2026-12-12T16:42:00.000Z",
+   "lastSeen": "2026-12-13T15:01:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[중국증시 주간 포인트] G20 미중 정상 회동, 中 11월 실물경제 지표, 해...",
+     "link": "https://www.newspim.com/news/view/20261213000154",
+     "host": "newspim.com",
+     "at": "2026-12-13T15:01:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "16sv2sf",
+   "title": "트럼프, 시진핑과 따로 만찬한다…관세 전쟁 갈림길",
+   "firstSeen": "2026-12-13T15:02:00.000Z",
+   "lastSeen": "2026-12-13T15:02:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프, 시진핑과 따로 만찬한다…관세 전쟁 갈림길",
+     "link": "https://www.joongang.co.kr/article/25487161",
+     "host": "joongang.co.kr",
+     "at": "2026-12-13T15:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "4dae8e",
+   "title": "올해 4번째 만나는 美中 정상… 무역 휴전 연장하나",
+   "firstSeen": "2026-12-13T15:49:00.000Z",
+   "lastSeen": "2026-12-13T15:49:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "올해 4번째 만나는 美中 정상… 무역 휴전 연장하나",
+     "link": "https://www.chosun.com/international/us/2026/12/14/YP6UJMRQQBDETCGZYZARRBMNUU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-13T15:49:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "lkef51",
+   "title": "“세계주의 시대 끝났다” 다자협력 G20 흔드는 美",
+   "firstSeen": "2026-12-13T19:34:00.000Z",
+   "lastSeen": "2026-12-13T19:34:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "trade",
     "energy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "개미들 속 타는 연말 증시…반등 신호 켜졌다",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130001&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-12T22:28:00.000Z"
+     "title": "“세계주의 시대 끝났다” 다자협력 G20 흔드는 美",
+     "link": "https://www.donga.com/news/Inter/article/all/20261214/135192614/2",
+     "host": "donga.com",
+     "at": "2026-12-13T19:34:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "glwwa9",
-   "title": "장기공급 줄선 고객사들…항공엔진 합금부족에 수주대박 카펜터",
-   "firstSeen": "2026-12-12T23:00:00.000Z",
-   "lastSeen": "2026-12-12T23:00:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "장기공급 줄선 고객사들…항공엔진 합금부족에 수주대박 카펜터",
-     "link": "https://www.mt.co.kr/stock/2026/12/14/2026121302271456267",
-     "host": "mt.co.kr",
-     "at": "2026-12-12T23:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "eljdjf",
-   "title": "19년 만에 떠난 네타냐후, 이란전쟁 달라질까…\"위험선호 전환점\"",
-   "firstSeen": "2026-12-12T23:08:00.000Z",
-   "lastSeen": "2026-12-12T23:08:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "19년 만에 떠난 네타냐후, 이란전쟁 달라질까…\"위험선호 전환점\"",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449310",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-12T23:08:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
-     "unit": "%",
-     "z": -2.1,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1khve2h",
-   "title": "5000선 턱걸이한 코스피…美 물가·반도체 실적에 촉각[주간증시전망]",
-   "firstSeen": "2026-12-12T21:19:00.000Z",
-   "lastSeen": "2026-12-12T23:56:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "5000선 턱걸이한 코스피…美 물가·반도체 실적에 촉각[주간증시전망]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01184086645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-12T23:56:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
+    "score": 22,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
