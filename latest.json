@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-13T11:13:31.693Z",
+ "updatedAt": "2026-12-13T11:28:52.701Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,30 +119,30 @@
   }
  ],
  "spikes": {
-  "war": -0.4,
-  "politics": -0.9,
-  "rates": -1.2,
+  "war": -0.5,
+  "politics": -1.1,
+  "rates": -1,
   "trade": -0.2,
   "fx": -0.2,
   "energy": -0.5,
-  "market": -0.6,
+  "market": -0.5,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 0.8,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.6,
+   "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 0.8,
+   "rate": 1.1,
    "saturated": 0,
    "queries": 3
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 1.7,
+   "rate": 1.8,
    "saturated": 0,
    "queries": 3
   },
@@ -286,15 +286,21 @@
    "id": "1a94xuo",
    "title": "[증시전망대] 오라클·마이크론 실적이 분수령…AI 투자·메모리 업황 시...",
    "firstSeen": "2026-12-11T23:12:00.000Z",
-   "lastSeen": "2026-12-13T08:00:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "lastSeen": "2026-12-13T11:14:00.000Z",
+   "count": 6,
+   "sources": 6,
    "topics": [
     "energy",
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "'삼전닉스' 시총 절반 아래로 뚝‥오라클·마이크론 호재 되나?",
+     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000221_37004.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-13T11:14:00.000Z"
+    },
     {
      "title": "[주간 증시 전망대] 불확실성 여전한 코스피…오라클·마이크론 실적 촉...",
      "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733287",
@@ -312,18 +318,12 @@
      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734476",
      "host": "ebn.co.kr",
      "at": "2026-12-13T06:16:00.000Z"
-    },
-    {
-     "title": "[주간 증시 전망] AI 투자 불안에 흔들린 증시…마이크론·오라클 실적 ...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906455",
-     "host": "newsworks.co.kr",
-     "at": "2026-12-13T05:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
+    "score": 33,
     "spike": 0,
     "news": false,
     "reaction": {
@@ -336,6 +336,62 @@
     },
     "why": [
      "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "1fuglog",
+   "title": "\"앨리스 별명은 '보스 황'…메가스피드 퇴사후에도 '막후 지휘'\"",
+   "firstSeen": "2026-12-13T09:58:00.000Z",
+   "lastSeen": "2026-12-13T11:26:00.000Z",
+   "count": 8,
+   "sources": 8,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"앨리스 황, 퇴사하고도 메가스피드 지휘…별명은 '황 사장'\"",
+     "link": "https://www.news1.kr/world/usa-canada/6385241",
+     "host": "news1.kr",
+     "at": "2026-12-13T11:26:00.000Z"
+    },
+    {
+     "title": "“앨리스황 별명은 ‘보스 황’, 퇴사 후 中서 엔비디아 칩 사업 관여”",
+     "link": "https://www.joongang.co.kr/article/25487112",
+     "host": "joongang.co.kr",
+     "at": "2026-12-13T11:05:00.000Z"
+    },
+    {
+     "title": "앨리스황 메가스피드 퇴사 후에도 막후 조정…‘보스 황’으로 통해",
+     "link": "https://www.dt.co.kr/article/12100403?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-13T11:02:00.000Z"
+    },
+    {
+     "title": "앨리스 황, 퇴사 뒤에도 '보스 황'…상하이서 메가스피드 지휘",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889093",
+     "host": "gokorea.kr",
+     "at": "2026-12-13T10:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
+     "unit": "%",
+     "z": -1.7,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "코스피 −5.36%"
     ]
    }
   },
@@ -397,73 +453,23 @@
    }
   },
   {
-   "id": "1fuglog",
-   "title": "\"앨리스 별명은 '보스 황'…메가스피드 퇴사후에도 '막후 지휘'\"",
-   "firstSeen": "2026-12-13T09:58:00.000Z",
-   "lastSeen": "2026-12-13T11:05:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "“앨리스황 별명은 ‘보스 황’, 퇴사 후 中서 엔비디아 칩 사업 관여”",
-     "link": "https://www.joongang.co.kr/article/25487112",
-     "host": "joongang.co.kr",
-     "at": "2026-12-13T11:05:00.000Z"
-    },
-    {
-     "title": "앨리스황 메가스피드 퇴사 후에도 막후 조정…‘보스 황’으로 통해",
-     "link": "https://www.dt.co.kr/article/12100403?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-12-13T11:02:00.000Z"
-    },
-    {
-     "title": "앨리스 황, 퇴사 뒤에도 '보스 황'…상하이서 메가스피드 지휘",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889093",
-     "host": "gokorea.kr",
-     "at": "2026-12-13T10:56:00.000Z"
-    },
-    {
-     "title": "\"앨리스 황, 메가스피드 사임 후에도 中서 사업 지휘\"",
-     "link": "https://www.ajunews.com/view/20261213191321342",
-     "host": "ajunews.com",
-     "at": "2026-12-13T10:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.36,
-     "unit": "%",
-     "z": -1.7,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "코스피 −5.36%"
-    ]
-   }
-  },
-  {
    "id": "1l9l5pp",
    "title": "가계부채 비율 '80% 목표' 조기 달성…반도체 빼면 88%",
    "firstSeen": "2026-12-12T20:50:00.000Z",
-   "lastSeen": "2026-12-13T08:47:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "lastSeen": "2026-12-13T11:22:00.000Z",
+   "count": 6,
+   "sources": 6,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "GDP 대비 가계부채 80.4%…10년3개월 만에 최저, 목표 4년 앞당겨",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889096",
+     "host": "gokorea.kr",
+     "at": "2026-12-13T11:22:00.000Z"
+    },
     {
      "title": "가계부채 비율 80% 조기 달성…반도체 호황 없었다면 87.6%",
      "link": "https://www.sedaily.com/article/20126089?ref=naver",
@@ -481,18 +487,12 @@
      "link": "https://view.asiae.co.kr/article/2026121311425361011",
      "host": "view.asiae.co.kr",
      "at": "2026-12-13T02:42:00.000Z"
-    },
-    {
-     "title": "가계부채 비율 80%대 진입…반도체 빼면 아직 87.6%",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094354",
-     "host": "shinailbo.co.kr",
-     "at": "2026-12-13T01:46:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 26,
+    "score": 27,
     "spike": 0,
     "news": false,
     "reaction": {
@@ -509,54 +509,58 @@
    }
   },
   {
-   "id": "1x92w5a",
-   "title": "또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나",
-   "firstSeen": "2026-12-12T21:00:00.000Z",
-   "lastSeen": "2026-12-13T01:30:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "1b2ahj3",
+   "title": "고점 대비 반토막 삼전닉스… 코스피 시총 비중 45% 붕괴",
+   "firstSeen": "2026-12-12T21:05:00.000Z",
+   "lastSeen": "2026-12-13T11:23:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
-    "war",
-    "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "美기술주 반등…코스피도 반등하나",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367452",
-     "host": "smedaily.co.kr",
-     "at": "2026-12-13T01:30:00.000Z"
+     "title": "삼전닉스, 코스피 시총 7개월 만에 최저…이번주 저가매수 신호?",
+     "link": "https://www.hankyung.com/article/2026121368947",
+     "host": "hankyung.com",
+     "at": "2026-12-13T11:23:00.000Z"
     },
     {
-     "title": "5000선 턱걸이 코스피…美 반도체 반등에 되살아날까",
-     "link": "https://www.kbmaeil.com/article/20261213500012",
-     "host": "kbmaeil.com",
-     "at": "2026-12-12T21:14:00.000Z"
+     "title": "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/13/CN7F3K7OU5EXHPBFNV2RDYYVRM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-13T07:46:00.000Z"
     },
     {
-     "title": "또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나",
-     "link": "https://www.yna.co.kr/view/AKR20261212029000008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-12T21:00:00.000Z"
+     "title": "삼성전자·SK하이닉스 시총 비중 45% 붕괴...7개월 만에 최저",
+     "link": "https://www.m-economynews.com/news/article.html?no=74353",
+     "host": "m-economynews.com",
+     "at": "2026-12-13T05:20:00.000Z"
+    },
+    {
+     "title": "고점 대비 반토막 삼전닉스… 코스피 시총 비중 45% 붕괴",
+     "link": "https://www.dt.co.kr/article/12100271?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-12T23:49:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 26,
+    "score": 23,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -5.75,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -5.36,
      "unit": "%",
-     "z": -2.1,
+     "z": -1.7,
      "date": "2026-12-11"
     },
     "why": [
-     "유가(WTI) −5.75%(평소의 2.1배)"
+     "코스피 −5.36%"
     ]
    }
   },
@@ -719,6 +723,52 @@
    }
   },
   {
+   "id": "1x92w5a",
+   "title": "또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나",
+   "firstSeen": "2026-12-12T21:00:00.000Z",
+   "lastSeen": "2026-12-13T01:30:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美기술주 반등…코스피도 반등하나",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367452",
+     "host": "smedaily.co.kr",
+     "at": "2026-12-13T01:30:00.000Z"
+    },
+    {
+     "title": "또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나",
+     "link": "https://www.yna.co.kr/view/AKR20261212029000008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-12T21:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 23,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -5.75,
+     "unit": "%",
+     "z": -2.1,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "유가(WTI) −5.75%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
    "id": "j0ftp",
    "title": "[뉴욕증시-주간전망] 산타 랠리 불씨 살리기…소매판매·마이크론 주목",
    "firstSeen": "2026-12-13T00:02:00.000Z",
@@ -839,56 +889,6 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97425",
      "host": "thefairnews.co.kr",
      "at": "2026-12-12T15:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -5.36,
-     "unit": "%",
-     "z": -1.7,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "코스피 −5.36%"
-    ]
-   }
-  },
-  {
-   "id": "1b2ahj3",
-   "title": "고점 대비 반토막 삼전닉스… 코스피 시총 비중 45% 붕괴",
-   "firstSeen": "2026-12-12T21:05:00.000Z",
-   "lastSeen": "2026-12-13T07:46:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저",
-     "link": "https://biz.chosun.com/stock/stock_general/2026/12/13/CN7F3K7OU5EXHPBFNV2RDYYVRM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-13T07:46:00.000Z"
-    },
-    {
-     "title": "삼성전자·SK하이닉스 시총 비중 45% 붕괴...7개월 만에 최저",
-     "link": "https://www.m-economynews.com/news/article.html?no=74353",
-     "host": "m-economynews.com",
-     "at": "2026-12-13T05:20:00.000Z"
-    },
-    {
-     "title": "고점 대비 반토막 삼전닉스… 코스피 시총 비중 45% 붕괴",
-     "link": "https://www.dt.co.kr/article/12100271?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-12-12T23:49:00.000Z"
     }
    ],
    "assess": {
