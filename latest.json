@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-13T23:13:48.331Z",
+ "updatedAt": "2026-12-13T23:28:19.222Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-13",
-   "last": 77.19999694824219,
-   "change": 0,
+   "last": 77.25,
+   "change": 0.06,
    "z": 0,
    "sd": 2.772319740201097,
    "source": "Yahoo"
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-13",
-   "last": 3743.699951171875,
-   "change": 0,
-   "z": 0,
+   "last": 3752.89990234375,
+   "change": 0.25,
+   "z": 0.2,
    "sd": 1.5947917896577128,
    "source": "Yahoo"
   },
@@ -121,13 +121,13 @@
   }
  ],
  "spikes": {
-  "war": 4.6,
-  "politics": 2.3,
-  "rates": 0.8,
+  "war": 4.5,
+  "politics": 3.1,
+  "rates": 0.9,
   "trade": 1.4,
   "fx": -0.2,
-  "energy": 1.9,
-  "market": 1.3,
+  "energy": 2.2,
+  "market": 1.2,
   "credit": 0.1,
   "disaster": 0,
   "policy": -0.2
@@ -139,12 +139,12 @@
    "queries": 3
   },
   "politics": {
-   "rate": 4.7,
-   "saturated": 0,
+   "rate": 5.7,
+   "saturated": 2,
    "queries": 3
   },
   "rates": {
-   "rate": 3.9,
+   "rate": 4,
    "saturated": 1,
    "queries": 3
   },
@@ -159,13 +159,13 @@
    "queries": 1
   },
   "energy": {
-   "rate": 5,
+   "rate": 5.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 4.6,
-   "saturated": 2,
+   "rate": 4.4,
+   "saturated": 1,
    "queries": 3
   },
   "credit": {
@@ -186,12 +186,72 @@
  },
  "issues": [
   {
-   "id": "2vx9f1",
-   "title": "\"美트럼프, 내주 이스라엘 총리와 첫 회담…핵심 의제는 이란戰\"",
-   "firstSeen": "2026-12-13T20:44:00.000Z",
-   "lastSeen": "2026-12-13T22:36:00.000Z",
+   "id": "pbb7ge",
+   "title": "李 지지율 33.2% '최저 경신'.. 曺 탄핵소추 직후 조사선 첫 20%대",
+   "firstSeen": "2026-12-13T23:00:00.000Z",
+   "lastSeen": "2026-12-13T23:10:00.000Z",
    "count": 4,
    "sources": 4,
+   "topics": [
+    "politics"
+   ],
+   "critical": [
+    "politics"
+   ],
+   "links": [
+    {
+     "title": "李대통령 지지율 '취임후 최저' 33.2%…일간 마지막날 20%대로 추락 [리...",
+     "link": "https://www.jasm.co.kr/news/view/328136/?sc=Naver",
+     "host": "jasm.co.kr",
+     "at": "2026-12-13T23:10:00.000Z"
+    },
+    {
+     "title": "[속보] 李대통령 지지율 취임 후 최저 33.2%[리얼미터]",
+     "link": "https://biz.heraldcorp.com/article/10968114?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-13T23:04:00.000Z"
+    },
+    {
+     "title": "[속보] 李대통령 지지율 33.2% ‘취임 후 최저’…조희대 탄핵소추 익일...",
+     "link": "https://www.mk.co.kr/article/12233259",
+     "host": "mk.co.kr",
+     "at": "2026-12-13T23:02:00.000Z"
+    },
+    {
+     "title": "李 지지율 33.2% '최저 경신'.. 曺 탄핵소추 직후 조사선 첫 20%대",
+     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68610?feed=na",
+     "host": "jibs.co.kr",
+     "at": "2026-12-13T23:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 62,
+    "spike": 3.1,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.28,
+     "unit": "%",
+     "z": 0.2,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "큰 사건 단어 '탄핵소추'",
+     "기사 급증",
+     "S&P500 +0.28%"
+    ]
+   }
+  },
+  {
+   "id": "2vx9f1",
+   "title": "트럼프, 내주 아이젠코트 이스라엘 총리와 첫 회동…이란 공습 재개 논...",
+   "firstSeen": "2026-12-13T20:44:00.000Z",
+   "lastSeen": "2026-12-13T22:36:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
     "war",
     "politics"
@@ -207,7 +267,7 @@
      "at": "2026-12-13T22:36:00.000Z"
     },
     {
-     "title": "트럼프, 아이젠코트 이스라엘 새 총리와 다음 주 첫 회동…대이란 공세...",
+     "title": "트럼프, 대이란 공세 분수령…아이젠코트와 다음 주 첫 회동",
      "link": "https://www.hani.co.kr/arti/international/international_general/1291839.html",
      "host": "hani.co.kr",
      "at": "2026-12-13T21:56:00.000Z"
@@ -217,19 +277,13 @@
      "link": "https://www.newspim.com/news/view/20261214000019",
      "host": "newspim.com",
      "at": "2026-12-13T21:34:00.000Z"
-    },
-    {
-     "title": "\"美트럼프, 내주 이스라엘 총리와 첫 회담…핵심 의제는 이란戰\"",
-     "link": "https://view.asiae.co.kr/article/2026121406263044226",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-13T21:26:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 62,
-    "spike": 4.6,
+    "score": 59,
+    "spike": 4.5,
     "news": true,
     "reaction": {
      "symbol": "^VIX",
@@ -247,71 +301,12 @@
    }
   },
   {
-   "id": "1g03tgi",
-   "title": "李대통령 지지율 2.1%p 내린 33.2%…취임 후 최저[아경-리얼미터 여론조...",
-   "firstSeen": "2026-12-13T21:00:00.000Z",
-   "lastSeen": "2026-12-13T23:10:00.000Z",
-   "count": 8,
-   "sources": 8,
-   "topics": [
-    "politics"
-   ],
-   "critical": [
-    "politics"
-   ],
-   "links": [
-    {
-     "title": "李대통령 지지율 '취임후 최저' 33.2%…일간 마지막날 20%대로 추락 [리...",
-     "link": "https://www.jasm.co.kr/news/view/328136/?sc=Naver",
-     "host": "jasm.co.kr",
-     "at": "2026-12-13T23:10:00.000Z"
-    },
-    {
-     "title": "李대통령 지지율 33.2%·취임 후 최저…민주 31.5%·국힘 45.0%[리얼미터...",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449359",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-13T23:08:00.000Z"
-    },
-    {
-     "title": "이재명 대통령 지지율, 취임 후 첫 20%대 추락...리얼미터 일간 29.6%",
-     "link": "https://www.insight.co.kr/news/585973",
-     "host": "insight.co.kr",
-     "at": "2026-12-13T23:04:00.000Z"
-    },
-    {
-     "title": "李대통령 지지율 33.2% 또 최저…국힘 45%·민주 31.5% 격차 확대",
-     "link": "https://www.mt.co.kr/politics/2026/12/14/2026121408014418245",
-     "host": "mt.co.kr",
-     "at": "2026-12-13T23:03:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 61,
-    "spike": 2.3,
-    "news": true,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.28,
-     "unit": "%",
-     "z": 0.2,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "큰 사건 단어",
-     "S&P500 +0.28%"
-    ]
-   }
-  },
-  {
    "id": "ssjrdv",
    "title": "시진핑 마이애미 도착 … 트럼프와 15일 회동, 미중 무역휴전 연장 주목",
    "firstSeen": "2026-12-12T15:12:00.000Z",
-   "lastSeen": "2026-12-13T23:12:00.000Z",
-   "count": 8,
-   "sources": 8,
+   "lastSeen": "2026-12-13T23:16:00.000Z",
+   "count": 10,
+   "sources": 10,
    "topics": [
     "war",
     "politics",
@@ -320,35 +315,35 @@
    "critical": [],
    "links": [
     {
+     "title": "시진핑, G20 참석차 美 마이애미 도착…트럼프와 올해 4번째 회동",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092968",
+     "host": "jnilbo.com",
+     "at": "2026-12-13T23:16:00.000Z"
+    },
+    {
      "title": "시진핑, G20 참석차 방미⋯美·中 무역 휴전 연장 기로",
      "link": "http://www.inews24.com/view/2036829",
      "host": "inews24.com",
      "at": "2026-12-13T23:12:00.000Z"
     },
     {
+     "title": "트럼프 \"시진핑 모시게 돼 영광\"...한미 정상회담 성사될까?",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612140807189196",
+     "host": "ytn.co.kr",
+     "at": "2026-12-13T23:07:00.000Z"
+    },
+    {
      "title": "마이애미 도착한 시진핑…관세 휴전에도 '반도체 전쟁'은 계속?",
      "link": "https://www.mt.co.kr/world/2026/12/14/2026121407470327910",
      "host": "mt.co.kr",
      "at": "2026-12-13T23:05:00.000Z"
-    },
-    {
-     "title": "시진핑, G20 참석차 美 마이애미 도착, 무역휴전 연장 촉각",
-     "link": "https://www.newspim.com/news/view/20261214000038",
-     "host": "newspim.com",
-     "at": "2026-12-13T22:40:00.000Z"
-    },
-    {
-     "title": "[동북아 정세 브리핑] 시진핑 마이애미 도착·15일 트럼프와 정상회담·...",
-     "link": "http://kor.theasian.asia/archives/425523",
-     "host": "kor.theasian.asia",
-     "at": "2026-12-13T22:14:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 43,
-    "spike": 4.6,
+    "score": 45,
+    "spike": 4.5,
     "news": true,
     "reaction": {
      "symbol": "^VIX",
@@ -360,107 +355,6 @@
     },
     "why": [
      "기사 급증",
-     "공포지수(VIX) −11.36%"
-    ]
-   }
-  },
-  {
-   "id": "8ldjzl",
-   "title": "코스피, 美 반도체주 반등에 '5천피' 회복 기대…이란 전쟁 변수 여전",
-   "firstSeen": "2026-12-13T22:06:00.000Z",
-   "lastSeen": "2026-12-13T22:46:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[오늘의 증시]美 반도체주 반등에 코스피도 '숨통'…상승 출발 전망",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907070",
-     "host": "newsis.com",
-     "at": "2026-12-13T22:46:00.000Z"
-    },
-    {
-     "title": "코스피, 美 반도체주 반등에 '5천피' 회복 기대…이란 전쟁 변수 여전",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789498",
-     "host": "slist.kr",
-     "at": "2026-12-13T22:06:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 31,
-    "spike": 4.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -11.36,
-     "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "기사 급증",
-     "공포지수(VIX) −11.36%"
-    ]
-   }
-  },
-  {
-   "id": "j0ftp",
-   "title": "[뉴욕증시-주간전망] 산타 랠리 불씨 살리기…소매판매·마이크론 주목",
-   "firstSeen": "2026-12-13T00:02:00.000Z",
-   "lastSeen": "2026-12-13T22:53:00.000Z",
-   "count": 14,
-   "sources": 13,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "G20, 美·中 정상회담…오라클 실적·미국 PPI·소매판매 [주간경제일정...",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352470?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-13T22:53:00.000Z"
-    },
-    {
-     "title": "[글로벌 마켓시황] 이번 주 G20 정상회의…오라클·마이크론 실적 발표...",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890882&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-13T22:39:00.000Z"
-    },
-    {
-     "title": "[월가프리뷰]오라클·마이크론 실적에 AI 투심 회복 달렸다",
-     "link": "https://www.news1.kr/world/usa-canada/6385292",
-     "host": "news1.kr",
-     "at": "2026-12-13T22:00:00.000Z"
-    },
-    {
-     "title": "긴축 여진·마이크론 실적, 연말 '산타랠리' 시험대? [증시전략]",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352457?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-13T22:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 1.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -11.36,
-     "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-11"
-    },
-    "why": [
      "공포지수(VIX) −11.36%"
     ]
    }
@@ -504,11 +398,11 @@
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 2.3,
-    "news": false,
+    "level": "caution",
+    "label": "주의",
+    "score": 37,
+    "spike": 3.1,
+    "news": true,
     "reaction": {
      "symbol": "^TNX",
      "label": "미국 10년 금리",
@@ -518,7 +412,328 @@
      "date": "2026-12-11"
     },
     "why": [
+     "기사 급증",
      "미국 10년 금리 −0.05%p"
+    ]
+   }
+  },
+  {
+   "id": "18xo7aj",
+   "title": "李대통령 지지율 33.2% 또 최저…국힘 45%·민주 31.5% 격차 확대",
+   "firstSeen": "2026-12-13T23:03:00.000Z",
+   "lastSeen": "2026-12-13T23:26:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[민심풍향계] 李대통령 지지율 33.2%...전주대비 2.1% ↓",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893484",
+     "host": "hansbiz.co.kr",
+     "at": "2026-12-13T23:26:00.000Z"
+    },
+    {
+     "title": "李 지지율 33.2%…취임 후 최저, 국힘은 현 정부 들어 최고 [리얼미터]",
+     "link": "https://biz.chosun.com/policy/politics/president_office/2026/12/14/CENQC74KSNCHJO3V52YQQQERKU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-13T23:22:00.000Z"
+    },
+    {
+     "title": "李대통령 지지율 33.2%·취임 후 최저…민주 31.5%·국힘 45.0%[리얼미터...",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449359",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-13T23:08:00.000Z"
+    },
+    {
+     "title": "李대통령 지지율 33.2% 또 최저…국힘 45%·민주 31.5% 격차 확대",
+     "link": "https://www.mt.co.kr/politics/2026/12/14/2026121408014418245",
+     "host": "mt.co.kr",
+     "at": "2026-12-13T23:03:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 37,
+    "spike": 3.1,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.28,
+     "unit": "%",
+     "z": 0.2,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "기사 급증",
+     "S&P500 +0.28%"
+    ]
+   }
+  },
+  {
+   "id": "qhnzr6",
+   "title": "이상한 대법원장과 더 이상한 탄핵, 조희대가 영웅이 될 수 없는 이유: ...",
+   "firstSeen": "2026-12-13T01:06:00.000Z",
+   "lastSeen": "2026-12-13T23:02:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[리얼미터] 李대통령 지지율, 조희대 탄핵 다음날 20%대 폭락",
+     "link": "https://www.viewsnnews.com/article?q=240343",
+     "host": "viewsnnews.com",
+     "at": "2026-12-13T23:02:00.000Z"
+    },
+    {
+     "title": "[속보] 조희대 탄핵 다음날 李 일간 29.6%까지 급락…주간지지율 33.2% 최...",
+     "link": "https://www.dt.co.kr/article/12100414?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-13T22:50:00.000Z"
+    },
+    {
+     "title": "이상한 대법원장과 더 이상한 탄핵, 조희대가 영웅이 될 수 없는 이유: ...",
+     "link": "https://slownews.kr/171043",
+     "host": "slownews.kr",
+     "at": "2026-12-13T22:24:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 34,
+    "spike": 3.1,
+    "news": true,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -11.36,
+     "unit": "%",
+     "z": -0.8,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "기사 급증",
+     "공포지수(VIX) −11.36%"
+    ]
+   }
+  },
+  {
+   "id": "1g03tgi",
+   "title": "이재명 대통령 지지율, 취임 후 첫 20%대 추락...리얼미터 일간 29.6%",
+   "firstSeen": "2026-12-13T21:00:00.000Z",
+   "lastSeen": "2026-12-13T23:25:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "李대통령 지지율 33.2%로 최저…탄핵안 가결 이튿날 일간 29.6% [리얼미터...",
+     "link": "https://www.newspim.com/news/view/20261214000082",
+     "host": "newspim.com",
+     "at": "2026-12-13T23:25:00.000Z"
+    },
+    {
+     "title": "이 대통령 지지율 33.2% 취임 후 최저…탄핵안 가결 전후 일간 집계 29.6...",
+     "link": "https://weekly.khan.co.kr/article/202612140817011",
+     "host": "weekly.khan.co.kr",
+     "at": "2026-12-13T23:18:00.000Z"
+    },
+    {
+     "title": "이재명 대통령 지지율, 취임 후 첫 20%대 추락...리얼미터 일간 29.6%",
+     "link": "https://www.insight.co.kr/news/585973",
+     "host": "insight.co.kr",
+     "at": "2026-12-13T23:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 34,
+    "spike": 3.1,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.28,
+     "unit": "%",
+     "z": 0.2,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "기사 급증",
+     "S&P500 +0.28%"
+    ]
+   }
+  },
+  {
+   "id": "1gkgyg",
+   "title": "李지지율 33.2% 취임 후 최저…曺탄핵 다음날 일간서 첫 20%대 급락[리얼...",
+   "firstSeen": "2026-12-13T22:50:00.000Z",
+   "lastSeen": "2026-12-13T23:21:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "politics",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "李대통령 지지율 33.2%…曺탄핵 다음날, 일간 기준 29.6%",
+     "link": "https://www.hankyung.com/article/2026121473117",
+     "host": "hankyung.com",
+     "at": "2026-12-13T23:21:00.000Z"
+    },
+    {
+     "title": "李지지율 33.2% 취임 후 최저…曺탄핵 다음날 일간서 첫 20%대 급락[리얼...",
+     "link": "https://www.news1.kr/politics/assembly/6385303",
+     "host": "news1.kr",
+     "at": "2026-12-13T23:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 3.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -11.36,
+     "unit": "%",
+     "z": -0.8,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "기사 급증",
+     "공포지수(VIX) −11.36%"
+    ]
+   }
+  },
+  {
+   "id": "j0ftp",
+   "title": "[뉴욕증시-주간전망] 산타 랠리 불씨 살리기…소매판매·마이크론 주목",
+   "firstSeen": "2026-12-13T00:02:00.000Z",
+   "lastSeen": "2026-12-13T23:22:00.000Z",
+   "count": 12,
+   "sources": 12,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[굿모닝 美 증시] AI 투자 회의론에 흔들린 뉴욕증시…오라클 실적이 반...",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005218",
+     "host": "asiatoday.co.kr",
+     "at": "2026-12-13T23:22:00.000Z"
+    },
+    {
+     "title": "[글로벌 마켓시황] 이번 주 G20 정상회의…오라클·마이크론 실적 발표...",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890882&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-13T22:39:00.000Z"
+    },
+    {
+     "title": "긴축 여진·마이크론 실적, 연말 '산타랠리' 시험대? [증시전략]",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352457?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-13T22:00:00.000Z"
+    },
+    {
+     "title": "[뉴욕 주간전망] 마이크론 실적 주목...소매판매 등 경제지표도 관건",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148283",
+     "host": "opinionnews.co.kr",
+     "at": "2026-12-13T21:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -11.36,
+     "unit": "%",
+     "z": -0.8,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "공포지수(VIX) −11.36%"
+    ]
+   }
+  },
+  {
+   "id": "1oi94y1",
+   "title": "1230원 vs 1460원…내년 원·달러 환율 '뜻밖의 변수' [빈난새의 빈틈없...",
+   "firstSeen": "2026-12-13T00:50:00.000Z",
+   "lastSeen": "2026-12-13T23:08:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "fx",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "유가 6% 급락에 강달러 '주춤'…환율 1320원선 시험대[외환브리핑]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01315286645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-13T23:08:00.000Z"
+    },
+    {
+     "title": "원·달러 환율, 1325.0원…달러, 국제유가 급락 속 약세",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=581706&class=18&grp=",
+     "host": "joseilbo.com",
+     "at": "2026-12-13T22:58:00.000Z"
+    },
+    {
+     "title": "iM증권 \"유가 급락, 달러 강세 제동 걸 변수…환율 1310~1340원 전망\"",
+     "link": "https://www.etoday.co.kr/news/view/2660230",
+     "host": "etoday.co.kr",
+     "at": "2026-12-13T22:16:00.000Z"
+    },
+    {
+     "title": "1230원 vs 1460원…내년 원·달러 환율 '뜻밖의 변수' [빈난새의 빈틈없...",
+     "link": "https://www.hankyung.com/article/202612136254i",
+     "host": "hankyung.com",
+     "at": "2026-12-13T00:50:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 2.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -11.36,
+     "unit": "%",
+     "z": -0.8,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "공포지수(VIX) −11.36%"
     ]
    }
   },
@@ -552,7 +767,7 @@
     "level": "watch",
     "label": "참고",
     "score": 29,
-    "spike": 4.6,
+    "spike": 4.5,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -593,7 +808,7 @@
     "level": "watch",
     "label": "참고",
     "score": 28,
-    "spike": 4.6,
+    "spike": 4.5,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -606,6 +821,46 @@
     "why": [
      "기사 급증",
      "공포지수(VIX) −11.36%"
+    ]
+   }
+  },
+  {
+   "id": "egoqyw",
+   "title": "트럼프 \"연준이 우리 경제 망치는 모든 일을 하고 있다\"",
+   "firstSeen": "2026-12-13T14:28:00.000Z",
+   "lastSeen": "2026-12-13T14:28:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프 \"연준이 우리 경제 망치는 모든 일을 하고 있다\"",
+     "link": "https://www.econotelling.com/news/articleView.html?idxno=21890",
+     "host": "econotelling.com",
+     "at": "2026-12-13T14:28:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 3.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": -4.6,
+     "unit": "bp",
+     "z": -0.8,
+     "date": "2026-12-11"
+    },
+    "why": [
+     "기사 급증",
+     "미국 10년 금리 −0.05%p"
     ]
    }
   },
@@ -636,7 +891,7 @@
     "level": "watch",
     "label": "참고",
     "score": 28,
-    "spike": 4.6,
+    "spike": 4.5,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -653,248 +908,95 @@
    }
   },
   {
-   "id": "1nz1md",
-   "title": "[사설] 석유 최고가격제, 재정 부담·시장 왜곡 부작용 살펴야",
-   "firstSeen": "2026-12-13T20:16:00.000Z",
-   "lastSeen": "2026-12-13T20:16:00.000Z",
+   "id": "18clzgt",
+   "title": "'셧다운' 급한불 껐지만… 美 부채한도 불씨 남았다",
+   "firstSeen": "2026-12-13T18:37:00.000Z",
+   "lastSeen": "2026-12-13T18:37:00.000Z",
    "count": 1,
    "sources": 1,
    "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[사설] 석유 최고가격제, 재정 부담·시장 왜곡 부작용 살펴야",
-     "link": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/14/20261214027003?wlog_tag3=naver",
-     "host": "seoul.co.kr",
-     "at": "2026-12-13T20:16:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 4.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -11.36,
-     "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "기사 급증",
-     "공포지수(VIX) −11.36%"
-    ]
-   }
-  },
-  {
-   "id": "1mbgqy5",
-   "title": "세계 짓누른 이란전쟁…트럼프는 대가로 의회 잃었다[뉴스1 선정 국제 ...",
-   "firstSeen": "2026-12-13T21:00:00.000Z",
-   "lastSeen": "2026-12-13T21:00:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
     "politics"
    ],
    "critical": [],
    "links": [
     {
-     "title": "세계 짓누른 이란전쟁…트럼프는 대가로 의회 잃었다[뉴스1 선정 국제 ...",
-     "link": "https://www.news1.kr/world/general-world/6382744",
-     "host": "news1.kr",
-     "at": "2026-12-13T21:00:00.000Z"
+     "title": "'셧다운' 급한불 껐지만… 美 부채한도 불씨 남았다",
+     "link": "https://www.mt.co.kr/world/2026/12/14/2026121319444286838",
+     "host": "mt.co.kr",
+     "at": "2026-12-13T18:37:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 28,
-    "spike": 4.6,
+    "spike": 3.1,
     "news": false,
     "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -11.36,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.28,
      "unit": "%",
-     "z": -0.8,
+     "z": 0.2,
      "date": "2026-12-11"
     },
     "why": [
      "기사 급증",
-     "공포지수(VIX) −11.36%"
-    ]
-   }
-  },
-  {
-   "id": "1pf3ze8",
-   "title": "[2026 결산-국제] 관세, 전쟁, 선거 패배까지…올해 뉴스메이커는 '트럼...",
-   "firstSeen": "2026-12-13T21:00:00.000Z",
-   "lastSeen": "2026-12-13T21:00:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[2026 결산-국제] 관세, 전쟁, 선거 패배까지…올해 뉴스메이커는 '트럼...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905806",
-     "host": "newsworks.co.kr",
-     "at": "2026-12-13T21:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 4.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -11.36,
-     "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "기사 급증",
-     "공포지수(VIX) −11.36%"
-    ]
-   }
-  },
-  {
-   "id": "12b1c09",
-   "title": "[피플N이슈](상) 국민연금 기금손실 논란…김성주 이사장 \"리밸런싱 소...",
-   "firstSeen": "2026-12-13T21:01:00.000Z",
-   "lastSeen": "2026-12-13T21:01:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[피플N이슈](상) 국민연금 기금손실 논란…김성주 이사장 \"리밸런싱 소...",
-     "link": "https://www.newspim.com/news/view/20261213000052",
-     "host": "newspim.com",
-     "at": "2026-12-13T21:01:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 4.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -11.36,
-     "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "기사 급증",
-     "공포지수(VIX) −11.36%"
-    ]
-   }
-  },
-  {
-   "id": "1am8pdk",
-   "title": "사라진 환 쿠션…서학개미도 환헤지 필수",
-   "firstSeen": "2026-12-13T21:02:00.000Z",
-   "lastSeen": "2026-12-13T21:02:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "사라진 환 쿠션…서학개미도 환헤지 필수",
-     "link": "https://magazine.hankyung.com/money/article/202611169173c",
-     "host": "magazine.hankyung.com",
-     "at": "2026-12-13T21:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 4.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -11.36,
-     "unit": "%",
-     "z": -0.8,
-     "date": "2026-12-11"
-    },
-    "why": [
-     "기사 급증",
-     "공포지수(VIX) −11.36%"
-    ]
-   }
-  },
-  {
-   "id": "1mnd908",
-   "title": "日 총리의 위험한 발상! 외환 보유까지 손댄다 | 日이 외환위기? 엔·달...",
-   "firstSeen": "2026-12-13T22:01:00.000Z",
-   "lastSeen": "2026-12-13T22:01:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "fx"
-   ],
-   "critical": [
-    "fx"
-   ],
-   "links": [
-    {
-     "title": "日 총리의 위험한 발상! 외환 보유까지 손댄다 | 日이 외환위기? 엔·달...",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140014&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-13T22:01:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.07,
-     "unit": "%",
-     "z": -0.1,
-     "date": "2026-12-13"
-    },
-    "why": [
-     "큰 사건 단어 '외환위기'",
-     "달러 환율 −0.07%"
+     "S&P500 +0.28%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-13T23:28:19.222Z",
+   "id": "19q33di",
+   "level": "caution",
+   "title": "美 '셧다운' 급한 불은 껐다…트럼프, 임시예산안에 서명",
+   "why": [
+    "기사 급증",
+    "미국 10년 금리 −0.05%p"
+   ],
+   "link": "https://www.news1.kr/world/usa-canada/6385320",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-13T23:28:19.222Z",
+   "id": "qhnzr6",
+   "level": "caution",
+   "title": "이상한 대법원장과 더 이상한 탄핵, 조희대가 영웅이 될 수 없는 이유: ...",
+   "why": [
+    "기사 급증",
+    "공포지수(VIX) −11.36%"
+   ],
+   "link": "https://www.viewsnnews.com/article?q=240343",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-13T23:28:19.222Z",
+   "id": "pbb7ge",
+   "level": "caution",
+   "title": "李 지지율 33.2% '최저 경신'.. 曺 탄핵소추 직후 조사선 첫 20%대",
+   "why": [
+    "큰 사건 단어 '탄핵소추'",
+    "기사 급증",
+    "S&P500 +0.28%"
+   ],
+   "link": "https://www.jasm.co.kr/news/view/328136/?sc=Naver",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-13T23:28:19.222Z",
+   "id": "18xo7aj",
+   "level": "caution",
+   "title": "李대통령 지지율 33.2% 또 최저…국힘 45%·민주 31.5% 격차 확대",
+   "why": [
+    "기사 급증",
+    "S&P500 +0.28%"
+   ],
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893484",
+   "delivered": false
+  },
   {
    "at": "2026-12-13T23:13:48.331Z",
    "id": "1g03tgi",
@@ -1087,54 +1189,6 @@
     "코스피 −5.36%"
    ],
    "link": "https://www.mt.co.kr/world/2026/12/11/2026121115043937421",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-12T04:34:07.101Z",
-   "id": "1srv594",
-   "level": "caution",
-   "title": "연준 위원들 \"금리 더 올릴 수도\"…월러 \"트럼프 이메일, 읽고 지웠다\"",
-   "why": [
-    "큰 사건 단어",
-    "코스피 −5.36%"
-   ],
-   "link": "https://www.newsis.com/view/NISX20261212_0003906347",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-12T03:34:36.644Z",
-   "id": "12pepki",
-   "level": "urgent",
-   "title": "우크라·러시아 성탄·새해 휴전 합의…포로 3040명 교환",
-   "why": [
-    "기사 급증",
-    "유가(WTI) −6.06%(평소의 2.3배)"
-   ],
-   "link": "http://www.ifs.or.kr/bbs/board.php?bo_table=news_board&wr_id=57635",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-12T03:18:29.707Z",
-   "id": "gnhxd6",
-   "level": "caution",
-   "title": "금리 상승에 엔비디아 금융 지원 축소까지…AI 생태계 자금난·디폴트 ...",
-   "why": [
-    "큰 사건 단어 '디폴트'",
-    "코스피 −5.36%"
-   ],
-   "link": "https://www.mt.co.kr/world/2026/12/11/2026121115043937421",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-12T03:18:29.707Z",
-   "id": "1srv594",
-   "level": "caution",
-   "title": "연준 위원들 \"금리 더 올릴 수도\"…월러 \"트럼프 이메일, 읽고 지웠다\"",
-   "why": [
-    "큰 사건 단어",
-    "코스피 −5.36%"
-   ],
-   "link": "http://www.joseilbo.com/news/news_read.php?uid=581667&class=42&grp=",
    "delivered": false
   }
  ],
