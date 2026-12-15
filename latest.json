@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-15T11:31:03.704Z",
+ "updatedAt": "2026-12-15T11:48:10.106Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-15",
-   "last": 1339.3199462890625,
-   "change": 1.21,
-   "z": 2.1,
+   "last": 1341.75,
+   "change": 1.39,
+   "z": 2.4,
    "sd": 0.5875346231496169,
    "source": "Yahoo"
   },
@@ -86,8 +86,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-15",
-   "last": 3720.300048828125,
-   "change": 0.83,
+   "last": 3716.60009765625,
+   "change": 0.73,
    "z": 0.5,
    "sd": 1.5982869921107785,
    "source": "Yahoo"
@@ -98,8 +98,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-15",
-   "last": 24.079999923706055,
-   "change": -2.15,
+   "last": 23.920000076293945,
+   "change": -2.8,
    "z": -0.2,
    "sd": 13.726776906486073,
    "source": "Yahoo",
@@ -120,13 +120,13 @@
  ],
  "spikes": {
   "war": 0.5,
-  "politics": -1.1,
-  "rates": 0.1,
+  "politics": -1.2,
+  "rates": 0,
   "trade": 0.2,
-  "fx": 1.1,
-  "energy": 0.1,
+  "fx": 0.1,
+  "energy": -0.1,
   "market": 0.5,
-  "credit": 0.9,
+  "credit": 0.7,
   "disaster": 0,
   "policy": -0.2
  },
@@ -137,12 +137,12 @@
    "queries": 3
   },
   "politics": {
-   "rate": 0.3,
+   "rate": 0.1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.7,
+   "rate": 2.6,
    "saturated": 1,
    "queries": 3
   },
@@ -152,12 +152,12 @@
    "queries": 2
   },
   "fx": {
-   "rate": 1,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 1
   },
   "energy": {
-   "rate": 2.3,
+   "rate": 2,
    "saturated": 0,
    "queries": 1
   },
@@ -167,7 +167,7 @@
    "queries": 3
   },
   "credit": {
-   "rate": 0.8,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 2
   },
@@ -225,20 +225,20 @@
    "assess": {
     "level": "urgent",
     "label": "긴급",
-    "score": 66,
+    "score": 70,
     "spike": 0.5,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.21,
+     "change": 1.39,
      "unit": "%",
-     "z": 2.1,
+     "z": 2.4,
      "date": "2026-12-15"
     },
     "why": [
      "큰 사건 단어 '개전'",
-     "달러 환율 +1.21%(평소의 2.1배)"
+     "달러 환율 +1.39%(평소의 2.4배)"
     ]
    }
   },
@@ -284,21 +284,68 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 60,
+    "score": 64,
     "spike": 0,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.21,
+     "change": 1.39,
      "unit": "%",
-     "z": 2.1,
+     "z": 2.4,
      "date": "2026-12-15"
     },
     "why": [
      "큰 사건 단어 '쿠데타'",
-     "달러 환율 +1.21%(평소의 2.1배)",
+     "달러 환율 +1.39%(평소의 2.4배)",
      "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+    ]
+   }
+  },
+  {
+   "id": "jpaekq",
+   "title": "푸틴 \"침공 아니다\"…G20 유럽 정상들 \"왜 오늘 안 끝내나\"",
+   "firstSeen": "2026-12-15T04:33:00.000Z",
+   "lastSeen": "2026-12-15T11:47:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "푸틴 “우크라 침공 아니다” 강변…서방 정상들 일제히 성토",
+     "link": "https://www.dailian.co.kr/news/view/1727780/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-15T11:47:00.000Z"
+    },
+    {
+     "title": "푸틴 \"침공 아니다\"…G20 유럽 정상들 \"왜 오늘 안 끝내나\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03847446645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-15T07:06:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 56,
+    "spike": 0.5,
+    "news": true,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.39,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-15"
+    },
+    "why": [
+     "큰 사건 단어 '침공'",
+     "달러 환율 +1.39%(평소의 2.4배)"
     ]
    }
   },
@@ -345,8 +392,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 49,
-    "spike": 0.9,
+    "score": 48,
+    "spike": 0.7,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
@@ -359,47 +406,6 @@
     "why": [
      "큰 사건 단어 '뱅크런'",
      "S&P500 −1.15%"
-    ]
-   }
-  },
-  {
-   "id": "jpaekq",
-   "title": "푸틴 \"침공 아니다\"…G20 유럽 정상들 \"왜 오늘 안 끝내나\"",
-   "firstSeen": "2026-12-15T04:33:00.000Z",
-   "lastSeen": "2026-12-15T07:06:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "푸틴 \"침공 아니다\"…G20 유럽 정상들 \"왜 오늘 안 끝내나\"",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03847446645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-15T07:06:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 49,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 1.21,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-15"
-    },
-    "why": [
-     "큰 사건 단어 '침공'",
-     "달러 환율 +1.21%(평소의 2.1배)"
     ]
    }
   },
@@ -445,18 +451,18 @@
     "level": "watch",
     "label": "참고",
     "score": 43,
-    "spike": 1.1,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.21,
+     "change": 1.39,
      "unit": "%",
-     "z": 2.1,
+     "z": 2.4,
      "date": "2026-12-15"
     },
     "why": [
-     "달러 환율 +1.21%(평소의 2.1배)"
+     "달러 환율 +1.39%(평소의 2.4배)"
     ]
    }
   },
@@ -502,18 +508,18 @@
     "level": "watch",
     "label": "참고",
     "score": 41,
-    "spike": 1.1,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.21,
+     "change": 1.39,
      "unit": "%",
-     "z": 2.1,
+     "z": 2.4,
      "date": "2026-12-15"
     },
     "why": [
-     "달러 환율 +1.21%(평소의 2.1배)"
+     "달러 환율 +1.39%(평소의 2.4배)"
     ]
    }
   },
@@ -541,8 +547,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 35,
-    "spike": 0.9,
+    "score": 34,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -583,8 +589,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 35,
-    "spike": 0.9,
+    "score": 34,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -601,286 +607,354 @@
    }
   },
   {
-   "id": "1fo5rj6",
-   "title": "유가·환율 내렸지만…한은 \"물가 전망 바꿀 정도 아냐\"",
-   "firstSeen": "2026-12-15T05:00:00.000Z",
-   "lastSeen": "2026-12-15T08:22:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "zhh238",
+   "title": "미중회담 앞두고 새 AI 공개한 딥시크…\"엔비디아 칩 활용\"",
+   "firstSeen": "2026-12-15T07:45:00.000Z",
+   "lastSeen": "2026-12-15T11:41:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
-    "rates",
-    "fx",
-    "energy"
+    "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "유가 하락에도 물가 요지부동",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108869",
-     "host": "00news.co.kr",
-     "at": "2026-12-15T08:22:00.000Z"
+     "title": "딥시크, 미중회담 앞두고 새 AI 공개…'화웨이·엔비디아' 칩 활용",
+     "link": "https://www.mt.co.kr/world/2026/12/15/2026121520140565348",
+     "host": "mt.co.kr",
+     "at": "2026-12-15T11:41:00.000Z"
     },
     {
-     "title": "유가·환율 내렸지만…한은 \"물가 전망 바꿀 정도 아냐\"",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198973",
-     "host": "weekly.hankooki.com",
-     "at": "2026-12-15T07:26:00.000Z"
+     "title": "딥시크, 美·中정상회담 앞두고 새 AI 공개‥화웨이·엔비디아 칩 활용",
+     "link": "https://imnews.imbc.com/news/2026/world/article/10000787_36925.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-15T09:38:00.000Z"
+    },
+    {
+     "title": "미중회담 앞두고 새 AI 공개한 딥시크…\"엔비디아 칩 활용\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590236.html",
+     "host": "news.tvchosun.com",
+     "at": "2026-12-15T09:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 32,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.39,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-15"
+    },
+    "why": [
+     "달러 환율 +1.39%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "gck9ug",
+   "title": "대신증권, 새해 증시 어디로…2027년 투자전략 공개",
+   "firstSeen": "2026-12-15T01:38:00.000Z",
+   "lastSeen": "2026-12-15T09:00:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "politics",
+    "trade",
+    "market",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "대신증권, 새해 투자전략 온라인 세미나 개최",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1028531",
+     "host": "cnbnews.com",
+     "at": "2026-12-15T09:00:00.000Z"
+    },
+    {
+     "title": "대신증권, 새해 증시 어디로…2027년 투자전략 공개",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317710",
+     "host": "straightnews.co.kr",
+     "at": "2026-12-15T01:38:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 31,
-    "spike": 1.1,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.21,
+     "change": 1.39,
      "unit": "%",
-     "z": 2.1,
+     "z": 2.4,
      "date": "2026-12-15"
     },
     "why": [
-     "달러 환율 +1.21%(평소의 2.1배)"
+     "달러 환율 +1.39%(평소의 2.4배)"
     ]
    }
   },
   {
-   "id": "166bwpv",
-   "title": "호르무즈 유조선 피격에 브렌트유·WTI 상승",
-   "firstSeen": "2026-12-15T05:56:00.000Z",
-   "lastSeen": "2026-12-15T05:56:00.000Z",
+   "id": "ftftt3",
+   "title": "\"AI 붐에 자산가치 급증, 서브프라임 때와 판박이\"",
+   "firstSeen": "2026-12-15T06:18:00.000Z",
+   "lastSeen": "2026-12-15T07:16:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "politics",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "“AI붐에 자산가치 변동…서브프라임 때와 우려스러울 정도로 유사”",
+     "link": "https://biz.heraldcorp.com/article/10970280?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-15T07:16:00.000Z"
+    },
+    {
+     "title": "\"AI 붐에 자산가치 급증, 서브프라임 때와 판박이\"",
+     "link": "https://www.yna.co.kr/view/AKR20261215132800009?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-15T06:18:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.39,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-15"
+    },
+    "why": [
+     "달러 환율 +1.39%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "932q33",
+   "title": "러·우, 15~16일 벨라루스서 포로 1702명씩 맞교환",
+   "firstSeen": "2026-12-15T11:03:00.000Z",
+   "lastSeen": "2026-12-15T11:20:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "러-우, 15~16일 벨라루스서 전쟁 포로 교환…역대 최대 규모",
+     "link": "https://www.news1.kr/world/europe/6388030",
+     "host": "news1.kr",
+     "at": "2026-12-15T11:20:00.000Z"
+    },
+    {
+     "title": "러·우, 15~16일 벨라루스서 포로 1702명씩 맞교환",
+     "link": "https://www.khan.co.kr/article/202612152003001",
+     "host": "khan.co.kr",
+     "at": "2026-12-15T11:03:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.39,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-15"
+    },
+    "why": [
+     "달러 환율 +1.39%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "zk8dzl",
+   "title": "일본 전지용 분리막 시장동향",
+   "firstSeen": "2026-12-15T03:04:00.000Z",
+   "lastSeen": "2026-12-15T03:04:00.000Z",
    "count": 1,
    "sources": 1,
    "topics": [
-    "energy"
+    "politics",
+    "credit"
    ],
-   "critical": [
-    "energy"
-   ],
+   "critical": [],
    "links": [
     {
-     "title": "호르무즈 유조선 피격에 브렌트유·WTI 상승",
-     "link": "http://www.e2news.com/news/articleView.html?idxno=337119",
-     "host": "e2news.com",
-     "at": "2026-12-15T05:56:00.000Z"
+     "title": "일본 전지용 분리막 시장동향",
+     "link": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=190&CONTENTS_NO=2&bbsGbn=254&bbsSn=254&pNttSn=243203",
+     "host": "dream.kotra.or.kr",
+     "at": "2026-12-15T03:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 0.7,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.39,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-15"
+    },
+    "why": [
+     "달러 환율 +1.39%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "116gq5f",
+   "title": "10살 인뱅 \"디지털뱅크로\"…당국 \"보안 먼저\"",
+   "firstSeen": "2026-12-15T05:38:00.000Z",
+   "lastSeen": "2026-12-15T05:38:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "politics",
+    "credit",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "10살 인뱅 \"디지털뱅크로\"…당국 \"보안 먼저\"",
+     "link": "https://www.asiatime.co.kr/article/20261215500266",
+     "host": "asiatime.co.kr",
+     "at": "2026-12-15T05:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 0.7,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.39,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-15"
+    },
+    "why": [
+     "달러 환율 +1.39%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "ej5nhy",
+   "title": "G20 첫날 '관세 설전'…시진핑 \"보호주의, 경쟁력 못 높여\"",
+   "firstSeen": "2026-12-15T07:32:00.000Z",
+   "lastSeen": "2026-12-15T09:45:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프 맘대로 안되는 G20… 시진핑, 환대에도 관세 치받아",
+     "link": "https://www.kmib.co.kr/article/20261215501843",
+     "host": "kmib.co.kr",
+     "at": "2026-12-15T09:45:00.000Z"
+    },
+    {
+     "title": "G20 첫날 '관세 설전'…시진핑 \"보호주의, 경쟁력 못 높여\"",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889345",
+     "host": "gokorea.kr",
+     "at": "2026-12-15T07:32:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 29,
-    "spike": 0.1,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 0.83,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-15"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "금 +0.83%"
-    ]
-   }
-  },
-  {
-   "id": "11ca1gh",
-   "title": "달러-원, 뉴욕장서 1,320원 중반대 거래",
-   "firstSeen": "2026-12-14T14:30:00.000Z",
-   "lastSeen": "2026-12-14T14:30:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "달러-원, 뉴욕장서 1,320원 중반대 거래",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449514",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-14T14:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 1.1,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.21,
+     "change": 1.39,
      "unit": "%",
-     "z": 2.1,
+     "z": 2.4,
      "date": "2026-12-15"
     },
     "why": [
-     "달러 환율 +1.21%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1yododp",
-   "title": "17년래 최고치 이후 하락… \"환율 효과 컸다\" [국민연금 외환스와프 1년...",
-   "firstSeen": "2026-12-14T23:04:00.000Z",
-   "lastSeen": "2026-12-14T23:04:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "17년래 최고치 이후 하락… \"환율 효과 컸다\" [국민연금 외환스와프 1년...",
-     "link": "https://www.etoday.co.kr/news/view/2660216",
-     "host": "etoday.co.kr",
-     "at": "2026-12-14T23:04:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 1.21,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-15"
-    },
-    "why": [
-     "달러 환율 +1.21%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1scj2ns",
-   "title": "[구리 가격] 달러 강세·중국 재고 34% 증가에 2주 만의 최저…알루미늄...",
-   "firstSeen": "2026-12-14T23:56:00.000Z",
-   "lastSeen": "2026-12-14T23:56:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[구리 가격] 달러 강세·중국 재고 34% 증가에 2주 만의 최저…알루미늄...",
-     "link": "https://kidd.co.kr/news/248486",
-     "host": "kidd.co.kr",
-     "at": "2026-12-14T23:56:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 1.21,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-15"
-    },
-    "why": [
-     "달러 환율 +1.21%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1gh5que",
-   "title": "[뉴욕 마켓 브리핑](15일)",
-   "firstSeen": "2026-12-15T00:18:00.000Z",
-   "lastSeen": "2026-12-15T00:18:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates",
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[뉴욕 마켓 브리핑](15일)",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449572",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-15T00:18:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 1.21,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-15"
-    },
-    "why": [
-     "달러 환율 +1.21%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "znex1y",
-   "title": "[외환] 강달러·美증시 약세에도 1,320원 초반대 유지",
-   "firstSeen": "2026-12-14T09:08:00.000Z",
-   "lastSeen": "2026-12-15T00:32:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[외환] 강달러·美증시 약세에도 1,320원 초반대 유지",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449580",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-15T00:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 1.21,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-15"
-    },
-    "why": [
-     "달러 환율 +1.21%(평소의 2.1배)"
+     "달러 환율 +1.39%(평소의 2.4배)"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-15T11:48:10.106Z",
+   "id": "16fka2e",
+   "level": "caution",
+   "title": "AI 에이전트 시대 인터넷은행⋯\"비대면·자동화 규제 손질해야\"",
+   "why": [
+    "큰 사건 단어 '뱅크런'",
+    "S&P500 −1.15%"
+   ],
+   "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108849",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-15T11:48:10.106Z",
+   "id": "20c1aw",
+   "level": "caution",
+   "title": "정점식 \"민주당, 무슨 염치로 조희대 탄핵 시국선언 청년층 설득나서나...",
+   "why": [
+    "큰 사건 단어 '쿠데타'",
+    "달러 환율 +1.39%(평소의 2.4배)",
+    "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+   ],
+   "link": "https://www.sisajournal.com/news/articleView.html?idxno=397634",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-15T11:48:10.106Z",
+   "id": "jpaekq",
+   "level": "caution",
+   "title": "푸틴 \"침공 아니다\"…G20 유럽 정상들 \"왜 오늘 안 끝내나\"",
+   "why": [
+    "큰 사건 단어 '침공'",
+    "달러 환율 +1.39%(평소의 2.4배)"
+   ],
+   "link": "https://www.dailian.co.kr/news/view/1727780/?sc=Naver",
+   "delivered": false
+  },
   {
    "at": "2026-12-15T11:15:23.259Z",
    "id": "3uvgsi",
@@ -1089,44 +1163,6 @@
     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
    ],
    "link": "https://biz.sbs.co.kr/article_hub/20000352768?division=NAVER",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-15T07:33:47.576Z",
-   "id": "1mbvf7o",
-   "level": "caution",
-   "title": "'페트로달러'에서 '테크노달러'로…한·일·대만 AI 호황發 달러 강세",
-   "why": [
-    "기사 급증",
-    "달러 환율 +1.29%(평소의 2.2배)",
-    "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-   ],
-   "link": "https://biz.sbs.co.kr/article_hub/20000352932?division=NAVER",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-15T07:33:47.576Z",
-   "id": "20c1aw",
-   "level": "urgent",
-   "title": "정점식 \"민주당, 무슨 염치로 조희대 탄핵 시국선언 청년층 설득나서나...",
-   "why": [
-    "큰 사건 단어 '쿠데타'",
-    "달러 환율 +1.29%(평소의 2.2배)"
-   ],
-   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322172",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-15T07:33:47.576Z",
-   "id": "11hv9yc",
-   "level": "caution",
-   "title": "[마감시황] 코스피, 외국인 2.8조원 순매도에 2.36% 하락…5000선 턱걸이",
-   "why": [
-    "기사 급증",
-    "달러 환율 +1.29%(평소의 2.2배)",
-    "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-   ],
-   "link": "https://www.hidomin.com/news/articleView.html?idxno=733969",
    "delivered": false
   }
  ],
