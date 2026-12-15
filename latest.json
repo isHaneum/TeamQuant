@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-15T08:51:30.848Z",
+ "updatedAt": "2026-12-15T09:18:46.454Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-15",
-   "last": 1337.97998046875,
-   "change": 1.11,
-   "z": 1.9,
+   "last": 1339.699951171875,
+   "change": 1.24,
+   "z": 2.1,
    "sd": 0.5875346231496169,
    "source": "Yahoo"
   },
@@ -74,9 +74,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-15",
-   "last": 77.19000244140625,
-   "change": -0.43,
-   "z": -0.2,
+   "last": 77.2300033569336,
+   "change": -0.37,
+   "z": -0.1,
    "sd": 2.770174074040941,
    "source": "Yahoo"
   },
@@ -86,8 +86,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-15",
-   "last": 3725.39990234375,
-   "change": 0.97,
+   "last": 3725.800048828125,
+   "change": 0.98,
    "z": 0.6,
    "sd": 1.5982869921107785,
    "source": "Yahoo"
@@ -98,8 +98,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-15",
-   "last": 23.56999969482422,
-   "change": -4.23,
+   "last": 23.639999389648438,
+   "change": -3.94,
    "z": -0.3,
    "sd": 13.726776906486073,
    "source": "Yahoo",
@@ -119,30 +119,30 @@
   }
  ],
  "spikes": {
-  "war": 1.7,
-  "politics": 0.9,
-  "rates": 0.6,
+  "war": 1.5,
+  "politics": 0.5,
+  "rates": 0.8,
   "trade": 0.9,
-  "fx": 6.9,
+  "fx": 7.3,
   "energy": 2,
-  "market": 1.1,
-  "credit": 2.2,
+  "market": 1.2,
+  "credit": 1.6,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 3.4,
+   "rate": 3.2,
    "saturated": 1,
    "queries": 3
   },
   "politics": {
-   "rate": 2.8,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.6,
+   "rate": 3.8,
    "saturated": 1,
    "queries": 3
   },
@@ -152,7 +152,7 @@
    "queries": 2
   },
   "fx": {
-   "rate": 5,
+   "rate": 5.3,
    "saturated": 0,
    "queries": 1
   },
@@ -162,12 +162,12 @@
    "queries": 1
   },
   "market": {
-   "rate": 4.3,
-   "saturated": 1,
+   "rate": 4.4,
+   "saturated": 2,
    "queries": 3
   },
   "credit": {
-   "rate": 1.7,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 2
   },
@@ -223,22 +223,22 @@
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
+    "level": "urgent",
+    "label": "긴급",
     "score": 64,
-    "spike": 0.9,
+    "spike": 0.5,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.11,
+     "change": 1.24,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.1,
      "date": "2026-12-15"
     },
     "why": [
      "큰 사건 단어 '쿠데타'",
-     "달러 환율 +1.11%"
+     "달러 환율 +1.24%(평소의 2.1배)"
     ]
    }
   },
@@ -283,20 +283,21 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 58,
-    "spike": 6.9,
+    "score": 61,
+    "spike": 7.3,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.11,
+     "change": 1.24,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.1,
      "date": "2026-12-15"
     },
     "why": [
      "기사 급증",
-     "달러 환율 +1.11%"
+     "달러 환율 +1.24%(평소의 2.1배)",
+     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
     ]
    }
   },
@@ -330,20 +331,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 58,
-    "spike": 1.7,
+    "score": 60,
+    "spike": 1.5,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.11,
+     "change": 1.24,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.1,
      "date": "2026-12-15"
     },
     "why": [
      "큰 사건 단어 '침공'",
-     "달러 환율 +1.11%"
+     "달러 환율 +1.24%(평소의 2.1배)"
     ]
    }
   },
@@ -388,103 +389,79 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 51,
-    "spike": 6.9,
+    "score": 54,
+    "spike": 7.3,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.11,
+     "change": 1.24,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.1,
      "date": "2026-12-15"
     },
     "why": [
      "기사 급증",
-     "달러 환율 +1.11%"
+     "달러 환율 +1.24%(평소의 2.1배)",
+     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
     ]
    }
   },
   {
-   "id": "14vmyo4",
-   "title": "금융당국 \"AI 시대 은행법 재검토 필요… 디지털 뱅크런 위험 커져\"",
-   "firstSeen": "2026-12-15T04:48:00.000Z",
-   "lastSeen": "2026-12-15T04:48:00.000Z",
-   "count": 1,
-   "sources": 1,
+   "id": "lywc0x",
+   "title": "한국은행 \"소비자물가, 상당 기간 목표 수준 웃돌 전망\"",
+   "firstSeen": "2026-12-15T05:15:00.000Z",
+   "lastSeen": "2026-12-15T08:38:00.000Z",
+   "count": 9,
+   "sources": 9,
    "topics": [
-    "credit"
+    "war",
+    "rates",
+    "energy"
    ],
-   "critical": [
-    "credit"
-   ],
+   "critical": [],
    "links": [
     {
-     "title": "금융당국 \"AI 시대 은행법 재검토 필요… 디지털 뱅크런 위험 커져\"",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003388",
-     "host": "it.chosun.com",
-     "at": "2026-12-15T04:48:00.000Z"
+     "title": "한국은행 \"물가 상당 기간 2% 웃돌 전망\"…고유가·내수 회복 영향",
+     "link": "https://www.newscammp.co.kr/news/articleView.html?idxno=7451",
+     "host": "newscammp.co.kr",
+     "at": "2026-12-15T08:38:00.000Z"
+    },
+    {
+     "title": "한은 총재 \"상당 기간 물가상승률 2% 웃돌 것\"… 내년엔 수요 압력도 가...",
+     "link": "https://www.hankookilbo.com/news/article/A2026121515380004617?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-15T08:25:00.000Z"
+    },
+    {
+     "title": "한은 \"물가, 상당 기간 2% 웃돌 것\"",
+     "link": "https://www.sidae.com/article/2026121514022457932",
+     "host": "sidae.com",
+     "at": "2026-12-15T08:13:00.000Z"
+    },
+    {
+     "title": "한은 \"소비자물가 상승률 상당 기간 2% 웃돌 전망\"…비용 부담에 내수 회...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435755",
+     "host": "daily.hankooki.com",
+     "at": "2026-12-15T07:30:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 46,
-    "spike": 2.2,
+    "score": 52,
+    "spike": 2,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.15,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.24,
      "unit": "%",
-     "z": -0.9,
-     "date": "2026-12-14"
+     "z": 2.1,
+     "date": "2026-12-15"
     },
     "why": [
-     "큰 사건 단어 '뱅크런'",
-     "S&P500 −1.15%"
-    ]
-   }
-  },
-  {
-   "id": "xk1a0",
-   "title": "에이전트 뱅크런부터 ‘고영향 AI’까지…규제·실증 테스트 판 다시 짠...",
-   "firstSeen": "2026-12-15T06:49:00.000Z",
-   "lastSeen": "2026-12-15T06:49:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "credit",
-    "policy"
-   ],
-   "critical": [
-    "credit"
-   ],
-   "links": [
-    {
-     "title": "에이전트 뱅크런부터 ‘고영향 AI’까지…규제·실증 테스트 판 다시 짠...",
-     "link": "https://zdnet.co.kr/view/?no=20261215150547",
-     "host": "zdnet.co.kr",
-     "at": "2026-12-15T06:49:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 46,
-    "spike": 2.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -1.15,
-     "unit": "%",
-     "z": -0.9,
-     "date": "2026-12-14"
-    },
-    "why": [
-     "큰 사건 단어 '뱅크런'",
-     "S&P500 −1.15%"
+     "달러 환율 +1.24%(평소의 2.1배)"
     ]
    }
   },
@@ -518,163 +495,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 45,
-    "spike": 6.9,
+    "score": 48,
+    "spike": 7.3,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.11,
+     "change": 1.24,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.1,
      "date": "2026-12-15"
     },
     "why": [
      "기사 급증",
-     "달러 환율 +1.11%"
-    ]
-   }
-  },
-  {
-   "id": "166bwpv",
-   "title": "호르무즈 유조선 피격에 브렌트유·WTI 상승",
-   "firstSeen": "2026-12-15T05:56:00.000Z",
-   "lastSeen": "2026-12-15T05:56:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "energy"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "호르무즈 유조선 피격에 브렌트유·WTI 상승",
-     "link": "http://www.e2news.com/news/articleView.html?idxno=337119",
-     "host": "e2news.com",
-     "at": "2026-12-15T05:56:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 44,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 0.97,
-     "unit": "%",
-     "z": 0.6,
-     "date": "2026-12-15"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "금 +0.97%"
-    ]
-   }
-  },
-  {
-   "id": "znex1y",
-   "title": "[외환-마감] 리스크온·네고 무게에 1,320원 초반대로…5.40원↓",
-   "firstSeen": "2026-12-14T09:08:00.000Z",
-   "lastSeen": "2026-12-15T00:32:00.000Z",
-   "count": 2,
-   "sources": 1,
-   "topics": [
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[외환] 강달러·美증시 약세에도 1,320원 초반대 유지",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449580",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-15T00:32:00.000Z"
-    },
-    {
-     "title": "[외환-마감] 리스크온·네고 무게에 1,320원 초반대로…5.40원↓",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449503",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-14T09:08:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 43,
-    "spike": 6.9,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 1.11,
-     "unit": "%",
-     "z": 1.9,
-     "date": "2026-12-15"
-    },
-    "why": [
-     "기사 급증",
-     "달러 환율 +1.11%"
-    ]
-   }
-  },
-  {
-   "id": "15b04s3",
-   "title": "한은 \"물가상승률 상당 기간 2% 상회…기대인플레 확산 막아야\"",
-   "firstSeen": "2026-12-15T05:00:00.000Z",
-   "lastSeen": "2026-12-15T07:04:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "war",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "한은 중동발 비용에 반도체發 수요까지…물가 상당 기간 2% 상회",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436728",
-     "host": "dailysportshankook.co.kr",
-     "at": "2026-12-15T07:04:00.000Z"
-    },
-    {
-     "title": "기름값 내려도 장바구니 부담 여전···한은 \"물가상승률 상당 기간 2%...",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262375",
-     "host": "womaneconomy.co.kr",
-     "at": "2026-12-15T06:54:00.000Z"
-    },
-    {
-     "title": "한은 \"물가 상승률, 상당 기간 2% 상회…목표 수렴에 최선\"",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906798",
-     "host": "newsworks.co.kr",
-     "at": "2026-12-15T06:52:00.000Z"
-    },
-    {
-     "title": "한은 \"물가상승률 상당 기간 2% 상회···수요압력 확대 전망\"",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157067",
-     "host": "ziksir.com",
-     "at": "2026-12-15T06:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 42,
-    "spike": 1.7,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 1.11,
-     "unit": "%",
-     "z": 1.9,
-     "date": "2026-12-15"
-    },
-    "why": [
-     "달러 환율 +1.11%"
+     "달러 환율 +1.24%(평소의 2.1배)"
     ]
    }
   },
@@ -700,20 +534,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 6.9,
+    "score": 45,
+    "spike": 7.3,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.11,
+     "change": 1.24,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.1,
      "date": "2026-12-15"
     },
     "why": [
      "기사 급증",
-     "달러 환율 +1.11%"
+     "달러 환율 +1.24%(평소의 2.1배)"
     ]
    }
   },
@@ -739,20 +573,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 6.9,
+    "score": 45,
+    "spike": 7.3,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.11,
+     "change": 1.24,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.1,
      "date": "2026-12-15"
     },
     "why": [
      "기사 급증",
-     "달러 환율 +1.11%"
+     "달러 환율 +1.24%(평소의 2.1배)"
     ]
    }
   },
@@ -778,20 +612,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 6.9,
+    "score": 45,
+    "spike": 7.3,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.11,
+     "change": 1.24,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.1,
      "date": "2026-12-15"
     },
     "why": [
      "기사 급증",
-     "달러 환율 +1.11%"
+     "달러 환율 +1.24%(평소의 2.1배)"
     ]
    }
   },
@@ -819,20 +653,59 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 6.9,
+    "score": 45,
+    "spike": 7.3,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.11,
+     "change": 1.24,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.1,
      "date": "2026-12-15"
     },
     "why": [
      "기사 급증",
-     "달러 환율 +1.11%"
+     "달러 환율 +1.24%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "znex1y",
+   "title": "[외환] 강달러·美증시 약세에도 1,320원 초반대 유지",
+   "firstSeen": "2026-12-14T09:08:00.000Z",
+   "lastSeen": "2026-12-15T00:32:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[외환] 강달러·美증시 약세에도 1,320원 초반대 유지",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449580",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-15T00:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 7.3,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.24,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-15"
+    },
+    "why": [
+     "기사 급증",
+     "달러 환율 +1.24%(평소의 2.1배)"
     ]
    }
   },
@@ -858,25 +731,168 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 6.9,
+    "score": 45,
+    "spike": 7.3,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.11,
+     "change": 1.24,
      "unit": "%",
-     "z": 1.9,
+     "z": 2.1,
      "date": "2026-12-15"
     },
     "why": [
      "기사 급증",
-     "달러 환율 +1.11%"
+     "달러 환율 +1.24%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "1gh5que",
+   "title": "[2026년 서울외환시장 10대 뉴스-①]",
+   "firstSeen": "2026-12-15T01:48:00.000Z",
+   "lastSeen": "2026-12-15T01:48:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[2026년 서울외환시장 10대 뉴스-①]",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449614",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-15T01:48:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 7.3,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.24,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-15"
+    },
+    "why": [
+     "기사 급증",
+     "달러 환율 +1.24%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "1aa7sqs",
+   "title": "“지금도 죽겠는데”…AI 거품 붕괴·환율 1200원대 공포 [머니+]",
+   "firstSeen": "2026-12-15T04:02:00.000Z",
+   "lastSeen": "2026-12-15T04:02:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "“지금도 죽겠는데”…AI 거품 붕괴·환율 1200원대 공포 [머니+]",
+     "link": "https://www.ekn.kr/web/view.php?key=20261215028223287",
+     "host": "ekn.kr",
+     "at": "2026-12-15T04:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 7.3,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.24,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-15"
+    },
+    "why": [
+     "기사 급증",
+     "달러 환율 +1.24%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "38huvr",
+   "title": "5천피 불안한데… 증권사들 소비자 보호는 '낙제점' [뉴스톡 웰스톡]",
+   "firstSeen": "2026-12-15T06:42:00.000Z",
+   "lastSeen": "2026-12-15T06:42:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "5천피 불안한데… 증권사들 소비자 보호는 '낙제점' [뉴스톡 웰스톡]",
+     "link": "http://www.newswell.co.kr/news/articleView.html?idxno=24572",
+     "host": "newswell.co.kr",
+     "at": "2026-12-15T06:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 7.3,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.24,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-15"
+    },
+    "why": [
+     "기사 급증",
+     "달러 환율 +1.24%(평소의 2.1배)"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-15T09:18:46.454Z",
+   "id": "1mbvf7o",
+   "level": "caution",
+   "title": "'페트로달러'에서 '테크노달러'로…한·일·대만 AI 호황發 달러 강세",
+   "why": [
+    "기사 급증",
+    "달러 환율 +1.24%(평소의 2.1배)",
+    "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+   ],
+   "link": "https://biz.sbs.co.kr/article_hub/20000352948?division=NAVER",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-15T09:18:46.454Z",
+   "id": "20c1aw",
+   "level": "urgent",
+   "title": "정점식 \"민주당, 무슨 염치로 조희대 탄핵 시국선언 청년층 설득나서나...",
+   "why": [
+    "큰 사건 단어 '쿠데타'",
+    "달러 환율 +1.24%(평소의 2.1배)"
+   ],
+   "link": "https://www.sisajournal.com/news/articleView.html?idxno=397634",
+   "delivered": false
+  },
   {
    "at": "2026-12-15T08:51:30.848Z",
    "id": "1mbvf7o",
@@ -1095,30 +1111,6 @@
     "달러 환율 +1.04%"
    ],
    "link": "https://www.thepowernews.co.kr/view.php?ud=202612151059494357de3f0aa1be_7",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-15T03:19:38.172Z",
-   "id": "ifwe3n",
-   "level": "caution",
-   "title": "국힘, 강남역 출근길 현장 투쟁…정점식 \"李, 탈옥 위해 與쿠데타 사주...",
-   "why": [
-    "큰 사건 단어 '쿠데타'",
-    "달러 환율 +0.86%"
-   ],
-   "link": "https://www.thepowernews.co.kr/view.php?ud=202612151059494357de3f0aa1be_7",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-15T01:51:16.102Z",
-   "id": "ifwe3n",
-   "level": "caution",
-   "title": "국힘, 강남역 출근길 현장 투쟁…정점식 \"李, 탈옥 위해 與쿠데타 사주...",
-   "why": [
-    "큰 사건 단어 '쿠데타'",
-    "달러 환율 +0.65%"
-   ],
-   "link": "https://www.wikitree.co.kr/articles/1183322",
    "delivered": false
   }
  ],
