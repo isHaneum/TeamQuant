@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-16T22:10:51.609Z",
+ "updatedAt": "2026-12-16T22:27:08.778Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -64,8 +64,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-16",
-   "last": 1354.9300537109375,
-   "change": 2.39,
+   "last": 1354.97998046875,
+   "change": 2.4,
    "z": 4.1,
    "sd": 0.5796384325873523,
    "source": "Yahoo"
@@ -121,31 +121,31 @@
   }
  ],
  "spikes": {
-  "war": -0.3,
-  "politics": -0.6,
-  "rates": 0.1,
+  "war": 0.6,
+  "politics": -0.1,
+  "rates": 0.3,
   "trade": 0.9,
   "fx": 0,
-  "energy": 1.9,
-  "market": -0.4,
-  "credit": -0.2,
+  "energy": 1.8,
+  "market": -0.2,
+  "credit": 0.1,
   "disaster": 0,
-  "policy": -0.2
+  "policy": 0.8
  },
  "rates": {
   "war": {
-   "rate": 1.4,
+   "rate": 2.4,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.6,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.6,
-   "saturated": 0,
+   "rate": 2.9,
+   "saturated": 1,
    "queries": 3
   },
   "trade": {
@@ -164,12 +164,12 @@
    "queries": 1
   },
   "market": {
-   "rate": 2,
+   "rate": 2.4,
    "saturated": 0,
    "queries": 3
   },
   "credit": {
-   "rate": 0,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 2
   },
@@ -179,12 +179,68 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
+  {
+   "id": "wjzbu9",
+   "title": "[금/유가] 중동 유조선 피격에 유가 3% 급등…금리 우려 속 금값 2주래 ...",
+   "firstSeen": "2026-12-16T20:19:00.000Z",
+   "lastSeen": "2026-12-16T22:17:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "호르무즈서 아덴만까지, 번지는 유조선 피격…국제유가 급등",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741064&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-16T22:17:00.000Z"
+    },
+    {
+     "title": "국제 유가, 중동 유조선 피격 소식에 3% 안팎 급등",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612170642044604",
+     "host": "ytn.co.kr",
+     "at": "2026-12-16T21:42:00.000Z"
+    },
+    {
+     "title": "[금/유가] 중동 유조선 피격에 유가 3% 급등…금리 우려 속 금값 2주래 ...",
+     "link": "https://www.newspim.com/news/view/20261217000045",
+     "host": "newspim.com",
+     "at": "2026-12-16T21:23:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "urgent",
+    "label": "긴급",
+    "score": 78,
+    "spike": 1.8,
+    "news": true,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 2.4,
+     "unit": "%",
+     "z": 4.1,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "달러 환율 +2.4%(평소의 4.1배)"
+    ]
+   }
+  },
   {
    "id": "fu7hgp",
    "title": "MRI \"스테이블코인 법안, 대량상환 위기 대응 보완해야\"",
@@ -229,20 +285,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 67,
-    "spike": 0,
+    "score": 73,
+    "spike": 0.8,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.39,
+     "change": 2.4,
      "unit": "%",
      "z": 4.1,
      "date": "2026-12-16"
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "달러 환율 +2.39%(평소의 4.1배)"
+     "달러 환율 +2.4%(평소의 4.1배)"
     ]
    }
   },
@@ -286,81 +342,23 @@
     }
    ],
    "assess": {
-    "level": "urgent",
-    "label": "긴급",
-    "score": 67,
-    "spike": 0,
+    "level": "caution",
+    "label": "주의",
+    "score": 72,
+    "spike": 0.6,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.39,
+     "change": 2.4,
      "unit": "%",
      "z": 4.1,
      "date": "2026-12-16"
     },
     "why": [
      "큰 사건 단어 '개전'",
-     "달러 환율 +2.39%(평소의 4.1배)"
-    ]
-   }
-  },
-  {
-   "id": "wjzbu9",
-   "title": "국제유가, 美 원유재고 감소·중동 유조선 피격에 3% 안팎 급등",
-   "firstSeen": "2026-12-16T20:19:00.000Z",
-   "lastSeen": "2026-12-16T21:42:00.000Z",
-   "count": 6,
-   "sources": 5,
-   "topics": [
-    "war",
-    "rates",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "국제 유가, 중동 유조선 피격 소식에 3% 안팎 급등",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612170642044604",
-     "host": "ytn.co.kr",
-     "at": "2026-12-16T21:42:00.000Z"
-    },
-    {
-     "title": "국제유가, 유조선 피격ㆍ원유 재고 감소에 급등⋯WTI 2.97%↑ [상보]",
-     "link": "https://www.etoday.co.kr/news/view/2661910",
-     "host": "etoday.co.kr",
-     "at": "2026-12-16T21:34:00.000Z"
-    },
-    {
-     "title": "[금/유가] 중동 유조선 피격에 유가 3% 급등…금리 우려 속 금값 2주래 ...",
-     "link": "https://www.newspim.com/news/view/20261217000045",
-     "host": "newspim.com",
-     "at": "2026-12-16T21:23:00.000Z"
-    },
-    {
-     "title": "국제유가, 중동 유조선 피격에 3% 안팎 급등",
-     "link": "https://biz.heraldcorp.com/article/10971990?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-16T21:19:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 61,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.39,
-     "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.39%(평소의 4.1배)"
+     "달러 환율 +2.4%(평소의 4.1배)",
+     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
     ]
    }
   },
@@ -388,141 +386,48 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 58,
-    "spike": 0,
+    "score": 63,
+    "spike": 0.6,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.39,
+     "change": 2.4,
      "unit": "%",
      "z": 4.1,
      "date": "2026-12-16"
     },
     "why": [
      "큰 사건 단어 '개전'",
-     "달러 환율 +2.39%(평소의 4.1배)"
+     "달러 환율 +2.4%(평소의 4.1배)"
     ]
    }
   },
   {
-   "id": "1uij12r",
-   "title": "뉴욕증시 3대 지수 동반 상승…반도체주 강세",
-   "firstSeen": "2026-12-16T15:00:00.000Z",
-   "lastSeen": "2026-12-16T21:42:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "fx",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시, AI 반도체 반등에 3거래일 만에 동반 상승…필라델피아 반도...",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065562450119209",
-     "host": "megaeconomy.co.kr",
-     "at": "2026-12-16T21:42:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 3대 지수 동반 상승…반도체주 강세",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97904",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-16T17:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 51,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.39,
-     "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.39%(평소의 4.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1uij12r",
-   "title": "[속보]美증시, 반도체 반등에 일제히 상승…마이크론 8%↑",
-   "firstSeen": "2026-12-16T15:00:00.000Z",
-   "lastSeen": "2026-12-16T22:10:00.000Z",
-   "count": 16,
-   "sources": 16,
-   "topics": [
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시, 반도체주 강세에 일제히 반등…나스닥 1.48%↑",
-     "link": "https://news.tf.co.kr/read/world/2402083.htm",
-     "host": "news.tf.co.kr",
-     "at": "2026-12-16T22:10:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, AI·반도체 랠리에 반등…나스닥 1.5%↑·연간 수익률 플러스...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852431",
-     "host": "jemin.com",
-     "at": "2026-12-16T22:10:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, AI 반도체주 반등에 일제히 상승…나스닥 1.48%↑",
-     "link": "https://www.sidae.com/article/2026121707032190284",
-     "host": "sidae.com",
-     "at": "2026-12-16T22:08:00.000Z"
-    },
-    {
-     "title": "반도체 훈풍에 사흘만에 반등…나스닥 1.5%↑[뉴욕마감]",
-     "link": "https://www.mt.co.kr/world/2026/12/17/2026121707011868526",
-     "host": "mt.co.kr",
-     "at": "2026-12-16T22:06:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 50,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.39,
-     "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.39%(평소의 4.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1l4ybod",
-   "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...트럼프 中 반도체 수출 확대 ...",
-   "firstSeen": "2026-12-16T12:04:00.000Z",
-   "lastSeen": "2026-12-16T22:06:00.000Z",
+   "id": "2t3q2j",
+   "title": "애플, 마이크론과 85억달러 계약…美 메모리 반도체 생산 확대",
+   "firstSeen": "2026-12-16T15:35:00.000Z",
+   "lastSeen": "2026-12-16T22:26:00.000Z",
    "count": 10,
    "sources": 10,
    "topics": [
-    "politics",
     "fx",
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "마이크론-애플 계약에 반도체주 날아 뉴욕증시 상승",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56072",
+     "host": "koreareport.co.kr",
+     "at": "2026-12-16T22:26:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 애플·마이크론 계약 호재에 일제히 반등…나스닥 1.5%↑",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889529",
+     "host": "gokorea.kr",
+     "at": "2026-12-16T22:22:00.000Z"
+    },
     {
      "title": "필라델피아 반도체지수 5%대 급등…마이크론·애플 대규모 계약에 투심...",
      "link": "https://www.slist.kr/news/articleView.html?idxno=790392",
@@ -534,18 +439,6 @@
      "link": "https://www.ziksir.com/news/articleView.html?idxno=157300",
      "host": "ziksir.com",
      "at": "2026-12-16T22:04:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 반등 속 시가총액 상위 기업 명암… 마이크론·애플 '85억 달러...",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170012&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-16T22:02:00.000Z"
-    },
-    {
-     "title": "애플·마이크론 85억달러 ‘미국산 메모리’ 동맹…삼성·SK하이닉스, 통...",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065563625605860",
-     "host": "megaeconomy.co.kr",
-     "at": "2026-12-16T22:00:00.000Z"
     }
    ],
    "assess": {
@@ -557,53 +450,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.39,
+     "change": 2.4,
      "unit": "%",
      "z": 4.1,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.39%(평소의 4.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1trcwce",
-   "title": "상승분 토해낸 美 증시…토스증권이 꼽은 내년 유망주는",
-   "firstSeen": "2026-12-16T03:18:00.000Z",
-   "lastSeen": "2026-12-16T03:18:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "상승분 토해낸 美 증시…토스증권이 꼽은 내년 유망주는",
-     "link": "https://www.metroseoul.co.kr/article/20261216500383",
-     "host": "metroseoul.co.kr",
-     "at": "2026-12-16T03:18:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 48,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.39,
-     "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.39%(평소의 4.1배)"
+     "달러 환율 +2.4%(평소의 4.1배)"
     ]
    }
   },
@@ -630,19 +483,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 1.9,
+    "score": 47,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.39,
+     "change": 2.4,
      "unit": "%",
      "z": 4.1,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.39%(평소의 4.1배)"
+     "달러 환율 +2.4%(평소의 4.1배)"
     ]
    }
   },
@@ -669,59 +522,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 1.9,
+    "score": 47,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.39,
+     "change": 2.4,
      "unit": "%",
      "z": 4.1,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.39%(평소의 4.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1eeg8fn",
-   "title": "중국, 또 석탄화학 증설공세…2029년 공급과잉 공포",
-   "firstSeen": "2026-12-16T21:00:00.000Z",
-   "lastSeen": "2026-12-16T21:00:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "중국, 또 석탄화학 증설공세…2029년 공급과잉 공포",
-     "link": "https://www.dt.co.kr/article/12101059?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-12-16T21:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 48,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.39,
-     "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.39%(평소의 4.1배)"
+     "달러 환율 +2.4%(평소의 4.1배)"
     ]
    }
   },
@@ -750,19 +563,153 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 1.9,
+    "score": 47,
+    "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.39,
+     "change": 2.4,
      "unit": "%",
      "z": 4.1,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.39%(평소의 4.1배)"
+     "달러 환율 +2.4%(평소의 4.1배)"
+    ]
+   }
+  },
+  {
+   "id": "4ww8ga",
+   "title": "[2026결산] 천장 뚫은 증시, 롤러코스터 장세…환호와 공포의 한 해",
+   "firstSeen": "2026-12-16T22:11:00.000Z",
+   "lastSeen": "2026-12-16T22:11:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[2026결산] 천장 뚫은 증시, 롤러코스터 장세…환호와 공포의 한 해",
+     "link": "https://www.yna.co.kr/view/AKR20261215066800008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-16T22:11:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 47,
+    "spike": 1.8,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 2.4,
+     "unit": "%",
+     "z": 4.1,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "달러 환율 +2.4%(평소의 4.1배)"
+    ]
+   }
+  },
+  {
+   "id": "wjzbu9",
+   "title": "[뉴욕유가] 호르무즈 불안 속 美 원유재고 감소에 급등…WTI 2.97%↑",
+   "firstSeen": "2026-12-16T20:19:00.000Z",
+   "lastSeen": "2026-12-16T22:12:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "[뉴욕유가] 호르무즈 불안 속 美 원유재고 감소에 급등…WTI 2.97%↑",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449982",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-16T22:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 47,
+    "spike": 1.8,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 3.47,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "유가(WTI) +3.47%"
+    ]
+   }
+  },
+  {
+   "id": "1u52loi",
+   "title": "베선트 \"美기업, 中에 저사양 반도체 팔아 재투자하면 좋은 일\"",
+   "firstSeen": "2026-12-16T22:08:00.000Z",
+   "lastSeen": "2026-12-16T22:25:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics",
+    "rates",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "베선트 “中에 저사양 AI 반도체 팔아 고성능 칩 개발하면 美에 이득”",
+     "link": "https://www.dt.co.kr/article/12101078?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-16T22:25:00.000Z"
+    },
+    {
+     "title": "스콧 베센트 \"美 기업, 中에 저사양 반도체 팔아 이익 내면 좋은 일\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353332?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-16T22:23:00.000Z"
+    },
+    {
+     "title": "베선트 \"美기업, 中에 저사양 반도체 팔아 재투자하면 좋은 일\"",
+     "link": "https://www.yna.co.kr/view/AKR20261217015200071?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-16T22:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 46,
+    "spike": 0.9,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 2.4,
+     "unit": "%",
+     "z": 4.1,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "달러 환율 +2.4%(평소의 4.1배)"
     ]
    }
   },
@@ -812,13 +759,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.39,
+     "change": 2.4,
      "unit": "%",
      "z": 4.1,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.39%(평소의 4.1배)"
+     "달러 환율 +2.4%(평소의 4.1배)"
     ]
    }
   },
@@ -858,63 +805,120 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.39,
+     "change": 2.4,
      "unit": "%",
      "z": 4.1,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.39%(평소의 4.1배)"
+     "달러 환율 +2.4%(평소의 4.1배)"
     ]
    }
   },
   {
-   "id": "wejamg",
-   "title": "‘2700억원’ 엔비디아칩 트럭째 도난…고속도로 한복판서 회수",
-   "firstSeen": "2026-12-16T21:02:00.000Z",
-   "lastSeen": "2026-12-16T22:01:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "18qzyt",
+   "title": "[국제금융 브리핑] 미국 11월 근원 생산자물가 4.9% 상승...뉴욕 연은 총...",
+   "firstSeen": "2026-12-15T23:32:00.000Z",
+   "lastSeen": "2026-12-15T23:32:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[국제금융 브리핑] 미국 11월 근원 생산자물가 4.9% 상승...뉴욕 연은 총...",
+     "link": "https://www.tokenpost.kr/news/economy/456015",
+     "host": "tokenpost.kr",
+     "at": "2026-12-15T23:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 0.9,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 2.4,
+     "unit": "%",
+     "z": 4.1,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "달러 환율 +2.4%(평소의 4.1배)"
+    ]
+   }
+  },
+  {
+   "id": "1oeld8x",
+   "title": "문남중 \"내년 상반기 증시 우상향… 한국 증시 낙폭 과도\"",
+   "firstSeen": "2026-12-16T00:52:00.000Z",
+   "lastSeen": "2026-12-16T00:52:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "rates",
     "trade",
     "disaster"
    ],
    "critical": [],
    "links": [
     {
-     "title": "美 고속도로서 ‘2700억원’ 엔비디아 칩 트럭째 도난…경찰 추적 끝 회...",
-     "link": "https://www.kyeonggi.com/article/20261217580003",
-     "host": "kyeonggi.com",
-     "at": "2026-12-16T22:01:00.000Z"
-    },
-    {
-     "title": "‘2700억원’ 엔비디아칩 트럭째 도난…고속도로 한복판서 회수",
-     "link": "https://biz.heraldcorp.com/article/10972015?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-16T21:47:00.000Z"
+     "title": "문남중 \"내년 상반기 증시 우상향… 한국 증시 낙폭 과도\"",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457924",
+     "host": "newscj.com",
+     "at": "2026-12-16T00:52:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 43,
+    "score": 40,
     "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.39,
+     "change": 2.4,
      "unit": "%",
      "z": 4.1,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.39%(평소의 4.1배)"
+     "달러 환율 +2.4%(평소의 4.1배)"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-16T22:27:08.778Z",
+   "id": "wjzbu9",
+   "level": "urgent",
+   "title": "[금/유가] 중동 유조선 피격에 유가 3% 급등…금리 우려 속 금값 2주래 ...",
+   "why": [
+    "큰 사건 단어 '호르무즈'",
+    "달러 환율 +2.4%(평소의 4.1배)"
+   ],
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741064&ref=A",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-16T22:27:08.778Z",
+   "id": "1u52loi",
+   "level": "caution",
+   "title": "베선트 \"美기업, 中에 저사양 반도체 팔아 재투자하면 좋은 일\"",
+   "why": [
+    "달러 환율 +2.4%(평소의 4.1배)"
+   ],
+   "link": "https://www.dt.co.kr/article/12101078?ref=naver",
+   "delivered": false
+  },
   {
    "at": "2026-12-16T22:10:51.609Z",
    "id": "fu7hgp",
@@ -1122,30 +1126,6 @@
     "달러 환율 +2.26%(평소의 3.9배)"
    ],
    "link": "https://www.khan.co.kr/article/202612162102025",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-16T12:31:20.838Z",
-   "id": "1ka5lr9",
-   "level": "caution",
-   "title": "러·우크라, 개전 후 최대 포로 교환… 첫 성탄절 휴전도 합의",
-   "why": [
-    "큰 사건 단어 '개전'",
-    "달러 환율 +2.26%(평소의 3.9배)",
-    "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-   ],
-   "link": "https://www.the-today.com/news/articleView.html?idxno=95243",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-16T12:31:20.838Z",
-   "id": "13h9s3k",
-   "level": "caution",
-   "title": "\"러트닉 미 상무, 지난해 8월 '한국 삼성 지분 15%를 미국 정부에 넘겨라...",
-   "why": [
-    "달러 환율 +2.26%(평소의 3.9배)"
-   ],
-   "link": "https://www.joongang.co.kr/article/25488214",
    "delivered": false
   }
  ],
