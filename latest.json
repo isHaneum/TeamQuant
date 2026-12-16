@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-16T04:29:24.138Z",
+ "updatedAt": "2026-12-16T04:47:09.701Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,8 +10,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-16",
-   "last": 5052.31982421875,
-   "change": -1.54,
+   "last": 5051.6298828125,
+   "change": -1.55,
    "z": -0.5,
    "sd": 3.2840948383963733,
    "source": "Yahoo",
@@ -23,11 +23,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-16",
-   "last": 734.9000244140625,
-   "change": 0.1,
-   "z": 0,
+   "last": 731.79,
+   "change": -1.18,
+   "z": -0.4,
    "sd": 3.2855925147945015,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": true,
    "checked": true
   },
   {
@@ -62,9 +63,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-16",
-   "last": 1348.22998046875,
-   "change": 1.89,
-   "z": 3.3,
+   "last": 1348.0799560546875,
+   "change": 1.88,
+   "z": 3.2,
    "sd": 0.5796384325873523,
    "source": "Yahoo"
   },
@@ -74,8 +75,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-15",
-   "last": 76.66000366210938,
-   "change": 0.76,
+   "last": 76.5999984741211,
+   "change": 0.68,
    "z": 0.3,
    "sd": 2.724185713861547,
    "source": "Yahoo"
@@ -86,9 +87,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-15",
-   "last": 3712.300048828125,
-   "change": -0.69,
-   "z": -0.4,
+   "last": 3707.89990234375,
+   "change": -0.81,
+   "z": -0.5,
    "sd": 1.6093026999866402,
    "source": "Yahoo"
   },
@@ -119,21 +120,21 @@
   }
  ],
  "spikes": {
-  "war": 0.8,
+  "war": 0.9,
   "politics": -0.9,
   "rates": 0.2,
   "trade": 0,
   "fx": -0.4,
-  "energy": -0.1,
-  "market": 1.1,
-  "credit": 0.4,
+  "energy": -0.4,
+  "market": 0.9,
+  "credit": -0.3,
   "disaster": 0,
   "policy": 0.2
  },
  "rates": {
   "war": {
-   "rate": 2.6,
-   "saturated": 0,
+   "rate": 2.7,
+   "saturated": 1,
    "queries": 3
   },
   "politics": {
@@ -157,17 +158,17 @@
    "queries": 1
   },
   "energy": {
-   "rate": 2,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 4.3,
+   "rate": 4,
    "saturated": 1,
    "queries": 3
   },
   "credit": {
-   "rate": 0.5,
+   "rate": 0,
    "saturated": 0,
    "queries": 2
   },
@@ -225,71 +226,14 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.89,
+     "change": 1.88,
      "unit": "%",
-     "z": 3.3,
+     "z": 3.2,
      "date": "2026-12-16"
     },
     "why": [
      "큰 사건 단어 '쿠데타'",
-     "달러 환율 +1.89%(평소의 3.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1yt7vte",
-   "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
-   "firstSeen": "2026-12-15T07:13:00.000Z",
-   "lastSeen": "2026-12-16T01:22:00.000Z",
-   "count": 7,
-   "sources": 6,
-   "topics": [
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "원달러 환율 1344.4원에 마감…22.1원 올라",
-     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38916",
-     "host": "junggi.co.kr",
-     "at": "2026-12-16T01:22:00.000Z"
-    },
-    {
-     "title": "환율 22.1원 급등해 1344.4원…외국인 대규모 순매도",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352948?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-15T08:15:00.000Z"
-    },
-    {
-     "title": "급등하는 환율, '칩 달러'가 누를까…\"내년초 1300원 밑돌 수도\"",
-     "link": "https://www.kpinews.kr/newsView/1065597356999248",
-     "host": "kpinews.kr",
-     "at": "2026-12-15T08:13:00.000Z"
-    },
-    {
-     "title": "환율 22.1원 급등…배경은?",
-     "link": "https://biz.sbs.co.kr/article_hub/20000352932?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-15T07:25:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 56,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 1.89,
-     "unit": "%",
-     "z": 3.3,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +1.89%(평소의 3.3배)"
+     "달러 환율 +1.88%(평소의 3.2배)"
     ]
    }
   },
@@ -334,19 +278,76 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 56,
-    "spike": 1.1,
+    "score": 54,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.89,
+     "change": 1.88,
      "unit": "%",
-     "z": 3.3,
+     "z": 3.2,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +1.89%(평소의 3.3배)"
+     "달러 환율 +1.88%(평소의 3.2배)"
+    ]
+   }
+  },
+  {
+   "id": "1yt7vte",
+   "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
+   "firstSeen": "2026-12-15T07:13:00.000Z",
+   "lastSeen": "2026-12-15T08:15:00.000Z",
+   "count": 6,
+   "sources": 5,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "환율 22.1원 급등해 1344.4원…외국인 대규모 순매도",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352948?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-15T08:15:00.000Z"
+    },
+    {
+     "title": "급등하는 환율, '칩 달러'가 누를까…\"내년초 1300원 밑돌 수도\"",
+     "link": "https://www.kpinews.kr/newsView/1065597356999248",
+     "host": "kpinews.kr",
+     "at": "2026-12-15T08:13:00.000Z"
+    },
+    {
+     "title": "환율 22.1원 급등…배경은?",
+     "link": "https://biz.sbs.co.kr/article_hub/20000352932?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-15T07:25:00.000Z"
+    },
+    {
+     "title": "[외환+] 강달러에 악재 겹겹, 원화 '휘청'···환율, 22.1원 급등",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645887",
+     "host": "seoulfn.com",
+     "at": "2026-12-15T07:23:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 53,
+    "spike": 0.9,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.88,
+     "unit": "%",
+     "z": 3.2,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "달러 환율 +1.88%(평소의 3.2배)"
     ]
    }
   },
@@ -391,19 +392,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 51,
-    "spike": 1.1,
+    "score": 49,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.89,
+     "change": 1.88,
      "unit": "%",
-     "z": 3.3,
+     "z": 3.2,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +1.89%(평소의 3.3배)"
+     "달러 환율 +1.88%(평소의 3.2배)"
     ]
    }
   },
@@ -453,13 +454,64 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.89,
+     "change": 1.88,
      "unit": "%",
-     "z": 3.3,
+     "z": 3.2,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +1.89%(평소의 3.3배)"
+     "달러 환율 +1.88%(평소의 3.2배)"
+    ]
+   }
+  },
+  {
+   "id": "36mbtu",
+   "title": "우크라이나, 종전으로 가닥 잡나?",
+   "firstSeen": "2026-12-16T03:04:00.000Z",
+   "lastSeen": "2026-12-16T04:29:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[마이애미 G20]트럼프 '원맨쇼' 막은 유럽…우크라 종전 협상 물꼬 트나",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911350",
+     "host": "newsis.com",
+     "at": "2026-12-16T04:29:00.000Z"
+    },
+    {
+     "title": "러시아 특사 \"트럼프의 우크라이나 종전 구상, 바이든·유럽보다 현실적...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=407568",
+     "host": "fntoday.co.kr",
+     "at": "2026-12-16T03:06:00.000Z"
+    },
+    {
+     "title": "우크라이나, 종전으로 가닥 잡나?",
+     "link": "https://www.m-economynews.com/news/article.html?no=74047",
+     "host": "m-economynews.com",
+     "at": "2026-12-16T03:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 46,
+    "spike": 0.9,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.88,
+     "unit": "%",
+     "z": 3.2,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "달러 환율 +1.88%(평소의 3.2배)"
     ]
    }
   },
@@ -506,8 +558,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 45,
-    "spike": 0.4,
+    "score": 44,
+    "spike": 0.2,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
@@ -520,110 +572,6 @@
     "why": [
      "큰 사건 단어 '뱅크런'",
      "S&P500 −1.3%"
-    ]
-   }
-  },
-  {
-   "id": "iml0ht",
-   "title": "젤렌스키, 러시아 전쟁 중단 시 대통령직 사임·대선 불출마 의사 밝혀",
-   "firstSeen": "2026-12-15T22:38:00.000Z",
-   "lastSeen": "2026-12-16T03:52:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "젤렌스키 “전쟁 끝낼 수 있다면 즉각 사임”",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612160221",
-     "host": "bntnews.co.kr",
-     "at": "2026-12-16T03:52:00.000Z"
-    },
-    {
-     "title": "젤렌스키 \"러 전쟁 멈추면 대통령직 내려놓겠다…향후 선거 불출마\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911012",
-     "host": "newsis.com",
-     "at": "2026-12-16T02:49:00.000Z"
-    },
-    {
-     "title": "젤렌스키, 러시아 전쟁 중단 시 대통령직 사임·대선 불출마 의사 밝혀",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519978",
-     "host": "newsworker.co.kr",
-     "at": "2026-12-16T01:52:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 45,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 1.89,
-     "unit": "%",
-     "z": 3.3,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +1.89%(평소의 3.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1989wcs",
-   "title": "美·中 정상회담, AI 안전장치·무역휴전 의제로…협상은 가시밭길(종합...",
-   "firstSeen": "2026-12-16T02:10:00.000Z",
-   "lastSeen": "2026-12-16T02:52:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프·시진핑, 2시간30분 만찬 회담 종료…'무역휴전' 연장 주목",
-     "link": "https://www.news1.kr/world/usa-canada/6388731",
-     "host": "news1.kr",
-     "at": "2026-12-16T02:52:00.000Z"
-    },
-    {
-     "title": "G20 폐막 직후 미중 정상회담…무역휴전 연장·AI 논의 주목",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353127?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-16T02:51:00.000Z"
-    },
-    {
-     "title": "美·中 정상회담, AI 안전장치·무역휴전 의제로…협상은 가시밭길(종합...",
-     "link": "https://view.asiae.co.kr/article/2026121610115211162",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-16T02:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 45,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 1.89,
-     "unit": "%",
-     "z": 3.3,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +1.89%(평소의 3.3배)",
-     "시장 반응만 있는 이슈가 이미 2건이라 한 단계 낮춤"
     ]
    }
   },
@@ -656,19 +604,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 45,
-    "spike": 1.1,
+    "score": 43,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.89,
+     "change": 1.88,
      "unit": "%",
-     "z": 3.3,
+     "z": 3.2,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +1.89%(평소의 3.3배)"
+     "달러 환율 +1.88%(평소의 3.2배)"
     ]
    }
   },
@@ -701,19 +649,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 45,
-    "spike": 1.1,
+    "score": 43,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.89,
+     "change": 1.88,
      "unit": "%",
-     "z": 3.3,
+     "z": 3.2,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +1.89%(평소의 3.3배)"
+     "달러 환율 +1.88%(평소의 3.2배)"
     ]
    }
   },
@@ -745,103 +693,110 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 0.8,
+    "score": 43,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.89,
+     "change": 1.88,
      "unit": "%",
-     "z": 3.3,
+     "z": 3.2,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +1.89%(평소의 3.3배)"
+     "달러 환율 +1.88%(평소의 3.2배)"
     ]
    }
   },
   {
-   "id": "36mbtu",
-   "title": "우크라이나, 종전으로 가닥 잡나?",
-   "firstSeen": "2026-12-16T03:04:00.000Z",
-   "lastSeen": "2026-12-16T03:06:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "fu7hgp",
+   "title": "MRI \"스테이블코인 법안, 대량상환 위기 대응 보완해야\"",
+   "firstSeen": "2026-12-16T01:02:00.000Z",
+   "lastSeen": "2026-12-16T01:43:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
-    "war",
-    "politics"
+    "fx",
+    "policy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "러시아 특사 \"트럼프의 우크라이나 종전 구상, 바이든·유럽보다 현실적...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=407568",
-     "host": "fntoday.co.kr",
-     "at": "2026-12-16T03:06:00.000Z"
+     "title": "원화 스테이블코인, 준비자산 100%여도 '코인런'에 취약…법안 보완 필...",
+     "link": "https://www.news1.kr/finance/blockchain-fintech/6388455",
+     "host": "news1.kr",
+     "at": "2026-12-16T01:43:00.000Z"
     },
     {
-     "title": "우크라이나, 종전으로 가닥 잡나?",
-     "link": "https://www.m-economynews.com/news/article.html?no=74047",
-     "host": "m-economynews.com",
-     "at": "2026-12-16T03:04:00.000Z"
+     "title": "원화 스테이블코인 법안, 위기 대응 장치 '미흡' …MRI, 상환불능 우려...",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411290",
+     "host": "epnc.co.kr",
+     "at": "2026-12-16T01:18:00.000Z"
+    },
+    {
+     "title": "MRI \"스테이블코인 법안, 대량상환 위기 대응 보완해야\"",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571419",
+     "host": "joongangenews.com",
+     "at": "2026-12-16T01:02:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 0.8,
+    "score": 41,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.89,
+     "change": 1.88,
      "unit": "%",
-     "z": 3.3,
+     "z": 3.2,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +1.89%(평소의 3.3배)"
+     "달러 환율 +1.88%(평소의 3.2배)",
+     "시장 반응만 있는 이슈가 이미 2건이라 한 단계 낮춤"
     ]
    }
   },
   {
-   "id": "38huvr",
-   "title": "5천피 불안한데… 증권사들 소비자 보호는 '낙제점' [뉴스톡 웰스톡]",
-   "firstSeen": "2026-12-15T06:42:00.000Z",
-   "lastSeen": "2026-12-15T06:42:00.000Z",
+   "id": "pwivhj",
+   "title": "[2027 전망] ⑤통신 3사, AIDC·기업용 AI로 돈 번다…통신 본업도 새 먹...",
+   "firstSeen": "2026-12-15T08:30:00.000Z",
+   "lastSeen": "2026-12-15T08:30:00.000Z",
    "count": 1,
    "sources": 1,
    "topics": [
-    "fx",
-    "market"
+    "war",
+    "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "5천피 불안한데… 증권사들 소비자 보호는 '낙제점' [뉴스톡 웰스톡]",
-     "link": "http://www.newswell.co.kr/news/articleView.html?idxno=24572",
-     "host": "newswell.co.kr",
-     "at": "2026-12-15T06:42:00.000Z"
+     "title": "[2027 전망] ⑤통신 3사, AIDC·기업용 AI로 돈 번다…통신 본업도 새 먹...",
+     "link": "https://www.ceoscoredaily.com/page/view/2026121513573434358",
+     "host": "ceoscoredaily.com",
+     "at": "2026-12-15T08:30:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 1.1,
+    "score": 40,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.89,
+     "change": 1.88,
      "unit": "%",
-     "z": 3.3,
+     "z": 3.2,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +1.89%(평소의 3.3배)"
+     "달러 환율 +1.88%(평소의 3.2배)"
     ]
    }
   },
@@ -868,19 +823,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 1.1,
+    "score": 40,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.89,
+     "change": 1.88,
      "unit": "%",
-     "z": 3.3,
+     "z": 3.2,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +1.89%(평소의 3.3배)"
+     "달러 환율 +1.88%(평소의 3.2배)"
     ]
    }
   },
@@ -907,24 +862,74 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 42,
-    "spike": 1.1,
+    "score": 40,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 1.89,
+     "change": 1.88,
      "unit": "%",
-     "z": 3.3,
+     "z": 3.2,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +1.89%(평소의 3.3배)"
+     "달러 환율 +1.88%(평소의 3.2배)"
+    ]
+   }
+  },
+  {
+   "id": "5knz08",
+   "title": "李 “지금 韓주식 가장 저렴” 하루 만에 장중 4900선 붕괴…野 “또 주...",
+   "firstSeen": "2026-12-15T21:00:00.000Z",
+   "lastSeen": "2026-12-15T21:00:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "politics",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "李 “지금 韓주식 가장 저렴” 하루 만에 장중 4900선 붕괴…野 “또 주...",
+     "link": "https://www.sedaily.com/article/20127016?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-15T21:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 0.9,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 1.88,
+     "unit": "%",
+     "z": 3.2,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "달러 환율 +1.88%(평소의 3.2배)"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-16T04:47:09.701Z",
+   "id": "36mbtu",
+   "level": "caution",
+   "title": "우크라이나, 종전으로 가닥 잡나?",
+   "why": [
+    "달러 환율 +1.88%(평소의 3.2배)"
+   ],
+   "link": "https://www.newsis.com/view/NISX20261216_0003911350",
+   "delivered": false
+  },
   {
    "at": "2026-12-16T04:29:24.138Z",
    "id": "6y5bq0",
@@ -1139,18 +1144,6 @@
     "달러 환율 +2.03%(평소의 3.5배)"
    ],
    "link": "https://biz.sbs.co.kr/article_hub/20000353073?division=NAVER",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-16T00:32:40.405Z",
-   "id": "16fka2e",
-   "level": "caution",
-   "title": "AI 에이전트 시대 인터넷은행⋯\"비대면·자동화 규제 손질해야\"",
-   "why": [
-    "큰 사건 단어 '뱅크런'",
-    "S&P500 −1.3%"
-   ],
-   "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108849",
    "delivered": false
   }
  ],
