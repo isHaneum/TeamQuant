@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-16T02:28:16.116Z",
+ "updatedAt": "2026-12-16T02:47:33.182Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,11 +10,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-16",
-   "last": 4973.9501953125,
-   "change": -3.07,
-   "z": -0.9,
+   "last": 5013.34,
+   "change": 0.07,
+   "z": 0,
    "sd": 3.2840948383963733,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": true,
    "checked": true
   },
   {
@@ -23,11 +24,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-16",
-   "last": 730.6599731445312,
-   "change": -0.48,
-   "z": -0.1,
+   "last": 732.78,
+   "change": -1.05,
+   "z": -0.3,
    "sd": 3.2855925147945015,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": true,
    "checked": true
   },
   {
@@ -62,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-16",
-   "last": 1356.0799560546875,
-   "change": 2.48,
-   "z": 4.3,
+   "last": 1354.1800537109375,
+   "change": 2.34,
+   "z": 4,
    "sd": 0.5796384325873523,
    "source": "Yahoo"
   },
@@ -74,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-15",
-   "last": 76.4000015258789,
-   "change": -1.44,
+   "last": 76.4800033569336,
+   "change": -1.34,
    "z": -0.5,
    "sd": 2.770174074040941,
    "source": "Yahoo"
@@ -86,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-15",
-   "last": 3694.5,
-   "change": 0.13,
-   "z": 0.1,
+   "last": 3704.10009765625,
+   "change": 0.39,
+   "z": 0.2,
    "sd": 1.5982869921107785,
    "source": "Yahoo"
   },
@@ -120,11 +122,11 @@
  ],
  "spikes": {
   "war": 1.4,
-  "politics": 0.3,
-  "rates": 2,
-  "trade": 1,
+  "politics": 0.2,
+  "rates": 1.4,
+  "trade": 0.7,
   "fx": 0.6,
-  "energy": 1.7,
+  "energy": 1.3,
   "market": 1.3,
   "credit": 0.9,
   "disaster": 0,
@@ -137,17 +139,17 @@
    "queries": 3
   },
   "politics": {
-   "rate": 1.9,
+   "rate": 1.8,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 5.8,
-   "saturated": 1,
+   "rate": 4.8,
+   "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 4.3,
+   "rate": 4,
    "saturated": 1,
    "queries": 2
   },
@@ -157,7 +159,7 @@
    "queries": 1
   },
   "energy": {
-   "rate": 6.3,
+   "rate": 5.3,
    "saturated": 0,
    "queries": 1
   },
@@ -183,59 +185,6 @@
   }
  },
  "issues": [
-  {
-   "id": "mydyns",
-   "title": "러·우크라, 개전 후 최대 포로 교환 개시…첫날 500명씩 귀환",
-   "firstSeen": "2026-12-15T20:21:00.000Z",
-   "lastSeen": "2026-12-16T01:03:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "러·우크라, 개전 후 최대 포로 교환 개시‥첫날 500명씩 귀환",
-     "link": "https://imnews.imbc.com/news/2026/world/article/10000943_36925.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-16T01:03:00.000Z"
-    },
-    {
-     "title": "러·우크라이나, 개전 후 최대 포로 교환 개시…첫날 500명씩 귀환",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740072&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-16T00:22:00.000Z"
-    },
-    {
-     "title": "러·우크라, 개전 후 최대 포로 교환 개시…첫날 500명씩 귀환",
-     "link": "https://www.yna.co.kr/view/AKR20261216038800009?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-16T00:13:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "urgent",
-    "label": "긴급",
-    "score": 75,
-    "spike": 1.4,
-    "news": true,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.48,
-     "unit": "%",
-     "z": 4.3,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "큰 사건 단어 '개전'",
-     "달러 환율 +2.48%(평소의 4.3배)"
-    ]
-   }
-  },
   {
    "id": "omxyi8",
    "title": "정점식 “범여권 5당, 무슨 염치로 청년 설득하나”",
@@ -279,19 +228,60 @@
     "level": "caution",
     "label": "주의",
     "score": 72,
-    "spike": 0.3,
+    "spike": 0.2,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.48,
+     "change": 2.34,
      "unit": "%",
-     "z": 4.3,
+     "z": 4,
      "date": "2026-12-16"
     },
     "why": [
      "큰 사건 단어 '쿠데타'",
-     "달러 환율 +2.48%(평소의 4.3배)"
+     "달러 환율 +2.34%(평소의 4배)"
+    ]
+   }
+  },
+  {
+   "id": "mydyns",
+   "title": "러·우크라, 개전 후 최대 포로 교환 개시‥첫날 500명씩 귀환",
+   "firstSeen": "2026-12-15T20:21:00.000Z",
+   "lastSeen": "2026-12-16T01:03:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "러·우크라, 개전 후 최대 포로 교환 개시‥첫날 500명씩 귀환",
+     "link": "https://imnews.imbc.com/news/2026/world/article/10000943_36925.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-16T01:03:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 69,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 2.34,
+     "unit": "%",
+     "z": 4,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "큰 사건 단어 '개전'",
+     "달러 환율 +2.34%(평소의 4배)"
     ]
    }
   },
@@ -342,13 +332,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.48,
+     "change": 2.34,
      "unit": "%",
-     "z": 4.3,
+     "z": 4,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.48%(평소의 4.3배)"
+     "달러 환율 +2.34%(평소의 4배)"
     ]
    }
   },
@@ -399,13 +389,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.48,
+     "change": 2.34,
      "unit": "%",
-     "z": 4.3,
+     "z": 4,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.48%(평소의 4.3배)"
+     "달러 환율 +2.34%(평소의 4배)"
     ]
    }
   },
@@ -456,58 +446,13 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.48,
+     "change": 2.34,
      "unit": "%",
-     "z": 4.3,
+     "z": 4,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.48%(평소의 4.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1vyxm77",
-   "title": "환율, 17거래일 만에 1350원 돌파…외국인 자금 이탈 압력",
-   "firstSeen": "2026-12-16T01:16:00.000Z",
-   "lastSeen": "2026-12-16T01:34:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美 물가 불안에 환율 1350원 돌파 … 한은의 고금리 처방에 휘는 가계 허...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650132.html",
-     "host": "biz.newdaily.co.kr",
-     "at": "2026-12-16T01:34:00.000Z"
-    },
-    {
-     "title": "환율, 17거래일 만에 1350원 돌파…외국인 자금 이탈 압력",
-     "link": "https://www.ajunews.com/view/20261216100031369",
-     "host": "ajunews.com",
-     "at": "2026-12-16T01:16:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 52,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.48,
-     "unit": "%",
-     "z": 4.3,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.48%(평소의 4.3배)"
+     "달러 환율 +2.34%(평소의 4배)"
     ]
    }
   },
@@ -552,115 +497,18 @@
     "level": "caution",
     "label": "주의",
     "score": 50,
-    "spike": 0.3,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.48,
+     "change": 2.34,
      "unit": "%",
-     "z": 4.3,
+     "z": 4,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.48%(평소의 4.3배)"
-    ]
-   }
-  },
-  {
-   "id": "1091whl",
-   "title": "젤렌스키 \"종전에 도움 된다면 대통령직 즉각 물러날 것\"",
-   "firstSeen": "2026-12-16T00:04:00.000Z",
-   "lastSeen": "2026-12-16T02:20:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프, 젤렌스키에 ‘퇴진’ 압박…젤렌스키 “종전 된다면 즉각 사임...",
-     "link": "https://www.hani.co.kr/arti/international/international_general/1292239.html",
-     "host": "hani.co.kr",
-     "at": "2026-12-16T02:20:00.000Z"
-    },
-    {
-     "title": "젤렌스키 \"전쟁 종식에 도움된다면 즉각 물러날 것\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353079?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-16T01:12:00.000Z"
-    },
-    {
-     "title": "젤렌스키 \"종전에 도움 된다면 대통령직 즉각 물러날 것\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261216093617ETs",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-16T00:37:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 50,
-    "spike": 1.4,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.48,
-     "unit": "%",
-     "z": 4.3,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.48%(평소의 4.3배)",
-     "시장 반응만 있는 이슈가 이미 2건이라 한 단계 낮춤"
-    ]
-   }
-  },
-  {
-   "id": "dp15z",
-   "title": "[글로벌 비즈 브리핑] 엔비디아, 아마존에 외상 줬다…파격조건 이유는...",
-   "firstSeen": "2026-12-15T19:46:00.000Z",
-   "lastSeen": "2026-12-15T21:27:00.000Z",
-   "count": 2,
-   "sources": 1,
-   "topics": [
-    "war",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "엔비디아, 아마존·메타에 '외상' [외신 헤드라인]",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353016?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-15T21:27:00.000Z"
-    },
-    {
-     "title": "[글로벌 비즈 브리핑] 엔비디아, 아마존에 외상 줬다…파격조건 이유는...",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353008?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-15T19:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 50,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.48,
-     "unit": "%",
-     "z": 4.3,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.48%(평소의 4.3배)"
+     "달러 환율 +2.34%(평소의 4배)"
     ]
    }
   },
@@ -725,24 +573,107 @@
    }
   },
   {
+   "id": "18z8xm6",
+   "title": "러-우크라 포로 맞교환‥\"일시 휴전도 합의\"",
+   "firstSeen": "2026-12-16T00:39:00.000Z",
+   "lastSeen": "2026-12-16T02:31:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "믿기지 않는 생환에 ‘눈물바다’…러-우크라 포로 1천 명 ‘집으로’ ...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740302&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-16T02:31:00.000Z"
+    },
+    {
+     "title": "러-우크라 포로 맞교환‥\"일시 휴전도 합의\"",
+     "link": "https://imnews.imbc.com/replay/2026/nw930/article/10000931_36996.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-16T00:39:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 47,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 2.34,
+     "unit": "%",
+     "z": 4,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "달러 환율 +2.34%(평소의 4배)"
+    ]
+   }
+  },
+  {
+   "id": "1vyxm77",
+   "title": "환율, 17거래일 만에 1350원 돌파…외국인 자금 이탈 압력",
+   "firstSeen": "2026-12-16T01:16:00.000Z",
+   "lastSeen": "2026-12-16T01:34:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美 물가 불안에 환율 1350원 돌파 … 한은의 고금리 처방에 휘는 가계 허...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650132.html",
+     "host": "biz.newdaily.co.kr",
+     "at": "2026-12-16T01:34:00.000Z"
+    },
+    {
+     "title": "환율, 17거래일 만에 1350원 돌파…외국인 자금 이탈 압력",
+     "link": "https://www.ajunews.com/view/20261216100031369",
+     "host": "ajunews.com",
+     "at": "2026-12-16T01:16:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 47,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 2.34,
+     "unit": "%",
+     "z": 4,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "달러 환율 +2.34%(평소의 4배)"
+    ]
+   }
+  },
+  {
    "id": "6fyebv",
    "title": "[마감 시황] 코스피, 외국인 2.8조 투매에 장중 4,900선 내준 후 5,000선 ...",
    "firstSeen": "2026-12-15T07:37:00.000Z",
-   "lastSeen": "2026-12-15T23:01:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "lastSeen": "2026-12-15T08:18:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
     "fx",
     "market"
    ],
    "critical": [],
    "links": [
-    {
-     "title": "[오늘 증시 전망] 코스피 5,000선 위태…외국인 8거래일 연속 매도에 환...",
-     "link": "https://www.upkoreanews.kr/news/articleView.html?idxno=101744",
-     "host": "upkoreanews.kr",
-     "at": "2026-12-15T23:01:00.000Z"
-    },
     {
      "title": "외국인 2.8조 투매에 코스피 5010선 후퇴…환율 22원 급등",
      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330129",
@@ -759,19 +690,206 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 49,
+    "score": 46,
     "spike": 1.3,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.48,
+     "change": 2.34,
      "unit": "%",
-     "z": 4.3,
+     "z": 4,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.48%(평소의 4.3배)"
+     "달러 환율 +2.34%(평소의 4배)"
+    ]
+   }
+  },
+  {
+   "id": "1v70ab5",
+   "title": "[오늘 증시 전망] 코스피 5,000선 위태…외국인 8거래일 연속 매도에 환...",
+   "firstSeen": "2026-12-15T21:03:00.000Z",
+   "lastSeen": "2026-12-16T01:17:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "외인 8거래일 새 10.5조 매도 폭탄…코스피 ‘수급 공백’ 비명",
+     "link": "https://www.sedaily.com/article/20127280?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-16T01:17:00.000Z"
+    },
+    {
+     "title": "[오늘 증시 전망] 코스피 5,000선 위태…외국인 8거래일 연속 매도에 환...",
+     "link": "https://www.upkoreanews.kr/news/articleView.html?idxno=101744",
+     "host": "upkoreanews.kr",
+     "at": "2026-12-15T23:01:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 46,
+    "spike": 1.3,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 2.34,
+     "unit": "%",
+     "z": 4,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "달러 환율 +2.34%(평소의 4배)"
+    ]
+   }
+  },
+  {
+   "id": "ti6oyl",
+   "title": "엔비디아, 두 달 새 3889조원 증발…월가도 엇갈린 시선",
+   "firstSeen": "2026-12-16T01:34:00.000Z",
+   "lastSeen": "2026-12-16T02:04:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[서학개미 레이더] 엔비디아 주가 119달러…황 복귀 31% 급등 ‘증발’",
+     "link": "http://coinreaders.com/279059",
+     "host": "coinreaders.com",
+     "at": "2026-12-16T02:04:00.000Z"
+    },
+    {
+     "title": "엔비디아, 두 달 새 3889조원 증발…월가도 엇갈린 시선",
+     "link": "https://www.metroseoul.co.kr/article/20261216500184",
+     "host": "metroseoul.co.kr",
+     "at": "2026-12-16T01:34:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 46,
+    "spike": 1.3,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 2.34,
+     "unit": "%",
+     "z": 4,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "달러 환율 +2.34%(평소의 4배)"
+    ]
+   }
+  },
+  {
+   "id": "fu7hgp",
+   "title": "MRI \"스테이블코인 법안, 대량상환 위기 대응 보완해야\"",
+   "firstSeen": "2026-12-16T01:02:00.000Z",
+   "lastSeen": "2026-12-16T01:43:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "fx",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "원화 스테이블코인, 준비자산 100%여도 '코인런'에 취약…법안 보완 필...",
+     "link": "https://www.news1.kr/finance/blockchain-fintech/6388455",
+     "host": "news1.kr",
+     "at": "2026-12-16T01:43:00.000Z"
+    },
+    {
+     "title": "원화 스테이블코인 법안, 위기 대응 장치 '미흡' …MRI, 상환불능 우려...",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411290",
+     "host": "epnc.co.kr",
+     "at": "2026-12-16T01:18:00.000Z"
+    },
+    {
+     "title": "MRI \"스테이블코인 법안, 대량상환 위기 대응 보완해야\"",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571419",
+     "host": "joongangenews.com",
+     "at": "2026-12-16T01:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 0.8,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 2.34,
+     "unit": "%",
+     "z": 4,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "달러 환율 +2.34%(평소의 4배)",
+     "시장 반응만 있는 이슈가 이미 2건이라 한 단계 낮춤"
+    ]
+   }
+  },
+  {
+   "id": "dp15z",
+   "title": "[글로벌 비즈 브리핑] 엔비디아, 아마존에 외상 줬다…파격조건 이유는...",
+   "firstSeen": "2026-12-15T19:46:00.000Z",
+   "lastSeen": "2026-12-15T21:27:00.000Z",
+   "count": 2,
+   "sources": 1,
+   "topics": [
+    "war",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "엔비디아, 아마존·메타에 '외상' [외신 헤드라인]",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353016?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-15T21:27:00.000Z"
+    },
+    {
+     "title": "[글로벌 비즈 브리핑] 엔비디아, 아마존에 외상 줬다…파격조건 이유는...",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353008?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-15T19:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 2.34,
+     "unit": "%",
+     "z": 4,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "달러 환율 +2.34%(평소의 4배)"
     ]
    }
   },
@@ -798,141 +916,47 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 49,
-    "spike": 2,
+    "score": 44,
+    "spike": 1.4,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.48,
+     "change": 2.34,
      "unit": "%",
-     "z": 4.3,
+     "z": 4,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.48%(평소의 4.3배)"
-    ]
-   }
-  },
-  {
-   "id": "h63ck9",
-   "title": "안전자산 금에 돈 몰리나…뉴몬트·바릭 마이닝 상승, 고려아연 러브콜...",
-   "firstSeen": "2026-12-15T20:12:00.000Z",
-   "lastSeen": "2026-12-15T20:12:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "안전자산 금에 돈 몰리나…뉴몬트·바릭 마이닝 상승, 고려아연 러브콜...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514535",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-15T20:12:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 49,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.48,
-     "unit": "%",
-     "z": 4.3,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.48%(평소의 4.3배)"
-    ]
-   }
-  },
-  {
-   "id": "4h84vh",
-   "title": "트럼프, 증시 하락에 “선거 때문”…“美 금리 세계서 가장 낮아야”",
-   "firstSeen": "2026-12-15T22:45:00.000Z",
-   "lastSeen": "2026-12-15T22:45:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프, 증시 하락에 “선거 때문”…“美 금리 세계서 가장 낮아야”",
-     "link": "https://biz.heraldcorp.com/article/10970678?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-15T22:45:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 49,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.48,
-     "unit": "%",
-     "z": 4.3,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.48%(평소의 4.3배)"
-    ]
-   }
-  },
-  {
-   "id": "tzdz8c",
-   "title": "[기고] 2027년 증시, 눈높이는 낮추고 배당은 쌓아라",
-   "firstSeen": "2026-12-16T00:00:00.000Z",
-   "lastSeen": "2026-12-16T00:00:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[기고] 2027년 증시, 눈높이는 낮추고 배당은 쌓아라",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906804",
-     "host": "newsworks.co.kr",
-     "at": "2026-12-16T00:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 49,
-    "spike": 2,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.48,
-     "unit": "%",
-     "z": 4.3,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.48%(평소의 4.3배)"
+     "달러 환율 +2.34%(평소의 4배)"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-16T02:47:33.182Z",
+   "id": "22dgwp",
+   "level": "caution",
+   "title": "[현장] 인뱅 10년, '비대면 원칙' 손질론…AI 시대 목적 중심 규제로",
+   "why": [
+    "큰 사건 단어 '뱅크런'",
+    "S&P500 −1.3%"
+   ],
+   "link": "https://www.fntimes.com/html/view.php?ud=2026121513461091001b5a221379_18",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-16T02:47:33.182Z",
+   "id": "ayonf5",
+   "level": "caution",
+   "title": "'AI 투자, 누가 돈 버나' 다우 1.62%↓…올해 상승분 되돌렸다",
+   "why": [
+    "달러 환율 +2.34%(평소의 4배)"
+   ],
+   "link": "https://www.newsis.com/view/NISX20261216_0003910764",
+   "delivered": false
+  },
   {
    "at": "2026-12-16T02:28:16.116Z",
    "id": "omxyi8",
@@ -1140,30 +1164,6 @@
     "달러 환율 +1.26%(평소의 2.1배)"
    ],
    "link": "https://www.newsis.com/view/NISX20261216_0003910561",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-15T22:14:59.057Z",
-   "id": "16fka2e",
-   "level": "caution",
-   "title": "AI 에이전트 시대 인터넷은행⋯\"비대면·자동화 규제 손질해야\"",
-   "why": [
-    "큰 사건 단어 '뱅크런'",
-    "S&P500 −1.3%"
-   ],
-   "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108849",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-15T22:14:59.057Z",
-   "id": "20c1aw",
-   "level": "caution",
-   "title": "'曺 탄핵 반대' 대학생 설득하려는 범여권…정점식 \"무슨 염치로\"",
-   "why": [
-    "큰 사건 단어 '쿠데타'",
-    "달러 환율 +1.27%(평소의 2.2배)"
-   ],
-   "link": "https://www.sisajournal.com/news/articleView.html?idxno=397634",
    "delivered": false
   }
  ],
