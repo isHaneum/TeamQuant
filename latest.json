@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-17T03:27:54.796Z",
+ "updatedAt": "2026-12-17T03:47:34.427Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,12 +10,11 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 5118.36,
-   "change": 1.56,
+   "last": 5120.02001953125,
+   "change": 1.59,
    "z": 0.5,
    "sd": 3.2682675082494437,
-   "source": "네이버 현재가",
-   "live": true,
+   "source": "Yahoo",
    "checked": true
   },
   {
@@ -24,9 +23,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 739.22998046875,
-   "change": 0.92,
-   "z": 0.3,
+   "last": 737.5399780273438,
+   "change": 0.69,
+   "z": 0.2,
    "sd": 3.2604806584829538,
    "source": "Yahoo",
    "checked": true
@@ -63,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 1349.7900390625,
-   "change": 0.66,
-   "z": 1.2,
+   "last": 1349.47998046875,
+   "change": 0.64,
+   "z": 1.1,
    "sd": 0.566505291132206,
    "source": "Yahoo"
   },
@@ -75,8 +74,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-16",
-   "last": 79.83999633789062,
-   "change": 1.91,
+   "last": 79.9000015258789,
+   "change": 1.99,
    "z": 0.7,
    "sd": 2.754810925077641,
    "source": "Yahoo"
@@ -87,9 +86,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-16",
-   "last": 3700.60009765625,
-   "change": 1.7,
-   "z": 1,
+   "last": 3694.5,
+   "change": 1.53,
+   "z": 0.9,
    "sd": 1.6388861204201783,
    "source": "Yahoo"
   },
@@ -120,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": 0.2,
+  "war": -0.1,
   "politics": -1,
-  "rates": 1.3,
+  "rates": 0.8,
   "trade": 0,
   "fx": 1,
-  "energy": 1.4,
-  "market": 0.8,
+  "energy": 1,
+  "market": 0.5,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 2,
+   "rate": 1.7,
    "saturated": 0,
    "queries": 3
   },
@@ -143,7 +142,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 4.4,
+   "rate": 3.6,
    "saturated": 0,
    "queries": 3
   },
@@ -158,13 +157,13 @@
    "queries": 1
   },
   "energy": {
-   "rate": 5.7,
+   "rate": 4.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 3.9,
-   "saturated": 1,
+   "rate": 3.4,
+   "saturated": 0,
    "queries": 3
   },
   "credit": {
@@ -188,8 +187,8 @@
    "id": "wjzbu9",
    "title": "호르무즈서 아덴만까지, 번지는 유조선 피격…국제유가 급등",
    "firstSeen": "2026-12-16T20:19:00.000Z",
-   "lastSeen": "2026-12-17T02:50:00.000Z",
-   "count": 3,
+   "lastSeen": "2026-12-17T03:22:00.000Z",
+   "count": 4,
    "sources": 2,
    "topics": [
     "energy",
@@ -199,6 +198,12 @@
     "energy"
    ],
    "links": [
+    {
+     "title": "호르무즈서 아덴만까지, 번지는 유조선 피격…국제유가 급등",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741490&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-17T03:22:00.000Z"
+    },
     {
      "title": "이라크·아덴만까지 유조선 잇단 피격… 국제유가 다시 요동",
      "link": "https://www.munhwa.com/article/11639400?ref=naver",
@@ -221,61 +226,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 43,
-    "spike": 1.4,
+    "score": 41,
+    "spike": 1,
     "news": true,
     "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 1.7,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.17,
      "unit": "%",
-     "z": 1,
+     "z": 0.9,
      "date": "2026-12-16"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "금 +1.7%"
-    ]
-   }
-  },
-  {
-   "id": "1ps1o0j",
-   "title": "한은 노조 “지방이전 발표땐 정부와 전면전”…파업 찬반투표 진행",
-   "firstSeen": "2026-12-17T02:26:00.000Z",
-   "lastSeen": "2026-12-17T02:26:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "한은 노조 “지방이전 발표땐 정부와 전면전”…파업 찬반투표 진행",
-     "link": "https://www.donga.com/news/Society/article/all/20261217/135216921/1",
-     "host": "donga.com",
-     "at": "2026-12-17T02:26:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 41,
-    "spike": 1.3,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.66,
-     "unit": "%",
-     "z": 1.2,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "큰 사건 단어 '전면전'",
-     "달러 환율 +0.66%"
+     "S&P500 +1.17%"
     ]
    }
   },
@@ -304,20 +268,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
+    "score": 38,
     "spike": 1,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.66,
+     "change": 0.64,
      "unit": "%",
-     "z": 1.2,
+     "z": 1.1,
      "date": "2026-12-17"
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "달러 환율 +0.66%"
+     "달러 환율 +0.64%"
     ]
    }
   },
@@ -346,20 +310,61 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
-    "spike": 1.4,
+    "score": 36,
+    "spike": 1,
     "news": false,
     "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 1.7,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.17,
      "unit": "%",
-     "z": 1,
+     "z": 0.9,
      "date": "2026-12-16"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "금 +1.7%"
+     "S&P500 +1.17%"
+    ]
+   }
+  },
+  {
+   "id": "1ps1o0j",
+   "title": "한은 노조 “지방이전 발표땐 정부와 전면전”…파업 찬반투표 진행",
+   "firstSeen": "2026-12-17T02:26:00.000Z",
+   "lastSeen": "2026-12-17T02:26:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "한은 노조 “지방이전 발표땐 정부와 전면전”…파업 찬반투표 진행",
+     "link": "https://www.donga.com/news/Society/article/all/20261217/135216921/1",
+     "host": "donga.com",
+     "at": "2026-12-17T02:26:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 36,
+    "spike": 0.8,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.64,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "큰 사건 단어 '전면전'",
+     "달러 환율 +0.64%"
     ]
    }
   },
@@ -388,61 +393,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 0.2,
+    "score": 30,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.66,
+     "change": 0.64,
      "unit": "%",
-     "z": 1.2,
+     "z": 1.1,
      "date": "2026-12-17"
     },
     "why": [
      "큰 사건 단어 '전면전'",
-     "달러 환율 +0.66%"
-    ]
-   }
-  },
-  {
-   "id": "1bp2aow",
-   "title": "나흘간 선박 최소 9척 피격…이란, 호르무즈 공세 강화",
-   "firstSeen": "2026-12-17T01:46:00.000Z",
-   "lastSeen": "2026-12-17T01:46:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "나흘간 선박 최소 9척 피격…이란, 호르무즈 공세 강화",
-     "link": "https://www.sedaily.com/article/20127831?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-17T01:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.66,
-     "unit": "%",
-     "z": 1.2,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "달러 환율 +0.66%"
+     "달러 환율 +0.64%"
     ]
    }
   },
@@ -471,77 +435,61 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
+    "score": 30,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.66,
+     "change": 0.64,
      "unit": "%",
-     "z": 1.2,
+     "z": 1.1,
      "date": "2026-12-17"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "달러 환율 +0.66%"
+     "달러 환율 +0.64%"
     ]
    }
   },
   {
-   "id": "x4j6d4",
-   "title": "코스피, 미국발 반도체 훈풍에 장 초반 5100선 회복···삼전·닉스 2~3...",
-   "firstSeen": "2026-12-17T00:29:00.000Z",
-   "lastSeen": "2026-12-17T02:32:00.000Z",
-   "count": 15,
-   "sources": 15,
+   "id": "1bp2aow",
+   "title": "나흘간 선박 최소 9척 피격…이란, 호르무즈 공세 강화",
+   "firstSeen": "2026-12-17T01:46:00.000Z",
+   "lastSeen": "2026-12-17T01:46:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "politics",
-    "market"
+    "war"
    ],
-   "critical": [],
+   "critical": [
+    "energy"
+   ],
    "links": [
     {
-     "title": "美 반도체 훈풍에 코스피 2%대 강세… 외인은 오늘도 '팔자'",
-     "link": "https://www.mt.co.kr/stock/2026/12/17/2026121710504656857",
-     "host": "mt.co.kr",
-     "at": "2026-12-17T02:32:00.000Z"
-    },
-    {
-     "title": "[개장 시황] 뉴욕발 반도체 훈풍에 코스피 5,100선 회복…외인 매도 vs 기...",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283990",
-     "host": "businesskorea.co.kr",
-     "at": "2026-12-17T02:02:00.000Z"
-    },
-    {
-     "title": "코스피, 美 반도체주 급등에 1%대↑···5100선 회복",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270251",
-     "host": "finomy.com",
-     "at": "2026-12-17T02:00:00.000Z"
-    },
-    {
-     "title": "美 반도체 훈풍 속...코스피·코스닥 & 반도체·보안주 '장중 활짝'",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174107",
-     "host": "choicenews.co.kr",
-     "at": "2026-12-17T01:22:00.000Z"
+     "title": "나흘간 선박 최소 9척 피격…이란, 호르무즈 공세 강화",
+     "link": "https://www.sedaily.com/article/20127831?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-17T01:46:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
-    "spike": 0.8,
+    "score": 30,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.66,
+     "change": 0.64,
      "unit": "%",
-     "z": 1.2,
+     "z": 1.1,
      "date": "2026-12-17"
     },
     "why": [
-     "달러 환율 +0.66%"
+     "큰 사건 단어 '호르무즈'",
+     "달러 환율 +0.64%"
     ]
    }
   },
@@ -585,19 +533,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
+    "score": 28,
     "spike": 1,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.66,
+     "change": 0.64,
      "unit": "%",
-     "z": 1.2,
+     "z": 1.1,
      "date": "2026-12-17"
     },
     "why": [
-     "달러 환율 +0.66%"
+     "달러 환율 +0.64%"
     ]
    }
   },
@@ -605,15 +553,21 @@
    "id": "12bvxfd",
    "title": "올해 증시 30일 폐장…내년 1월4일 10시 개장",
    "firstSeen": "2026-12-17T01:30:00.000Z",
-   "lastSeen": "2026-12-17T02:08:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "lastSeen": "2026-12-17T03:36:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
     "rates",
     "fx"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "올해 증시 30일 폐장…새해 첫 거래는 1월 4일 오전 10시",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170060&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-17T03:36:00.000Z"
+    },
     {
      "title": "올해 증시 30일 마침표…새해 첫 장은 오전 10시 열린다",
      "link": "https://news.tf.co.kr/read/economy/2402259.htm",
@@ -631,87 +585,81 @@
      "link": "https://www.newsis.com/view/NISX20261217_0003912891",
      "host": "newsis.com",
      "at": "2026-12-17T01:47:00.000Z"
-    },
-    {
-     "title": "새해 증시, 1월 4일 오전 10시 개장…1시간 늦춰",
-     "link": "https://www.news1.kr/finance/general-stock/6389938",
-     "host": "news1.kr",
-     "at": "2026-12-17T01:40:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
-    "spike": 1.3,
+    "score": 27,
+    "spike": 1,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.66,
+     "change": 0.64,
      "unit": "%",
-     "z": 1.2,
+     "z": 1.1,
      "date": "2026-12-17"
     },
     "why": [
-     "달러 환율 +0.66%"
+     "달러 환율 +0.64%"
     ]
    }
   },
   {
-   "id": "1ip1x8m",
-   "title": "달러화, 작년 '해방의 날' 이후 최고…8주째 상승세",
-   "firstSeen": "2026-12-16T23:30:00.000Z",
-   "lastSeen": "2026-12-17T00:47:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "x4j6d4",
+   "title": "코스피, 미국발 반도체 훈풍에 장 초반 5100선 회복···삼전·닉스 2~3...",
+   "firstSeen": "2026-12-17T00:29:00.000Z",
+   "lastSeen": "2026-12-17T02:32:00.000Z",
+   "count": 13,
+   "sources": 13,
    "topics": [
-    "rates",
-    "fx"
+    "politics",
+    "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "달러화, 작년 '해방의 날' 이후 최고…8주째 상승세",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897179&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-17T00:47:00.000Z"
+     "title": "美 반도체 훈풍에 코스피 2%대 강세… 외인은 오늘도 '팔자'",
+     "link": "https://www.mt.co.kr/stock/2026/12/17/2026121710504656857",
+     "host": "mt.co.kr",
+     "at": "2026-12-17T02:32:00.000Z"
     },
     {
-     "title": "달러화 8주째 상승 랠리…‘해방의 날’ 이후 최고",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612170034",
-     "host": "sentv.co.kr",
-     "at": "2026-12-17T00:26:00.000Z"
+     "title": "[개장 시황] 뉴욕발 반도체 훈풍에 코스피 5,100선 회복…외인 매도 vs 기...",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283990",
+     "host": "businesskorea.co.kr",
+     "at": "2026-12-17T02:02:00.000Z"
     },
     {
-     "title": "달러화, '해방의 날' 이후 최고…美 금리인상 기대에 8주 연속 상승",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231325",
-     "host": "youthdaily.co.kr",
-     "at": "2026-12-17T00:12:00.000Z"
+     "title": "코스피, 美 반도체주 급등에 1%대↑···5100선 회복",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270251",
+     "host": "finomy.com",
+     "at": "2026-12-17T02:00:00.000Z"
     },
     {
-     "title": "달러화, 작년 '해방의 날' 이후 최고…8주째 상승세",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353355?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-17T00:09:00.000Z"
+     "title": "美 반도체 훈풍 속...코스피·코스닥 & 반도체·보안주 '장중 활짝'",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174107",
+     "host": "choicenews.co.kr",
+     "at": "2026-12-17T01:22:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 1.3,
+    "score": 26,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.66,
+     "change": 0.64,
      "unit": "%",
-     "z": 1.2,
+     "z": 1.1,
      "date": "2026-12-17"
     },
     "why": [
-     "달러 환율 +0.66%"
+     "달러 환율 +0.64%"
     ]
    }
   },
@@ -755,19 +703,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 26,
+    "score": 25,
     "spike": 1,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.66,
+     "change": 0.64,
      "unit": "%",
-     "z": 1.2,
+     "z": 1.1,
      "date": "2026-12-17"
     },
     "why": [
-     "달러 환율 +0.66%"
+     "달러 환율 +0.64%"
     ]
    }
   },
@@ -811,8 +759,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 25,
-    "spike": 0.8,
+    "score": 23,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -824,6 +772,62 @@
     },
     "why": [
      "S&P500 +1.17%"
+    ]
+   }
+  },
+  {
+   "id": "1vyxm77",
+   "title": "원달러 환율 1350원… 외국인 매도 여파",
+   "firstSeen": "2026-12-16T01:16:00.000Z",
+   "lastSeen": "2026-12-17T03:42:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피 5100선 회복에도 외국인 12조 순매도 육박…1473종목 하락",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303006",
+     "host": "topstarnews.net",
+     "at": "2026-12-17T03:42:00.000Z"
+    },
+    {
+     "title": "[오늘 증시 전망] 코스피 5,000선 회복에도 외국인 매도 지속…미국 반...",
+     "link": "https://www.upkoreanews.kr/news/articleView.html?idxno=101774",
+     "host": "upkoreanews.kr",
+     "at": "2026-12-17T01:47:00.000Z"
+    },
+    {
+     "title": "코스피, 반도체주 강세에 5100선 회복…외국인은 2025억 매도",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103393",
+     "host": "newsian.co.kr",
+     "at": "2026-12-17T01:16:00.000Z"
+    },
+    {
+     "title": "원달러 환율 1350원… 외국인 매도 여파",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087231",
+     "host": "newsclaim.co.kr",
+     "at": "2026-12-16T04:48:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 1,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.64,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "달러 환율 +0.64%"
     ]
    }
   },
@@ -867,72 +871,76 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 23,
+    "score": 22,
     "spike": 1,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.66,
+     "change": 0.64,
      "unit": "%",
-     "z": 1.2,
+     "z": 1.1,
      "date": "2026-12-17"
     },
     "why": [
-     "달러 환율 +0.66%"
+     "달러 환율 +0.64%"
     ]
    }
   },
   {
-   "id": "1wl6ij5",
-   "title": "소비 판단 1년여 만에 ‘개선’→‘주춤’…정부 “내년 성과급·이전지...",
-   "firstSeen": "2026-12-17T01:08:00.000Z",
-   "lastSeen": "2026-12-17T02:20:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "1ip1x8m",
+   "title": "달러화, 작년 '해방의 날' 이후 최고…8주째 상승세",
+   "firstSeen": "2026-12-16T23:30:00.000Z",
+   "lastSeen": "2026-12-17T00:47:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
-    "war",
     "rates",
-    "energy",
-    "market"
+    "fx"
    ],
    "critical": [],
    "links": [
     {
-     "title": "정부, “소비 다소 주춤”…2개월 연속 ‘완만하게 개선’에서 ‘주춤’...",
-     "link": "https://www.viva100.com/article/20261217500592",
-     "host": "viva100.com",
-     "at": "2026-12-17T02:20:00.000Z"
+     "title": "달러화, 작년 '해방의 날' 이후 최고…8주째 상승세",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897179&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-17T00:47:00.000Z"
     },
     {
-     "title": "정부, 소비 판단 '완만한 개선→'주춤'…성장세는 견조(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261217038751002?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-17T02:07:00.000Z"
+     "title": "달러화 8주째 상승 랠리…‘해방의 날’ 이후 최고",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612170034",
+     "host": "sentv.co.kr",
+     "at": "2026-12-17T00:26:00.000Z"
     },
     {
-     "title": "소비 판단 1년여 만에 ‘개선’→‘주춤’…정부 “내년 성과급·이전지...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02341926645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-17T01:08:00.000Z"
+     "title": "달러화, '해방의 날' 이후 최고…美 금리인상 기대에 8주 연속 상승",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231325",
+     "host": "youthdaily.co.kr",
+     "at": "2026-12-17T00:12:00.000Z"
+    },
+    {
+     "title": "달러화, 작년 '해방의 날' 이후 최고…8주째 상승세",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353355?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-17T00:09:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 23,
-    "spike": 1.4,
+    "score": 22,
+    "spike": 1,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.66,
+     "change": 0.64,
      "unit": "%",
-     "z": 1.2,
+     "z": 1.1,
      "date": "2026-12-17"
     },
     "why": [
-     "달러 환율 +0.66%"
+     "달러 환율 +0.64%"
     ]
    }
   }
