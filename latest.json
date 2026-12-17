@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-17T14:47:53.722Z",
+ "updatedAt": "2026-12-17T15:12:06.113Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,11 +10,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 5153.66015625,
+   "last": 5153.66,
    "change": 2.26,
    "z": 0.7,
-   "sd": 3.2682675082494437,
-   "source": "Yahoo",
+   "sd": 3.293573859736813,
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -23,11 +24,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 743.4600219726562,
+   "last": 743.46,
    "change": 1.49,
    "z": 0.5,
-   "sd": 3.2604806584829538,
-   "source": "Yahoo",
+   "sd": 3.28610936779133,
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -36,9 +38,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 7106.1201171875,
-   "change": 1.89,
-   "z": 1.4,
+   "last": 7131.759765625,
+   "change": 2.26,
+   "z": 1.7,
    "sd": 1.3390230965160599,
    "source": "Yahoo",
    "checked": true
@@ -49,9 +51,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 24063.52734375,
-   "change": 2.62,
-   "z": 1.4,
+   "last": 24151.119140625,
+   "change": 3,
+   "z": 1.6,
    "sd": 1.8333664882561946,
    "source": "Yahoo",
    "checked": true
@@ -62,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 1345.6800537109375,
-   "change": 0.36,
-   "z": 0.6,
+   "last": 1345.8699951171875,
+   "change": 0.37,
+   "z": 0.7,
    "sd": 0.566505291132206,
    "source": "Yahoo"
   },
@@ -74,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 80.56999969482422,
-   "change": 2.85,
+   "last": 80.51000213623047,
+   "change": 2.77,
    "z": 1,
    "sd": 2.754810925077641,
    "source": "Yahoo"
@@ -86,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 3689.39990234375,
-   "change": 1.39,
-   "z": 0.8,
+   "last": 3683.199951171875,
+   "change": 1.22,
+   "z": 0.7,
    "sd": 1.6388861204201783,
    "source": "Yahoo"
   },
@@ -98,9 +100,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 21.670000076293945,
-   "change": -8.83,
-   "z": -0.6,
+   "last": 21.420000076293945,
+   "change": -9.89,
+   "z": -0.7,
    "sd": 13.728715708060834,
    "source": "Yahoo",
    "checked": true
@@ -111,28 +113,28 @@
    "unit": "bp",
    "available": true,
    "date": "2026-12-17",
-   "last": 4.954999923706055,
-   "change": 6,
-   "z": 1,
+   "last": 4.974999904632568,
+   "change": 8,
+   "z": 1.4,
    "sd": 5.912383662198168,
    "source": "Yahoo"
   }
  ],
  "spikes": {
-  "war": -1.1,
+  "war": -1.3,
   "politics": -0.9,
-  "rates": -0.8,
-  "trade": -0.3,
+  "rates": -0.7,
+  "trade": 0,
   "fx": -0.4,
-  "energy": 0.8,
-  "market": -0.9,
+  "energy": 0.9,
+  "market": -0.7,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 0.6,
+   "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
@@ -142,13 +144,13 @@
    "queries": 3
   },
   "rates": {
-   "rate": 1,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3,
-   "saturated": 0,
+   "rate": 3.3,
+   "saturated": 1,
    "queries": 2
   },
   "fx": {
@@ -157,12 +159,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 4.3,
+   "rate": 4.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 1.2,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
@@ -215,20 +217,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 43,
-    "spike": 0.8,
+    "score": 49,
+    "spike": 0.9,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": 1.89,
+     "change": 2.26,
      "unit": "%",
-     "z": 1.4,
+     "z": 1.7,
      "date": "2026-12-17"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "S&P500 +1.89%"
+     "S&P500 +2.26%"
     ]
    }
   },
@@ -257,137 +259,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 34,
+    "score": 39,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": 1.89,
+     "change": 2.26,
      "unit": "%",
-     "z": 1.4,
+     "z": 1.7,
      "date": "2026-12-17"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "S&P500 +1.89%"
-    ]
-   }
-  },
-  {
-   "id": "wq3u9n",
-   "title": "中 \"미·중 무역 휴전 합의 추가 연장\"…시기 발표는 없어(종합)",
-   "firstSeen": "2026-12-17T01:43:00.000Z",
-   "lastSeen": "2026-12-17T12:21:00.000Z",
-   "count": 9,
-   "sources": 9,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "中 \"미중 무역전쟁 휴전 연장할 것\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH2026121721203434g",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-17T12:21:00.000Z"
-    },
-    {
-     "title": "中 “美·中 무역 휴전 합의 추가 연장”…세부 내용은 공개 안 해",
-     "link": "https://www.dailian.co.kr/news/view/1728872/?sc=Naver",
-     "host": "dailian.co.kr",
-     "at": "2026-12-17T11:59:00.000Z"
-    },
-    {
-     "title": "中 “美와 무역휴전 추가 연장 합의”…세부 내용은 비공개",
-     "link": "https://www.donga.com/news/Inter/article/all/20261217/135221456/1",
-     "host": "donga.com",
-     "at": "2026-12-17T11:29:00.000Z"
-    },
-    {
-     "title": "중국 상무부 “미중, 무역 휴전 합의 연장할 것”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741788&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-17T10:22:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 25,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.89,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +1.89%"
-    ]
-   }
-  },
-  {
-   "id": "1pi961a",
-   "title": "코스피, 美 반도체 훈풍에 5150선 안착 … 기관 8300억 '폭풍매수'",
-   "firstSeen": "2026-12-17T07:12:00.000Z",
-   "lastSeen": "2026-12-17T09:02:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates",
-    "fx",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 美 반도체 훈풍·기관 ‘사자’에 2%대 상승...5100선 회복",
-     "link": "https://futurechosun.com/?p=170033",
-     "host": "futurechosun.com",
-     "at": "2026-12-17T09:02:00.000Z"
-    },
-    {
-     "title": "“기관 8300억 넘게 담았다”…코스피, 2.3% 상승한 5150선 마감",
-     "link": "https://www.ddaily.co.kr/page/view/2026121716390548838",
-     "host": "ddaily.co.kr",
-     "at": "2026-12-17T07:54:00.000Z"
-    },
-    {
-     "title": "美 반도체 훈풍에 코스피 반등…기관 홀로 ‘사자’[마감시황]",
-     "link": "https://www.ekn.kr/web/view.php?key=20261217024134906",
-     "host": "ekn.kr",
-     "at": "2026-12-17T07:36:00.000Z"
-    },
-    {
-     "title": "코스피, 美 반도체 훈풍에 5150선 안착 … 기관 8300억 '폭풍매수'",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750311.html",
-     "host": "biz.newdaily.co.kr",
-     "at": "2026-12-17T07:12:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.89,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +1.89%"
+     "S&P500 +2.26%"
     ]
    }
   },
@@ -432,19 +317,230 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 0.8,
+    "score": 30,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": 1.89,
+     "change": 2.26,
      "unit": "%",
-     "z": 1.4,
+     "z": 1.7,
      "date": "2026-12-17"
     },
     "why": [
-     "S&P500 +1.89%"
+     "S&P500 +2.26%"
+    ]
+   }
+  },
+  {
+   "id": "wq3u9n",
+   "title": "中 \"미·중 무역 휴전 합의 추가 연장\"…시기 발표는 없어(종합)",
+   "firstSeen": "2026-12-17T01:43:00.000Z",
+   "lastSeen": "2026-12-17T11:59:00.000Z",
+   "count": 8,
+   "sources": 8,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "中 “美·中 무역 휴전 합의 추가 연장”…세부 내용은 공개 안 해",
+     "link": "https://www.dailian.co.kr/news/view/1728872/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-17T11:59:00.000Z"
+    },
+    {
+     "title": "中 “美와 무역휴전 추가 연장 합의”…세부 내용은 비공개",
+     "link": "https://www.donga.com/news/Inter/article/all/20261217/135221456/1",
+     "host": "donga.com",
+     "at": "2026-12-17T11:29:00.000Z"
+    },
+    {
+     "title": "중국 상무부 “미중, 무역 휴전 합의 연장할 것”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741788&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-17T10:22:00.000Z"
+    },
+    {
+     "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04454246645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-17T10:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 2.26,
+     "unit": "%",
+     "z": 1.7,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +2.26%"
+    ]
+   }
+  },
+  {
+   "id": "pkgsv8",
+   "title": "뉴욕증시 선물 이틀째 상승…AI주 매수 복귀, 마이크론 실적이 시험대",
+   "firstSeen": "2026-12-17T09:22:00.000Z",
+   "lastSeen": "2026-12-17T15:10:00.000Z",
+   "count": 8,
+   "sources": 6,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "뉴욕증시, 기술주 강세에 상승 출발",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450184",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-17T15:10:00.000Z"
+    },
+    {
+     "title": "[속보] 엔비디아 8.72%·AMD 7.01% 급등…마이크론 실적 발표 앞두고 반도...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637261",
+     "host": "cbci.co.kr",
+     "at": "2026-12-17T15:00:00.000Z"
+    },
+    {
+     "title": "[속보] 나스닥 2.25%·필라델피아 반도체 4.90% 상승…뉴욕증시 기술주 ...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637260",
+     "host": "cbci.co.kr",
+     "at": "2026-12-17T15:00:00.000Z"
+    },
+    {
+     "title": "미국증시 장초반 나스닥 2% 급등…엔비디아 7% 상승, AI 반도체주 주도",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303499",
+     "host": "topstarnews.net",
+     "at": "2026-12-17T14:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 2.26,
+     "unit": "%",
+     "z": 1.7,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +2.26%"
+    ]
+   }
+  },
+  {
+   "id": "faw3t",
+   "title": "[2보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+   "firstSeen": "2026-12-17T13:35:00.000Z",
+   "lastSeen": "2026-12-17T14:53:00.000Z",
+   "count": 7,
+   "sources": 6,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261217235249ubM",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-17T14:53:00.000Z"
+    },
+    {
+     "title": "ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742129&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-17T14:40:00.000Z"
+    },
+    {
+     "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261217189252082?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-17T14:37:00.000Z"
+    },
+    {
+     "title": "ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353558?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-17T14:33:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 2.26,
+     "unit": "%",
+     "z": 1.7,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +2.26%"
+    ]
+   }
+  },
+  {
+   "id": "g2288m",
+   "title": "펄어비스 등 6종목 18일 공매도 금지…카카오페이 연장",
+   "firstSeen": "2026-12-17T15:10:00.000Z",
+   "lastSeen": "2026-12-17T15:10:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "policy"
+   ],
+   "critical": [
+    "policy"
+   ],
+   "links": [
+    {
+     "title": "펄어비스 등 6종목 18일 공매도 금지…카카오페이 연장",
+     "link": "http://www.kjdaily.com/article.php?aid=1797520102695799276",
+     "host": "kjdaily.com",
+     "at": "2026-12-17T15:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": 2.26,
+     "unit": "%",
+     "z": 0.7,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "큰 사건 단어 '공매도 금지'",
+     "코스피 +2.26%"
     ]
    }
   },
@@ -488,131 +584,229 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
+    "score": 27,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": 1.89,
+     "change": 2.26,
      "unit": "%",
-     "z": 1.4,
+     "z": 1.7,
      "date": "2026-12-17"
     },
     "why": [
-     "S&P500 +1.89%"
+     "S&P500 +2.26%"
     ]
    }
   },
   {
-   "id": "faw3t",
-   "title": "[2보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
-   "firstSeen": "2026-12-17T13:35:00.000Z",
-   "lastSeen": "2026-12-17T14:40:00.000Z",
-   "count": 6,
+   "id": "1skf1ey",
+   "title": "[속보] AI칩 中 밀반출 의혹…러트닉 “앨리스 황, 곧 기소될 것”",
+   "firstSeen": "2026-12-17T14:37:00.000Z",
+   "lastSeen": "2026-12-17T15:02:00.000Z",
+   "count": 5,
    "sources": 5,
    "topics": [
-    "rates"
+    "politics",
+    "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742129&ref=A",
-     "host": "news.kbs.co.kr",
+     "title": "러트닉 \"앨리스 황 곧 기소될 것\"…칩 유출 추궁엔 \"가짜뉴스\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01092246645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-17T15:02:00.000Z"
+    },
+    {
+     "title": "미 상무, 반도체 중국 유출 의혹 앨리스 황에 \"곧 기소될 것\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612172345151161",
+     "host": "ytn.co.kr",
+     "at": "2026-12-17T14:45:00.000Z"
+    },
+    {
+     "title": "러트닉 美상무 \"앨리스 황, 곧 기소될 것\"…상원 청문회서 깜짝 예고",
+     "link": "https://www.news1.kr/world/usa-canada/6390897",
+     "host": "news1.kr",
      "at": "2026-12-17T14:40:00.000Z"
     },
     {
-     "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261217189252082?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-17T14:37:00.000Z"
-    },
-    {
-     "title": "ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353558?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-17T14:33:00.000Z"
-    },
-    {
-     "title": "ECB 올해 세 번째 금리 인상…예금금리 연 2.75％",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898600&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-17T14:11:00.000Z"
+     "title": "[속보]미, 반도체 중국 유출 의혹 앨리스 황에 \"곧 기소될것\"",
+     "link": "https://news.jtbc.co.kr/article/NB12333574?influxDiv=NAVER",
+     "host": "news.jtbc.co.kr",
+     "at": "2026-12-17T14:39:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
+    "score": 26,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": 1.89,
+     "change": 2.26,
      "unit": "%",
-     "z": 1.4,
+     "z": 1.7,
      "date": "2026-12-17"
     },
     "why": [
-     "S&P500 +1.89%"
+     "S&P500 +2.26%"
     ]
    }
   },
   {
-   "id": "pkgsv8",
-   "title": "뉴욕증시 선물 이틀째 상승…AI주 매수 복귀, 마이크론 실적이 시험대",
-   "firstSeen": "2026-12-17T09:22:00.000Z",
-   "lastSeen": "2026-12-17T14:38:00.000Z",
-   "count": 5,
-   "sources": 4,
+   "id": "1ku0f0f",
+   "title": "정부, 소비 판단 '완만한 개선→'주춤'…성장세는 견조(종합)",
+   "firstSeen": "2026-12-17T01:08:00.000Z",
+   "lastSeen": "2026-12-17T02:20:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
+    "war",
+    "rates",
+    "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "미국증시 장초반 나스닥 2% 급등…엔비디아 7% 상승, AI 반도체주 주도",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303499",
-     "host": "topstarnews.net",
-     "at": "2026-12-17T14:38:00.000Z"
+     "title": "정부, “소비 다소 주춤”…2개월 연속 ‘완만하게 개선’에서 ‘주춤’...",
+     "link": "https://www.viva100.com/article/20261217500592",
+     "host": "viva100.com",
+     "at": "2026-12-17T02:20:00.000Z"
     },
     {
-     "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...러트닉 청문회·마이크론 실적...",
-     "link": "https://www.newspim.com/news/view/20261217001393",
-     "host": "newspim.com",
-     "at": "2026-12-17T14:23:00.000Z"
-    },
-    {
-     "title": "미국증시 전망, 나스닥 선물 1.9% 급등…엔비디아 5% 상승에도 변수는?",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303471",
-     "host": "topstarnews.net",
-     "at": "2026-12-17T13:32:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 선물 급등…엔비디아 5%↑·마이크론 실적 주목",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98052",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-17T13:06:00.000Z"
+     "title": "정부, 소비 판단 '완만한 개선→'주춤'…성장세는 견조(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261217038751002?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-17T02:07:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 19,
+    "score": 24,
+    "spike": 0.9,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 2.26,
+     "unit": "%",
+     "z": 1.7,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +2.26%"
+    ]
+   }
+  },
+  {
+   "id": "1pi961a",
+   "title": "코스피, 美 반도체 훈풍에 5150선 안착 … 기관 8300억 '폭풍매수'",
+   "firstSeen": "2026-12-17T07:12:00.000Z",
+   "lastSeen": "2026-12-17T07:54:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "fx",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "“기관 8300억 넘게 담았다”…코스피, 2.3% 상승한 5150선 마감",
+     "link": "https://www.ddaily.co.kr/page/view/2026121716390548838",
+     "host": "ddaily.co.kr",
+     "at": "2026-12-17T07:54:00.000Z"
+    },
+    {
+     "title": "코스피, 美 반도체 훈풍에 5150선 안착 … 기관 8300억 '폭풍매수'",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750311.html",
+     "host": "biz.newdaily.co.kr",
+     "at": "2026-12-17T07:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 24,
+    "spike": 0.9,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 2.26,
+     "unit": "%",
+     "z": 1.7,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +2.26%"
+    ]
+   }
+  },
+  {
+   "id": "f7b7ov",
+   "title": "트럼프, 시진핑 주석에게 대중 반도체 수출 확대 의향 [마켓 브리핑]",
+   "firstSeen": "2026-12-16T22:32:00.000Z",
+   "lastSeen": "2026-12-17T15:02:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war",
+    "politics",
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "엔비디아, 美 반도체 보안법 변수 부상…AI 칩 수출 규제 부담",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98024",
+     "host": "thefairnews.co.kr",
+     "at": "2026-12-17T15:02:00.000Z"
+    },
+    {
+     "title": "트럼프 “최상급 아닌 반도체는 중국에 수출…AI 규제도 협력”",
+     "link": "https://www.khan.co.kr/article/202612172040005",
+     "host": "khan.co.kr",
+     "at": "2026-12-17T11:40:00.000Z"
+    },
+    {
+     "title": "트럼프 ‘범용칩 수출 확대’ 선물에…中 “무역휴전 합의 연장할 것”",
+     "link": "https://www.sedaily.com/article/20128190?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-17T09:56:00.000Z"
+    },
+    {
+     "title": "트럼프, 시진핑 주석에게 대중 반도체 수출 확대 의향 [마켓 브리핑]",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353326?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-16T22:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 23,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": 1.89,
+     "change": 2.26,
      "unit": "%",
-     "z": 1.4,
+     "z": 1.7,
      "date": "2026-12-17"
     },
     "why": [
-     "S&P500 +1.89%"
+     "S&P500 +2.26%"
     ]
    }
   },
@@ -656,19 +850,75 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
+    "score": 23,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": 1.89,
+     "change": 2.26,
      "unit": "%",
-     "z": 1.4,
+     "z": 1.7,
      "date": "2026-12-17"
     },
     "why": [
-     "S&P500 +1.89%"
+     "S&P500 +2.26%"
+    ]
+   }
+  },
+  {
+   "id": "1pi961a",
+   "title": "美 반도체 훈풍, 코스피 '급등'...LG전자·미래에셋증권도 '껑충'",
+   "firstSeen": "2026-12-17T07:18:00.000Z",
+   "lastSeen": "2026-12-17T15:06:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "반도체 훈풍에 코스피 강세…두산에너빌리티도 동반 상승",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637224",
+     "host": "cbci.co.kr",
+     "at": "2026-12-17T15:06:00.000Z"
+    },
+    {
+     "title": "[오늘증시] 코스피, 美 반도체 훈풍에 2.26% 상승…삼성전자·SK하이닉스...",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468169",
+     "host": "queen.co.kr",
+     "at": "2026-12-17T08:56:00.000Z"
+    },
+    {
+     "title": "미국發 반도체 훈풍에, 모처럼 이틀연속 오른 코스피",
+     "link": "https://www.mk.co.kr/article/12236984",
+     "host": "mk.co.kr",
+     "at": "2026-12-17T08:34:00.000Z"
+    },
+    {
+     "title": "美 반도체 훈풍, 코스피 '급등'...LG전자·미래에셋증권도 '껑충'",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174125",
+     "host": "choicenews.co.kr",
+     "at": "2026-12-17T07:18:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 23,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 2.26,
+     "unit": "%",
+     "z": 1.7,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +2.26%"
     ]
    }
   },
@@ -713,281 +963,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
+    "score": 23,
     "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": 1.89,
+     "change": 2.26,
      "unit": "%",
-     "z": 1.4,
+     "z": 1.7,
      "date": "2026-12-17"
     },
     "why": [
-     "S&P500 +1.89%"
-    ]
-   }
-  },
-  {
-   "id": "1ku0f0f",
-   "title": "정부, 소비 판단 '완만한 개선→'주춤'…성장세는 견조(종합)",
-   "firstSeen": "2026-12-17T01:08:00.000Z",
-   "lastSeen": "2026-12-17T02:20:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "rates",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "정부, “소비 다소 주춤”…2개월 연속 ‘완만하게 개선’에서 ‘주춤’...",
-     "link": "https://www.viva100.com/article/20261217500592",
-     "host": "viva100.com",
-     "at": "2026-12-17T02:20:00.000Z"
-    },
-    {
-     "title": "정부, 소비 판단 '완만한 개선→'주춤'…성장세는 견조(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261217038751002?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-17T02:07:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 18,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.89,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +1.89%"
-    ]
-   }
-  },
-  {
-   "id": "37qskp",
-   "title": "애플·마이크론 85억달러 ‘미국산 메모리’ 동맹…삼성·SK하이닉스, 통...",
-   "firstSeen": "2026-12-16T22:00:00.000Z",
-   "lastSeen": "2026-12-17T14:32:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "'메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04933126645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-17T14:32:00.000Z"
-    },
-    {
-     "title": "마이크론, 매출 356% 폭증 전망…메모리 슈퍼사이클 시험대",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98053",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-17T13:18:00.000Z"
-    },
-    {
-     "title": "메모리 가격으로 신경전 벌이더니…애플·마이크론, ‘미국산 메모리’...",
-     "link": "https://www.joongang.co.kr/article/25488521",
-     "host": "joongang.co.kr",
-     "at": "2026-12-17T07:11:00.000Z"
-    },
-    {
-     "title": "메모리 대란 속 애플의 선택은 마이크론...왜?",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174098",
-     "host": "choicenews.co.kr",
-     "at": "2026-12-16T23:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 15,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.36,
-     "unit": "%",
-     "z": 0.6,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "달러 환율 +0.36%"
-    ]
-   }
-  },
-  {
-   "id": "d33ggw",
-   "title": "이틀간 28원 뛴 달러·원, 3거래일 만에 하락…1344.8원 마감(종합)",
-   "firstSeen": "2026-12-17T06:47:00.000Z",
-   "lastSeen": "2026-12-17T09:36:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피 2.3% 상승…3거래일 만에 5100대",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56098",
-     "host": "koreareport.co.kr",
-     "at": "2026-12-17T09:36:00.000Z"
-    },
-    {
-     "title": "강달러에도 환율 사흘 만에 하락…1344.8원 마감",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04349286645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-17T09:20:00.000Z"
-    },
-    {
-     "title": "코스피, 2.26% 오른 5,153.66 마감…3거래일 만에 5,100선 회복",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467644",
-     "host": "goodnews1.com",
-     "at": "2026-12-17T09:12:00.000Z"
-    },
-    {
-     "title": "코스피, 美반도체 훈풍에 2.26%↑…3거래일 만에 5100선 회복",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103427",
-     "host": "newsian.co.kr",
-     "at": "2026-12-17T08:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 15,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.36,
-     "unit": "%",
-     "z": 0.6,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "달러 환율 +0.36%"
-    ]
-   }
-  },
-  {
-   "id": "f7b7ov",
-   "title": "트럼프, 시진핑 주석에게 대중 반도체 수출 확대 의향 [마켓 브리핑]",
-   "firstSeen": "2026-12-16T22:32:00.000Z",
-   "lastSeen": "2026-12-17T11:40:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "politics",
-    "trade",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프 “최상급 아닌 반도체는 중국에 수출…AI 규제도 협력”",
-     "link": "https://www.khan.co.kr/article/202612172040005",
-     "host": "khan.co.kr",
-     "at": "2026-12-17T11:40:00.000Z"
-    },
-    {
-     "title": "트럼프 ‘범용칩 수출 확대’ 선물에…中 “무역휴전 합의 연장할 것”",
-     "link": "https://www.sedaily.com/article/20128190?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-17T09:56:00.000Z"
-    },
-    {
-     "title": "트럼프, 시진핑 주석에게 대중 반도체 수출 확대 의향 [마켓 브리핑]",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353326?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-16T22:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 15,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.89,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +1.89%"
-    ]
-   }
-  },
-  {
-   "id": "1pi961a",
-   "title": "美 반도체 훈풍, 코스피 '급등'...LG전자·미래에셋증권도 '껑충'",
-   "firstSeen": "2026-12-17T07:18:00.000Z",
-   "lastSeen": "2026-12-17T08:56:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[오늘증시] 코스피, 美 반도체 훈풍에 2.26% 상승…삼성전자·SK하이닉스...",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468169",
-     "host": "queen.co.kr",
-     "at": "2026-12-17T08:56:00.000Z"
-    },
-    {
-     "title": "미국發 반도체 훈풍에, 모처럼 이틀연속 오른 코스피",
-     "link": "https://www.mk.co.kr/article/12236984",
-     "host": "mk.co.kr",
-     "at": "2026-12-17T08:34:00.000Z"
-    },
-    {
-     "title": "美 반도체 훈풍, 코스피 '급등'...LG전자·미래에셋증권도 '껑충'",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174125",
-     "host": "choicenews.co.kr",
-     "at": "2026-12-17T07:18:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 15,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.89,
-     "unit": "%",
-     "z": 1.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +1.89%"
+     "S&P500 +2.26%"
     ]
    }
   }
