@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-16T23:47:37.101Z",
+ "updatedAt": "2026-12-17T00:28:12.831Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,12 +10,11 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 5039.69,
-   "change": 0,
-   "z": 0,
-   "sd": 3.2840948383963733,
-   "source": "네이버 현재가",
-   "live": false,
+   "last": 5130.43994140625,
+   "change": 2.4,
+   "z": 0.7,
+   "sd": 3.293573859736813,
+   "source": "Yahoo",
    "checked": true
   },
   {
@@ -24,12 +23,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 732.52,
-   "change": 0,
-   "z": 0,
-   "sd": 3.2855925147945015,
+   "last": 738.41,
+   "change": 0.8,
+   "z": 0.2,
+   "sd": 3.28610936779133,
    "source": "네이버 현재가",
-   "live": false,
+   "live": true,
    "checked": true
   },
   {
@@ -38,11 +37,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-16",
-   "last": 6974.080078125,
+   "last": 6974.08,
    "change": 1.17,
    "z": 0.9,
-   "sd": 1.3276561037810652,
-   "source": "Yahoo",
+   "sd": 1.3369166744803793,
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -63,11 +63,11 @@
    "label": "달러 환율",
    "unit": "%",
    "available": true,
-   "date": "2026-12-16",
-   "last": 1354.6700439453125,
-   "change": 2.38,
-   "z": 4.1,
-   "sd": 0.5796384325873523,
+   "date": "2026-12-17",
+   "last": 1351.280029296875,
+   "change": 0.77,
+   "z": 1.4,
+   "sd": 0.566505291132206,
    "source": "Yahoo"
   },
   {
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-16",
-   "last": 78.7699966430664,
-   "change": 3.54,
+   "last": 78.76000213623047,
+   "change": 3.52,
    "z": 1.3,
    "sd": 2.724185713861547,
    "source": "Yahoo"
@@ -88,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-16",
-   "last": 3684.5,
-   "change": -1.43,
+   "last": 3682.60009765625,
+   "change": -1.48,
    "z": -0.9,
    "sd": 1.6093026999866402,
    "source": "Yahoo"
@@ -121,20 +121,20 @@
   }
  ],
  "spikes": {
-  "war": 1,
+  "war": 1.1,
   "politics": 0.3,
-  "rates": 0.7,
+  "rates": 1,
   "trade": 1.9,
   "fx": 0,
   "energy": 1.8,
-  "market": 1.1,
+  "market": 1.2,
   "credit": 0.1,
   "disaster": 0,
-  "policy": 0.8
+  "policy": 1.2
  },
  "rates": {
   "war": {
-   "rate": 2.9,
+   "rate": 3,
    "saturated": 0,
    "queries": 3
   },
@@ -144,7 +144,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 3.6,
+   "rate": 4,
    "saturated": 1,
    "queries": 3
   },
@@ -164,7 +164,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 4.4,
+   "rate": 4.6,
    "saturated": 2,
    "queries": 3
   },
@@ -179,68 +179,70 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0.7,
+   "rate": 1,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
   {
-   "id": "1i7o83",
-   "title": "러·우크라 이틀간 포로 2004명 '최대 규모' 교환…벨라루스 찾은 美특사...",
-   "firstSeen": "2026-12-16T10:17:00.000Z",
-   "lastSeen": "2026-12-16T22:40:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "wjzbu9",
+   "title": "[뉴욕유가] 호르무즈 불안 속 美 원유재고 감소에 급등…WTI 2.97%↑",
+   "firstSeen": "2026-12-16T20:19:00.000Z",
+   "lastSeen": "2026-12-16T23:50:00.000Z",
+   "count": 6,
+   "sources": 6,
    "topics": [
-    "war"
+    "war",
+    "energy",
+    "market"
    ],
    "critical": [
-    "war"
+    "energy"
    ],
    "links": [
     {
-     "title": "전면전 이후 최대 규모 포로 교환 2단계까지 마무리…이틀간 1,002명씩 귀...",
-     "link": "https://www.wikitree.co.kr/articles/1183923",
-     "host": "wikitree.co.kr",
-     "at": "2026-12-16T22:40:00.000Z"
+     "title": "중동 유조선 피격에 국제유가 '급등'…브렌트유 3.6%↑",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231321",
+     "host": "youthdaily.co.kr",
+     "at": "2026-12-16T23:50:00.000Z"
     },
     {
-     "title": "러·우, 개전 이후 최대 규모 포로 교환…美 특사단 \"큰 돌파구\"",
-     "link": "https://www.ajunews.com/view/20261217061019726",
-     "host": "ajunews.com",
-     "at": "2026-12-16T21:14:00.000Z"
+     "title": "[국제유가] 중동 유조선 피격·美 재고 감소에 3%대 급등…브렌트 86.18달...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307281",
+     "host": "financialpost.co.kr",
+     "at": "2026-12-16T23:44:00.000Z"
     },
     {
-     "title": "러시아·우크라이나 포로 2004명 교환…성탄절 휴전 앞둬",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612170003",
-     "host": "bntnews.co.kr",
-     "at": "2026-12-16T21:06:00.000Z"
+     "title": "[국제유가] 美 원유재고 감소·중동 유조선 피격…상승 마감",
+     "link": "http://www.segyebiz.com/newsView/20261217503568?OutUrl=naver",
+     "host": "segyebiz.com",
+     "at": "2026-12-16T23:38:00.000Z"
     },
     {
-     "title": "러·우크라, 개전 이래 최대 규모 포로 교환…이틀간 2004명 석방",
-     "link": "https://view.asiae.co.kr/article/2026121706032899012",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-16T21:03:00.000Z"
+     "title": "국제유가, 중동 유조선 잇단 피격·美 원유 재고 감소에 급등...브렌트유...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571618",
+     "host": "joongangenews.com",
+     "at": "2026-12-16T23:34:00.000Z"
     }
    ],
    "assess": {
-    "level": "urgent",
-    "label": "긴급",
-    "score": 78,
-    "spike": 1,
+    "level": "caution",
+    "label": "주의",
+    "score": 61,
+    "spike": 1.8,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.38,
+     "change": 0.77,
      "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
+     "z": 1.4,
+     "date": "2026-12-17"
     },
     "why": [
-     "큰 사건 단어 '전면전'",
-     "달러 환율 +2.38%(평소의 4.1배)"
+     "큰 사건 단어 '호르무즈'",
+     "달러 환율 +0.77%"
     ]
    }
   },
@@ -288,30 +290,30 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 73,
-    "spike": 0.8,
+    "score": 53,
+    "spike": 1.2,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.38,
+     "change": 0.77,
      "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
+     "z": 1.4,
+     "date": "2026-12-17"
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "달러 환율 +2.38%(평소의 4.1배)"
+     "달러 환율 +0.77%"
     ]
    }
   },
   {
    "id": "1i7o83",
-   "title": "개전 5년만에 최대 포로 교환… 이날도 포성은 계속 됐다",
+   "title": "러·우크라, 개전 이래 최대 규모 포로 교환…이틀간 2004명 석방",
    "firstSeen": "2026-12-16T10:17:00.000Z",
-   "lastSeen": "2026-12-16T15:44:00.000Z",
-   "count": 1,
-   "sources": 1,
+   "lastSeen": "2026-12-16T22:40:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
     "war"
    ],
@@ -320,29 +322,95 @@
    ],
    "links": [
     {
-     "title": "개전 5년만에 최대 포로 교환… 이날도 포성은 계속 됐다",
-     "link": "https://www.chosun.com/international/international_general/2026/12/17/X2WTBFAADZFFZOKLOXGHSCMHLA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "host": "chosun.com",
-     "at": "2026-12-16T15:44:00.000Z"
+     "title": "전면전 이후 최대 규모 포로 교환 2단계까지 마무리…이틀간 1,002명씩 귀...",
+     "link": "https://www.wikitree.co.kr/articles/1183923",
+     "host": "wikitree.co.kr",
+     "at": "2026-12-16T22:40:00.000Z"
+    },
+    {
+     "title": "러·우, 개전 이후 최대 규모 포로 교환…美 특사단 \"큰 돌파구\"",
+     "link": "https://www.ajunews.com/view/20261217061019726",
+     "host": "ajunews.com",
+     "at": "2026-12-16T21:14:00.000Z"
+    },
+    {
+     "title": "러시아·우크라이나 포로 2004명 교환…성탄절 휴전 앞둬",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612170003",
+     "host": "bntnews.co.kr",
+     "at": "2026-12-16T21:06:00.000Z"
+    },
+    {
+     "title": "러·우크라, 개전 이래 최대 규모 포로 교환…이틀간 2004명 석방",
+     "link": "https://view.asiae.co.kr/article/2026121706032899012",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-16T21:03:00.000Z"
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 66,
-    "spike": 1,
-    "news": false,
+    "level": "caution",
+    "label": "주의",
+    "score": 52,
+    "spike": 1.1,
+    "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.38,
+     "change": 0.77,
      "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
+     "z": 1.4,
+     "date": "2026-12-17"
     },
     "why": [
      "큰 사건 단어 '개전'",
-     "달러 환율 +2.38%(평소의 4.1배)"
+     "달러 환율 +0.77%"
+    ]
+   }
+  },
+  {
+   "id": "10015zi",
+   "title": "美 재무장관 “수출 금지한 AI 반도체, 언젠가 中에 판매”",
+   "firstSeen": "2026-12-16T20:03:00.000Z",
+   "lastSeen": "2026-12-17T00:22:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "politics",
+    "trade"
+   ],
+   "critical": [
+    "trade"
+   ],
+   "links": [
+    {
+     "title": "베선트 \"저사양 AI 반도체, 中에 판매...고사양 개발 재투자 도움\"",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571663",
+     "host": "joongangenews.com",
+     "at": "2026-12-17T00:22:00.000Z"
+    },
+    {
+     "title": "美 재무장관 “수출 금지한 AI 반도체, 언젠가 中에 판매”",
+     "link": "https://biz.chosun.com/international/international_economy/2026/12/17/HSI742CDE5B5NKNQSDV2FL5WKM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-17T00:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 52,
+    "spike": 1.9,
+    "news": true,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.77,
+     "unit": "%",
+     "z": 1.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "큰 사건 단어 '수출 금지'",
+     "달러 환율 +0.77%"
     ]
    }
   },
@@ -371,78 +439,347 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 60,
+    "score": 36,
     "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.38,
+     "change": 0.77,
      "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
+     "z": 1.4,
+     "date": "2026-12-17"
     },
     "why": [
      "큰 사건 단어 '계엄'",
-     "달러 환율 +2.38%(평소의 4.1배)"
+     "달러 환율 +0.77%"
     ]
    }
   },
   {
-   "id": "wjzbu9",
-   "title": "국제유가 3%대 급등…중동 유조선 피격·美 재고 감소 영향",
-   "firstSeen": "2026-12-16T20:19:00.000Z",
-   "lastSeen": "2026-12-16T23:44:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "nvj6oe",
+   "title": "[증시키워드] 반도체 반등에 한국피아이엠 급등…안랩·레인보우로보틱...",
+   "firstSeen": "2026-12-16T23:04:00.000Z",
+   "lastSeen": "2026-12-17T00:26:00.000Z",
+   "count": 13,
+   "sources": 12,
    "topics": [
-    "war",
-    "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[국제유가] 중동 유조선 피격·美 재고 감소에 3%대 급등…브렌트 86.18달...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307281",
-     "host": "financialpost.co.kr",
-     "at": "2026-12-16T23:44:00.000Z"
+     "title": "코스피, 美 반도체주 급등에 장초반 1.8% 상승...5130선 회복",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515073",
+     "host": "pinpointnews.co.kr",
+     "at": "2026-12-17T00:26:00.000Z"
     },
     {
-     "title": "[국제유가] 美 원유재고 감소·중동 유조선 피격…상승 마감",
-     "link": "http://www.segyebiz.com/newsView/20261217503568?OutUrl=naver",
+     "title": "[개장시황] 코스피, 美 반도체 훈풍에 3% 급등…삼전닉스 동반 강세",
+     "link": "http://www.segyebiz.com/newsView/20261217504412?OutUrl=naver",
      "host": "segyebiz.com",
-     "at": "2026-12-16T23:38:00.000Z"
+     "at": "2026-12-17T00:22:00.000Z"
     },
     {
-     "title": "국제유가, 중동 유조선 잇단 피격·美 원유 재고 감소에 급등...브렌트유...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571618",
-     "host": "joongangenews.com",
-     "at": "2026-12-16T23:34:00.000Z"
+     "title": "코스피 3% 급등 출발…반도체株 강세에 5200선 눈앞[마켓시그널]",
+     "link": "https://www.sedaily.com/article/20127734?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-17T00:21:00.000Z"
     },
     {
-     "title": "국제유가, 미 원유재고 감소·중동 유조선 피격에 3% 안팎 급등",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547408",
-     "host": "obsnews.co.kr",
-     "at": "2026-12-16T23:20:00.000Z"
+     "title": "[속보] 코스피, 미국 반도체 순풍에 3% 급등 출발",
+     "link": "https://www.chosun.com/economy/money/2026/12/17/R4L7XL6SYFAJHDUIAD32HCNW6E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-17T00:16:00.000Z"
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 59,
-    "spike": 1.8,
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.17,
+     "unit": "%",
+     "z": 0.9,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "S&P500 +1.17%"
+    ]
+   }
+  },
+  {
+   "id": "gcek53",
+   "title": "'무역휴전' 발표 없는 미중회담…반도체 협력만 강조? [증시전략]",
+   "firstSeen": "2026-12-16T21:59:00.000Z",
+   "lastSeen": "2026-12-17T00:24:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프, 中과 AI·반도체 협력 가능성 시사...무역휴전 연장 '불투명'",
+     "link": "https://www.ajunews.com/view/20261217090522101",
+     "host": "ajunews.com",
+     "at": "2026-12-17T00:24:00.000Z"
+    },
+    {
+     "title": "[동북아 정세 브리핑] 미중 반도체 협력 발표에도 무역휴전 연장 불발·...",
+     "link": "http://kor.theasian.asia/archives/426046",
+     "host": "kor.theasian.asia",
+     "at": "2026-12-16T23:48:00.000Z"
+    },
+    {
+     "title": "'무역휴전' 발표 없는 미중회담…반도체 협력만 강조? [증시전략]",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353316?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-16T21:59:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 1.9,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.38,
+     "change": 0.77,
      "unit": "%",
-     "z": 4.1,
+     "z": 1.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "달러 환율 +0.77%"
+    ]
+   }
+  },
+  {
+   "id": "oxqz0s",
+   "title": "최종현학술원 \"한국 우주개발, 기술 확보 넘어 국가전략으로 전환해야\"",
+   "firstSeen": "2026-12-16T23:46:00.000Z",
+   "lastSeen": "2026-12-17T00:24:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"한국 우주개발, 기술 확보 넘어 국가전략으로\" 최종현학술원, 미래 우...",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134860",
+     "host": "efnews.co.kr",
+     "at": "2026-12-17T00:24:00.000Z"
+    },
+    {
+     "title": "최종현학술원 “한국 우주개발, 기술 확보 넘어 국가전략으로 전환해야",
+     "link": "https://www.ekn.kr/web/view.php?key=20261217024564492",
+     "host": "ekn.kr",
+     "at": "2026-12-17T00:10:00.000Z"
+    },
+    {
+     "title": "최종현학술원 \"한국 우주개발, 기술 확보 넘어 국가전략으로 전환해야\"",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096152",
+     "host": "shinailbo.co.kr",
+     "at": "2026-12-16T23:58:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 1.9,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.77,
+     "unit": "%",
+     "z": 1.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "달러 환율 +0.77%"
+    ]
+   }
+  },
+  {
+   "id": "sn068i",
+   "title": "[뉴욕증시] AI 투자 위축 우려 완화에 반도체주 급등…나스닥 1.48%↑",
+   "firstSeen": "2026-12-16T21:23:00.000Z",
+   "lastSeen": "2026-12-17T00:16:00.000Z",
+   "count": 9,
+   "sources": 8,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "반도체주 끌어올린 계약 호재...나스닥 1.48% 반등 [뉴욕증시]",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032048",
+     "host": "m-i.kr",
+     "at": "2026-12-17T00:16:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 반도체주 급등에 일제히 강세",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353346?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-17T00:09:00.000Z"
+    },
+    {
+     "title": "[굿모닝 증시]美 반도체주 반등…국내증시도 상승 흐름 전망",
+     "link": "https://view.asiae.co.kr/article/2026121708004729465",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-17T00:06:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 마이크론·AMD 급등…나스닥 1.48%↑",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49770",
+     "host": "newstopkorea.com",
+     "at": "2026-12-17T00:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.17,
+     "unit": "%",
+     "z": 0.9,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.38%(평소의 4.1배)"
+     "S&P500 +1.17%"
+    ]
+   }
+  },
+  {
+   "id": "1rjuucs",
+   "title": "[속보] 펄어비스 주가 10%대 급락…코스피·코스닥 동반 강세에도 '역주...",
+   "firstSeen": "2026-12-17T00:12:00.000Z",
+   "lastSeen": "2026-12-17T00:26:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美 반도체주 일제히 급등…코스피·코스닥 동반 상승 출발 [개장시황]",
+     "link": "https://www.ekn.kr/web/view.php?key=20261217023084498",
+     "host": "ekn.kr",
+     "at": "2026-12-17T00:26:00.000Z"
+    },
+    {
+     "title": "코스피, 장초반 1%대 상승 5,100대 회복…코스닥 0.7%↑(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261217037751008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-17T00:26:00.000Z"
+    },
+    {
+     "title": "코스피, 美 반도체주 급등에 3%대 상승 출발… 코스닥은 740선 복귀",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733599",
+     "host": "the-biz.co.kr",
+     "at": "2026-12-17T00:24:00.000Z"
+    },
+    {
+     "title": "코스피·코스닥, 장 초반 1%대 동반 상승…美 반도체주 훈풍",
+     "link": "https://news.tf.co.kr/read/economy/2402122.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-17T00:21:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 26,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.17,
+     "unit": "%",
+     "z": 0.9,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "S&P500 +1.17%"
+    ]
+   }
+  },
+  {
+   "id": "1ip1x8m",
+   "title": "달러화, 작년 '해방의 날' 이후 최고…8주째 상승세",
+   "firstSeen": "2026-12-16T23:30:00.000Z",
+   "lastSeen": "2026-12-17T00:26:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "달러화 8주째 상승 랠리…‘해방의 날’ 이후 최고",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612170034",
+     "host": "sentv.co.kr",
+     "at": "2026-12-17T00:26:00.000Z"
+    },
+    {
+     "title": "달러화, '해방의 날' 이후 최고…美 금리인상 기대에 8주 연속 상승",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231325",
+     "host": "youthdaily.co.kr",
+     "at": "2026-12-17T00:12:00.000Z"
+    },
+    {
+     "title": "달러화, 작년 '해방의 날' 이후 최고…8주째 상승세",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353355?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-17T00:09:00.000Z"
+    },
+    {
+     "title": "달러화, 작년 '해방의 날' 이후 최고…8주째 상승세",
+     "link": "https://www.yna.co.kr/view/AKR20261217028800009?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-16T23:30:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 26,
+    "spike": 1,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.77,
+     "unit": "%",
+     "z": 1.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "달러 환율 +0.77%"
     ]
    }
   },
@@ -475,418 +812,196 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 50,
+    "score": 26,
     "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.38,
+     "change": 0.77,
      "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
+     "z": 1.4,
+     "date": "2026-12-17"
     },
     "why": [
-     "달러 환율 +2.38%(평소의 4.1배)"
+     "달러 환율 +0.77%"
     ]
    }
   },
   {
-   "id": "1vctgmy",
-   "title": "반도체 급반등에도 못 웃은 비트코인…4만2491달러 찍고 숨 고르기",
-   "firstSeen": "2026-12-16T23:06:00.000Z",
-   "lastSeen": "2026-12-16T23:12:00.000Z",
+   "id": "ius5ba",
+   "title": "[증시 포인트] 상승 출발 기대...외국인 매도 축소 여부 주목",
+   "firstSeen": "2026-12-16T23:33:00.000Z",
+   "lastSeen": "2026-12-17T00:04:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
-    "rates",
-    "fx",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[잠든 사이 월가] 증시 웃은 날, 금·비트코인은 울었다…유가와 금리도...",
-     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38933",
-     "host": "junggi.co.kr",
-     "at": "2026-12-16T23:12:00.000Z"
-    },
-    {
-     "title": "반도체 급반등에도 못 웃은 비트코인…4만2491달러 찍고 숨 고르기",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723278",
-     "host": "digitaltoday.co.kr",
-     "at": "2026-12-16T23:06:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 50,
-    "spike": 1.8,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.38,
-     "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.38%(평소의 4.1배)"
-    ]
-   }
-  },
-  {
-   "id": "13h9s3k",
-   "title": "러트닉, 젠슨 황 스캔들로 궁지…삼성 지분 15% 요구 의혹도",
-   "firstSeen": "2026-12-16T10:51:00.000Z",
-   "lastSeen": "2026-12-16T22:43:00.000Z",
-   "count": 2,
-   "sources": 1,
-   "topics": [
     "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "러트닉, 젠슨 황 스캔들로 궁지…삼성 지분 15% 요구설엔 \"가짜뉴스\"(종...",
-     "link": "https://view.asiae.co.kr/article/2026121707435568150",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-16T22:43:00.000Z"
-    },
-    {
-     "title": "러트닉, 젠슨 황 스캔들로 궁지…삼성 지분 15% 요구 의혹도",
-     "link": "https://view.asiae.co.kr/article/2026121705435785368",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-16T20:43:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 49,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.38,
-     "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.38%(평소의 4.1배)"
-    ]
-   }
-  },
-  {
-   "id": "2t3q2j",
-   "title": "애플, 마이크론과 85억달러 계약…美 메모리 반도체 생산 확대",
-   "firstSeen": "2026-12-16T15:35:00.000Z",
-   "lastSeen": "2026-12-16T23:42:00.000Z",
-   "count": 8,
-   "sources": 8,
-   "topics": [
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[뉴욕마켓워치] 애플·마이크론 끌고 소비가 밀고…주식·달러↑채권↓",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450011",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-16T23:42:00.000Z"
-    },
-    {
-     "title": "[김대호-진단] 애플-마이크론...반도체 메모리 동맹",
-     "link": "https://www.g-enews.com/view.php?ud=202612170830533882906806b77b_1",
-     "host": "g-enews.com",
-     "at": "2026-12-16T23:34:00.000Z"
-    },
-    {
-     "title": "메모리 대란 속 애플의 선택은 마이크론...왜?",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174098",
-     "host": "choicenews.co.kr",
-     "at": "2026-12-16T23:20:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…마이크론, '애플 계약 훈풍...",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582001&class=53&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-12-16T22:51:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 48,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.38,
-     "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.38%(평소의 4.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1umiufb",
-   "title": "[굿모닝! 글로벌 뉴욕증시] 반도체 수요에 긍정적 소식이 전해지며 인공...",
-   "firstSeen": "2026-12-16T21:24:00.000Z",
-   "lastSeen": "2026-12-16T23:18:00.000Z",
-   "count": 2,
-   "sources": 1,
-   "topics": [
-    "war",
-    "fx",
     "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[박정식의 국내 주식시황] 반도체 관련 긍정적 소식에 저가 매수세 유입...",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307271",
-     "host": "newsquest.co.kr",
-     "at": "2026-12-16T23:18:00.000Z"
+     "title": "“코스피, 美 반도체주 강세에 반등 전망…외국인 수급 개선 주목”<키...",
+     "link": "https://www.news2day.co.kr/article/20261217500031",
+     "host": "news2day.co.kr",
+     "at": "2026-12-17T00:04:00.000Z"
     },
     {
-     "title": "[굿모닝! 글로벌 뉴욕증시] 반도체 수요에 긍정적 소식이 전해지며 인공...",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307269",
-     "host": "newsquest.co.kr",
-     "at": "2026-12-16T23:18:00.000Z"
+     "title": "[증시 포인트] 상승 출발 기대...외국인 매도 축소 여부 주목",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148479",
+     "host": "opinionnews.co.kr",
+     "at": "2026-12-16T23:40:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
+    "score": 26,
     "spike": 1.8,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 2.38,
+     "change": 0.77,
      "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
+     "z": 1.4,
+     "date": "2026-12-17"
     },
     "why": [
-     "달러 환율 +2.38%(평소의 4.1배)"
+     "달러 환율 +0.77%"
     ]
    }
   },
   {
-   "id": "1ujs9ne",
-   "title": "코스피, 5000선 또 붕괴..상반기 '5천피' 전망했던 전문가의 '말'",
-   "firstSeen": "2026-12-16T00:38:00.000Z",
-   "lastSeen": "2026-12-16T00:38:00.000Z",
-   "count": 1,
-   "sources": 1,
+   "id": "6dcohs",
+   "title": "오늘 금가격(금값), 3일 연속 상승... 국제 금시세 약세 속 국내 시장이...",
+   "firstSeen": "2026-12-16T05:34:00.000Z",
+   "lastSeen": "2026-12-16T22:11:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[2026결산] 말말말 : 국제",
+     "link": "https://www.yna.co.kr/view/AKR20261212049100009?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-16T22:11:00.000Z"
+    },
+    {
+     "title": "오늘 금가격(금값), 3일 연속 상승... 국제 금시세 약세 속 국내 시장이...",
+     "link": "https://www.wikitree.co.kr/articles/1183759",
+     "host": "wikitree.co.kr",
+     "at": "2026-12-16T05:34:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 25,
+    "spike": 1.8,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 3.52,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-16"
+    },
+    "why": [
+     "유가(WTI) +3.52%"
+    ]
+   }
+  },
+  {
+   "id": "410ju7",
+   "title": "유가 급락에도 금리 '고공행진'…연준의 딜레마",
+   "firstSeen": "2026-12-16T08:36:00.000Z",
+   "lastSeen": "2026-12-16T23:54:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
     "rates",
-    "trade",
+    "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "코스피, 5000선 또 붕괴..상반기 '5천피' 전망했던 전문가의 '말'",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612160938213090",
-     "host": "ytn.co.kr",
-     "at": "2026-12-16T00:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 48,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.38,
-     "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
+     "title": "\"제주항공, 목표가 1.3만↑…유가 급락\"-하나",
+     "link": "https://www.mt.co.kr/stock/2026/12/17/2026121708412787760",
+     "host": "mt.co.kr",
+     "at": "2026-12-16T23:54:00.000Z"
     },
-    "why": [
-     "달러 환율 +2.38%(평소의 4.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1oeld8x",
-   "title": "문남중 \"내년 상반기 증시 우상향… 한국 증시 낙폭 과도\"",
-   "firstSeen": "2026-12-16T00:52:00.000Z",
-   "lastSeen": "2026-12-16T00:52:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "rates",
-    "trade",
-    "disaster"
-   ],
-   "critical": [],
-   "links": [
     {
-     "title": "문남중 \"내년 상반기 증시 우상향… 한국 증시 낙폭 과도\"",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457924",
-     "host": "newscj.com",
-     "at": "2026-12-16T00:52:00.000Z"
+     "title": "유가 급락에도 금리 '고공행진'…연준의 딜레마",
+     "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160111&t=NNv",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-16T08:36:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 1.9,
+    "score": 25,
+    "spike": 1.8,
     "news": false,
     "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.38,
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 3.52,
      "unit": "%",
-     "z": 4.1,
+     "z": 1.3,
      "date": "2026-12-16"
     },
     "why": [
-     "달러 환율 +2.38%(평소의 4.1배)"
-    ]
-   }
-  },
-  {
-   "id": "5q2h67",
-   "title": "코스피 극적 반등 5039.69 마감, 18일 마이크론 실적 발표 주목",
-   "firstSeen": "2026-12-16T07:18:00.000Z",
-   "lastSeen": "2026-12-16T07:18:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "trade",
-    "credit"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피 극적 반등 5039.69 마감, 18일 마이크론 실적 발표 주목",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83227",
-     "host": "newsfc.co.kr",
-     "at": "2026-12-16T07:18:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 48,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.38,
-     "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.38%(평소의 4.1배)"
-    ]
-   }
-  },
-  {
-   "id": "hoi9m0",
-   "title": "G20 도럴 선언에 19개 회원국 찬성…분열 속 다자협의 이어간다",
-   "firstSeen": "2026-12-16T19:24:00.000Z",
-   "lastSeen": "2026-12-16T19:24:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "G20 도럴 선언에 19개 회원국 찬성…분열 속 다자협의 이어간다",
-     "link": "https://www.tokenpost.kr/news/economy/456659",
-     "host": "tokenpost.kr",
-     "at": "2026-12-16T19:24:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 48,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.38,
-     "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.38%(평소의 4.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1g1mc27",
-   "title": "테슬라 자율주행, EU 27개국 문 열렸다…레벨2 첫 승인[글로벌 모닝 브리...",
-   "firstSeen": "2026-12-16T20:44:00.000Z",
-   "lastSeen": "2026-12-16T20:44:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "테슬라 자율주행, EU 27개국 문 열렸다…레벨2 첫 승인[글로벌 모닝 브리...",
-     "link": "https://www.sedaily.com/article/20127659?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-16T20:44:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 48,
-    "spike": 1.9,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 2.38,
-     "unit": "%",
-     "z": 4.1,
-     "date": "2026-12-16"
-    },
-    "why": [
-     "달러 환율 +2.38%(평소의 4.1배)"
+     "유가(WTI) +3.52%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-17T00:28:12.831Z",
+   "id": "fu7hgp",
+   "level": "caution",
+   "title": "MRI \"스테이블코인 법안, 대량상환 위기 대응 보완해야\"",
+   "why": [
+    "큰 사건 단어 '뱅크런'",
+    "달러 환율 +0.77%"
+   ],
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895081",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-17T00:28:12.831Z",
+   "id": "1i7o83",
+   "level": "caution",
+   "title": "러·우크라, 개전 이래 최대 규모 포로 교환…이틀간 2004명 석방",
+   "why": [
+    "큰 사건 단어 '개전'",
+    "달러 환율 +0.77%"
+   ],
+   "link": "https://www.wikitree.co.kr/articles/1183923",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-17T00:28:12.831Z",
+   "id": "10015zi",
+   "level": "caution",
+   "title": "美 재무장관 “수출 금지한 AI 반도체, 언젠가 中에 판매”",
+   "why": [
+    "큰 사건 단어 '수출 금지'",
+    "달러 환율 +0.77%"
+   ],
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=571663",
+   "delivered": false
+  },
   {
    "at": "2026-12-16T23:47:37.101Z",
    "id": "wjzbu9",
@@ -1083,42 +1198,6 @@
     "달러 환율 +2.53%(평소의 4.4배)"
    ],
    "link": "https://www.chosun.com/international/international_general/2026/12/17/X2WTBFAADZFFZOKLOXGHSCMHLA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-16T15:27:24.996Z",
-   "id": "1ka5lr9",
-   "level": "urgent",
-   "title": "러·우크라, 개전 후 최대 포로 교환… 첫 성탄절 휴전도 합의",
-   "why": [
-    "큰 사건 단어 '개전'",
-    "달러 환율 +2.44%(평소의 4.2배)"
-   ],
-   "link": "https://news.jtbc.co.kr/article/NB12333377?influxDiv=NAVER",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-16T14:28:21.331Z",
-   "id": "fu7hgp",
-   "level": "caution",
-   "title": "MRI \"스테이블코인 법안, 대량상환 위기 대응 보완해야\"",
-   "why": [
-    "큰 사건 단어 '뱅크런'",
-    "달러 환율 +2.29%(평소의 4배)"
-   ],
-   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895081",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-16T14:13:05.435Z",
-   "id": "1ka5lr9",
-   "level": "urgent",
-   "title": "러·우크라, 개전 후 최대 포로 교환… 첫 성탄절 휴전도 합의",
-   "why": [
-    "큰 사건 단어 '개전'",
-    "달러 환율 +2.27%(평소의 3.9배)"
-   ],
-   "link": "https://news.jtbc.co.kr/article/NB12333377?influxDiv=NAVER",
    "delivered": false
   }
  ],
