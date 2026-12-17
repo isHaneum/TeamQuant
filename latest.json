@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-17T21:27:34.693Z",
+ "updatedAt": "2026-12-17T21:47:08.242Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -64,8 +64,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 1340.3599853515625,
-   "change": -0.04,
+   "last": 1339.8499755859375,
+   "change": -0.08,
    "z": -0.1,
    "sd": 0.566505291132206,
    "source": "Yahoo"
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 80.58000183105469,
-   "change": 2.86,
+   "last": 80.5999984741211,
+   "change": 2.88,
    "z": 1,
    "sd": 2.754810925077641,
    "source": "Yahoo"
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 3719.39990234375,
-   "change": 2.22,
-   "z": 1.4,
+   "last": 3715.800048828125,
+   "change": 2.12,
+   "z": 1.3,
    "sd": 1.6388861204201783,
    "source": "Yahoo"
   },
@@ -100,8 +100,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 20.389999389648438,
-   "change": -14.22,
+   "last": 20.3799991607666,
+   "change": -14.26,
    "z": -1,
    "sd": 13.728715708060834,
    "source": "Yahoo",
@@ -121,20 +121,20 @@
   }
  ],
  "spikes": {
-  "war": -0.6,
+  "war": -0.5,
   "politics": -0.5,
-  "rates": -0.2,
-  "trade": 0.2,
+  "rates": 0.3,
+  "trade": 0.4,
   "fx": -0.4,
-  "energy": 0.7,
-  "market": -1.1,
+  "energy": 1.7,
+  "market": -0.9,
   "credit": 0,
   "disaster": 0,
-  "policy": 0.3
+  "policy": 0.8
  },
  "rates": {
   "war": {
-   "rate": 1.1,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
@@ -144,12 +144,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 1.9,
+   "rate": 2.6,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3.5,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 2
   },
@@ -159,12 +159,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 4.3,
-   "saturated": 0,
+   "rate": 6.7,
+   "saturated": 1,
    "queries": 1
   },
   "market": {
-   "rate": 0.9,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 3
   },
@@ -179,12 +179,71 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0.3,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
+  {
+   "id": "1404fly",
+   "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
+   "firstSeen": "2026-12-17T09:58:00.000Z",
+   "lastSeen": "2026-12-17T21:46:00.000Z",
+   "count": 9,
+   "sources": 8,
+   "topics": [
+    "war",
+    "fx",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "국제유가, 이란 유조선 공격 격화에 급등⋯WTI 4.05%↑[상보]",
+     "link": "https://www.etoday.co.kr/news/view/2662456",
+     "host": "etoday.co.kr",
+     "at": "2026-12-17T21:46:00.000Z"
+    },
+    {
+     "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742193&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-17T21:10:00.000Z"
+    },
+    {
+     "title": "[속보] 국제유가 급등⋯WTI 4.O5%↑",
+     "link": "https://www.etoday.co.kr/news/view/2662449",
+     "host": "etoday.co.kr",
+     "at": "2026-12-17T21:06:00.000Z"
+    },
+    {
+     "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
+     "link": "https://imnews.imbc.com/news/2026/world/article/10001449_36925.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-17T20:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 54,
+    "spike": 1.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
   {
    "id": "19niida",
    "title": "[뉴시안 선정 2026 국내 10대 뉴스] 계엄 후폭풍부터 AI 대전환까지…격...",
@@ -228,50 +287,89 @@
    }
   },
   {
-   "id": "1404fly",
-   "title": "국제유가 이틀째 급등…브렌트 88달러, 유조선 피격 여파",
-   "firstSeen": "2026-12-17T09:58:00.000Z",
-   "lastSeen": "2026-12-17T21:10:00.000Z",
-   "count": 9,
-   "sources": 9,
+   "id": "1tn5ahd",
+   "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
+   "firstSeen": "2026-12-17T21:22:00.000Z",
+   "lastSeen": "2026-12-17T21:22:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
     "war",
-    "fx",
-    "energy",
-    "market"
+    "disaster"
    ],
-   "critical": [],
+   "critical": [
+    "energy"
+   ],
    "links": [
     {
-     "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742193&ref=A",
+     "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742200&ref=A",
      "host": "news.kbs.co.kr",
-     "at": "2026-12-17T21:10:00.000Z"
-    },
-    {
-     "title": "[속보] 국제유가 급등⋯WTI 4.O5%↑",
-     "link": "https://www.etoday.co.kr/news/view/2662449",
-     "host": "etoday.co.kr",
-     "at": "2026-12-17T21:06:00.000Z"
-    },
-    {
-     "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
-     "link": "https://imnews.imbc.com/news/2026/world/article/10001449_36925.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-17T20:56:00.000Z"
-    },
-    {
-     "title": "[금/유가] 중동 유조선 공격에 유가 4% 급등…달러 약세에 금값 1% 반등",
-     "link": "https://www.newspim.com/news/view/20261218000063",
-     "host": "newspim.com",
-     "at": "2026-12-17T20:51:00.000Z"
+     "at": "2026-12-17T21:22:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 46,
-    "spike": 0.7,
+    "score": 49,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "skskvi",
+   "title": "[속보] 나스닥 2.25%·필라델피아 반도체 4.90% 상승…뉴욕증시 기술주 ...",
+   "firstSeen": "2026-12-17T15:00:00.000Z",
+   "lastSeen": "2026-12-17T21:44:00.000Z",
+   "count": 18,
+   "sources": 17,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "나스닥, 반도체 中수출 기대에 4%대 급등...엔비디아 12% ↑ [데일리국제...",
+     "link": "https://www.sedaily.com/article/20128235?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-17T21:44:00.000Z"
+    },
+    {
+     "title": "12월 산타 오셨다…나스닥 4%·엔비디아 12% 급등[뉴욕마감]",
+     "link": "https://www.mt.co.kr/world/2026/12/18/2026121806200632304",
+     "host": "mt.co.kr",
+     "at": "2026-12-17T21:43:00.000Z"
+    },
+    {
+     "title": "[속보] 뉴욕증시, 이틀째 상승 마감…엔비디아 11.75% 급등에 나스닥 4%...",
+     "link": "https://www.dailian.co.kr/news/view/1728889/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-17T21:40:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, AI 반도체주 급등에 큰폭 상승…나스닥 4.1%↑",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790682",
+     "host": "slist.kr",
+     "at": "2026-12-17T21:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 41,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -287,47 +385,93 @@
    }
   },
   {
-   "id": "1sgq39x",
-   "title": "미국증시 전망, 나스닥 선물 1.9% 급등…엔비디아 5% 상승에도 변수는?",
-   "firstSeen": "2026-12-17T13:32:00.000Z",
-   "lastSeen": "2026-12-17T21:23:00.000Z",
-   "count": 18,
-   "sources": 17,
+   "id": "15db48e",
+   "title": "미국 연준(Fed), 1월 금리 인상 가능성 80.4%…10년물 국채금리 4.91%까지...",
+   "firstSeen": "2026-12-17T08:34:00.000Z",
+   "lastSeen": "2026-12-17T20:47:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
+    "rates",
+    "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[서울데이터랩]미 뉴욕증시 급반등 마감…나스닥 4%대·반도체지수 8%대...",
-     "link": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500007?wlog_tag3=naver",
-     "host": "seoul.co.kr",
-     "at": "2026-12-17T21:23:00.000Z"
+     "title": "미국 국채금리 이틀째 상승…유가 급등에 10년물 5% 육박",
+     "link": "https://www.news1.kr/world/international-economy/6390946",
+     "host": "news1.kr",
+     "at": "2026-12-17T20:47:00.000Z"
     },
     {
-     "title": "[속보]‘산타’ 온 거야?…나스닥 4.1% 급등. 반도체지수 8.6% 폭등",
-     "link": "https://biz.heraldcorp.com/article/10973351?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-17T21:23:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
-     "link": "https://www.newsis.com/view/NISX20261218_0003914160",
-     "host": "newsis.com",
-     "at": "2026-12-17T21:22:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742198&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-17T21:21:00.000Z"
+     "title": "미국 연준(Fed), 1월 금리 인상 가능성 80.4%…10년물 국채금리 4.91%까지...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852630",
+     "host": "jemin.com",
+     "at": "2026-12-17T16:22:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 41,
-    "spike": 0,
+    "spike": 1.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "pku1ml",
+   "title": "美연은 총재들 잇단 인플레 경고…\"내년 금리 몇차례 더 올려야\"",
+   "firstSeen": "2026-12-17T16:30:00.000Z",
+   "lastSeen": "2026-12-17T21:08:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美연은 총재들 잇단 인플레 경고…\"내년 금리 몇차례 더 올려야\"",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209849",
+     "host": "tfmedia.co.kr",
+     "at": "2026-12-17T21:08:00.000Z"
+    },
+    {
+     "title": "\"내년에도 금리 더 올려야\"…美연은 총재들, 고물가·AI 과열 경고",
+     "link": "https://www.mt.co.kr/world/2026/12/18/2026121804321998975",
+     "host": "mt.co.kr",
+     "at": "2026-12-17T19:52:00.000Z"
+    },
+    {
+     "title": "美연은 총재들 \"내년 금리 몇차례 더 올려야\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353572?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-17T19:26:00.000Z"
+    },
+    {
+     "title": "미 연은 총재들, 물가 상승 장기화 경고…내년 추가 금리 인상 시사",
+     "link": "https://www.news1.kr/world/usa-canada/6390940",
+     "host": "news1.kr",
+     "at": "2026-12-17T19:17:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -384,8 +528,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
-    "spike": 0.2,
+    "score": 40,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -431,10 +575,10 @@
      "at": "2026-12-17T15:06:00.000Z"
     },
     {
-     "title": "삼성전자 거래대금 11.4%↑…SK하이닉스 27.9%↓",
-     "link": "http://www.kjdaily.com/article.php?aid=1797519768695800276",
-     "host": "kjdaily.com",
-     "at": "2026-12-17T15:04:00.000Z"
+     "title": "반도체 호재에 코스피 2%대 상승…삼전닉스도 강세",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261217220602Khf",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-17T13:07:00.000Z"
     }
    ],
    "assess": {
@@ -457,80 +601,267 @@
    }
   },
   {
-   "id": "pku1ml",
-   "title": "美연은 총재들 잇단 인플레 경고…\"내년 금리 몇차례 더 올려야\"",
-   "firstSeen": "2026-12-17T16:30:00.000Z",
-   "lastSeen": "2026-12-17T21:08:00.000Z",
-   "count": 7,
-   "sources": 7,
+   "id": "12akirp",
+   "title": "블랙록, 6년 만에 美 채권값 상승에 베팅",
+   "firstSeen": "2026-12-17T09:06:00.000Z",
+   "lastSeen": "2026-12-17T09:06:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美연은 총재들 잇단 인플레 경고…\"내년 금리 몇차례 더 올려야\"",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209849",
-     "host": "tfmedia.co.kr",
-     "at": "2026-12-17T21:08:00.000Z"
-    },
-    {
-     "title": "\"내년에도 금리 더 올려야\"…美연은 총재들, 고물가·AI 과열 경고",
-     "link": "https://www.mt.co.kr/world/2026/12/18/2026121804321998975",
-     "host": "mt.co.kr",
-     "at": "2026-12-17T19:52:00.000Z"
-    },
-    {
-     "title": "美연은 총재들 \"내년 금리 몇차례 더 올려야\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353572?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-17T19:26:00.000Z"
-    },
-    {
-     "title": "미 연은 총재들, 물가 상승 장기화 경고…내년 추가 금리 인상 시사",
-     "link": "https://www.news1.kr/world/usa-canada/6390940",
-     "host": "news1.kr",
-     "at": "2026-12-17T19:17:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 38,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "1e3txpy",
-   "title": "마이크론 매출 가이던스 615억 달러…사상 최대 예고 [뉴욕증시 전략]",
-   "firstSeen": "2026-12-17T07:44:00.000Z",
-   "lastSeen": "2026-12-17T21:12:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "politics",
-    "fx",
+    "war",
+    "rates",
+    "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "마이크론 실적 앞두고 '반도체 랠리'‥뉴욕증시 급등",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001456_37012.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-17T21:12:00.000Z"
+     "title": "블랙록, 6년 만에 美 채권값 상승에 베팅",
+     "link": "https://www.hankyung.com/article/2026121772481",
+     "host": "hankyung.com",
+     "at": "2026-12-17T09:06:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 1.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "1bc7566",
+   "title": "'시총미달' 종목, 정리매매 직전가로 복귀한다",
+   "firstSeen": "2026-12-17T09:32:00.000Z",
+   "lastSeen": "2026-12-17T09:32:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "'시총미달' 종목, 정리매매 직전가로 복귀한다",
+     "link": "https://www.fnnews.com/news/202612171830348257",
+     "host": "fnnews.com",
+     "at": "2026-12-17T09:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 1.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "1sbsz54",
+   "title": "[더in터뷰] \"네타냐후 3개 혐의…사실상 '범죄 성립' 어려워\"",
+   "firstSeen": "2026-12-17T09:51:00.000Z",
+   "lastSeen": "2026-12-17T09:51:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[더in터뷰] \"네타냐후 3개 혐의…사실상 '범죄 성립' 어려워\"",
+     "link": "https://news.jtbc.co.kr/article/NB12333489?influxDiv=NAVER",
+     "host": "news.jtbc.co.kr",
+     "at": "2026-12-17T09:51:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 1.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "1cz5xwm",
+   "title": "美 반도체 레버리지 ETF 11.58%↑…원유 ETN도 급등",
+   "firstSeen": "2026-12-17T09:08:00.000Z",
+   "lastSeen": "2026-12-17T15:52:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美 반도체 레버리지 ETF 11.58%↑…원유 ETN도 급등",
+     "link": "http://www.kjdaily.com/article.php?aid=1797522430695804276",
+     "host": "kjdaily.com",
+     "at": "2026-12-17T15:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 1.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "1hij272",
+   "title": "100만원 넘던 금 한 돈, 60만원까지 ‘뚝’…지금 살까 더 기다릴까",
+   "firstSeen": "2026-12-17T20:02:00.000Z",
+   "lastSeen": "2026-12-17T20:02:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "100만원 넘던 금 한 돈, 60만원까지 ‘뚝’…지금 살까 더 기다릴까",
+     "link": "https://www.segye.com/newsView/20261218501353?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-17T20:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 1.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "14z8k0v",
+   "title": "오늘의 증권소식(12월 17일)",
+   "firstSeen": "2026-12-17T21:36:00.000Z",
+   "lastSeen": "2026-12-17T21:36:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "오늘의 증권소식(12월 17일)",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512956",
+     "host": "radiokorea.com",
+     "at": "2026-12-17T21:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 1.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "ayvhmd",
+   "title": "AI거품 우려에 '피난처' 된 애플…2위와 시총 격차 '사상 최대'",
+   "firstSeen": "2026-12-17T05:38:00.000Z",
+   "lastSeen": "2026-12-17T21:42:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "politics",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450214",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-17T21:42:00.000Z"
+    },
+    {
+     "title": "마이크론, AI 호황에 매출 366% 급증…사상 최대 실적에도 시간외 5%↓",
+     "link": "https://www.ajunews.com/view/20261218063114788",
+     "host": "ajunews.com",
+     "at": "2026-12-17T21:38:00.000Z"
     },
     {
      "title": "[미국 특징주] 마이크론 실적 앞두고 엇갈린 시선...\"AI 줄다리기서 약...",
@@ -543,444 +874,12 @@
      "link": "https://www.hankyung.com/article/202612187536i",
      "host": "hankyung.com",
      "at": "2026-12-17T15:29:00.000Z"
-    },
-    {
-     "title": "[마켓인사이드] 마이크론, 사상 최대 실적 앞두고 월가 촉각",
-     "link": "https://www.news2day.co.kr/article/20261217500389",
-     "host": "news2day.co.kr",
-     "at": "2026-12-17T14:22:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 36,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "faw3t",
-   "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"(종합)",
-   "firstSeen": "2026-12-17T13:35:00.000Z",
-   "lastSeen": "2026-12-17T20:31:00.000Z",
-   "count": 5,
-   "sources": 4,
-   "topics": [
-    "war",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "ECB, 금리 2.75%로 인상…\"물가 목표, 2029년에야 도달\"",
-     "link": "https://view.asiae.co.kr/article/2026121805313655614",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-17T20:31:00.000Z"
-    },
-    {
-     "title": "ECB 올해 세 번째 금리 인상…예금금리 연 2.75%",
-     "link": "https://www.kukinews.com/article/view/kuk202612180006?mtm_campaign=naver",
-     "host": "kukinews.com",
-     "at": "2026-12-17T20:22:00.000Z"
-    },
-    {
-     "title": "이란 전쟁이 불붙인 물가… ECB 추가 인상에 국내 증시 '촉각'",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515460",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-17T19:12:00.000Z"
-    },
-    {
-     "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261217189253082?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-17T16:58:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "14ohy8e",
-   "title": "중앙은행은 꼭 서울에 있어야 하나…한은 지방 이전 논쟁",
-   "firstSeen": "2026-12-17T02:30:00.000Z",
-   "lastSeen": "2026-12-17T19:32:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "war",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "한은 노조 “지방 이전 중단하라” 파업 예고… 與 “전쟁 거론, 선 넘어...",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135222371/2",
-     "host": "donga.com",
-     "at": "2026-12-17T19:32:00.000Z"
-    },
-    {
-     "title": "이창용 \"한은, 금융 중심지 있어야\" vs 민주당 \"설득력 부족\"…지방 이전...",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=357852",
-     "host": "greened.kr",
-     "at": "2026-12-17T09:17:00.000Z"
-    },
-    {
-     "title": "지방 이전에 ‘대외신인도 악화’ 주장한 한은 총재... 전문가 “경제학...",
-     "link": "https://vop.co.kr/A00001698131.html",
-     "host": "vop.co.kr",
-     "at": "2026-12-17T07:10:00.000Z"
-    },
-    {
-     "title": "중앙은행은 꼭 서울에 있어야 하나…한은 지방 이전 논쟁",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124388",
-     "host": "4th.kr",
-     "at": "2026-12-17T05:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "17qthwo",
-   "title": "굴스비 시카고 연은 총재 \"AI발 인플레, 美 경제 전반 확산\"",
-   "firstSeen": "2026-12-17T15:03:00.000Z",
-   "lastSeen": "2026-12-17T18:52:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "시카고 연은 총재 \"AI발 수요 과열 인플레, 훨씬 위험\" 경고",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01230006645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-17T18:52:00.000Z"
-    },
-    {
-     "title": "시카고 연은총재 \"AI發 수요 과열 인플레 더 위험…장기화 우려\"",
-     "link": "https://www.newsis.com/view/NISX20261218_0003914133",
-     "host": "newsis.com",
-     "at": "2026-12-17T17:37:00.000Z"
-    },
-    {
-     "title": "시카고 연은 총재 \"AI발 인플레 확산…수요 과열 위험\"",
-     "link": "https://view.asiae.co.kr/article/2026121800392210619",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-17T15:39:00.000Z"
-    },
-    {
-     "title": "굴스비 시카고 연은 총재 \"AI발 인플레, 美 경제 전반 확산\"",
-     "link": "https://www.fnnews.com/news/202612172342026481",
-     "host": "fnnews.com",
-     "at": "2026-12-17T15:03:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "15db48e",
-   "title": "미국 연준(Fed), 1월 금리 인상 가능성 80.4%…10년물 국채금리 4.91%까지...",
-   "firstSeen": "2026-12-17T08:34:00.000Z",
-   "lastSeen": "2026-12-17T20:47:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미국 국채금리 이틀째 상승…유가 급등에 10년물 5% 육박",
-     "link": "https://www.news1.kr/world/international-economy/6390946",
-     "host": "news1.kr",
-     "at": "2026-12-17T20:47:00.000Z"
-    },
-    {
-     "title": "미국 연준(Fed), 1월 금리 인상 가능성 80.4%…10년물 국채금리 4.91%까지...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852630",
-     "host": "jemin.com",
-     "at": "2026-12-17T16:22:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 0.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "x2c4ln",
-   "title": "중국 상무부 \"미·중 무역휴전 추가 연장\"…내년 1월 10일 만료 앞둬",
-   "firstSeen": "2026-12-17T08:45:00.000Z",
-   "lastSeen": "2026-12-17T21:16:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "中 “미중, 내년 1월 만료 ‘무역휴전’ 추가 연장할 것”",
-     "link": "https://www.kukinews.com/article/view/kuk202612180007?mtm_campaign=naver",
-     "host": "kukinews.com",
-     "at": "2026-12-17T21:16:00.000Z"
-    },
-    {
-     "title": "중국, 미중 무역 휴전 추가 연장 추진…내년 1월 만료 예정",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3785815",
-     "host": "gukjenews.com",
-     "at": "2026-12-17T18:00:00.000Z"
-    },
-    {
-     "title": "중국 상무부 \"미·중 무역휴전 추가 연장\"…내년 1월 10일 만료 앞둬",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852525",
-     "host": "jemin.com",
-     "at": "2026-12-17T09:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 32,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "swmqj8",
-   "title": "中 \"미중 무역휴전 추가 연장 추진…소통 강화·상호 존중\"",
-   "firstSeen": "2026-12-17T09:04:00.000Z",
-   "lastSeen": "2026-12-17T19:33:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "中 “美와 무역휴전 추가 연장할 것”",
-     "link": "https://www.donga.com/news/Inter/article/all/20261218/135222234/2",
-     "host": "donga.com",
-     "at": "2026-12-17T19:33:00.000Z"
-    },
-    {
-     "title": "中 \"미중 무역휴전 연장할 것…소통 강화·상호 우려 존중\"",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891160",
-     "host": "getnews.co.kr",
-     "at": "2026-12-17T12:32:00.000Z"
-    },
-    {
-     "title": "中 \"미중 무역휴전 추가 연장 추진…소통 강화·상호 존중\"",
-     "link": "https://www.nocutnews.co.kr/news/6623717?utm_source=naver&utm_medium=article&utm_campaign=20261217185640",
-     "host": "nocutnews.co.kr",
-     "at": "2026-12-17T09:57:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 32,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "nrhj5x",
-   "title": "미 상무 \"수출통제 부실은 베선트 책임...앨리스 황 곧 기소될것\"",
-   "firstSeen": "2026-12-17T21:01:00.000Z",
-   "lastSeen": "2026-12-17T21:21:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "trade",
-    "market",
-    "credit"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美 청문회 출석 러트닉, 대중 수출통제 책임 동료들에 떠넘기기",
-     "link": "https://www.nocutnews.co.kr/news/6623785?utm_source=naver&utm_medium=article&utm_campaign=20261218062058",
-     "host": "nocutnews.co.kr",
-     "at": "2026-12-17T21:21:00.000Z"
-    },
-    {
-     "title": "[속보] 엔비디아 12% 폭등…美 상무, 대중 반도체 수출통제 정책 옹호",
-     "link": "https://www.news1.kr/world/international-economy/6390950",
-     "host": "news1.kr",
-     "at": "2026-12-17T21:02:00.000Z"
-    },
-    {
-     "title": "미 상무 \"수출통제 부실은 베선트 책임...앨리스 황 곧 기소될것\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612180601299871",
-     "host": "ytn.co.kr",
-     "at": "2026-12-17T21:01:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 32,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "hira83",
-   "title": "[속보] 나스닥 2.25%·필라델피아 반도체 4.90% 상승…뉴욕증시 기술주 ...",
-   "firstSeen": "2026-12-17T01:40:00.000Z",
-   "lastSeen": "2026-12-17T21:07:00.000Z",
-   "count": 4,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[속보]뉴욕증시, 기술주 반등에 급등 마감…나스닥 4.1% ↑",
-     "link": "https://view.asiae.co.kr/article/2026121806074670531",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-17T21:07:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 반도체·기술주 강세에 상승 출발",
-     "link": "https://biz.chosun.com/international/international_economy/2026/12/18/MH4ZMVQGKVBBDH7XEPSLPQSUZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-17T15:49:00.000Z"
-    },
-    {
-     "title": "[뉴욕증시]기술주 반등세 지속…나스닥 2.9% ↑",
-     "link": "https://view.asiae.co.kr/article/2026121709340768826",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-17T15:19:00.000Z"
-    },
-    {
-     "title": "[속보] 나스닥 2.25%·필라델피아 반도체 4.90% 상승…뉴욕증시 기술주 ...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637260",
-     "host": "cbci.co.kr",
-     "at": "2026-12-17T15:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 31,
+    "score": 37,
     "spike": 0,
     "news": false,
     "reaction": {
