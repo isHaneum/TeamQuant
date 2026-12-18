@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-18T08:15:42.906Z",
+ "updatedAt": "2026-12-18T08:28:48.533Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,8 +62,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 1344.0799560546875,
-   "change": -0.67,
+   "last": 1344.2099609375,
+   "change": -0.66,
    "z": -1.2,
    "sd": 0.5670277857872189,
    "source": "Yahoo"
@@ -74,8 +74,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 80.4800033569336,
-   "change": -1.26,
+   "last": 80.36000061035156,
+   "change": -1.41,
    "z": -0.5,
    "sd": 2.7935868560352994,
    "source": "Yahoo"
@@ -86,8 +86,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 3692.10009765625,
-   "change": -1.14,
+   "last": 3689.800048828125,
+   "change": -1.2,
    "z": -0.7,
    "sd": 1.675906983854295,
    "source": "Yahoo"
@@ -119,10 +119,10 @@
   }
  ],
  "spikes": {
-  "war": -0.2,
-  "politics": 1,
-  "rates": 1.3,
-  "trade": 0.4,
+  "war": -0.4,
+  "politics": 1.1,
+  "rates": 1.1,
+  "trade": 0.2,
   "fx": 1,
   "energy": 0.4,
   "market": 1.1,
@@ -132,22 +132,22 @@
  },
  "rates": {
   "war": {
-   "rate": 1.6,
+   "rate": 1.4,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 2.3,
+   "rate": 2.4,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 4.1,
-   "saturated": 1,
+   "rate": 3.8,
+   "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3.7,
+   "rate": 3.5,
    "saturated": 1,
    "queries": 2
   },
@@ -243,15 +243,27 @@
    "id": "7oc27s",
    "title": "코스피, 장중 5200선 넘었다가 0.06% 하락…5150.48 마감",
    "firstSeen": "2026-12-18T06:58:00.000Z",
-   "lastSeen": "2026-12-18T08:14:00.000Z",
-   "count": 23,
-   "sources": 23,
+   "lastSeen": "2026-12-18T08:27:00.000Z",
+   "count": 24,
+   "sources": 24,
    "topics": [
     "rates",
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "[마감시황] 코스피 0.06% 소폭 하락, 5150.48 마감···3거래일 만에 상...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751171",
+     "host": "polinews.co.kr",
+     "at": "2026-12-18T08:27:00.000Z"
+    },
+    {
+     "title": "코스피, 소폭 하락해 5,150선 마감",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467707",
+     "host": "goodnews1.com",
+     "at": "2026-12-18T08:22:00.000Z"
+    },
     {
      "title": "코스피 5150선 숨고르기, 사흘 만에 하락 마감·조선·원전주 강세",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=889784",
@@ -263,25 +275,69 @@
      "link": "http://www.finomy.com/news/articleView.html?idxno=270495",
      "host": "finomy.com",
      "at": "2026-12-18T08:00:00.000Z"
-    },
-    {
-     "title": "코스피, 美 반도체 훈풍에도 하락 마감…외국인 11일 연속 '팔자'",
-     "link": "https://futurechosun.com/?p=170205",
-     "host": "futurechosun.com",
-     "at": "2026-12-18T08:00:00.000Z"
-    },
-    {
-     "title": "[KDF 시황] 코스피, 3거래일 만에 하락 마감… 외국인 11거래일 순매도에...",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192499",
-     "host": "kdfnews.com",
-     "at": "2026-12-18T07:52:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 51,
-    "spike": 1.3,
+    "score": 50,
+    "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "1azg897",
+   "title": "한은 일반 직원들도 집단 성명…\"중앙은행 독립성 짓밟지 말라\"",
+   "firstSeen": "2026-12-18T05:26:00.000Z",
+   "lastSeen": "2026-12-18T07:11:00.000Z",
+   "count": 10,
+   "sources": 10,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "총재부터 일반 팀원까지…한은 지방 이전 반대 목소리 커졌다(종합)",
+     "link": "https://view.asiae.co.kr/article/2026121816114270442",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-18T07:11:00.000Z"
+    },
+    {
+     "title": "한은 총재·노조·간부 이어 팀원도 지방 이전 반대 성명…\"민주적 절차...",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=761500",
+     "host": "econovill.com",
+     "at": "2026-12-18T07:00:00.000Z"
+    },
+    {
+     "title": "한은 노조 집회 이어 팀·부장·팀원 성명…지방이전 반발 전 직급 확산",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032911",
+     "host": "m-i.kr",
+     "at": "2026-12-18T06:34:00.000Z"
+    },
+    {
+     "title": "한은, 지방이전 추진 중단 촉구…“중앙은행 독립성 훼손 우려”",
+     "link": "http://www.segyebiz.com/newsView/20261218510442?OutUrl=naver",
+     "host": "segyebiz.com",
+     "at": "2026-12-18T06:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 50,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -337,64 +393,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 1.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "1azg897",
-   "title": "한은 일반 직원들도 집단 성명…\"중앙은행 독립성 짓밟지 말라\"",
-   "firstSeen": "2026-12-18T05:26:00.000Z",
-   "lastSeen": "2026-12-18T06:04:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "한은, 지방이전 추진 중단 촉구…“중앙은행 독립성 훼손 우려”",
-     "link": "http://www.segyebiz.com/newsView/20261218510442?OutUrl=naver",
-     "host": "segyebiz.com",
-     "at": "2026-12-18T06:04:00.000Z"
-    },
-    {
-     "title": "한은 직원들 \"지방 이전 땐 국가경제에 큰 피해\" 한목소리...반발 확산",
-     "link": "https://www.mt.co.kr/economy/2026/12/18/2026121814414094070",
-     "host": "mt.co.kr",
-     "at": "2026-12-18T05:55:00.000Z"
-    },
-    {
-     "title": "한은 직원들도 지방 이전 반대…\"중앙은행 독립성 짓밟지 말라\"",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03138966645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-18T05:32:00.000Z"
-    },
-    {
-     "title": "참다못한 한은 직원들…“중앙은행 독립성 짓밟지 말라”",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582167&class=18&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-12-18T05:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
     "score": 47,
-    "spike": 1.3,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -506,177 +506,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 44,
-    "spike": 1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "nzoa13",
-   "title": "달러·원 환율 1336원대 하락…美 국채금리 5% 육박에도 달러 약세",
-   "firstSeen": "2026-12-18T00:48:00.000Z",
-   "lastSeen": "2026-12-18T08:14:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates",
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "원/달러 환율 이틀째 하락·1,338원대 마감, 달러 약세 영향",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889783",
-     "host": "gokorea.kr",
-     "at": "2026-12-18T08:14:00.000Z"
-    },
-    {
-     "title": "유로·엔화 강세에 원·달러 환율 1338원…이틀째 하락 [김혜란의 FX]",
-     "link": "https://www.sedaily.com/article/20128554?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-18T07:22:00.000Z"
-    },
-    {
-     "title": "[외환+] 美국채금리 5% 육박에도···환율 이틀째 하락 1330원대 복귀",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646237",
-     "host": "seoulfn.com",
-     "at": "2026-12-18T07:10:00.000Z"
-    },
-    {
-     "title": "달러·원 환율 1336원대 하락…美 국채금리 5% 육박에도 달러 약세",
-     "link": "https://www.news1.kr/finance/market-exr/6391190",
-     "host": "news1.kr",
-     "at": "2026-12-18T00:48:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 43,
-    "spike": 1.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "5lrnyc",
-   "title": "블룸버그 이코노믹스, 한은 본점 이전에 독립성 훼손 가능성 제기",
-   "firstSeen": "2026-12-18T01:06:00.000Z",
-   "lastSeen": "2026-12-18T07:51:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "블룸버그 “한은 세종 이전 일방 추진 땐 시장 신뢰 흔들릴 수도”",
-     "link": "https://www.mk.co.kr/article/12237885",
-     "host": "mk.co.kr",
-     "at": "2026-12-18T07:51:00.000Z"
-    },
-    {
-     "title": "한은 팀원들 \"일방적·강제적 본점 이전 추진 즉각 중단하라\"",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096816",
-     "host": "shinailbo.co.kr",
-     "at": "2026-12-18T05:46:00.000Z"
-    },
-    {
-     "title": "신현송 총재부터 말단 직원까지…\"한은 본점 이전 반대한다\"",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261218010007768",
-     "host": "asiatoday.co.kr",
-     "at": "2026-12-18T05:44:00.000Z"
-    },
-    {
-     "title": "블룸버그 이코노믹스, 한은 본점 이전에 독립성 훼손 가능성 제기",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327353",
-     "host": "ppss.kr",
-     "at": "2026-12-18T05:26:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 43,
-    "spike": 1.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "idtu2m",
-   "title": "한은 이전 반발, 팀원까지 ‘확산’…“더 이상 묵과할 수 없다”",
-   "firstSeen": "2026-12-18T01:21:00.000Z",
-   "lastSeen": "2026-12-18T07:11:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "총재부터 일반 팀원까지…한은 지방 이전 반대 목소리 커졌다(종합)",
-     "link": "https://view.asiae.co.kr/article/2026121816114270442",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-18T07:11:00.000Z"
-    },
-    {
-     "title": "한은 총재·노조·간부 이어 팀원도 지방 이전 반대 성명…\"민주적 절차...",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=761500",
-     "host": "econovill.com",
-     "at": "2026-12-18T07:00:00.000Z"
-    },
-    {
-     "title": "한은 노조 집회 이어 팀·부장·팀원 성명…지방이전 반발 전 직급 확산",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032911",
-     "host": "m-i.kr",
-     "at": "2026-12-18T06:34:00.000Z"
-    },
-    {
-     "title": "한은 이전 반발, 팀원까지 ‘확산’…“더 이상 묵과할 수 없다”",
-     "link": "https://www.dailian.co.kr/news/view/1729144/?sc=Naver",
-     "host": "dailian.co.kr",
-     "at": "2026-12-18T06:01:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 43,
-    "spike": 1.3,
+    "score": 45,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -733,8 +564,168 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 41,
-    "spike": 1,
+    "score": 42,
+    "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "xre4p1",
+   "title": "美 기술주 랠리에 강달러 주춤…환율 1330원대 전망[외환브리핑]",
+   "firstSeen": "2026-12-17T23:08:00.000Z",
+   "lastSeen": "2026-12-18T07:10:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[외환+] 美국채금리 5% 육박에도···환율 이틀째 하락 1330원대 복귀",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646237",
+     "host": "seoulfn.com",
+     "at": "2026-12-18T07:10:00.000Z"
+    },
+    {
+     "title": "[위클리오늘] 코스피 5100선 출발···환율 1330원대",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806049",
+     "host": "weeklytoday.com",
+     "at": "2026-12-18T01:32:00.000Z"
+    },
+    {
+     "title": "기술주 랠리·약달러에 원화 강세… 원/달러 환율, 1330원대 초반 시험 ...",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733675",
+     "host": "the-biz.co.kr",
+     "at": "2026-12-17T23:12:00.000Z"
+    },
+    {
+     "title": "美 기술주 랠리에 강달러 주춤…환율 1330원대 전망[외환브리핑]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01905686645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-17T23:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 42,
+    "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "1sxvgh1",
+   "title": "[오늘증시] 코스피, 美 반도체 훈풍에 2.26% 상승…삼성전자·SK하이닉스...",
+   "firstSeen": "2026-12-17T08:56:00.000Z",
+   "lastSeen": "2026-12-18T07:06:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "마이크론 실적 소화한 코스피 약보합 가이던스에 발목…삼성전자 0.5%↓",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367750",
+     "host": "smedaily.co.kr",
+     "at": "2026-12-18T07:06:00.000Z"
+    },
+    {
+     "title": "마이크론 호실적에도 주춤…삼성전자 하락·SK하이닉스 강보합",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095060",
+     "host": "jnilbo.com",
+     "at": "2026-12-18T07:03:00.000Z"
+    },
+    {
+     "title": "[오늘증시] 코스피, 美 반도체 훈풍에 2.26% 상승…삼성전자·SK하이닉스...",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468169",
+     "host": "queen.co.kr",
+     "at": "2026-12-17T08:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 39,
+    "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "nzoa13",
+   "title": "달러·원 환율 1336원대 하락…美 국채금리 5% 육박에도 달러 약세",
+   "firstSeen": "2026-12-18T00:48:00.000Z",
+   "lastSeen": "2026-12-18T07:41:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates",
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "반도체주 반등…마이크론은 시간외 급락 [뉴욕증시 전략]",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353787?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-18T07:41:00.000Z"
+    },
+    {
+     "title": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450326",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-18T03:14:00.000Z"
+    },
+    {
+     "title": "달러·원 환율 1336원대 하락…美 국채금리 5% 육박에도 달러 약세",
+     "link": "https://www.news1.kr/finance/market-exr/6391190",
+     "host": "news1.kr",
+     "at": "2026-12-18T00:48:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 39,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -784,60 +775,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 1.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "bh00fx",
-   "title": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓",
-   "firstSeen": "2026-12-17T21:54:00.000Z",
-   "lastSeen": "2026-12-18T08:04:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "rates",
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "마이크론 분기 매출 636억달러 '사상 최대'…시간외 급락, 삼전·닉스 하...",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889765",
-     "host": "gokorea.kr",
-     "at": "2026-12-18T08:04:00.000Z"
-    },
-    {
-     "title": "반도체주 반등…마이크론은 시간외 급락 [뉴욕증시 전략]",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353787?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-18T07:41:00.000Z"
-    },
-    {
-     "title": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450326",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-18T03:14:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 40,
-    "spike": 1.3,
+    "score": 39,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -886,8 +825,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 1.3,
+    "score": 39,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -936,8 +875,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 1.3,
+    "score": 39,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -986,8 +925,58 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 1.3,
+    "score": 39,
+    "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "if0jyl",
+   "title": "12월 18일 오늘의뉴스 아침 브리핑 - 기온 10도 급락에서 나스닥 4.14% 급...",
+   "firstSeen": "2026-12-18T01:36:00.000Z",
+   "lastSeen": "2026-12-18T07:00:00.000Z",
+   "count": 3,
+   "sources": 2,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[뉴스핌 뉴스레터 Today ANDA] 12월 18일",
+     "link": "https://www.newspim.com/news/view/20261218000933",
+     "host": "newspim.com",
+     "at": "2026-12-18T07:00:00.000Z"
+    },
+    {
+     "title": "12월 18일 오늘의뉴스 점심 브리핑 - 보이스피싱 카드 일괄정지에서 국...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303953",
+     "host": "topstarnews.net",
+     "at": "2026-12-18T03:30:00.000Z"
+    },
+    {
+     "title": "12월 18일 오늘의뉴스 아침 브리핑 - 기온 10도 급락에서 나스닥 4.14% 급...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303834",
+     "host": "topstarnews.net",
+     "at": "2026-12-18T01:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 37,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
