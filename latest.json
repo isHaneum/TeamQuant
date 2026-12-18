@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-18T01:28:29.812Z",
+ "updatedAt": "2026-12-18T01:47:27.582Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,9 +10,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 5148.93,
-   "change": -0.09,
-   "z": 0,
+   "last": 5178.86,
+   "change": 0.49,
+   "z": 0.1,
    "sd": 3.2708742959948713,
    "source": "네이버 현재가",
    "live": true,
@@ -24,9 +24,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 746.67,
-   "change": 0.43,
-   "z": 0.1,
+   "last": 750.69,
+   "change": 0.97,
+   "z": 0.3,
    "sd": 3.287005167527451,
    "source": "네이버 현재가",
    "live": true,
@@ -64,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 1341.47998046875,
-   "change": -0.87,
-   "z": -1.5,
+   "last": 1340.780029296875,
+   "change": -0.92,
+   "z": -1.6,
    "sd": 0.5670277857872189,
    "source": "Yahoo"
   },
@@ -76,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 80.37999725341797,
-   "change": 2.6,
-   "z": 0.9,
+   "last": 80.61000061035156,
+   "change": 2.9,
+   "z": 1.1,
    "sd": 2.754810925077641,
    "source": "Yahoo"
   },
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-17",
-   "last": 3717.300048828125,
-   "change": 2.16,
-   "z": 1.3,
+   "last": 3723.199951171875,
+   "change": 2.32,
+   "z": 1.4,
    "sd": 1.6388861204201783,
    "source": "Yahoo"
   },
@@ -121,35 +121,35 @@
   }
  ],
  "spikes": {
-  "war": 0.5,
-  "politics": 1,
-  "rates": 1.2,
-  "trade": 0.4,
+  "war": 0.4,
+  "politics": 0.6,
+  "rates": 1.5,
+  "trade": 0.5,
   "fx": 1,
-  "energy": 1.7,
+  "energy": 1.6,
   "market": 1.1,
   "credit": -0.3,
   "disaster": 0,
-  "policy": 0.2
+  "policy": 0.8
  },
  "rates": {
   "war": {
-   "rate": 2.4,
-   "saturated": 0,
-   "queries": 3
-  },
-  "politics": {
    "rate": 2.3,
    "saturated": 0,
    "queries": 3
   },
+  "politics": {
+   "rate": 1.9,
+   "saturated": 0,
+   "queries": 3
+  },
   "rates": {
-   "rate": 3.9,
+   "rate": 4.3,
    "saturated": 1,
    "queries": 3
   },
   "trade": {
-   "rate": 3.7,
+   "rate": 3.8,
    "saturated": 1,
    "queries": 2
   },
@@ -179,118 +179,12 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0.3,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
-  {
-   "id": "1tn5ahd",
-   "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
-   "firstSeen": "2026-12-17T21:22:00.000Z",
-   "lastSeen": "2026-12-18T01:19:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "disaster"
-   ],
-   "critical": [
-    "war",
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "\"지능형 통제\" 선언한 이란, 하루 유조선 8척 공격…개전 후 최다",
-     "link": "https://www.news1.kr/world/middleeast-africa/6391249",
-     "host": "news1.kr",
-     "at": "2026-12-18T01:19:00.000Z"
-    },
-    {
-     "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742200&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-17T21:22:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 56,
-    "spike": 0.5,
-    "news": true,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "큰 사건 단어 '개전'",
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "1sg1h01",
-   "title": "뉴욕증시, AI·반도체 강세에 이틀째 급반등…나스닥 4.14%·필라델피아...",
-   "firstSeen": "2026-12-17T21:56:00.000Z",
-   "lastSeen": "2026-12-18T01:00:00.000Z",
-   "count": 8,
-   "sources": 8,
-   "topics": [
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "나스닥 4.14%·반도체 8.65% 이틀째 폭등…'청문회에 결정적 증거 없었다...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637374",
-     "host": "cbci.co.kr",
-     "at": "2026-12-18T01:00:00.000Z"
-    },
-    {
-     "title": "나스닥 4.14%↑…AI 투자 소식 잇따르자 산타랠리 ‘기대감’ [뉴욕증시...",
-     "link": "https://www.mk.co.kr/article/12237541",
-     "host": "mk.co.kr",
-     "at": "2026-12-18T00:59:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 반도체주 폭등에 3대 지수 급등...나스닥 4%대 상승",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327275",
-     "host": "ppss.kr",
-     "at": "2026-12-18T00:30:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리...국제유가, 4% 급등",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895843",
-     "host": "hansbiz.co.kr",
-     "at": "2026-12-17T23:56:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 53,
-    "spike": 1.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
   {
    "id": "pku1ml",
    "title": "연은 총재들 인플레 경고…“금리 몇차례 더 올려야”",
@@ -332,8 +226,221 @@
    "assess": {
     "level": "watch",
     "label": "참고",
+    "score": 52,
+    "spike": 1.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "1tn5ahd",
+   "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
+   "firstSeen": "2026-12-17T21:22:00.000Z",
+   "lastSeen": "2026-12-17T21:22:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "disaster"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742200&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-17T21:22:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 52,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "1sg1h01",
+   "title": "뉴욕증시, AI·반도체 강세에 이틀째 급반등…나스닥 4.14%·필라델피아...",
+   "firstSeen": "2026-12-17T21:56:00.000Z",
+   "lastSeen": "2026-12-18T01:00:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "나스닥 4.14%·반도체 8.65% 이틀째 폭등…'청문회에 결정적 증거 없었다...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637374",
+     "host": "cbci.co.kr",
+     "at": "2026-12-18T01:00:00.000Z"
+    },
+    {
+     "title": "나스닥 4.14%↑…AI 투자 소식 잇따르자 산타랠리 ‘기대감’ [뉴욕증시...",
+     "link": "https://www.mk.co.kr/article/12237541",
+     "host": "mk.co.kr",
+     "at": "2026-12-18T00:59:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 반도체주 폭등에 3대 지수 급등...나스닥 4%대 상승",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=327275",
+     "host": "ppss.kr",
+     "at": "2026-12-18T00:30:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리...국제유가, 4% 급등",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895843",
+     "host": "hansbiz.co.kr",
+     "at": "2026-12-17T23:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 51,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "xre4p1",
+   "title": "美 기술주 랠리에 강달러 주춤…환율 1330원대 전망[외환브리핑]",
+   "firstSeen": "2026-12-17T23:08:00.000Z",
+   "lastSeen": "2026-12-18T01:32:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "rates",
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[위클리오늘] 코스피 5100선 출발···환율 1330원대",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806049",
+     "host": "weeklytoday.com",
+     "at": "2026-12-18T01:32:00.000Z"
+    },
+    {
+     "title": "환율, 1330원대로 내려서…안전자산 수요 약화",
+     "link": "https://www.news2day.co.kr/article/20261218500074",
+     "host": "news2day.co.kr",
+     "at": "2026-12-18T00:58:00.000Z"
+    },
+    {
+     "title": "달러·원 환율 1336원대 하락…美 국채금리 5% 육박에도 달러 약세",
+     "link": "https://www.news1.kr/finance/market-exr/6391190",
+     "host": "news1.kr",
+     "at": "2026-12-18T00:48:00.000Z"
+    },
+    {
+     "title": "원·달러 환율, 美 반도체주 급등에 1339.3원 5.5원↓",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157505",
+     "host": "ziksir.com",
+     "at": "2026-12-18T00:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
     "score": 50,
-    "spike": 1.2,
+    "spike": 1.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "1dxbuuy",
+   "title": "코스피, 美 증시 급등에도 상승 제한…마이크론 실적에 발목",
+   "firstSeen": "2026-12-17T15:00:00.000Z",
+   "lastSeen": "2026-12-18T01:40:00.000Z",
+   "count": 8,
+   "sources": 8,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "마이크론 실적에 나스닥 4.1% 급등...코스피 상승에도 외국인 국내 주식...",
+     "link": "https://www.christiantoday.co.kr/news/379409",
+     "host": "christiantoday.co.kr",
+     "at": "2026-12-18T01:40:00.000Z"
+    },
+    {
+     "title": "코스피, 美 반도체주 급등에도 보합권···5170선",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270395",
+     "host": "finomy.com",
+     "at": "2026-12-18T01:36:00.000Z"
+    },
+    {
+     "title": "美 반도체주 급등에도 코스피 보합권",
+     "link": "http://www.segyebiz.com/newsView/20261218505274?OutUrl=naver",
+     "host": "segyebiz.com",
+     "at": "2026-12-18T01:14:00.000Z"
+    },
+    {
+     "title": "코스피, 나스닥 급등에도 장초반 5100 보합권 등락...마이크론 하락 영향",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148550",
+     "host": "opinionnews.co.kr",
+     "at": "2026-12-18T01:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 48,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -352,25 +459,25 @@
    "id": "1ndac7q",
    "title": "[머니&스탁] 마이크론 주가, 매출 366% 폭증에도 시간외 -4.3%",
    "firstSeen": "2026-12-17T21:26:00.000Z",
-   "lastSeen": "2026-12-18T01:24:00.000Z",
-   "count": 8,
-   "sources": 8,
+   "lastSeen": "2026-12-18T01:34:00.000Z",
+   "count": 6,
+   "sources": 6,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
     {
+     "title": "코스피 미국 AI주 강세에 장중 5170선 상승 전환, 마이크론 시간외 급락...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454800",
+     "host": "businesspost.co.kr",
+     "at": "2026-12-18T01:34:00.000Z"
+    },
+    {
      "title": "마이크론, 실적 발표 후 주가 급락",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303701",
      "host": "topstarnews.net",
      "at": "2026-12-18T01:24:00.000Z"
-    },
-    {
-     "title": "美 반도체주 급등에도 코스피 보합권",
-     "link": "http://www.segyebiz.com/newsView/20261218505274?OutUrl=naver",
-     "host": "segyebiz.com",
-     "at": "2026-12-18T01:14:00.000Z"
     },
     {
      "title": "[증시 프리즘] 마이크론 시간외 급락 딛고 상승 전환…코스피 5,220선 돌...",
@@ -388,8 +495,234 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
+    "score": 46,
     "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "39lp95",
+   "title": "[오늘증시] 코스피, 美 반도체 훈풍에 2.26% 상승…삼성전자·SK하이닉스...",
+   "firstSeen": "2026-12-17T08:34:00.000Z",
+   "lastSeen": "2026-12-18T01:16:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美 반도체주 급등에도 코스피 약보합…삼성전자·SK하이닉스 혼조",
+     "link": "https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218500066?wlog_tag3=naver",
+     "host": "seoul.co.kr",
+     "at": "2026-12-18T01:16:00.000Z"
+    },
+    {
+     "title": "[특징주] 삼성전자·SK하이닉스 동반 상승…美 반도체주 강세 영향",
+     "link": "https://www.viva100.com/article/20261218500148",
+     "host": "viva100.com",
+     "at": "2026-12-18T01:04:00.000Z"
+    },
+    {
+     "title": "뉴욕증시 급등에도 코스피 ‘제자리’...삼성전자·SK하이닉스 보합권 ...",
+     "link": "https://www.m-economynews.com/news/article.html?no=74560",
+     "host": "m-economynews.com",
+     "at": "2026-12-18T00:50:00.000Z"
+    },
+    {
+     "title": "AI 투자 정점론 속 역발상…삼성전자·SK하이닉스와 함께 담을 종목은?",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515447",
+     "host": "pinpointnews.co.kr",
+     "at": "2026-12-17T10:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "178op40",
+   "title": "[이시각헤드라인] 12월 18일 라이브투데이",
+   "firstSeen": "2026-12-17T11:18:00.000Z",
+   "lastSeen": "2026-12-18T01:36:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "politics",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[오늘의 증시] 12월 18일 코스피·코스닥 동반 상승…기관 매수세 유입",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246293",
+     "host": "job-post.co.kr",
+     "at": "2026-12-18T01:36:00.000Z"
+    },
+    {
+     "title": "12월 18일 오늘의뉴스 아침 브리핑 - 기온 10도 급락에서 나스닥 4.14% 급...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303834",
+     "host": "topstarnews.net",
+     "at": "2026-12-18T01:36:00.000Z"
+    },
+    {
+     "title": "폴리뉴스 모닝브리핑 12월 18일 금요일",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751089",
+     "host": "polinews.co.kr",
+     "at": "2026-12-18T01:16:00.000Z"
+    },
+    {
+     "title": "중앙신문이 본 12월 18일 주요 아침뉴스...고려대 탄핵규탄 가결",
+     "link": "https://www.jasm.co.kr/news/view/328539/?sc=Naver",
+     "host": "jasm.co.kr",
+     "at": "2026-12-17T22:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "1eciw60",
+   "title": "與일각, '국민배당'에 우려…김남국 \"돈으로 민심 얻으려는 정치\"",
+   "firstSeen": "2026-12-18T00:22:00.000Z",
+   "lastSeen": "2026-12-18T01:44:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "민주당 '국민배당' 추진에 당내서도 반대···김남국 \"일회성 현금 지급...",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410601",
+     "host": "todaykorea.co.kr",
+     "at": "2026-12-18T01:44:00.000Z"
+    },
+    {
+     "title": "김남국, '국민배당' 회의론…\"돈 준다고 마냥 좋아하는 것 아냐\"",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5237037",
+     "host": "mbn.mk.co.kr",
+     "at": "2026-12-18T01:08:00.000Z"
+    },
+    {
+     "title": "與 김남국도 '국민배당'에 쓴소리…\"돈받고 욕하는게 현실\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890109.html",
+     "host": "news.tvchosun.com",
+     "at": "2026-12-18T00:49:00.000Z"
+    },
+    {
+     "title": "與일각, '국민배당'에 우려…김남국 \"돈으로 민심 얻으려는 정치\"",
+     "link": "https://www.yna.co.kr/view/AKR20261218039000001?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-18T00:22:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 1.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "idtu2m",
+   "title": "한은 팀·부장도 지방이전 반발…\"오늘 이전 강행하면 내일은 금리 개입...",
+   "firstSeen": "2026-12-18T01:21:00.000Z",
+   "lastSeen": "2026-12-18T01:39:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한은 팀·부장도 지방 이전 반발… “정부가 금리도 마음대로 할 수 있...",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/18/SXL5NZGFNRFVHHJZ52KX2TTJGQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-18T01:39:00.000Z"
+    },
+    {
+     "title": "한은 팀장급도 지방이전 반대 성명...\"내일은 금리 움직일 것\"",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612181034283622",
+     "host": "ytn.co.kr",
+     "at": "2026-12-18T01:34:00.000Z"
+    },
+    {
+     "title": "한은 팀부장들 \"오늘은 지방이전, 내일은 기준금리 주무를건가\" 반기",
+     "link": "https://www.etoday.co.kr/news/view/2662600",
+     "host": "etoday.co.kr",
+     "at": "2026-12-18T01:22:00.000Z"
+    },
+    {
+     "title": "한은 팀·부장도 지방이전 반발…\"오늘 이전 강행하면 내일은 금리 개입...",
+     "link": "https://www.news1.kr/economy/trend/6391296",
+     "host": "news1.kr",
+     "at": "2026-12-18T01:21:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 45,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -446,8 +779,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 47,
-    "spike": 1,
+    "score": 44,
+    "spike": 0.6,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -463,105 +796,97 @@
    }
   },
   {
-   "id": "xre4p1",
-   "title": "美 기술주 랠리에 강달러 주춤…환율 1330원대 전망[외환브리핑]",
-   "firstSeen": "2026-12-17T23:08:00.000Z",
-   "lastSeen": "2026-12-18T00:58:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "rates",
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "환율, 1330원대로 내려서…안전자산 수요 약화",
-     "link": "https://www.news2day.co.kr/article/20261218500074",
-     "host": "news2day.co.kr",
-     "at": "2026-12-18T00:58:00.000Z"
-    },
-    {
-     "title": "달러·원 환율 1336원대 하락…美 국채금리 5% 육박에도 달러 약세",
-     "link": "https://www.news1.kr/finance/market-exr/6391190",
-     "host": "news1.kr",
-     "at": "2026-12-18T00:48:00.000Z"
-    },
-    {
-     "title": "원·달러 환율, 美 반도체주 급등에 1339.3원 5.5원↓",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157505",
-     "host": "ziksir.com",
-     "at": "2026-12-18T00:46:00.000Z"
-    },
-    {
-     "title": "환율, 1330원대 하락…美 반도체주 급등에 위험선호 회복",
-     "link": "https://www.ajunews.com/view/20261218091924089",
-     "host": "ajunews.com",
-     "at": "2026-12-18T00:24:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 47,
-    "spike": 1.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "39lp95",
-   "title": "[오늘증시] 코스피, 美 반도체 훈풍에 2.26% 상승…삼성전자·SK하이닉스...",
-   "firstSeen": "2026-12-17T08:34:00.000Z",
-   "lastSeen": "2026-12-18T01:16:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "id": "1x5pxz",
+   "title": "[개장시황] 코스피, 美 증시 급등에도 외국인 매도세에 약세",
+   "firstSeen": "2026-12-18T00:00:00.000Z",
+   "lastSeen": "2026-12-18T01:14:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "美 반도체주 급등에도 코스피 약보합…삼성전자·SK하이닉스 혼조",
-     "link": "https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218500066?wlog_tag3=naver",
-     "host": "seoul.co.kr",
-     "at": "2026-12-18T01:16:00.000Z"
+     "title": "외국인 11거래일째 ‘팔자’에도…코스피 1.6% 반등, 5200선 회복 [투자...",
+     "link": "https://biz.heraldcorp.com/article/10973706?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-18T01:14:00.000Z"
     },
     {
-     "title": "[특징주] 삼성전자·SK하이닉스 동반 상승…美 반도체주 강세 영향",
-     "link": "https://www.viva100.com/article/20261218500148",
-     "host": "viva100.com",
-     "at": "2026-12-18T01:04:00.000Z"
+     "title": "뉴욕증시 급등에도 코스피 제자리…외국인 11거래일째 '팔자'",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=327318",
+     "host": "ppss.kr",
+     "at": "2026-12-18T01:07:00.000Z"
     },
     {
-     "title": "뉴욕증시 급등에도 코스피 ‘제자리’...삼성전자·SK하이닉스 보합권 ...",
-     "link": "https://www.m-economynews.com/news/article.html?no=74560",
-     "host": "m-economynews.com",
-     "at": "2026-12-18T00:50:00.000Z"
+     "title": "美 증시 급등에도 코스피 제자리걸음…외국인 11거래일째 매도",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094834",
+     "host": "jnilbo.com",
+     "at": "2026-12-18T00:43:00.000Z"
     },
     {
-     "title": "AI 투자 정점론 속 역발상…삼성전자·SK하이닉스와 함께 담을 종목은?",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515447",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-17T10:00:00.000Z"
+     "title": "[개장시황] 코스피, 美 증시 급등에도 외국인 매도세에 약세",
+     "link": "https://www.newspim.com/news/view/20261218000241",
+     "host": "newspim.com",
+     "at": "2026-12-18T00:34:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 46,
+    "score": 42,
     "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
+   "id": "jexnzv",
+   "title": "NH농협은행, 예·적금 기본금리 0.15%p 인상…기준금리 인상 반영",
+   "firstSeen": "2026-12-18T01:21:00.000Z",
+   "lastSeen": "2026-12-18T01:40:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "NH농협은행, 예·적금 금리 0.15%p 인상…은행권 수신금리 줄줄이 올라",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307600",
+     "host": "financialpost.co.kr",
+     "at": "2026-12-18T01:40:00.000Z"
+    },
+    {
+     "title": "은행권 예·적금 금리 인상 행렬…NH농협은행, 0.15%p 올려",
+     "link": "https://www.newsis.com/view/NISX20261218_0003914611",
+     "host": "newsis.com",
+     "at": "2026-12-18T01:25:00.000Z"
+    },
+    {
+     "title": "NH농협은행, 예·적금 기본금리 0.15%p 인상…기준금리 인상 반영",
+     "link": "https://www.news1.kr/finance/general-finance/6391304",
+     "host": "news1.kr",
+     "at": "2026-12-18T01:21:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 42,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -605,8 +930,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 41,
-    "spike": 1.7,
+    "score": 40,
+    "spike": 1.6,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -622,340 +947,35 @@
    }
   },
   {
-   "id": "1404fly",
-   "title": "[국제유가] 중동 유조선 연쇄 피격에 4%대 급등… 브렌트유 90달러 육박",
-   "firstSeen": "2026-12-17T09:58:00.000Z",
-   "lastSeen": "2026-12-17T23:38:00.000Z",
+   "id": "sbd6zd",
+   "title": "\"이자 한 푼 아끼려 변동금리 택했는데\"…역전된 주담대 금리에 울상",
+   "firstSeen": "2026-12-17T21:00:00.000Z",
+   "lastSeen": "2026-12-18T01:06:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
-    "war",
-    "fx",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547555",
-     "host": "obsnews.co.kr",
-     "at": "2026-12-17T23:38:00.000Z"
-    },
-    {
-     "title": "[국제유가] 중동 유조선 연쇄 피격에 4%대 급등… 브렌트유 90달러 육박",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096583",
-     "host": "shinailbo.co.kr",
-     "at": "2026-12-17T23:34:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 41,
-    "spike": 1.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "1eciw60",
-   "title": "與일각, '국민배당'에 우려…김남국 \"돈으로 민심 얻으려는 정치\"",
-   "firstSeen": "2026-12-18T00:22:00.000Z",
-   "lastSeen": "2026-12-18T01:08:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "politics",
     "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "김남국, '국민배당' 회의론…\"돈 준다고 마냥 좋아하는 것 아냐\"",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5237037",
-     "host": "mbn.mk.co.kr",
-     "at": "2026-12-18T01:08:00.000Z"
-    },
-    {
-     "title": "與 김남국도 '국민배당'에 쓴소리…\"돈받고 욕하는게 현실\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890109.html",
-     "host": "news.tvchosun.com",
-     "at": "2026-12-18T00:49:00.000Z"
-    },
-    {
-     "title": "與일각, '국민배당'에 우려…김남국 \"돈으로 민심 얻으려는 정치\"",
-     "link": "https://www.yna.co.kr/view/AKR20261218039000001?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-18T00:22:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 40,
-    "spike": 1.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "agllu0",
-   "title": "러트닉, 엔비디아 청문회서 '남 탓'...여당도 질타 [뉴스UP]",
-   "firstSeen": "2026-12-17T20:23:00.000Z",
-   "lastSeen": "2026-12-18T01:18:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "trade",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "러트닉 \"엔비디아 특혜 없었다\"…안도한 월가, 주가 12% 급등",
-     "link": "https://www.newsis.com/view/NISX20261218_0003914362",
-     "host": "newsis.com",
-     "at": "2026-12-18T01:18:00.000Z"
-    },
-    {
-     "title": "엔비디아 청문회서 책임 공방...러트닉 \"대중 수출통제, 무역팀 주도\"",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572052",
-     "host": "joongangenews.com",
-     "at": "2026-12-18T01:18:00.000Z"
-    },
-    {
-     "title": "러트닉, 엔비디아 청문회서 '남 탓'...여당도 질타 [뉴스UP]",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612180904014440",
-     "host": "ytn.co.kr",
-     "at": "2026-12-18T00:04:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "1dxbuuy",
-   "title": "코스피, 美 증시 급등에도 상승 제한…마이크론 실적에 발목",
-   "firstSeen": "2026-12-17T15:00:00.000Z",
-   "lastSeen": "2026-12-18T01:04:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 미국 반도체주 급등에도 상승 폭 제한",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324707&inflow=N",
-     "host": "newstomato.com",
-     "at": "2026-12-18T01:04:00.000Z"
-    },
-    {
-     "title": "[구리 시황] AI 반도체주 반등에 구리 3.5% 상승…콩고 수출 제한도 영향",
-     "link": "https://kidd.co.kr/news/248537",
-     "host": "kidd.co.kr",
-     "at": "2026-12-18T00:46:00.000Z"
-    },
-    {
-     "title": "코스피, 美 증시 급등에도 상승 제한…마이크론 실적에 발목",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734767",
-     "host": "ebn.co.kr",
-     "at": "2026-12-18T00:18:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "39lp95",
-   "title": "[서울데이터랩]코스피, 장초반 5156.43까지 올랐지만 혼조…반도체 약세...",
-   "firstSeen": "2026-12-17T08:34:00.000Z",
-   "lastSeen": "2026-12-18T01:06:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "마이크론 '호실적'에도 반도체 '약세'⋯코스피 '강보합' 등락",
-     "link": "http://www.inews24.com/view/2038879",
-     "host": "inews24.com",
+     "title": "변동형 주담대 금리, 고정형 추월…차주 이자 부담 심화",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732522",
+     "host": "cstimes.com",
      "at": "2026-12-18T01:06:00.000Z"
     },
     {
-     "title": "[개장시황] 코스피, 美 증시 급등에도 외국인 매도세에 약세",
-     "link": "https://www.newspim.com/news/view/20261218000241",
-     "host": "newspim.com",
-     "at": "2026-12-18T00:34:00.000Z"
-    },
-    {
-     "title": "[서울데이터랩]코스피, 장초반 5156.43까지 올랐지만 혼조…반도체 약세...",
-     "link": "https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500029?wlog_tag3=naver",
-     "host": "seoul.co.kr",
-     "at": "2026-12-18T00:22:00.000Z"
+     "title": "\"이자 한 푼 아끼려 변동금리 택했는데\"…역전된 주담대 금리에 울상",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913939",
+     "host": "newsis.com",
+     "at": "2026-12-17T21:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 39,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "112derp",
-   "title": "美 반도체주 폭등에 환호했는데…삼전닉스 주가 왜 주춤하나",
-   "firstSeen": "2026-12-18T00:28:00.000Z",
-   "lastSeen": "2026-12-18T01:10:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "'삼전닉스' 반등에 코스피 5,200선 회복…기관 순매수 전환",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450278",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-18T01:10:00.000Z"
-    },
-    {
-     "title": "美 반도체주 날았다…'삼전닉스' 엇갈려도 코스피는 상승 전환",
-     "link": "https://news.tf.co.kr/read/economy/2402698.htm",
-     "host": "news.tf.co.kr",
-     "at": "2026-12-18T00:31:00.000Z"
-    },
-    {
-     "title": "美 반도체주 폭등에 환호했는데…삼전닉스 주가 왜 주춤하나",
-     "link": "https://www.hankyung.com/article/2026121880586",
-     "host": "hankyung.com",
-     "at": "2026-12-18T00:28:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "c33n9v",
-   "title": "美 증시 급등에도 코스피 제자리걸음…외국인 11거래일째 매도",
-   "firstSeen": "2026-12-17T01:47:00.000Z",
-   "lastSeen": "2026-12-18T01:14:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "외국인 11거래일째 ‘팔자’에도…코스피 1.6% 반등, 5200선 회복 [투자...",
-     "link": "https://biz.heraldcorp.com/article/10973706?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-18T01:14:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 급등에도 코스피 제자리…외국인 11거래일째 '팔자'",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327318",
-     "host": "ppss.kr",
-     "at": "2026-12-18T01:07:00.000Z"
-    },
-    {
-     "title": "美 증시 급등에도 코스피 제자리걸음…외국인 11거래일째 매도",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094834",
-     "host": "jnilbo.com",
-     "at": "2026-12-18T00:43:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 1.1,
+    "spike": 1.5,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
