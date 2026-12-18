@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-18T13:46:58.183Z",
+ "updatedAt": "2026-12-18T14:11:55.740Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -35,12 +35,13 @@
    "label": "S&P500",
    "unit": "%",
    "available": true,
-   "date": "2026-12-17",
-   "last": 7196.60009765625,
-   "change": 3.19,
-   "z": 2.4,
+   "date": "2026-12-18",
+   "last": 7196.6,
+   "change": 0,
+   "z": 0,
    "sd": 1.3390230965160599,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -48,12 +49,13 @@
    "label": "나스닥",
    "unit": "%",
    "available": true,
-   "date": "2026-12-17",
-   "last": 24420.1796875,
-   "change": 4.14,
-   "z": 2.3,
+   "date": "2026-12-18",
+   "last": 24420.18,
+   "change": 0,
+   "z": 0,
    "sd": 1.8333664882561946,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -62,8 +64,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 1344.5,
-   "change": -0.64,
+   "last": 1344.93994140625,
+   "change": -0.61,
    "z": -1.1,
    "sd": 0.5670277857872189,
    "source": "Yahoo"
@@ -74,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 80.76000213623047,
-   "change": -0.92,
+   "last": 80.94000244140625,
+   "change": -0.7,
    "z": -0.3,
    "sd": 2.7935868560352994,
    "source": "Yahoo"
@@ -86,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 3655.5,
-   "change": -2.12,
+   "last": 3652.800048828125,
+   "change": -2.19,
    "z": -1.3,
    "sd": 1.675906983854295,
    "source": "Yahoo"
@@ -98,9 +100,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 20.770000457763672,
-   "change": 1.91,
-   "z": 0.1,
+   "last": 20.520000457763672,
+   "change": 0.69,
+   "z": 0,
    "sd": 13.877515519805847,
    "source": "Yahoo",
    "checked": true
@@ -120,12 +122,12 @@
  ],
  "spikes": {
   "war": -1.5,
-  "politics": -0.6,
-  "rates": -1.3,
+  "politics": -0.7,
+  "rates": -1,
   "trade": -1.2,
   "fx": -0.5,
-  "energy": -1,
-  "market": -1.1,
+  "energy": -0.8,
+  "market": -1,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
@@ -137,12 +139,12 @@
    "queries": 3
   },
   "politics": {
-   "rate": 0.4,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 0.2,
+   "rate": 0.6,
    "saturated": 0,
    "queries": 3
   },
@@ -157,12 +159,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 0.3,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 0.8,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
@@ -184,75 +186,28 @@
  },
  "issues": [
   {
-   "id": "1yr4wd4",
-   "title": "중동 유조선 8척 피격에 국제유가 4% 급등",
-   "firstSeen": "2026-12-18T04:16:00.000Z",
-   "lastSeen": "2026-12-18T08:05:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "국제 유가 하루에 4.04% 급등…중동 유조선 피격에 공급 차질 우려",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135226263/1",
-     "host": "donga.com",
-     "at": "2026-12-18T08:05:00.000Z"
-    },
-    {
-     "title": "이란 호르무즈 유조선 공격 확대…국제유가 하루 새 4% 급등",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889764",
-     "host": "gokorea.kr",
-     "at": "2026-12-18T08:02:00.000Z"
-    },
-    {
-     "title": "중동 유조선 8척 피격에 국제유가 4% 급등",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284149",
-     "host": "businesskorea.co.kr",
-     "at": "2026-12-18T04:16:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "urgent",
-    "label": "긴급",
-    "score": 55,
-    "spike": 0,
-    "news": true,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
    "id": "1tn5ahd",
    "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
    "firstSeen": "2026-12-17T21:22:00.000Z",
-   "lastSeen": "2026-12-18T01:52:00.000Z",
-   "count": 2,
-   "sources": 1,
+   "lastSeen": "2026-12-18T08:02:00.000Z",
+   "count": 3,
+   "sources": 2,
    "topics": [
     "war",
+    "energy",
+    "market",
     "disaster"
    ],
    "critical": [
     "energy"
    ],
    "links": [
+    {
+     "title": "이란 호르무즈 유조선 공격 확대…국제유가 하루 새 4% 급등",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889764",
+     "host": "gokorea.kr",
+     "at": "2026-12-18T08:02:00.000Z"
+    },
     {
      "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742546&ref=A",
@@ -267,22 +222,22 @@
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 50,
+    "level": "caution",
+    "label": "주의",
+    "score": 37,
     "spike": 0,
-    "news": false,
+    "news": true,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
+     "symbol": "GC=F",
+     "label": "금",
+     "change": -2.19,
      "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
+     "z": -1.3,
+     "date": "2026-12-18"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "S&P500 +3.19%(평소의 2.4배)"
+     "금 −2.19%"
     ]
    }
   },
@@ -317,209 +272,38 @@
      "at": "2026-12-18T10:42:00.000Z"
     },
     {
-     "title": "장동혁, '당게' 저격 재시동…\"한동훈 가족外 계정 3개 더 있다\"",
-     "link": "https://www.nocutnews.co.kr/news/6624115?utm_source=naver&utm_medium=article&utm_campaign=20261218151202",
-     "host": "nocutnews.co.kr",
+     "title": "장동혁 \"한동훈 '당게 ID' 총 8개…고정된 IP는 딱 1개\"",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582175&class=32&grp=",
+     "host": "joseilbo.com",
      "at": "2026-12-18T06:13:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 39,
+    "score": 20,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.61,
      "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
+     "z": -1.1,
+     "date": "2026-12-18"
     },
     "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "1azg897",
-   "title": "참다못한 한은 직원들…“중앙은행 독립성 짓밟지 말라”",
-   "firstSeen": "2026-12-18T05:26:00.000Z",
-   "lastSeen": "2026-12-18T07:11:00.000Z",
-   "count": 8,
-   "sources": 8,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "총재부터 일반 팀원까지…한은 지방 이전 반대 목소리 커졌다(종합)",
-     "link": "https://view.asiae.co.kr/article/2026121816114270442",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-18T07:11:00.000Z"
-    },
-    {
-     "title": "한은 총재·노조·간부 이어 팀원도 지방 이전 반대 성명…\"민주적 절차...",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=761500",
-     "host": "econovill.com",
-     "at": "2026-12-18T07:00:00.000Z"
-    },
-    {
-     "title": "한은 노조 집회 이어 팀·부장·팀원 성명…지방이전 반발 전 직급 확산",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032911",
-     "host": "m-i.kr",
-     "at": "2026-12-18T06:34:00.000Z"
-    },
-    {
-     "title": "한은, 지방이전 추진 중단 촉구…“중앙은행 독립성 훼손 우려”",
-     "link": "http://www.segyebiz.com/newsView/20261218510442?OutUrl=naver",
-     "host": "segyebiz.com",
-     "at": "2026-12-18T06:04:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "nzoa13",
-   "title": "달러·원 환율 1336원대 하락…美 국채금리 5% 육박에도 달러 약세",
-   "firstSeen": "2026-12-18T00:48:00.000Z",
-   "lastSeen": "2026-12-18T09:12:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "rates",
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[더나은미래 경제브리핑] 마이크론 분기 매출 636억달러, ‘역대 최대’...",
-     "link": "https://futurechosun.com/?p=170245",
-     "host": "futurechosun.com",
-     "at": "2026-12-18T09:12:00.000Z"
-    },
-    {
-     "title": "마이크론 호실적에도 시간외 하락…울프스피드 36% 폭등·모더나 9% 상승",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98153",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-18T08:36:00.000Z"
-    },
-    {
-     "title": "마이크론 분기 매출 636억달러 '사상 최대'…시간외 급락, 삼전·닉스 하...",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889765",
-     "host": "gokorea.kr",
-     "at": "2026-12-18T08:04:00.000Z"
-    },
-    {
-     "title": "반도체주 반등…마이크론은 시간외 급락 [뉴욕증시 전략]",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353787?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-18T07:41:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "1w11elg",
-   "title": "민주당 일각, '국민배당'에 우려…김남국 \"돈으로 민심 얻으려는 정치\"",
-   "firstSeen": "2026-12-18T01:44:00.000Z",
-   "lastSeen": "2026-12-18T06:30:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "\"돈으로 민심 얻으려는 정치\"…'원조 친명' 김남국도 국민배당에 쓴소리",
-     "link": "https://www.imaeil.com/page/view/2026121814370386449",
-     "host": "imaeil.com",
-     "at": "2026-12-18T06:30:00.000Z"
-    },
-    {
-     "title": "민주당 국민배당 띄우자…與 일각서 “돈으로 민심 사려는 정치 우려”",
-     "link": "https://www.mk.co.kr/article/12237758",
-     "host": "mk.co.kr",
-     "at": "2026-12-18T05:59:00.000Z"
-    },
-    {
-     "title": "與일각 '국민배당' 우려…김남국 \"돈으로 민심을 얻으려는 정치 걱정\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353745?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-18T05:53:00.000Z"
-    },
-    {
-     "title": "김민석 '국민배당'에 당내 반대 목소리…김남국 \"돈으로 민심 얻으려는...",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790893",
-     "host": "slist.kr",
-     "at": "2026-12-18T05:52:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
+     "달러 환율 −0.61%"
     ]
    }
   },
   {
    "id": "buj1c2",
-   "title": "일본은행 기준금리 1.5% 인상…31년 만에 최고, 비트코인(BTC) 반등분 반...",
+   "title": "일본은행 기준금리 인상…미국 이어 긴축 행보",
    "firstSeen": "2026-12-18T03:34:00.000Z",
    "lastSeen": "2026-12-18T13:04:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "count": 5,
+   "sources": 5,
    "topics": [
     "war",
     "rates"
@@ -554,132 +338,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
+    "score": 20,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
+     "symbol": "GC=F",
+     "label": "금",
+     "change": -2.19,
      "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
+     "z": -1.3,
+     "date": "2026-12-18"
     },
     "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "usrurd",
-   "title": "[마감시황] 코스피, 외인 11거래일 연속 매도에 약보합…5150선 마감",
-   "firstSeen": "2026-12-18T07:26:00.000Z",
-   "lastSeen": "2026-12-18T11:12:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 개인 외인 순매도세에 약보합 마감",
-     "link": "https://www.betanews.net/article/view/beta202612180154",
-     "host": "betanews.net",
-     "at": "2026-12-18T11:12:00.000Z"
-    },
-    {
-     "title": "[중국증시-마감] 美 반도체주 훈풍에도 혼조 마감",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450373",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-18T09:24:00.000Z"
-    },
-    {
-     "title": "美 반도체 훈풍에도 외인 11일째 이탈… 코스피 5,150선 약보합 마감",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409294",
-     "host": "fntoday.co.kr",
-     "at": "2026-12-18T08:52:00.000Z"
-    },
-    {
-     "title": "[채권마감] 이틀째 약세, 미금리 급등+외인 선물 이틀째 매도",
-     "link": "https://www.etoday.co.kr/news/view/2662864",
-     "host": "etoday.co.kr",
-     "at": "2026-12-18T08:18:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "vt0sv5",
-   "title": "코스피, 외국인 11거래일째 순매도에 소폭 하락…5151 마감",
-   "firstSeen": "2026-12-18T06:58:00.000Z",
-   "lastSeen": "2026-12-18T09:28:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[위클리오늘] 코스피 5150.48···美 반도체 급등에도 0.06% 하락",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806183",
-     "host": "weeklytoday.com",
-     "at": "2026-12-18T09:28:00.000Z"
-    },
-    {
-     "title": "코스피, 0.06% 떨어진 5,150.48에 장 마쳐…사흘만에 하락 마감",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987259",
-     "host": "mbnmoney.mbn.co.kr",
-     "at": "2026-12-18T08:32:00.000Z"
-    },
-    {
-     "title": "[마감시황] 코스피 0.06% 소폭 하락, 5150.48 마감···3거래일 만에 상...",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751171",
-     "host": "polinews.co.kr",
-     "at": "2026-12-18T08:27:00.000Z"
-    },
-    {
-     "title": "코스피, 美 반도체 훈풍에도 하락 마감…외국인 11일 연속 '팔자'",
-     "link": "https://futurechosun.com/?p=170205",
-     "host": "futurechosun.com",
-     "at": "2026-12-18T08:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
+     "금 −2.19%"
     ]
    }
   },
@@ -725,75 +396,132 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 36,
+    "score": 20,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
+     "symbol": "GC=F",
+     "label": "금",
+     "change": -2.19,
      "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
+     "z": -1.3,
+     "date": "2026-12-18"
     },
     "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
+     "금 −2.19%"
     ]
    }
   },
   {
-   "id": "1m5syhh",
-   "title": "[오늘증시] 코스피, 마이크론 쇼크·일본 금리 인상에 5150선 약보합…외...",
-   "firstSeen": "2026-12-18T07:16:00.000Z",
-   "lastSeen": "2026-12-18T09:45:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "1azg897",
+   "title": "참다못한 한은 직원들…“중앙은행 독립성 짓밟지 말라”",
+   "firstSeen": "2026-12-18T05:26:00.000Z",
+   "lastSeen": "2026-12-18T07:11:00.000Z",
+   "count": 8,
+   "sources": 8,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "미국 이어 유럽·일본까지…다시 켜진 글로벌 긴축 시계",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180148&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-18T09:45:00.000Z"
+     "title": "총재부터 일반 팀원까지…한은 지방 이전 반대 목소리 커졌다(종합)",
+     "link": "https://view.asiae.co.kr/article/2026121816114270442",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-18T07:11:00.000Z"
     },
     {
-     "title": "아시아증시, 日 금리 인상에도 상승⋯닛케이 1.2%↑",
-     "link": "https://www.etoday.co.kr/news/view/2662857",
-     "host": "etoday.co.kr",
-     "at": "2026-12-18T08:10:00.000Z"
+     "title": "한은 총재·노조·간부 이어 팀원도 지방 이전 반대 성명…\"민주적 절차...",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=761500",
+     "host": "econovill.com",
+     "at": "2026-12-18T07:00:00.000Z"
     },
     {
-     "title": "美 이어 유럽·日도 금리 인상…'글로벌 긴축' 다시 시작됐다",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915461",
-     "host": "newsis.com",
-     "at": "2026-12-18T08:08:00.000Z"
+     "title": "한은 노조 집회 이어 팀·부장·팀원 성명…지방이전 반발 전 직급 확산",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032911",
+     "host": "m-i.kr",
+     "at": "2026-12-18T06:34:00.000Z"
     },
     {
-     "title": "미국·유럽·일본까지 금리 인상 행렬…글로벌 긴축 다시 시작됐다",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896192",
-     "host": "hansbiz.co.kr",
-     "at": "2026-12-18T07:56:00.000Z"
+     "title": "한은, 지방이전 추진 중단 촉구…“중앙은행 독립성 훼손 우려”",
+     "link": "http://www.segyebiz.com/newsView/20261218510442?OutUrl=naver",
+     "host": "segyebiz.com",
+     "at": "2026-12-18T06:04:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 36,
+    "score": 18,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 0.6,
+     "unit": "bp",
+     "z": 0.1,
+     "date": "2026-12-18"
     },
     "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
+     "미국 10년 금리 +0.01%p"
+    ]
+   }
+  },
+  {
+   "id": "1w11elg",
+   "title": "민주당 일각, '국민배당'에 우려…김남국 \"돈으로 민심 얻으려는 정치\"",
+   "firstSeen": "2026-12-18T01:44:00.000Z",
+   "lastSeen": "2026-12-18T06:30:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"돈으로 민심 얻으려는 정치\"…'원조 친명' 김남국도 국민배당에 쓴소리",
+     "link": "https://www.imaeil.com/page/view/2026121814370386449",
+     "host": "imaeil.com",
+     "at": "2026-12-18T06:30:00.000Z"
+    },
+    {
+     "title": "민주당 국민배당 띄우자…與 일각서 “돈으로 민심 사려는 정치 우려”",
+     "link": "https://www.mk.co.kr/article/12237758",
+     "host": "mk.co.kr",
+     "at": "2026-12-18T05:59:00.000Z"
+    },
+    {
+     "title": "與일각 '국민배당' 우려…김남국 \"돈으로 민심을 얻으려는 정치 걱정\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353745?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-18T05:53:00.000Z"
+    },
+    {
+     "title": "김민석 '국민배당'에 당내 반대 목소리…김남국 \"돈으로 민심 얻으려는...",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790893",
+     "host": "slist.kr",
+     "at": "2026-12-18T05:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.61,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "달러 환율 −0.61%"
     ]
    }
   },
@@ -839,75 +567,245 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
+    "score": 17,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
+     "symbol": "GC=F",
+     "label": "금",
+     "change": -2.19,
      "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
+     "z": -1.3,
+     "date": "2026-12-18"
     },
     "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
+     "금 −2.19%"
     ]
    }
   },
   {
-   "id": "oedd38",
-   "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍",
-   "firstSeen": "2026-12-17T22:56:00.000Z",
-   "lastSeen": "2026-12-18T12:15:00.000Z",
-   "count": 4,
-   "sources": 3,
+   "id": "usrurd",
+   "title": "[마감시황] 코스피, 외인 11거래일 연속 매도에 약보합…5150선 마감",
+   "firstSeen": "2026-12-18T07:26:00.000Z",
+   "lastSeen": "2026-12-18T11:12:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "rates",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피, 개인 외인 순매도세에 약보합 마감",
+     "link": "https://www.betanews.net/article/view/beta202612180154",
+     "host": "betanews.net",
+     "at": "2026-12-18T11:12:00.000Z"
+    },
+    {
+     "title": "[중국증시-마감] 美 반도체주 훈풍에도 혼조 마감",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450373",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-18T09:24:00.000Z"
+    },
+    {
+     "title": "美 반도체 훈풍에도 외인 11일째 이탈… 코스피 5,150선 약보합 마감",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409294",
+     "host": "fntoday.co.kr",
+     "at": "2026-12-18T08:52:00.000Z"
+    },
+    {
+     "title": "[채권마감] 이틀째 약세, 미금리 급등+외인 선물 이틀째 매도",
+     "link": "https://www.etoday.co.kr/news/view/2662864",
+     "host": "etoday.co.kr",
+     "at": "2026-12-18T08:18:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 16,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 0.6,
+     "unit": "bp",
+     "z": 0.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "미국 10년 금리 +0.01%p"
+    ]
+   }
+  },
+  {
+   "id": "vt0sv5",
+   "title": "코스피, 외국인 11거래일째 순매도에 소폭 하락…5151 마감",
+   "firstSeen": "2026-12-18T06:58:00.000Z",
+   "lastSeen": "2026-12-18T09:28:00.000Z",
+   "count": 6,
+   "sources": 6,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "반도체 훈풍에도 코스피 흔들…3거래일 만에 하락",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261218211454nAd",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-18T12:15:00.000Z"
+     "title": "[위클리오늘] 코스피 5150.48···美 반도체 급등에도 0.06% 하락",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806183",
+     "host": "weeklytoday.com",
+     "at": "2026-12-18T09:28:00.000Z"
     },
     {
-     "title": "미 반도체 훈풍에도 차가운 코스피…0.06% 하락",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261218184602R0D",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-18T09:46:00.000Z"
+     "title": "코스피, 0.06% 떨어진 5,150.48에 장 마쳐…사흘만에 하락 마감",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987259",
+     "host": "mbnmoney.mbn.co.kr",
+     "at": "2026-12-18T08:32:00.000Z"
     },
     {
-     "title": "코스피, 美 반도체 훈풍에도 보합···5150선 방어",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506233",
-     "host": "enewstoday.co.kr",
-     "at": "2026-12-18T09:09:00.000Z"
+     "title": "[마감시황] 코스피 0.06% 소폭 하락, 5150.48 마감···3거래일 만에 상...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751171",
+     "host": "polinews.co.kr",
+     "at": "2026-12-18T08:27:00.000Z"
     },
     {
-     "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1292675.html",
-     "host": "hani.co.kr",
-     "at": "2026-12-18T08:10:00.000Z"
+     "title": "코스피, 美 반도체 훈풍에도 하락 마감…외국인 11일 연속 '팔자'",
+     "link": "https://futurechosun.com/?p=170205",
+     "host": "futurechosun.com",
+     "at": "2026-12-18T08:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
+    "score": 16,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -0.06,
      "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
+     "z": 0,
+     "date": "2026-12-18"
     },
     "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
+     "코스피 −0.06%"
+    ]
+   }
+  },
+  {
+   "id": "1m5syhh",
+   "title": "[오늘증시] 코스피, 마이크론 쇼크·일본 금리 인상에 5150선 약보합…외...",
+   "firstSeen": "2026-12-18T07:16:00.000Z",
+   "lastSeen": "2026-12-18T09:45:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미국 이어 유럽·일본까지…다시 켜진 글로벌 긴축 시계",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180148&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-18T09:45:00.000Z"
+    },
+    {
+     "title": "아시아증시, 日 금리 인상에도 상승⋯닛케이 1.2%↑",
+     "link": "https://www.etoday.co.kr/news/view/2662857",
+     "host": "etoday.co.kr",
+     "at": "2026-12-18T08:10:00.000Z"
+    },
+    {
+     "title": "美 이어 유럽·日도 금리 인상…'글로벌 긴축' 다시 시작됐다",
+     "link": "https://www.newsis.com/view/NISX20261218_0003915461",
+     "host": "newsis.com",
+     "at": "2026-12-18T08:08:00.000Z"
+    },
+    {
+     "title": "미국·유럽·일본까지 금리 인상 행렬…글로벌 긴축 다시 시작됐다",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896192",
+     "host": "hansbiz.co.kr",
+     "at": "2026-12-18T07:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 15,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 0.6,
+     "unit": "bp",
+     "z": 0.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "미국 10년 금리 +0.01%p"
+    ]
+   }
+  },
+  {
+   "id": "188auhj",
+   "title": "반도체주 반등…마이크론은 시간외 급락 [뉴욕증시 전략]",
+   "firstSeen": "2026-12-18T01:34:00.000Z",
+   "lastSeen": "2026-12-18T09:12:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[더나은미래 경제브리핑] 마이크론 분기 매출 636억달러, ‘역대 최대’...",
+     "link": "https://futurechosun.com/?p=170245",
+     "host": "futurechosun.com",
+     "at": "2026-12-18T09:12:00.000Z"
+    },
+    {
+     "title": "마이크론 호실적에도 시간외 하락…울프스피드 36% 폭등·모더나 9% 상승",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98153",
+     "host": "thefairnews.co.kr",
+     "at": "2026-12-18T08:36:00.000Z"
+    },
+    {
+     "title": "마이크론 분기 매출 636억달러 '사상 최대'…시간외 급락, 삼전·닉스 하...",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889765",
+     "host": "gokorea.kr",
+     "at": "2026-12-18T08:04:00.000Z"
+    },
+    {
+     "title": "반도체주 반등…마이크론은 시간외 급락 [뉴욕증시 전략]",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353787?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-18T07:41:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 14,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.61,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "달러 환율 −0.61%"
     ]
    }
   },
@@ -946,32 +844,33 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
+    "score": 14,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
+     "symbol": "GC=F",
+     "label": "금",
+     "change": -2.19,
      "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
+     "z": -1.3,
+     "date": "2026-12-18"
     },
     "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
+     "금 −2.19%"
     ]
    }
   },
   {
-   "id": "xre4p1",
-   "title": "美 기술주 랠리에 강달러 주춤…환율 1330원대 전망[외환브리핑]",
-   "firstSeen": "2026-12-17T23:08:00.000Z",
+   "id": "nzoa13",
+   "title": "달러·원 환율 1336원대 하락…美 국채금리 5% 육박에도 달러 약세",
+   "firstSeen": "2026-12-18T00:48:00.000Z",
    "lastSeen": "2026-12-18T07:10:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
     "rates",
-    "fx"
+    "fx",
+    "market"
    ],
    "critical": [],
    "links": [
@@ -982,39 +881,152 @@
      "at": "2026-12-18T07:10:00.000Z"
     },
     {
-     "title": "기술주 랠리·약달러에 원화 강세… 원/달러 환율, 1330원대 초반 시험 ...",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733675",
-     "host": "the-biz.co.kr",
-     "at": "2026-12-17T23:12:00.000Z"
+     "title": "미 반도체주 급등 원·달러 환율 1340원대",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087621",
+     "host": "newsclaim.co.kr",
+     "at": "2026-12-18T04:40:00.000Z"
     },
     {
-     "title": "美 기술주 랠리에 강달러 주춤…환율 1330원대 전망[외환브리핑]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01905686645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-17T23:08:00.000Z"
+     "title": "달러·원 환율 1336원대 하락…美 국채금리 5% 육박에도 달러 약세",
+     "link": "https://www.news1.kr/finance/market-exr/6391190",
+     "host": "news1.kr",
+     "at": "2026-12-18T00:48:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
+    "score": 11,
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.61,
      "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
+     "z": -1.1,
+     "date": "2026-12-18"
     },
     "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
+     "달러 환율 −0.61%"
+    ]
+   }
+  },
+  {
+   "id": "8ct2v",
+   "title": "與 김남국도 '국민배당'에 쓴소리…\"돈받고 욕하는게 현실\"",
+   "firstSeen": "2026-12-18T00:49:00.000Z",
+   "lastSeen": "2026-12-18T07:38:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "“돈 받고 욕하는 게 현실”…친명 김남국, 與 ‘국민배당’ 비판",
+     "link": "https://www.segye.com/newsView/20261218512132?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-18T07:38:00.000Z"
+    },
+    {
+     "title": "\"돈 받고 욕하는 게 현실\"…국민배당에 쓴소리한 ‘원조 친명’",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02929046645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-18T04:10:00.000Z"
+    },
+    {
+     "title": "與 김남국도 '국민배당'에 쓴소리…\"돈받고 욕하는게 현실\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890109.html",
+     "host": "news.tvchosun.com",
+     "at": "2026-12-18T00:49:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 11,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.61,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "달러 환율 −0.61%"
+    ]
+   }
+  },
+  {
+   "id": "lzu8t9",
+   "title": "“앨리스 곧 기소” 꼬리 자르는 러트닉의 반격 [트럼프 스톡커]",
+   "firstSeen": "2026-12-18T02:16:00.000Z",
+   "lastSeen": "2026-12-18T13:04:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미 법무장관 \"앨리스 황 기소 임박 여부 모른다\"…러트닉 상무장관 발언...",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=408804",
+     "host": "fntoday.co.kr",
+     "at": "2026-12-18T13:04:00.000Z"
+    },
+    {
+     "title": "러트닉 “앨리스 황 기소될 것…트럼프, 엔비디아 주주인 줄 몰랐다”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742811&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-18T10:14:00.000Z"
+    },
+    {
+     "title": "“앨리스 곧 기소” 꼬리 자르는 러트닉의 반격 [트럼프 스톡커]",
+     "link": "https://www.sedaily.com/article/20128375?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-18T02:16:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 11,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.61,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "달러 환율 −0.61%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-18T14:11:55.740Z",
+   "id": "1tn5ahd",
+   "level": "caution",
+   "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
+   "why": [
+    "큰 사건 단어 '호르무즈'",
+    "금 −2.19%"
+   ],
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=889764",
+   "delivered": false
+  },
   {
    "at": "2026-12-18T13:05:54.758Z",
    "id": "1yr4wd4",
@@ -1241,18 +1253,6 @@
     "금 +1.7%"
    ],
    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741490&ref=A",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-17T03:14:06.473Z",
-   "id": "wjzbu9",
-   "level": "caution",
-   "title": "호르무즈서 아덴만까지, 번지는 유조선 피격…국제유가 급등",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "S&P500 +1.17%"
-   ],
-   "link": "https://www.munhwa.com/article/11639400?ref=naver",
    "delivered": false
   }
  ],
