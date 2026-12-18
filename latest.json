@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-18T11:47:58.244Z",
+ "updatedAt": "2026-12-18T12:16:38.052Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 1345.52001953125,
-   "change": -0.57,
-   "z": -1,
+   "last": 1346.3900146484375,
+   "change": -0.5,
+   "z": -0.9,
    "sd": 0.5670277857872189,
    "source": "Yahoo"
   },
@@ -74,8 +74,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 80.13999938964844,
-   "change": -1.68,
+   "last": 80.08000183105469,
+   "change": -1.75,
    "z": -0.6,
    "sd": 2.7935868560352994,
    "source": "Yahoo"
@@ -86,9 +86,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 3667.10009765625,
-   "change": -1.81,
-   "z": -1.1,
+   "last": 3672,
+   "change": -1.68,
+   "z": -1,
    "sd": 1.675906983854295,
    "source": "Yahoo"
   },
@@ -98,9 +98,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 20.829999923706055,
-   "change": 2.21,
-   "z": 0.2,
+   "last": 20.739999771118164,
+   "change": 1.77,
+   "z": 0.1,
    "sd": 13.877515519805847,
    "source": "Yahoo",
    "checked": true
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": -1.4,
+  "war": -1.5,
   "politics": -0.7,
-  "rates": -0.7,
-  "trade": 0.2,
+  "rates": -0.8,
+  "trade": 0,
   "fx": -0.5,
   "energy": -0.7,
-  "market": -0.8,
+  "market": -1.2,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 0.2,
+   "rate": 0.1,
    "saturated": 0,
    "queries": 3
   },
@@ -142,13 +142,13 @@
    "queries": 3
   },
   "rates": {
-   "rate": 1.1,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3.5,
-   "saturated": 1,
+   "rate": 3.2,
+   "saturated": 0,
    "queries": 2
   },
   "fx": {
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 1.4,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
@@ -184,75 +184,28 @@
  },
  "issues": [
   {
-   "id": "1yr4wd4",
-   "title": "중동 유조선 8척 피격에 국제유가 4% 급등",
-   "firstSeen": "2026-12-18T04:16:00.000Z",
-   "lastSeen": "2026-12-18T08:05:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "국제 유가 하루에 4.04% 급등…중동 유조선 피격에 공급 차질 우려",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135226263/1",
-     "host": "donga.com",
-     "at": "2026-12-18T08:05:00.000Z"
-    },
-    {
-     "title": "이란 호르무즈 유조선 공격 확대…국제유가 하루 새 4% 급등",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889764",
-     "host": "gokorea.kr",
-     "at": "2026-12-18T08:02:00.000Z"
-    },
-    {
-     "title": "중동 유조선 8척 피격에 국제유가 4% 급등",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284149",
-     "host": "businesskorea.co.kr",
-     "at": "2026-12-18T04:16:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "urgent",
-    "label": "긴급",
-    "score": 55,
-    "spike": 0,
-    "news": true,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
    "id": "1tn5ahd",
    "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
    "firstSeen": "2026-12-17T21:22:00.000Z",
-   "lastSeen": "2026-12-18T01:52:00.000Z",
-   "count": 2,
-   "sources": 1,
+   "lastSeen": "2026-12-18T08:02:00.000Z",
+   "count": 3,
+   "sources": 2,
    "topics": [
     "war",
+    "energy",
+    "market",
     "disaster"
    ],
    "critical": [
     "energy"
    ],
    "links": [
+    {
+     "title": "이란 호르무즈 유조선 공격 확대…국제유가 하루 새 4% 급등",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889764",
+     "host": "gokorea.kr",
+     "at": "2026-12-18T08:02:00.000Z"
+    },
     {
      "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742546&ref=A",
@@ -267,11 +220,11 @@
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 50,
+    "level": "caution",
+    "label": "주의",
+    "score": 53,
     "spike": 0,
-    "news": false,
+    "news": true,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
@@ -739,6 +692,62 @@
    }
   },
   {
+   "id": "oedd38",
+   "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍",
+   "firstSeen": "2026-12-17T22:56:00.000Z",
+   "lastSeen": "2026-12-18T12:15:00.000Z",
+   "count": 5,
+   "sources": 4,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "반도체 훈풍에도 코스피 흔들…3거래일 만에 하락",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261218211454nAd",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-18T12:15:00.000Z"
+    },
+    {
+     "title": "미 반도체 훈풍에도 차가운 코스피…0.06% 하락",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261218184602R0D",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-18T09:46:00.000Z"
+    },
+    {
+     "title": "외국인 연일 '팔자'…되돌아간 美 반도체 훈풍 [마켓인사이트]",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180142&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-18T09:10:00.000Z"
+    },
+    {
+     "title": "코스피, 美 반도체 훈풍에도 보합···5150선 방어",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506233",
+     "host": "enewstoday.co.kr",
+     "at": "2026-12-18T09:09:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 34,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
+  },
+  {
    "id": "rxaq21",
    "title": "\"미·중 무역전쟁 휴전 추가 연장\"",
    "firstSeen": "2026-12-17T23:18:00.000Z",
@@ -775,62 +784,6 @@
      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174138",
      "host": "choicenews.co.kr",
      "at": "2026-12-17T23:18:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 35,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 3.19,
-     "unit": "%",
-     "z": 2.4,
-     "date": "2026-12-17"
-    },
-    "why": [
-     "S&P500 +3.19%(평소의 2.4배)"
-    ]
-   }
-  },
-  {
-   "id": "oedd38",
-   "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍",
-   "firstSeen": "2026-12-17T22:56:00.000Z",
-   "lastSeen": "2026-12-18T09:46:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미 반도체 훈풍에도 차가운 코스피…0.06% 하락",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261218184602R0D",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-18T09:46:00.000Z"
-    },
-    {
-     "title": "외국인 연일 '팔자'…되돌아간 美 반도체 훈풍 [마켓인사이트]",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180142&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-18T09:10:00.000Z"
-    },
-    {
-     "title": "코스피, 美 반도체 훈풍에도 보합···5150선 방어",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506233",
-     "host": "enewstoday.co.kr",
-     "at": "2026-12-18T09:09:00.000Z"
-    },
-    {
-     "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1292675.html",
-     "host": "hani.co.kr",
-     "at": "2026-12-18T08:10:00.000Z"
     }
    ],
    "assess": {
@@ -1003,9 +956,72 @@
      "S&P500 +3.19%(평소의 2.4배)"
     ]
    }
+  },
+  {
+   "id": "8ct2v",
+   "title": "與 김남국도 '국민배당'에 쓴소리…\"돈받고 욕하는게 현실\"",
+   "firstSeen": "2026-12-18T00:49:00.000Z",
+   "lastSeen": "2026-12-18T07:38:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "“돈 받고 욕하는 게 현실”…친명 김남국, 與 ‘국민배당’ 비판",
+     "link": "https://www.segye.com/newsView/20261218512132?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-18T07:38:00.000Z"
+    },
+    {
+     "title": "\"돈 받고 욕하는 게 현실\"…국민배당에 쓴소리한 ‘원조 친명’",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02929046645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-18T04:10:00.000Z"
+    },
+    {
+     "title": "與 김남국도 '국민배당'에 쓴소리…\"돈받고 욕하는게 현실\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890109.html",
+     "host": "news.tvchosun.com",
+     "at": "2026-12-18T00:49:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 3.19,
+     "unit": "%",
+     "z": 2.4,
+     "date": "2026-12-17"
+    },
+    "why": [
+     "S&P500 +3.19%(평소의 2.4배)"
+    ]
+   }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-18T12:16:38.052Z",
+   "id": "1tn5ahd",
+   "level": "caution",
+   "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
+   "why": [
+    "큰 사건 단어 '호르무즈'",
+    "S&P500 +3.19%(평소의 2.4배)"
+   ],
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=889764",
+   "delivered": false
+  },
   {
    "at": "2026-12-18T11:47:58.244Z",
    "id": "1yr4wd4",
@@ -1232,18 +1248,6 @@
     "달러 환율 +0.93%"
    ],
    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895081",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-17T00:50:02.226Z",
-   "id": "wjzbu9",
-   "level": "caution",
-   "title": "[뉴욕유가] 호르무즈 불안 속 美 원유재고 감소에 급등…WTI 2.97%↑",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "달러 환율 +0.93%"
-   ],
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741244&ref=A",
    "delivered": false
   }
  ],
