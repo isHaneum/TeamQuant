@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-19T02:28:37.125Z",
+ "updatedAt": "2026-12-19T02:47:28.335Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,12 +10,11 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 5150.48,
+   "last": 5150.47998046875,
    "change": -0.06,
    "z": 0,
-   "sd": 3.2708742959948713,
-   "source": "네이버 현재가",
-   "live": false,
+   "sd": 3.2622464797011625,
+   "source": "Yahoo",
    "checked": true
   },
   {
@@ -24,12 +23,11 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-18",
-   "last": 746.92,
+   "last": 746.9199829101562,
    "change": 0.47,
    "z": 0.1,
-   "sd": 3.287005167527451,
-   "source": "네이버 현재가",
-   "live": false,
+   "sd": 3.265949598346935,
+   "source": "Yahoo",
    "checked": true
   },
   {
@@ -121,30 +119,30 @@
   }
  ],
  "spikes": {
-  "war": -0.7,
-  "politics": -0.7,
-  "rates": 0.7,
+  "war": -1,
+  "politics": -0.8,
+  "rates": 0.5,
   "trade": 0.2,
   "fx": -0.5,
-  "energy": -0.6,
-  "market": 0.2,
+  "energy": -0.7,
+  "market": -0.1,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 0.9,
+   "rate": 0.6,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.3,
+   "rate": 0.1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.1,
+   "rate": 2.8,
    "saturated": 0,
    "queries": 3
   },
@@ -159,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1.3,
+   "rate": 1,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 2.7,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 3
   },
@@ -185,47 +183,6 @@
   }
  },
  "issues": [
-  {
-   "id": "6mlnw3",
-   "title": "VI 18만회·사이드카 100회 넘어… 증시 안전장치 손질 목소리 커져",
-   "firstSeen": "2026-12-18T21:01:00.000Z",
-   "lastSeen": "2026-12-18T21:01:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "VI 18만회·사이드카 100회 넘어… 증시 안전장치 손질 목소리 커져",
-     "link": "https://biz.chosun.com/stock/stock_general/2026/12/19/VGE2NT5PFJC5DBHYSP7NFP4ANM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-18T21:01:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 31,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "큰 사건 단어 '사이드카'",
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
   {
    "id": "1e3corj",
    "title": "유럽·중동 8개국 외교장관, 독일서 호르무즈·흑해 안전 논의",
@@ -263,6 +220,47 @@
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
+     "공포지수(VIX) −14.67%"
+    ]
+   }
+  },
+  {
+   "id": "6mlnw3",
+   "title": "VI 18만회·사이드카 100회 넘어… 증시 안전장치 손질 목소리 커져",
+   "firstSeen": "2026-12-18T21:01:00.000Z",
+   "lastSeen": "2026-12-18T21:01:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "market"
+   ],
+   "critical": [
+    "market"
+   ],
+   "links": [
+    {
+     "title": "VI 18만회·사이드카 100회 넘어… 증시 안전장치 손질 목소리 커져",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/19/VGE2NT5PFJC5DBHYSP7NFP4ANM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-18T21:01:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -14.67,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "큰 사건 단어 '사이드카'",
      "공포지수(VIX) −14.67%"
     ]
    }
@@ -307,65 +305,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 25,
-    "spike": 0.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.46,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "S&P500 +1.46%"
-    ]
-   }
-  },
-  {
-   "id": "1pf9l3e",
-   "title": "한미회담 앞둔 李대통령, 한은 반발에 \"공공기관 지방이전 불가피\"",
-   "firstSeen": "2026-12-18T19:54:00.000Z",
-   "lastSeen": "2026-12-19T02:10:00.000Z",
-   "count": 8,
-   "sources": 8,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "이 대통령 \"한은 독립성, 공공기관 지방이전 예외 근거 될 수 없어\"",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2092501",
-     "host": "kado.net",
-     "at": "2026-12-19T02:10:00.000Z"
-    },
-    {
-     "title": "‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바란다”",
-     "link": "https://www.segye.com/newsView/20261219503221?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-12-19T00:56:00.000Z"
-    },
-    {
-     "title": "한은 본점 지방 이전에 내부 반발 확산…총재 이어 부서장들도 반대",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332213",
-     "host": "thepublic.kr",
-     "at": "2026-12-19T00:00:00.000Z"
-    },
-    {
-     "title": "이 대통령, 한은에 \"정책 독립성, 지방이전 예외근거 아냐\"",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295665&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "host": "ohmynews.com",
-     "at": "2026-12-18T21:51:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 0.7,
+    "score": 23,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -385,8 +326,8 @@
    "title": "뉴욕증시, 사흘 연속 상승 마감…나스닥 주간 5.5%↑",
    "firstSeen": "2026-12-18T21:12:00.000Z",
    "lastSeen": "2026-12-19T02:20:00.000Z",
-   "count": 13,
-   "sources": 13,
+   "count": 10,
+   "sources": 10,
    "topics": [
     "market"
    ],
@@ -405,23 +346,23 @@
      "at": "2026-12-19T02:06:00.000Z"
     },
     {
-     "title": "美증시 3대 지수 사흘째 상승…S&P500 1.5% 올라 7300선 회복",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69877",
-     "host": "newsroad.co.kr",
-     "at": "2026-12-19T01:40:00.000Z"
-    },
-    {
      "title": "뉴욕증시 3대 지수 사흘 연속 올라…나스닥 1.92%↑",
      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987522",
      "host": "mbnmoney.mbn.co.kr",
      "at": "2026-12-19T01:36:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 미중 반도체 갈등 완화 기대에 사흘째 상승...나스닥 1.92%↑",
+     "link": "https://www.m-economynews.com/news/article.html?no=74595",
+     "host": "m-economynews.com",
+     "at": "2026-12-19T00:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 23,
-    "spike": 0.2,
+    "score": 22,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -478,8 +419,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 23,
-    "spike": 0.7,
+    "score": 22,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -491,6 +432,119 @@
     },
     "why": [
      "공포지수(VIX) −14.67%"
+    ]
+   }
+  },
+  {
+   "id": "1pf9l3e",
+   "title": "한미회담 앞둔 李대통령, 한은 반발에 \"공공기관 지방이전 불가피\"",
+   "firstSeen": "2026-12-18T19:54:00.000Z",
+   "lastSeen": "2026-12-19T02:10:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "이 대통령 \"한은 독립성, 공공기관 지방이전 예외 근거 될 수 없어\"",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2092501",
+     "host": "kado.net",
+     "at": "2026-12-19T02:10:00.000Z"
+    },
+    {
+     "title": "한은 본점 지방 이전에 내부 반발 확산…총재 이어 부서장들도 반대",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332213",
+     "host": "thepublic.kr",
+     "at": "2026-12-19T00:00:00.000Z"
+    },
+    {
+     "title": "이 대통령, 한은에 \"정책 독립성, 지방이전 예외근거 아냐\"",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295665&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "host": "ohmynews.com",
+     "at": "2026-12-18T21:51:00.000Z"
+    },
+    {
+     "title": "李, 한은에 “지방이전 불가피…정책의 독립성은 예외가 될 수 없어\"",
+     "link": "https://biz.chosun.com/policy/politics/president_office/2026/12/19/Z2I6LLIJCNHXHKY3U5A6SR2HHY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-18T21:19:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 21,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "vm4f0",
+   "title": "장동혁, 탄핵 국면에서 '한동훈 때리기'?…\"사용된 당게 ID 더 있어\"",
+   "firstSeen": "2026-12-18T02:46:00.000Z",
+   "lastSeen": "2026-12-18T16:42:00.000Z",
+   "count": 9,
+   "sources": 8,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "장동혁, ‘한동훈 당게’ 관련 “동일IP, 가족외 3개 계정 더 있어”",
+     "link": "https://www.donga.com/news/Politics/article/all/20261218/135228990/2",
+     "host": "donga.com",
+     "at": "2026-12-18T16:42:00.000Z"
+    },
+    {
+     "title": "\"당게 본질은 패륜\" 또 한동훈 겨누는 장동혁…친한계 \"제정신인가\" \"물...",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398143",
+     "host": "sisajournal.com",
+     "at": "2026-12-18T15:41:00.000Z"
+    },
+    {
+     "title": "장동혁 \"한동훈 '당원게시판' 동일 IP 계정 8개\" 추가 폭로",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409323",
+     "host": "fntoday.co.kr",
+     "at": "2026-12-18T12:58:00.000Z"
+    },
+    {
+     "title": "\"단 1개 IP로 8개 아이디\" 국힘, 다시 '당게' 블랙홀로..",
+     "link": "https://news.jtbc.co.kr/article/NB12333750?influxDiv=NAVER",
+     "host": "news.jtbc.co.kr",
+     "at": "2026-12-18T10:51:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 19,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
     ]
    }
   },
@@ -535,64 +589,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 21,
-    "spike": 0.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.46,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "S&P500 +1.46%"
-    ]
-   }
-  },
-  {
-   "id": "vm4f0",
-   "title": "장동혁 \"한동훈 당게 8개 계정, IP는 하나…전담팀 있었을 것\"",
-   "firstSeen": "2026-12-18T02:46:00.000Z",
-   "lastSeen": "2026-12-18T16:42:00.000Z",
-   "count": 9,
-   "sources": 8,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "장동혁, ‘한동훈 당게’ 관련 “동일IP, 가족외 3개 계정 더 있어”",
-     "link": "https://www.donga.com/news/Politics/article/all/20261218/135228990/2",
-     "host": "donga.com",
-     "at": "2026-12-18T16:42:00.000Z"
-    },
-    {
-     "title": "\"당게 본질은 패륜\" 또 한동훈 겨누는 장동혁…친한계 \"제정신인가\" \"물...",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398143",
-     "host": "sisajournal.com",
-     "at": "2026-12-18T15:41:00.000Z"
-    },
-    {
-     "title": "장동혁 \"한동훈 '당원게시판' 동일 IP 계정 8개\" 추가 폭로",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409323",
-     "host": "fntoday.co.kr",
-     "at": "2026-12-18T12:58:00.000Z"
-    },
-    {
-     "title": "\"단 1개 IP로 8개 아이디\" 국힘, 다시 '당게' 블랙홀로..",
-     "link": "https://news.jtbc.co.kr/article/NB12333750?influxDiv=NAVER",
-     "host": "news.jtbc.co.kr",
-     "at": "2026-12-18T10:51:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
     "score": 19,
-    "spike": 0,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -649,8 +647,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 0.2,
+    "score": 17,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -724,6 +722,119 @@
   },
   {
    "id": "1d8gxv9",
+   "title": "뉴욕증시, AI주 반등에 나스닥 1.92%↑⋯ 앤스로픽 시총 2조 달러 돌파 ...",
+   "firstSeen": "2026-12-18T21:38:00.000Z",
+   "lastSeen": "2026-12-19T01:19:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "앤트로픽 시총 세계 7위로…AI 낙관론에 기술주 '들썩'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190019&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-19T01:19:00.000Z"
+    },
+    {
+     "title": "미중 반도체 갈등 완화에 뉴욕증시 상승, 앤트로픽 사상 첫 2조달러 돌파",
+     "link": "https://economist.co.kr/article/view/ecn202612190002",
+     "host": "economist.co.kr",
+     "at": "2026-12-19T01:05:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 사흘 내리 상승…앤트로픽, 시총 2조달러 돌파",
+     "link": "https://www.fnnews.com/news/202612190913279657",
+     "host": "fnnews.com",
+     "at": "2026-12-19T00:46:00.000Z"
+    },
+    {
+     "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑",
+     "link": "https://www.yna.co.kr/view/AKR20261219027300009?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-19T00:43:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 16,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.39,
+     "unit": "%",
+     "z": 0.7,
+     "date": "2026-12-19"
+    },
+    "why": [
+     "달러 환율 +0.39%"
+    ]
+   }
+  },
+  {
+   "id": "1gamwav",
+   "title": "금융안정보고서 내는 한은…시선은 '지방 이전 명단'에[한은 미리보기]",
+   "firstSeen": "2026-12-18T05:55:00.000Z",
+   "lastSeen": "2026-12-19T02:31:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "李대통령 \"한은도 예외 없다\"…지방 이전 반발에 \"국가 정책 협조를\"",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398150",
+     "host": "sisajournal.com",
+     "at": "2026-12-19T02:31:00.000Z"
+    },
+    {
+     "title": "‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바란다”",
+     "link": "https://www.segye.com/newsView/20261219503221?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-19T00:56:00.000Z"
+    },
+    {
+     "title": "李대통령 \"아쉽고 불편하겠지만 국가정책 협조해야\"…한은 지방 이전 반...",
+     "link": "https://www.dailian.co.kr/news/view/1729363/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-18T21:12:00.000Z"
+    },
+    {
+     "title": "금융안정보고서 내는 한은…시선은 '지방 이전 명단'에[한은 미리보기]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01220166645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-18T21:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 16,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "1d8gxv9",
    "title": "[글로벌 마켓 뷰] 뉴욕증시, AI 회의론 딛고 사흘째 랠리…반도체 주춤...",
    "firstSeen": "2026-12-18T21:38:00.000Z",
    "lastSeen": "2026-12-18T23:39:00.000Z",
@@ -762,8 +873,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 15,
-    "spike": 0.2,
+    "score": 14,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -808,8 +919,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 13,
-    "spike": 0.7,
+    "score": 12,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -821,62 +932,6 @@
     },
     "why": [
      "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "1ai27kk",
-   "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑",
-   "firstSeen": "2026-12-19T00:43:00.000Z",
-   "lastSeen": "2026-12-19T01:05:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미중 반도체 갈등 완화에 뉴욕증시 상승, 앤트로픽 사상 첫 2조달러 돌파",
-     "link": "https://economist.co.kr/article/view/ecn202612190002",
-     "host": "economist.co.kr",
-     "at": "2026-12-19T01:05:00.000Z"
-    },
-    {
-     "title": "[마켓펄스] '2조달러' 시대 연 앤트로픽…산타랠리 신호탄 쏘나",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131820",
-     "host": "ntoday.co.kr",
-     "at": "2026-12-19T01:04:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 사흘 내리 상승…앤트로픽, 시총 2조달러 돌파",
-     "link": "https://www.fnnews.com/news/202612190913279657",
-     "host": "fnnews.com",
-     "at": "2026-12-19T00:46:00.000Z"
-    },
-    {
-     "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑",
-     "link": "https://www.yna.co.kr/view/AKR20261219027300009?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-19T00:43:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 12,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.39,
-     "unit": "%",
-     "z": 0.7,
-     "date": "2026-12-19"
-    },
-    "why": [
-     "달러 환율 +0.39%"
     ]
    }
   },
@@ -914,8 +969,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 12,
-    "spike": 0.2,
+    "score": 11,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -927,50 +982,6 @@
     },
     "why": [
      "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "10454i3",
-   "title": "美 이어 유럽·日도 금리 인상…'글로벌 긴축' 다시 시작됐다",
-   "firstSeen": "2026-12-18T04:30:00.000Z",
-   "lastSeen": "2026-12-18T08:10:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "아시아증시, 日 금리 인상에도 상승⋯닛케이 1.2%↑",
-     "link": "https://www.etoday.co.kr/news/view/2662857",
-     "host": "etoday.co.kr",
-     "at": "2026-12-18T08:10:00.000Z"
-    },
-    {
-     "title": "美 이어 유럽·日도 금리 인상…'글로벌 긴축' 다시 시작됐다",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915461",
-     "host": "newsis.com",
-     "at": "2026-12-18T08:08:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 12,
-    "spike": 0.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.46,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "S&P500 +1.46%"
     ]
    }
   }
