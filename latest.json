@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-19T02:47:28.335Z",
+ "updatedAt": "2026-12-19T03:13:39.688Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -101,7 +101,7 @@
    "last": 17.389999389648438,
    "change": -14.67,
    "z": -1.1,
-   "sd": 13.877515519805847,
+   "sd": 13.93789027687018,
    "source": "Yahoo",
    "checked": true
   },
@@ -119,13 +119,13 @@
   }
  ],
  "spikes": {
-  "war": -1,
+  "war": -0.9,
   "politics": -0.8,
-  "rates": 0.5,
-  "trade": 0.2,
+  "rates": 0.1,
+  "trade": 0.4,
   "fx": -0.5,
   "energy": -0.7,
-  "market": -0.1,
+  "market": -0.2,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
@@ -137,17 +137,17 @@
    "queries": 3
   },
   "politics": {
-   "rate": 0.1,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.8,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 3.5,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 2
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 2.3,
+   "rate": 2.1,
    "saturated": 0,
    "queries": 3
   },
@@ -266,6 +266,62 @@
    }
   },
   {
+   "id": "1qbu7ep",
+   "title": "코스피 0.06% 하락 5,150…현대차 3.8% 상승·레인보우로보틱스 3.6% 하락",
+   "firstSeen": "2026-12-18T08:52:00.000Z",
+   "lastSeen": "2026-12-19T02:20:00.000Z",
+   "count": 14,
+   "sources": 13,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[해외시황] 뉴욕증시, 기술株 저가 매수세에 사흘째 '상승'…나스닥 1.9...",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759953",
+     "host": "newsprime.co.kr",
+     "at": "2026-12-19T02:20:00.000Z"
+    },
+    {
+     "title": "미중 반도체 갈등 완화 기대…뉴욕증시 사흘 연속 상승",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612190015",
+     "host": "sentv.co.kr",
+     "at": "2026-12-19T02:06:00.000Z"
+    },
+    {
+     "title": "美증시 3대 지수 사흘째 상승…S&P500 1.5% 올라 7300선 회복",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69877",
+     "host": "newsroad.co.kr",
+     "at": "2026-12-19T01:40:00.000Z"
+    },
+    {
+     "title": "뉴욕증시 3대 지수 사흘 연속 올라…나스닥 1.92%↑",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987522",
+     "host": "mbnmoney.mbn.co.kr",
+     "at": "2026-12-19T01:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -14.67,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "공포지수(VIX) −14.67%"
+    ]
+   }
+  },
+  {
    "id": "1xxsdt5",
    "title": "뉴욕연은 총재 “AI 붐 탓 인플레”…추가긴축 가능성 내비쳐",
    "firstSeen": "2026-12-18T23:01:00.000Z",
@@ -305,179 +361,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 23,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.46,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "S&P500 +1.46%"
-    ]
-   }
-  },
-  {
-   "id": "1m9tr2v",
-   "title": "뉴욕증시, 사흘 연속 상승 마감…나스닥 주간 5.5%↑",
-   "firstSeen": "2026-12-18T21:12:00.000Z",
-   "lastSeen": "2026-12-19T02:20:00.000Z",
-   "count": 10,
-   "sources": 10,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[해외시황] 뉴욕증시, 기술株 저가 매수세에 사흘째 '상승'…나스닥 1.9...",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759953",
-     "host": "newsprime.co.kr",
-     "at": "2026-12-19T02:20:00.000Z"
-    },
-    {
-     "title": "미중 반도체 갈등 완화 기대…뉴욕증시 사흘 연속 상승",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612190015",
-     "host": "sentv.co.kr",
-     "at": "2026-12-19T02:06:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 3대 지수 사흘 연속 올라…나스닥 1.92%↑",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987522",
-     "host": "mbnmoney.mbn.co.kr",
-     "at": "2026-12-19T01:36:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 미중 반도체 갈등 완화 기대에 사흘째 상승...나스닥 1.92%↑",
-     "link": "https://www.m-economynews.com/news/article.html?no=74595",
-     "host": "m-economynews.com",
-     "at": "2026-12-19T00:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 22,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "1m9tr2v",
-   "title": "[뉴욕증시] 기술주·보안주 강세에 나스닥 1.92% 급등...마이크론 6.2% 급...",
-   "firstSeen": "2026-12-18T21:12:00.000Z",
-   "lastSeen": "2026-12-18T23:38:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "rates",
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시 사흘째 상승…테슬라·팔란티어 4%대 강세, 마이크론은 호실적...",
-     "link": "https://www.betanews.net/article/view/beta202612190007",
-     "host": "betanews.net",
-     "at": "2026-12-18T23:38:00.000Z"
-    },
-    {
-     "title": "[뉴욕환시] 달러, '연준이 가장 매파' 인식에 강세…기술주 랠리 가세",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450447",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-18T23:26:00.000Z"
-    },
-    {
-     "title": "[오늘의 글로벌마켓] 뉴욕증시, 기술주 강세 속 미 3대지수 일제히 1%대...",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148611",
-     "host": "opinionnews.co.kr",
-     "at": "2026-12-18T22:48:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891304",
-     "host": "getnews.co.kr",
-     "at": "2026-12-18T22:44:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 22,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "1pf9l3e",
-   "title": "한미회담 앞둔 李대통령, 한은 반발에 \"공공기관 지방이전 불가피\"",
-   "firstSeen": "2026-12-18T19:54:00.000Z",
-   "lastSeen": "2026-12-19T02:10:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "이 대통령 \"한은 독립성, 공공기관 지방이전 예외 근거 될 수 없어\"",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2092501",
-     "host": "kado.net",
-     "at": "2026-12-19T02:10:00.000Z"
-    },
-    {
-     "title": "한은 본점 지방 이전에 내부 반발 확산…총재 이어 부서장들도 반대",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332213",
-     "host": "thepublic.kr",
-     "at": "2026-12-19T00:00:00.000Z"
-    },
-    {
-     "title": "이 대통령, 한은에 \"정책 독립성, 지방이전 예외근거 아냐\"",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295665&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "host": "ohmynews.com",
-     "at": "2026-12-18T21:51:00.000Z"
-    },
-    {
-     "title": "李, 한은에 “지방이전 불가피…정책의 독립성은 예외가 될 수 없어\"",
-     "link": "https://biz.chosun.com/policy/politics/president_office/2026/12/19/Z2I6LLIJCNHXHKY3U5A6SR2HHY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-18T21:19:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 0.5,
+    "score": 20,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -549,48 +434,48 @@
    }
   },
   {
-   "id": "1d58miu",
-   "title": "與일각, '국민배당' 우려…김남국 \"돈으로 민심 얻으려는 정치\"(종합)",
-   "firstSeen": "2026-12-18T02:28:00.000Z",
-   "lastSeen": "2026-12-18T06:30:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "zukogt",
+   "title": "[동북아 정세 브리핑] 트럼프, 내년 김정은 회동 거론·주한미군 철수 ...",
+   "firstSeen": "2026-12-18T22:18:00.000Z",
+   "lastSeen": "2026-12-19T03:10:00.000Z",
+   "count": 6,
+   "sources": 6,
    "topics": [
     "politics",
-    "rates"
+    "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "\"돈으로 민심 얻으려는 정치\"…'원조 친명' 김남국도 국민배당에 쓴소리",
-     "link": "https://www.imaeil.com/page/view/2026121814370386449",
-     "host": "imaeil.com",
-     "at": "2026-12-18T06:30:00.000Z"
+     "title": "[김대호 진단] 주한미군 철수와 알래스카",
+     "link": "https://www.g-enews.com/view.php?ud=202612190939234938906806b77b_1",
+     "host": "g-enews.com",
+     "at": "2026-12-19T03:10:00.000Z"
     },
     {
-     "title": "민주당 국민배당 띄우자…與 일각서 “돈으로 민심 사려는 정치 우려”",
-     "link": "https://www.mk.co.kr/article/12237758",
-     "host": "mk.co.kr",
-     "at": "2026-12-18T05:59:00.000Z"
+     "title": "무역적자에 주한미군 철수 위협…전작권 전환도 감축 명분 되나",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261219010007902",
+     "host": "asiatoday.co.kr",
+     "at": "2026-12-19T02:20:00.000Z"
     },
     {
-     "title": "與일각 '국민배당' 우려…김남국 \"돈으로 민심을 얻으려는 정치 걱정\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353745?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-18T05:53:00.000Z"
+     "title": "트럼프 “해결되지 않으면 떠나야”… 李 앞에서 꺼낸 주한미군 철수",
+     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68865?feed=na",
+     "host": "jibs.co.kr",
+     "at": "2026-12-19T02:10:00.000Z"
     },
     {
-     "title": "김민석 '국민배당'에 당내 반대 목소리…김남국 \"돈으로 민심 얻으려는...",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790893",
-     "host": "slist.kr",
-     "at": "2026-12-18T05:52:00.000Z"
+     "title": "[종합] 트럼프, 정상회담서 주한미군 철수까지 거론…韓에 무역적자 해...",
+     "link": "https://www.ajunews.com/view/20261219104751214",
+     "host": "ajunews.com",
+     "at": "2026-12-19T02:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 19,
-    "spike": 0.5,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -602,6 +487,121 @@
     },
     "why": [
      "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "1gamwav",
+   "title": "금융안정보고서 내는 한은…시선은 '지방 이전 명단'에[한은 미리보기]",
+   "firstSeen": "2026-12-18T05:55:00.000Z",
+   "lastSeen": "2026-12-19T02:31:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "李대통령 \"한은도 예외 없다\"…지방 이전 반발에 \"국가 정책 협조를\"",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398150",
+     "host": "sisajournal.com",
+     "at": "2026-12-19T02:31:00.000Z"
+    },
+    {
+     "title": "‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바란다”",
+     "link": "https://www.segye.com/newsView/20261219503221?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-19T00:56:00.000Z"
+    },
+    {
+     "title": "한은 본점 지방 이전에 내부 반발 확산…총재 이어 부서장들도 반대",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332213",
+     "host": "thepublic.kr",
+     "at": "2026-12-19T00:00:00.000Z"
+    },
+    {
+     "title": "李대통령 \"아쉽고 불편하겠지만 국가정책 협조해야\"…한은 지방 이전 반...",
+     "link": "https://www.dailian.co.kr/news/view/1729363/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-18T21:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "1m9tr2v",
+   "title": "[뉴욕증시] 기술주·보안주 강세에 나스닥 1.92% 급등...마이크론 6.2% 급...",
+   "firstSeen": "2026-12-18T21:12:00.000Z",
+   "lastSeen": "2026-12-18T23:38:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "rates",
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "뉴욕증시 사흘째 상승…테슬라·팔란티어 4%대 강세, 마이크론은 호실적...",
+     "link": "https://www.betanews.net/article/view/beta202612190007",
+     "host": "betanews.net",
+     "at": "2026-12-18T23:38:00.000Z"
+    },
+    {
+     "title": "[뉴욕환시] 달러, '연준이 가장 매파' 인식에 강세…기술주 랠리 가세",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450447",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-18T23:26:00.000Z"
+    },
+    {
+     "title": "[오늘의 글로벌마켓] 뉴욕증시, 기술주 강세 속 미 3대지수 일제히 1%대...",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148611",
+     "host": "opinionnews.co.kr",
+     "at": "2026-12-18T22:48:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891304",
+     "host": "getnews.co.kr",
+     "at": "2026-12-18T22:44:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -14.67,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "공포지수(VIX) −14.67%"
     ]
    }
   },
@@ -664,63 +664,6 @@
    }
   },
   {
-   "id": "zukogt",
-   "title": "[동북아 정세 브리핑] 트럼프, 내년 김정은 회동 거론·주한미군 철수 ...",
-   "firstSeen": "2026-12-18T22:18:00.000Z",
-   "lastSeen": "2026-12-19T02:20:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "무역적자에 주한미군 철수 위협…전작권 전환도 감축 명분 되나",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261219010007902",
-     "host": "asiatoday.co.kr",
-     "at": "2026-12-19T02:20:00.000Z"
-    },
-    {
-     "title": "트럼프 “해결되지 않으면 떠나야”… 李 앞에서 꺼낸 주한미군 철수",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68865?feed=na",
-     "host": "jibs.co.kr",
-     "at": "2026-12-19T02:10:00.000Z"
-    },
-    {
-     "title": "[종합] 트럼프, 정상회담서 주한미군 철수까지 거론…韓에 무역적자 해...",
-     "link": "https://www.ajunews.com/view/20261219104751214",
-     "host": "ajunews.com",
-     "at": "2026-12-19T02:00:00.000Z"
-    },
-    {
-     "title": "韓에 또 안보 청구서 내민 트럼프…\"900억弗 무역적자\" 주한미군 철수 ...",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437220",
-     "host": "daily.hankooki.com",
-     "at": "2026-12-19T01:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 17,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.46,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "S&P500 +1.46%"
-    ]
-   }
-  },
-  {
    "id": "1d8gxv9",
    "title": "뉴욕증시, AI주 반등에 나스닥 1.92%↑⋯ 앤스로픽 시총 2조 달러 돌파 ...",
    "firstSeen": "2026-12-18T21:38:00.000Z",
@@ -777,12 +720,12 @@
    }
   },
   {
-   "id": "1gamwav",
-   "title": "금융안정보고서 내는 한은…시선은 '지방 이전 명단'에[한은 미리보기]",
-   "firstSeen": "2026-12-18T05:55:00.000Z",
-   "lastSeen": "2026-12-19T02:31:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "id": "1d58miu",
+   "title": "與일각, '국민배당' 우려…김남국 \"돈으로 민심 얻으려는 정치\"(종합)",
+   "firstSeen": "2026-12-18T02:28:00.000Z",
+   "lastSeen": "2026-12-18T06:30:00.000Z",
+   "count": 5,
+   "sources": 5,
    "topics": [
     "politics",
     "rates"
@@ -790,35 +733,91 @@
    "critical": [],
    "links": [
     {
-     "title": "李대통령 \"한은도 예외 없다\"…지방 이전 반발에 \"국가 정책 협조를\"",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398150",
-     "host": "sisajournal.com",
-     "at": "2026-12-19T02:31:00.000Z"
+     "title": "\"돈으로 민심 얻으려는 정치\"…'원조 친명' 김남국도 국민배당에 쓴소리",
+     "link": "https://www.imaeil.com/page/view/2026121814370386449",
+     "host": "imaeil.com",
+     "at": "2026-12-18T06:30:00.000Z"
     },
     {
-     "title": "‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바란다”",
-     "link": "https://www.segye.com/newsView/20261219503221?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-12-19T00:56:00.000Z"
+     "title": "민주당 국민배당 띄우자…與 일각서 “돈으로 민심 사려는 정치 우려”",
+     "link": "https://www.mk.co.kr/article/12237758",
+     "host": "mk.co.kr",
+     "at": "2026-12-18T05:59:00.000Z"
     },
     {
-     "title": "李대통령 \"아쉽고 불편하겠지만 국가정책 협조해야\"…한은 지방 이전 반...",
-     "link": "https://www.dailian.co.kr/news/view/1729363/?sc=Naver",
-     "host": "dailian.co.kr",
-     "at": "2026-12-18T21:12:00.000Z"
+     "title": "與일각 '국민배당' 우려…김남국 \"돈으로 민심을 얻으려는 정치 걱정\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353745?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-18T05:53:00.000Z"
     },
     {
-     "title": "금융안정보고서 내는 한은…시선은 '지방 이전 명단'에[한은 미리보기]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01220166645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-18T21:02:00.000Z"
+     "title": "김민석 '국민배당'에 당내 반대 목소리…김남국 \"돈으로 민심 얻으려는...",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790893",
+     "host": "slist.kr",
+     "at": "2026-12-18T05:52:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 16,
-    "spike": 0.5,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "ryxpcl",
+   "title": "미국, 한국 업체 1곳 수출통제 명단 추가",
+   "firstSeen": "2026-12-18T18:16:00.000Z",
+   "lastSeen": "2026-12-19T02:59:00.000Z",
+   "count": 4,
+   "sources": 3,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한국 업체 1곳, 美 수출통제 대상 지정…용산·강남 주소까지 공개",
+     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110960008513",
+     "host": "sportschosun.com",
+     "at": "2026-12-19T02:59:00.000Z"
+    },
+    {
+     "title": "‘젠슨황 내연女 회사’ 인니 법인…美, ‘블랙리스트’ 수출통제 명단...",
+     "link": "https://biz.heraldcorp.com/article/10974659?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-19T02:22:00.000Z"
+    },
+    {
+     "title": "美 상무부, 수출통제 명단에 한국 기업 추가…'앨리스 황' 관련?",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261219111955gaw",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-19T02:20:00.000Z"
+    },
+    {
+     "title": "미국, 한국 업체 1곳 수출통제 명단 추가",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261219105017ibD",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-19T01:51:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 13,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -838,8 +837,8 @@
    "title": "[글로벌 마켓 뷰] 뉴욕증시, AI 회의론 딛고 사흘째 랠리…반도체 주춤...",
    "firstSeen": "2026-12-18T21:38:00.000Z",
    "lastSeen": "2026-12-18T23:39:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "count": 3,
+   "sources": 3,
    "topics": [
     "market"
    ],
@@ -858,12 +857,6 @@
      "at": "2026-12-18T22:46:00.000Z"
     },
     {
-     "title": "뉴욕증시 사흘째 상승 랠리…아이온큐 11%·앤트로픽 12% 급등",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582195&class=53&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-12-18T22:21:00.000Z"
-    },
-    {
      "title": "[글로벌 마켓 뷰] 뉴욕증시, AI 회의론 딛고 사흘째 랠리…반도체 주춤...",
      "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9804",
      "host": "moneystorm.kr",
@@ -873,7 +866,7 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 14,
+    "score": 11,
     "spike": 0,
     "news": false,
     "reaction": {
@@ -890,37 +883,37 @@
    }
   },
   {
-   "id": "8ct2v",
-   "title": "\"돈 받고 욕하는 게 현실\"…국민배당에 쓴소리한 ‘원조 친명’",
-   "firstSeen": "2026-12-18T04:10:00.000Z",
-   "lastSeen": "2026-12-18T07:38:00.000Z",
+   "id": "rxaq21",
+   "title": "\"휴전 연장\" 중국 발표에 트럼프는 \"제대로 합의해야\" 으름",
+   "firstSeen": "2026-12-18T07:32:00.000Z",
+   "lastSeen": "2026-12-19T00:56:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
+    "war",
     "politics",
-    "rates",
-    "market"
+    "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "“돈 받고 욕하는 게 현실”…친명 김남국, 與 ‘국민배당’ 비판",
-     "link": "https://www.segye.com/newsView/20261218512132?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-12-18T07:38:00.000Z"
+     "title": "[위클리 PICK 3] 통합 대한항공 출범부터 미·중 무역전쟁 휴전 연장까지",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148548",
+     "host": "opinionnews.co.kr",
+     "at": "2026-12-19T00:56:00.000Z"
     },
     {
-     "title": "\"돈 받고 욕하는 게 현실\"…국민배당에 쓴소리한 ‘원조 친명’",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02929046645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-18T04:10:00.000Z"
+     "title": "\"휴전 연장\" 중국 발표에 트럼프는 \"제대로 합의해야\" 으름",
+     "link": "https://news.jtbc.co.kr/article/NB12333718?influxDiv=NAVER",
+     "host": "news.jtbc.co.kr",
+     "at": "2026-12-18T07:32:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 12,
-    "spike": 0.5,
+    "score": 11,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -936,40 +929,46 @@
    }
   },
   {
-   "id": "1cnoz79",
-   "title": "[위클리오늘] 코스피 5150.48···美 반도체 급등에도 0.06% 하락",
-   "firstSeen": "2026-12-18T08:26:00.000Z",
-   "lastSeen": "2026-12-18T21:24:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "6rc84b",
+   "title": "뉴욕증시 프리뷰, 마이크론 6%대 급락에 지수 선물 혼조…'네 마녀의 날...",
+   "firstSeen": "2026-12-18T10:46:00.000Z",
+   "lastSeen": "2026-12-18T22:03:00.000Z",
+   "count": 4,
+   "sources": 2,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "마이크론 6.19% 하락에도 뉴욕증시 사흘째 상승 마감",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786915",
-     "host": "gukjenews.com",
-     "at": "2026-12-18T21:24:00.000Z"
+     "title": "美 증시 사흘째 상승했지만 불안한 뒷맛…마이크론, 최대 실적에도 6% 급...",
+     "link": "https://www.ddaily.co.kr/page/view/2026121907021801943",
+     "host": "ddaily.co.kr",
+     "at": "2026-12-18T22:03:00.000Z"
     },
     {
-     "title": "코스피 0.06% 하락 5,150…현대차 3.8% 상승·레인보우로보틱스 3.6% 하락",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637665",
-     "host": "cbci.co.kr",
-     "at": "2026-12-18T15:40:00.000Z"
+     "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...마이크론, 사상 최대 실적에도...",
+     "link": "https://www.newspim.com/news/view/20261218001187",
+     "host": "newspim.com",
+     "at": "2026-12-18T14:09:00.000Z"
     },
     {
-     "title": "[위클리오늘] 코스피 5150.48···美 반도체 급등에도 0.06% 하락",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806183",
-     "host": "weeklytoday.com",
-     "at": "2026-12-18T09:28:00.000Z"
+     "title": "뉴욕증시 개장 전 특징주...마이크론 실적 호조에도 6%대 급락·메모리주...",
+     "link": "https://www.newspim.com/news/view/20261218001185",
+     "host": "newspim.com",
+     "at": "2026-12-18T13:35:00.000Z"
+    },
+    {
+     "title": "뉴욕증시 프리뷰, 마이크론 6%대 급락에 지수 선물 혼조…'네 마녀의 날...",
+     "link": "https://www.newspim.com/news/view/20261218001153",
+     "host": "newspim.com",
+     "at": "2026-12-18T13:17:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 11,
+    "score": 10,
     "spike": 0,
     "news": false,
     "reaction": {
