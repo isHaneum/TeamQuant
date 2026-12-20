@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-20T01:47:33.916Z",
+ "updatedAt": "2026-12-20T02:15:46.678Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,30 +119,30 @@
   }
  ],
  "spikes": {
-  "war": -0.6,
-  "politics": -0.6,
-  "rates": -0.2,
+  "war": -0.7,
+  "politics": -0.7,
+  "rates": -0.5,
   "trade": 0.2,
   "fx": -0.1,
-  "energy": -0.4,
-  "market": -0.1,
+  "energy": -0.6,
+  "market": 0,
   "credit": 0.1,
   "disaster": 0,
-  "policy": 1.2
+  "policy": 1.7
  },
  "rates": {
   "war": {
-   "rate": 0.9,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.3,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 1.7,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1.7,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 2.2,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 3
   },
@@ -177,21 +177,22 @@
    "queries": 1
   },
   "policy": {
-   "rate": 1,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
   {
-   "id": "1tn5ahd",
-   "title": "호르무즈서 하루 새 유조선 4척 폭발… 이란, 해상 통제 수위 격상",
-   "firstSeen": "2026-12-18T01:52:00.000Z",
+   "id": "107ba2z",
+   "title": "로이터 “이란, 하루 새 유조선 최소 8척 공격”…국제유가 4% 넘게 뛰었...",
+   "firstSeen": "2026-12-18T15:30:00.000Z",
    "lastSeen": "2026-12-20T01:14:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "count": 3,
+   "sources": 3,
    "topics": [
     "war",
+    "energy",
     "disaster"
    ],
    "critical": [
@@ -209,12 +210,18 @@
      "link": "https://biz.chosun.com/international/international_general/2026/12/20/3ZBCKQNCQZFQPK5W3WWIDJHUSY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "host": "biz.chosun.com",
      "at": "2026-12-19T23:11:00.000Z"
+    },
+    {
+     "title": "로이터 “이란, 하루 새 유조선 최소 8척 공격”…국제유가 4% 넘게 뛰었...",
+     "link": "https://www.wikitree.co.kr/articles/1184625",
+     "host": "wikitree.co.kr",
+     "at": "2026-12-19T04:40:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 33,
+    "score": 36,
     "spike": 0,
     "news": true,
     "reaction": {
@@ -277,14 +284,20 @@
    "id": "1dpdpzi",
    "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
    "firstSeen": "2026-12-19T21:40:00.000Z",
-   "lastSeen": "2026-12-20T01:39:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "lastSeen": "2026-12-20T02:14:00.000Z",
+   "count": 5,
+   "sources": 5,
    "topics": [
     "policy"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "자사주 매입 규제 풀었지만…코스피 상장사 5곳만 활용",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612200018",
+     "host": "sentv.co.kr",
+     "at": "2026-12-20T02:14:00.000Z"
+    },
     {
      "title": "증시 떠받치려 자사주 매입 한도 풀었지만…한도 초과 매입 단 5곳",
      "link": "https://biz.chosun.com/stock/stock_general/2026/12/20/A5EAB22Z5VHE7ICQRBMBEBI5RU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
@@ -302,19 +315,13 @@
      "link": "https://www.chosun.com/economy/stock-finance/2026/12/20/IYW44OEFYVATFNTMSTFSUJ3W4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "host": "chosun.com",
      "at": "2026-12-20T00:01:00.000Z"
-    },
-    {
-     "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
-     "link": "https://www.yna.co.kr/view/AKR20261219057400008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-19T21:40:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
-    "spike": 1.2,
+    "score": 29,
+    "spike": 1.7,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -364,8 +371,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 20,
-    "spike": 1.2,
+    "score": 24,
+    "spike": 1.7,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
@@ -459,8 +466,46 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 13,
-    "spike": 1.2,
+    "score": 17,
+    "spike": 1.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -0.06,
+     "unit": "%",
+     "z": 0,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "코스피 −0.06%"
+    ]
+   }
+  },
+  {
+   "id": "4v68mq",
+   "title": "외국인 매도세 받아낸 기타법인…올해 순매수 90조원 눈앞",
+   "firstSeen": "2026-12-20T02:12:00.000Z",
+   "lastSeen": "2026-12-20T02:12:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "외국인 매도세 받아낸 기타법인…올해 순매수 90조원 눈앞",
+     "link": "https://www.ajunews.com/view/20261220105108768",
+     "host": "ajunews.com",
+     "at": "2026-12-20T02:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 17,
+    "spike": 1.7,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -810,52 +855,6 @@
    }
   },
   {
-   "id": "n4y0jn",
-   "title": "유조선 피격에 급등하던 국제유가 진정세…국내유가는 31주째 하락",
-   "firstSeen": "2026-12-18T22:13:00.000Z",
-   "lastSeen": "2026-12-19T05:16:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "국제유가, 중동 유조선 피격에도 혼조세…공급 과잉 우려 지속",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97133",
-     "host": "mediafine.co.kr",
-     "at": "2026-12-19T05:16:00.000Z"
-    },
-    {
-     "title": "유조선 피격에 급등하던 국제유가 진정세…국내유가는 31주째 하락",
-     "link": "https://www.mediapen.com/news/view/1145963",
-     "host": "mediapen.com",
-     "at": "2026-12-19T01:52:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 8,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.61,
-     "unit": "%",
-     "z": 1.1,
-     "date": "2026-12-19"
-    },
-    "why": [
-     "달러 환율 +0.61%"
-    ]
-   }
-  },
-  {
    "id": "jiee50",
    "title": "AI 수익성 따지는 월가 vs 반도체 호황에 도취된 韓 정부",
    "firstSeen": "2026-12-19T07:31:00.000Z",
@@ -901,6 +900,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-20T02:15:46.678Z",
+   "id": "107ba2z",
+   "level": "caution",
+   "title": "로이터 “이란, 하루 새 유조선 최소 8척 공격”…국제유가 4% 넘게 뛰었...",
+   "why": [
+    "큰 사건 단어 '호르무즈'",
+    "달러 환율 +0.61%"
+   ],
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787318",
+   "delivered": false
+  },
   {
    "at": "2026-12-20T01:27:05.019Z",
    "id": "1tn5ahd",
@@ -1127,18 +1138,6 @@
     "금 +1.69%"
    ],
    "link": "https://www.jemin.com/news/articleView.html?idxno=852575",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-17T07:28:04.509Z",
-   "id": "2hqjx0",
-   "level": "caution",
-   "title": "호르무즈서 아덴만까지, 번지는 유조선 피격…국제유가 급등",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "금 +1.77%"
-   ],
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741584&ref=A",
    "delivered": false
   }
  ],
