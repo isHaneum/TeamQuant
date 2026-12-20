@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-20T14:28:44.186Z",
+ "updatedAt": "2026-12-20T14:48:02.747Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -121,8 +121,8 @@
  "spikes": {
   "war": -1.1,
   "politics": -0.7,
-  "rates": -1.3,
-  "trade": -2,
+  "rates": -1.4,
+  "trade": -2.1,
   "fx": -0.5,
   "energy": -1.2,
   "market": -1.4,
@@ -142,12 +142,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 0.1,
+   "rate": 0,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 1.3,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 2
   },
@@ -706,6 +706,56 @@
    }
   },
   {
+   "id": "1gka19j",
+   "title": "한은 \"물가안정·고물가 국면 경계…반도체發 여유자금은 복병\"",
+   "firstSeen": "2026-12-20T03:00:00.000Z",
+   "lastSeen": "2026-12-20T04:52:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한은 “물가 안정·고물가 경계에 놓여...긴축 기조 유지 필요”",
+     "link": "https://www.m-economynews.com/news/article.html?no=74626",
+     "host": "m-economynews.com",
+     "at": "2026-12-20T04:52:00.000Z"
+    },
+    {
+     "title": "한은 \"고물가 국면 전환 위험 여전…긴축 기조 이어간다\"",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891352",
+     "host": "getnews.co.kr",
+     "at": "2026-12-20T04:38:00.000Z"
+    },
+    {
+     "title": "한은 \"물가안정·고물가 국면 경계…반도체發 여유자금은 복병\"",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450498",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-20T03:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 9,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
    "id": "bv34wi",
    "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
    "firstSeen": "2026-12-19T21:00:00.000Z",
@@ -882,54 +932,21 @@
      "공포지수(VIX) −14.67%"
     ]
    }
-  },
-  {
-   "id": "1f2ch83",
-   "title": "앤트로픽, 中 추격 우려에 차세대 '클로드' LLM 사전학습 연구 차단",
-   "firstSeen": "2026-12-20T00:26:00.000Z",
-   "lastSeen": "2026-12-20T11:34:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "trade",
-    "disaster"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[미디어포커스] 앤트로픽, 클로드 활용 LLM 사전학습 차단",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568907",
-     "host": "idaegu.co.kr",
-     "at": "2026-12-20T11:34:00.000Z"
-    },
-    {
-     "title": "앤트로픽, 中 추격 우려에 차세대 '클로드' LLM 사전학습 연구 차단",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459012",
-     "host": "newscj.com",
-     "at": "2026-12-20T09:04:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 8,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.61,
-     "unit": "%",
-     "z": 1.1,
-     "date": "2026-12-20"
-    },
-    "why": [
-     "달러 환율 +0.61%"
-    ]
-   }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-20T14:48:02.747Z",
+   "id": "1tn5ahd",
+   "level": "caution",
+   "title": "호르무즈서 하루 새 유조선 4척 폭발… 이란, 해상 통제 수위 격상",
+   "why": [
+    "큰 사건 단어 '호르무즈'",
+    "달러 환율 +0.61%"
+   ],
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787318",
+   "delivered": false
+  },
   {
    "at": "2026-12-20T13:30:42.892Z",
    "id": "1tn5ahd",
@@ -1156,18 +1173,6 @@
     "S&P500 +3.19%(평소의 2.4배)"
    ],
    "link": "https://www.gokorea.kr/news/articleView.html?idxno=889764",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-18T09:27:12.133Z",
-   "id": "1yr4wd4",
-   "level": "urgent",
-   "title": "중동 유조선 8척 피격에 국제유가 4% 급등",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "S&P500 +3.19%(평소의 2.4배)"
-   ],
-   "link": "https://www.donga.com/news/Economy/article/all/20261218/135226263/1",
    "delivered": false
   }
  ],
