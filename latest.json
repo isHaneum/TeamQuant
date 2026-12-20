@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-20T10:27:31.831Z",
+ "updatedAt": "2026-12-20T10:47:24.819Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": -0.5,
+  "war": -0.4,
   "politics": -0.1,
-  "rates": -0.6,
-  "trade": 0.7,
+  "rates": -0.4,
+  "trade": 0.5,
   "fx": -0.5,
-  "energy": -0.6,
-  "market": -0.5,
+  "energy": -0.7,
+  "market": -0.7,
   "credit": -0.2,
   "disaster": 0,
   "policy": 0.8
  },
  "rates": {
   "war": {
-   "rate": 0.9,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
@@ -142,12 +142,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 1.2,
+   "rate": 1.4,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 4,
+   "rate": 3.8,
    "saturated": 1,
    "queries": 2
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1.3,
+   "rate": 1,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 1.4,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 3
   },
@@ -385,6 +385,62 @@
    }
   },
   {
+   "id": "1sajquc",
+   "title": "물가 2028년 하반기 목표 복귀…반도체 호황이 변수",
+   "firstSeen": "2026-12-20T03:00:00.000Z",
+   "lastSeen": "2026-12-20T08:06:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한은 \"물가상승률 2% 복귀, 2028년 하반기 전망\"",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157684",
+     "host": "ziksir.com",
+     "at": "2026-12-20T08:06:00.000Z"
+    },
+    {
+     "title": "한은 \"2년 뒤 물가 안정될 듯…반도체 호황에 긴축 장기화 전망\"",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2321996",
+     "host": "daejonilbo.com",
+     "at": "2026-12-20T08:00:00.000Z"
+    },
+    {
+     "title": "한은 \"반도체 여윳돈 가계 유입 땐 물가 안정 지연\"",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367769",
+     "host": "smedaily.co.kr",
+     "at": "2026-12-20T06:10:00.000Z"
+    },
+    {
+     "title": "물가 잡히려면 2년 더 기다려야…한은, 긴축 장기화 예고",
+     "link": "https://www.kmib.co.kr/article/20261220500477",
+     "host": "kmib.co.kr",
+     "at": "2026-12-20T05:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 16,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
    "id": "wioulw",
    "title": "[증시전망대] ‘산타랠리’ 분수령 맞은 코스피…23일 美 PCE ‘촉각’",
    "firstSeen": "2026-12-19T06:04:00.000Z",
@@ -418,109 +474,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 16,
-    "spike": 0.7,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.61,
-     "unit": "%",
-     "z": 1.1,
-     "date": "2026-12-20"
-    },
-    "why": [
-     "달러 환율 +0.61%"
-    ]
-   }
-  },
-  {
-   "id": "kx23lm",
-   "title": "IT, 물가 안정 요인에서 압박 요인으로…한은 “칩플레이션 여파”",
-   "firstSeen": "2026-12-20T03:02:00.000Z",
-   "lastSeen": "2026-12-20T08:00:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "한은 \"2년 뒤 물가 안정될 듯…반도체 호황에 긴축 장기화 전망\"",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2321996",
-     "host": "daejonilbo.com",
-     "at": "2026-12-20T08:00:00.000Z"
-    },
-    {
-     "title": "한은 \"반도체 여윳돈 가계 유입 땐 물가 안정 지연\"",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367769",
-     "host": "smedaily.co.kr",
-     "at": "2026-12-20T06:10:00.000Z"
-    },
-    {
-     "title": "물가 잡히려면 2년 더 기다려야…한은, 긴축 장기화 예고",
-     "link": "https://www.kmib.co.kr/article/20261220500477",
-     "host": "kmib.co.kr",
-     "at": "2026-12-20T05:08:00.000Z"
-    },
-    {
-     "title": "한은 \"2028년쯤 물가 안정…반도체 호황에 긴축 장기화 가능성\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000353915?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-20T03:29:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
     "score": 15,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.46,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "S&P500 +1.46%"
-    ]
-   }
-  },
-  {
-   "id": "1fi0317",
-   "title": "[ER인사이드] 분열의 경제학으로 읽어 본 한미 정상회담",
-   "firstSeen": "2026-12-19T11:34:00.000Z",
-   "lastSeen": "2026-12-19T20:20:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[오늘의 아시아] 한미 마러라고 정상회담·미중 무역휴전 연장 협의·필...",
-     "link": "http://kor.theasian.asia/archives/426658",
-     "host": "kor.theasian.asia",
-     "at": "2026-12-19T20:20:00.000Z"
-    },
-    {
-     "title": "[ER인사이드] 분열의 경제학으로 읽어 본 한미 정상회담",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=761554",
-     "host": "econovill.com",
-     "at": "2026-12-19T11:34:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 13,
-    "spike": 0.7,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
@@ -592,17 +547,69 @@
    }
   },
   {
-   "id": "1ih3fkf",
-   "title": "[증시 동향] 코스피 5000선 지켜낼까",
-   "firstSeen": "2026-12-19T10:44:00.000Z",
-   "lastSeen": "2026-12-19T23:54:00.000Z",
+   "id": "1fi0317",
+   "title": "[ER인사이드] 분열의 경제학으로 읽어 본 한미 정상회담",
+   "firstSeen": "2026-12-19T11:34:00.000Z",
+   "lastSeen": "2026-12-19T20:20:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[오늘의 아시아] 한미 마러라고 정상회담·미중 무역휴전 연장 협의·필...",
+     "link": "http://kor.theasian.asia/archives/426658",
+     "host": "kor.theasian.asia",
+     "at": "2026-12-19T20:20:00.000Z"
+    },
+    {
+     "title": "[ER인사이드] 분열의 경제학으로 읽어 본 한미 정상회담",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=761554",
+     "host": "econovill.com",
+     "at": "2026-12-19T11:34:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 12,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.61,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-20"
+    },
+    "why": [
+     "달러 환율 +0.61%"
+    ]
+   }
+  },
+  {
+   "id": "11n5sum",
+   "title": "5000선 지켜낸 코스피…\"연말 반등 올까\" 산타 랠리 기다리는 개미들",
+   "firstSeen": "2026-12-19T22:22:00.000Z",
+   "lastSeen": "2026-12-20T02:32:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
+    "rates",
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "'산타 랠리' 기대감 키우는 코스피",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367760",
+     "host": "smedaily.co.kr",
+     "at": "2026-12-20T02:32:00.000Z"
+    },
     {
      "title": "[증시전망] 5000선 지켜낸 코스피...뒤늦은 '산타랠리' 찾아올까",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723979",
@@ -614,12 +621,6 @@
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200001&t=NN",
      "host": "wowtv.co.kr",
      "at": "2026-12-19T22:22:00.000Z"
-    },
-    {
-     "title": "[증시 동향] 코스피 5000선 지켜낼까",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506403",
-     "host": "enewstoday.co.kr",
-     "at": "2026-12-19T10:44:00.000Z"
     }
    ],
    "assess": {
@@ -761,6 +762,107 @@
    }
   },
   {
+   "id": "zlf2wz",
+   "title": "(주간증시전망)'산타랠리' 올까…관건은 반도체 반등",
+   "firstSeen": "2026-12-20T00:02:00.000Z",
+   "lastSeen": "2026-12-20T07:49:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[매일경제TV] 코스피 5000 공방 … 산타랠리 올까",
+     "link": "https://www.mk.co.kr/article/12238631",
+     "host": "mk.co.kr",
+     "at": "2026-12-20T07:49:00.000Z"
+    },
+    {
+     "title": "미국 증시 날았는데 코스피는 ‘찔끔’…이번 주 산타랠리 올까",
+     "link": "https://magazine.hankyung.com/business/article/202612201089b",
+     "host": "magazine.hankyung.com",
+     "at": "2026-12-20T06:27:00.000Z"
+    },
+    {
+     "title": "(주간증시전망)'산타랠리' 올까…관건은 반도체 반등",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324801&inflow=N",
+     "host": "newstomato.com",
+     "at": "2026-12-20T00:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 9,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "t73xjm",
+   "title": "긴축 대가 치르고도…2028년 물가안정은 ‘조건부’",
+   "firstSeen": "2026-12-20T03:02:00.000Z",
+   "lastSeen": "2026-12-20T05:37:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한은 \"긴축 이어가면 2028년 물가 2% 안착… 반도체·유가 변수\"",
+     "link": "https://www.dt.co.kr/article/12101511?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-20T05:37:00.000Z"
+    },
+    {
+     "title": "한은 \"긴축 기조 유지 시 2028년 물가안정…유가·반도체 변수\"",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237319",
+     "host": "mbn.mk.co.kr",
+     "at": "2026-12-20T04:32:00.000Z"
+    },
+    {
+     "title": "긴축 대가 치르고도…2028년 물가안정은 ‘조건부’",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582227&class=18&grp=",
+     "host": "joseilbo.com",
+     "at": "2026-12-20T03:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 9,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
    "id": "19qqe7f",
    "title": "12월 19일 모닝 뉴스 헤드라인",
    "firstSeen": "2026-12-18T04:00:00.000Z",
@@ -784,87 +886,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 10,
-    "spike": 0.7,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.61,
-     "unit": "%",
-     "z": 1.1,
-     "date": "2026-12-20"
-    },
-    "why": [
-     "달러 환율 +0.61%"
-    ]
-   }
-  },
-  {
-   "id": "16x59y4",
-   "title": "[선데이 모닝 인사이트] 위기의 EU... 왜 '킬 스위치'까지 꺼냈나",
-   "firstSeen": "2026-12-19T21:00:00.000Z",
-   "lastSeen": "2026-12-19T21:00:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[선데이 모닝 인사이트] 위기의 EU... 왜 '킬 스위치'까지 꺼냈나",
-     "link": "https://www.mt.co.kr/world/2026/12/20/2026121713153249550",
-     "host": "mt.co.kr",
-     "at": "2026-12-19T21:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 10,
-    "spike": 0.7,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.61,
-     "unit": "%",
-     "z": 1.1,
-     "date": "2026-12-20"
-    },
-    "why": [
-     "달러 환율 +0.61%"
-    ]
-   }
-  },
-  {
-   "id": "atcmq5",
-   "title": "외인 매도세 주춤한데…코스피, 반등 넘어 '산타랠리' 탈까",
-   "firstSeen": "2026-12-20T04:20:00.000Z",
-   "lastSeen": "2026-12-20T04:20:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "trade",
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "외인 매도세 주춤한데…코스피, 반등 넘어 '산타랠리' 탈까",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097195",
-     "host": "shinailbo.co.kr",
-     "at": "2026-12-20T04:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 10,
-    "spike": 0.7,
+    "score": 9,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
@@ -881,6 +904,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-20T10:47:24.819Z",
+   "id": "1tn5ahd",
+   "level": "caution",
+   "title": "호르무즈서 하루 새 유조선 4척 폭발… 이란, 해상 통제 수위 격상",
+   "why": [
+    "큰 사건 단어 '호르무즈'",
+    "달러 환율 +0.61%"
+   ],
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787318",
+   "delivered": false
+  },
   {
    "at": "2026-12-20T09:27:33.968Z",
    "id": "1tn5ahd",
@@ -1107,18 +1142,6 @@
     "S&P500 +3.19%(평소의 2.4배)"
    ],
    "link": "https://www.news1.kr/world/middleeast-africa/6391249",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-17T23:31:50.826Z",
-   "id": "1404fly",
-   "level": "caution",
-   "title": "국제유가 4% 급등…이란 유조선 공격 확대에 공급 우려",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "S&P500 +3.19%(평소의 2.4배)"
-   ],
-   "link": "https://www.hankyung.com/article/202612187835i",
    "delivered": false
   }
  ],
