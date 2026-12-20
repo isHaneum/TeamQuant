@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-20T00:30:18.223Z",
+ "updatedAt": "2026-12-20T00:50:07.350Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": -0.7,
+  "war": -0.6,
   "politics": -0.6,
-  "rates": -0.1,
+  "rates": 0.1,
   "trade": 0.4,
   "fx": 0.5,
-  "energy": -0.4,
+  "energy": -0.3,
   "market": -0.4,
   "credit": 0.1,
   "disaster": 0,
-  "policy": 1.2
+  "policy": 0.8
  },
  "rates": {
   "war": {
-   "rate": 0.8,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
@@ -142,7 +142,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 1.9,
+   "rate": 2.2,
    "saturated": 0,
    "queries": 3
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1.7,
+   "rate": 2,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 1.6,
+   "rate": 1.7,
    "saturated": 0,
    "queries": 3
   },
@@ -177,7 +177,7 @@
    "queries": 1
   },
   "policy": {
-   "rate": 1,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   }
@@ -237,9 +237,10 @@
    "title": "[해외시황] 뉴욕증시, 기술株 저가 매수세에 사흘째 '상승'…나스닥 1.9...",
    "firstSeen": "2026-12-18T21:12:00.000Z",
    "lastSeen": "2026-12-19T21:00:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "count": 7,
+   "sources": 7,
    "topics": [
+    "fx",
     "market"
    ],
    "critical": [],
@@ -257,117 +258,22 @@
      "at": "2026-12-19T11:00:00.000Z"
     },
     {
-     "title": "미중 반도체 갈등 완화 기대에 뉴욕증시 사흘째 상승…나스닥 1.92%↑",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97125",
-     "host": "mediafine.co.kr",
-     "at": "2026-12-19T03:26:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 사흘째 상승…나스닥 3거래일간 7.7% 급등",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56200",
-     "host": "koreareport.co.kr",
-     "at": "2026-12-19T03:24:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 17,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "1dpdpzi",
-   "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
-   "firstSeen": "2026-12-19T21:40:00.000Z",
-   "lastSeen": "2026-12-20T00:01:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳만 활용",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/20/IYW44OEFYVATFNTMSTFSUJ3W4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "host": "chosun.com",
-     "at": "2026-12-20T00:01:00.000Z"
-    },
-    {
-     "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
-     "link": "https://www.yna.co.kr/view/AKR20261219057400008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-19T21:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 16,
-    "spike": 1.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -0.06,
-     "unit": "%",
-     "z": 0,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "코스피 −0.06%"
-    ]
-   }
-  },
-  {
-   "id": "imz8ft",
-   "title": "[서학개미 레이더] 앤트로픽 주가 일주일 27%↑…시총 2조 달러 뚫었다",
-   "firstSeen": "2026-12-19T00:36:00.000Z",
-   "lastSeen": "2026-12-19T07:40:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "앤트로픽 주가 13% 급등… 상장 한 달 만에 시총 2조 달러 돌파",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458835",
-     "host": "newscj.com",
+     "title": "뉴욕증시 급반등·달러 8주 연속 상승…금·은·곡물시장 희비",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98216",
+     "host": "thefairnews.co.kr",
      "at": "2026-12-19T07:40:00.000Z"
     },
     {
-     "title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파…나스닥100 입성 앞두고...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853196",
-     "host": "jemin.com",
-     "at": "2026-12-19T03:38:00.000Z"
-    },
-    {
-     "title": "[서학개미 레이더] 앤트로픽 주가 일주일 27%↑…시총 2조 달러 뚫었다",
-     "link": "http://coinreaders.com/279910",
-     "host": "coinreaders.com",
-     "at": "2026-12-19T00:36:00.000Z"
+     "title": "뉴욕증시 사흘 연속 상승…앤트로픽 12.78% 급등",
+     "link": "http://www.kjdaily.com/article.php?aid=1797651185695819276",
+     "host": "kjdaily.com",
+     "at": "2026-12-19T03:34:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 15,
+    "score": 23,
     "spike": 0.5,
     "news": false,
     "reaction": {
@@ -384,42 +290,105 @@
    }
   },
   {
-   "id": "1m9tr2v",
-   "title": "뉴욕증시 3대 지수 사흘 연속 올라…나스닥 1.92%↑",
-   "firstSeen": "2026-12-18T21:12:00.000Z",
-   "lastSeen": "2026-12-19T07:40:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "1cymf7m",
+   "title": "코스피 반등 발목잡는 추가 긴축 우려…PCE 물가에 촉각",
+   "firstSeen": "2026-12-19T21:00:00.000Z",
+   "lastSeen": "2026-12-20T00:40:00.000Z",
+   "count": 5,
+   "sources": 5,
    "topics": [
-    "fx",
+    "war",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "뉴욕증시 급반등·달러 8주 연속 상승…금·은·곡물시장 희비",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98216",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-19T07:40:00.000Z"
+     "title": "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
+     "link": "https://economist.co.kr/article/view/ecn202612200003",
+     "host": "economist.co.kr",
+     "at": "2026-12-20T00:40:00.000Z"
     },
     {
-     "title": "뉴욕증시 사흘 연속 상승…앤트로픽 12.78% 급등",
-     "link": "http://www.kjdaily.com/article.php?aid=1797651185695819276",
+     "title": "[이번주 증시 전망]산타랠리 기대…美 PCE 주목",
+     "link": "http://www.kjdaily.com/article.php?aid=1797723361695837276",
      "host": "kjdaily.com",
-     "at": "2026-12-19T03:34:00.000Z"
+     "at": "2026-12-19T23:42:00.000Z"
     },
     {
-     "title": "뉴욕증시 3대 지수 사흘 연속 올라…나스닥 1.92%↑",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987522",
-     "host": "mbnmoney.mbn.co.kr",
-     "at": "2026-12-19T01:36:00.000Z"
+     "title": "산타 랠리 기대 속 PCE 물가지표 주목…추가 긴축 경계도 여전",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889870",
+     "host": "gokorea.kr",
+     "at": "2026-12-19T23:32:00.000Z"
+    },
+    {
+     "title": "[증시전망대] ‘산타랠리’ 분수령 맞은 코스피…23일 美 PCE ‘촉각’",
+     "link": "https://www.dt.co.kr/article/12101444?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-19T22:07:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 15,
-    "spike": 0.5,
+    "score": 17,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.61,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-19"
+    },
+    "why": [
+     "달러 환율 +0.61%"
+    ]
+   }
+  },
+  {
+   "id": "1gamwav",
+   "title": "‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바란다”",
+   "firstSeen": "2026-12-18T05:55:00.000Z",
+   "lastSeen": "2026-12-20T00:30:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[김대호 진단] 한국은행 지방 이전? ... 중앙은행 독립과 해외 사례",
+     "link": "https://www.g-enews.com/view.php?ud=202612181515272769906806b77b_1",
+     "host": "g-enews.com",
+     "at": "2026-12-20T00:30:00.000Z"
+    },
+    {
+     "title": "[글로컬] 한은의 지방 이전 반발, 특권의식 표출 아닌지",
+     "link": "https://www.yna.co.kr/view/AKR20261219058600546?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-19T23:08:00.000Z"
+    },
+    {
+     "title": "李대통령 \"한은도 예외 없다\"…지방 이전 반발에 \"국가 정책 협조를\"",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398150",
+     "host": "sisajournal.com",
+     "at": "2026-12-19T02:31:00.000Z"
+    },
+    {
+     "title": "‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바란다”",
+     "link": "https://www.segye.com/newsView/20261219503221?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-19T00:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 14,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
@@ -491,48 +460,36 @@
    }
   },
   {
-   "id": "1cymf7m",
-   "title": "코스피 반등 발목잡는 추가 긴축 우려…PCE 물가에 촉각",
-   "firstSeen": "2026-12-19T21:00:00.000Z",
-   "lastSeen": "2026-12-19T23:42:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "id": "imz8ft",
+   "title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파…나스닥100 입성 앞두고...",
+   "firstSeen": "2026-12-19T00:36:00.000Z",
+   "lastSeen": "2026-12-19T07:40:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
-    "war",
+    "fx",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[이번주 증시 전망]산타랠리 기대…美 PCE 주목",
-     "link": "http://www.kjdaily.com/article.php?aid=1797723361695837276",
-     "host": "kjdaily.com",
-     "at": "2026-12-19T23:42:00.000Z"
+     "title": "앤트로픽 주가 13% 급등… 상장 한 달 만에 시총 2조 달러 돌파",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458835",
+     "host": "newscj.com",
+     "at": "2026-12-19T07:40:00.000Z"
     },
     {
-     "title": "산타 랠리 기대 속 PCE 물가지표 주목…추가 긴축 경계도 여전",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889870",
-     "host": "gokorea.kr",
-     "at": "2026-12-19T23:32:00.000Z"
-    },
-    {
-     "title": "[증시전망대] ‘산타랠리’ 분수령 맞은 코스피…23일 美 PCE ‘촉각’",
-     "link": "https://www.dt.co.kr/article/12101444?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-12-19T22:07:00.000Z"
-    },
-    {
-     "title": "코스피 반등 발목잡는 추가 긴축 우려…PCE 물가에 촉각",
-     "link": "https://www.news1.kr/finance/market-exr/6392098",
-     "host": "news1.kr",
-     "at": "2026-12-19T21:00:00.000Z"
+     "title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파…나스닥100 입성 앞두고...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853196",
+     "host": "jemin.com",
+     "at": "2026-12-19T03:38:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 14,
-    "spike": 0,
+    "score": 12,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
@@ -548,29 +505,35 @@
    }
   },
   {
-   "id": "thr0h9",
-   "title": "자사주 매입 빗장 풀었지만 초과 취득 3.4%…기업들 소극적인 이유는",
-   "firstSeen": "2026-12-20T00:01:00.000Z",
+   "id": "1dpdpzi",
+   "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
+   "firstSeen": "2026-12-19T21:40:00.000Z",
    "lastSeen": "2026-12-20T00:01:00.000Z",
-   "count": 1,
-   "sources": 1,
+   "count": 2,
+   "sources": 2,
    "topics": [
     "policy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "자사주 매입 빗장 풀었지만 초과 취득 3.4%…기업들 소극적인 이유는",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582221&class=53&grp=",
-     "host": "joseilbo.com",
+     "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳만 활용",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/20/IYW44OEFYVATFNTMSTFSUJ3W4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
      "at": "2026-12-20T00:01:00.000Z"
+    },
+    {
+     "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
+     "link": "https://www.yna.co.kr/view/AKR20261219057400008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-19T21:40:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 13,
-    "spike": 1.2,
+    "score": 12,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -582,57 +545,6 @@
     },
     "why": [
      "코스피 −0.06%"
-    ]
-   }
-  },
-  {
-   "id": "1gamwav",
-   "title": "‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바란다”",
-   "firstSeen": "2026-12-18T05:55:00.000Z",
-   "lastSeen": "2026-12-19T23:08:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[글로컬] 한은의 지방 이전 반발, 특권의식 표출 아닌지",
-     "link": "https://www.yna.co.kr/view/AKR20261219058600546?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-19T23:08:00.000Z"
-    },
-    {
-     "title": "李대통령 \"한은도 예외 없다\"…지방 이전 반발에 \"국가 정책 협조를\"",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398150",
-     "host": "sisajournal.com",
-     "at": "2026-12-19T02:31:00.000Z"
-    },
-    {
-     "title": "‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바란다”",
-     "link": "https://www.segye.com/newsView/20261219503221?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-12-19T00:56:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 11,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.61,
-     "unit": "%",
-     "z": 1.1,
-     "date": "2026-12-19"
-    },
-    "why": [
-     "달러 환율 +0.61%"
     ]
    }
   },
@@ -717,6 +629,89 @@
     "label": "참고",
     "score": 11,
     "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.61,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-19"
+    },
+    "why": [
+     "달러 환율 +0.61%"
+    ]
+   }
+  },
+  {
+   "id": "1f2ch83",
+   "title": "앤트로픽, 중국과 AI 격차 넓힌다…사전학습 연구 전면 차단",
+   "firstSeen": "2026-12-20T00:26:00.000Z",
+   "lastSeen": "2026-12-20T00:38:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "앤트로픽, 중국 복제 차단 위해 LLM 연구 전면 비공개",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125971",
+     "host": "news.bbsi.co.kr",
+     "at": "2026-12-20T00:38:00.000Z"
+    },
+    {
+     "title": "앤트로픽, 중국과 AI 격차 넓힌다…사전학습 연구 전면 차단",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237289",
+     "host": "mbn.mk.co.kr",
+     "at": "2026-12-20T00:26:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 11,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.61,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-19"
+    },
+    "why": [
+     "달러 환율 +0.61%"
+    ]
+   }
+  },
+  {
+   "id": "1srr8ir",
+   "title": "美·中 AI 격차 불과 6개월…다급해진 앤트로픽, 클로드에 빗장",
+   "firstSeen": "2026-12-19T20:42:00.000Z",
+   "lastSeen": "2026-12-20T00:42:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美·中 AI 격차 불과 6개월…다급해진 앤트로픽, 클로드에 빗장",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60904",
+     "host": "weekly.chosun.com",
+     "at": "2026-12-20T00:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 11,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
