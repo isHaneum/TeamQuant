@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-20T22:29:34.978Z",
+ "updatedAt": "2026-12-20T22:47:26.699Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,8 +62,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-20",
-   "last": 1344.3599853515625,
-   "change": 0.42,
+   "last": 1344.27001953125,
+   "change": 0.41,
    "z": 0.7,
    "sd": 0.5809587723341807,
    "source": "Yahoo"
@@ -119,35 +119,35 @@
   }
  ],
  "spikes": {
-  "war": 0.2,
-  "politics": 0.2,
-  "rates": 0.1,
-  "trade": 0.9,
+  "war": 0.5,
+  "politics": 0.6,
+  "rates": 0.4,
+  "trade": 1.2,
   "fx": -0.5,
-  "energy": -0.6,
-  "market": -0.3,
+  "energy": -0.2,
+  "market": 0.4,
   "credit": 0.1,
   "disaster": 0.4,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 1.8,
-   "saturated": 0,
-   "queries": 3
-  },
-  "politics": {
-   "rate": 1.2,
-   "saturated": 0,
-   "queries": 3
-  },
-  "rates": {
    "rate": 2.1,
    "saturated": 0,
    "queries": 3
   },
+  "politics": {
+   "rate": 1.7,
+   "saturated": 0,
+   "queries": 3
+  },
+  "rates": {
+   "rate": 2.6,
+   "saturated": 0,
+   "queries": 3
+  },
   "trade": {
-   "rate": 4.2,
+   "rate": 4.5,
    "saturated": 1,
    "queries": 2
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1.3,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 1.7,
+   "rate": 2.9,
    "saturated": 0,
    "queries": 3
   },
@@ -214,8 +214,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 36,
-    "spike": 0.4,
+    "score": 37,
+    "spike": 0.5,
     "news": true,
     "reaction": {
      "symbol": "^VIX",
@@ -279,6 +279,63 @@
    }
   },
   {
+   "id": "170hzlk",
+   "title": "美상원서 中 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과",
+   "firstSeen": "2026-12-20T19:10:00.000Z",
+   "lastSeen": "2026-12-20T22:45:00.000Z",
+   "count": 14,
+   "sources": 13,
+   "topics": [
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "역대 최강 대중 반도체 통제법 美 상원 통과…국내 업계 '촉각'",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095509",
+     "host": "jnilbo.com",
+     "at": "2026-12-20T22:45:00.000Z"
+    },
+    {
+     "title": "美 상원, AI 칩 수출통제 패키지 만장일치 통과…엔비디아 조사 후속 조...",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450521",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-20T22:42:00.000Z"
+    },
+    {
+     "title": "美 상원, 첨단 AI칩 수출통제 강화 법안 통과",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148629",
+     "host": "opinionnews.co.kr",
+     "at": "2026-12-20T22:42:00.000Z"
+    },
+    {
+     "title": "美 상원, 대중 AI칩·장비 수출통제 패키지 만장일치 통과…하원 표결로",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853780",
+     "host": "jemin.com",
+     "at": "2026-12-20T22:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 30,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
    "id": "wb8e3p",
    "title": "다우데이타 등 4종목 21일 공매도 금지",
    "firstSeen": "2026-12-20T15:08:00.000Z",
@@ -316,62 +373,6 @@
     "why": [
      "큰 사건 단어 '공매도 금지'",
      "코스피 −0.06%"
-    ]
-   }
-  },
-  {
-   "id": "170hzlk",
-   "title": "美상원서 中 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과",
-   "firstSeen": "2026-12-20T19:10:00.000Z",
-   "lastSeen": "2026-12-20T22:27:00.000Z",
-   "count": 11,
-   "sources": 10,
-   "topics": [
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美 상원, NDAA 부결 속 '반도체 수출통제 패키지' 만장일치 단독 통과",
-     "link": "https://www.etnews.com/20261221000003",
-     "host": "etnews.com",
-     "at": "2026-12-20T22:27:00.000Z"
-    },
-    {
-     "title": "美 상원, 대중 반도체 수출통제 강화법 만장일치 통과",
-     "link": "https://www.hankookilbo.com/news/article/A2026122107030002847?did=NA",
-     "host": "hankookilbo.com",
-     "at": "2026-12-20T22:08:00.000Z"
-    },
-    {
-     "title": "美 상원, ‘中 첨단 칩 수출통제법’ 만장일치 통과⋯하원도 21일 처리 ...",
-     "link": "https://www.etoday.co.kr/news/view/2663138",
-     "host": "etoday.co.kr",
-     "at": "2026-12-20T22:02:00.000Z"
-    },
-    {
-     "title": "미 상원, 대중 반도체 수출통제법 통과…AI칩·제조장비 봉쇄 강화",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853804",
-     "host": "jemin.com",
-     "at": "2026-12-20T21:44:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 27,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.46,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "S&P500 +1.46%"
     ]
    }
   },
@@ -417,8 +418,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 19,
-    "spike": 0.9,
+    "score": 22,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -430,6 +431,64 @@
     },
     "why": [
      "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "zlf2wz",
+   "title": "미국 증시 날았는데 코스피는 ‘찔끔’…이번 주 산타랠리 올까",
+   "firstSeen": "2026-12-20T00:02:00.000Z",
+   "lastSeen": "2026-12-20T21:16:00.000Z",
+   "count": 6,
+   "sources": 5,
+   "topics": [
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "연말 '산타랠리' 올까‥열쇠는 '외국인 수급'",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001956_37012.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-20T21:16:00.000Z"
+    },
+    {
+     "title": "[미리보는 증시재료] 산타랠리 불씨 살릴까…韓 수출·美 물가 관건",
+     "link": "https://www.newspim.com/news/view/20261218001009",
+     "host": "newspim.com",
+     "at": "2026-12-20T21:00:00.000Z"
+    },
+    {
+     "title": "코스피 반등 불씨 살릴까…수출·美 물가·외국인 수급 '변수'",
+     "link": "https://www.news2day.co.kr/article/20261220500076",
+     "host": "news2day.co.kr",
+     "at": "2026-12-20T19:22:00.000Z"
+    },
+    {
+     "title": "연말 '산타랠리' 올까‥열쇠는 '외국인 수급'",
+     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001913_37004.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-20T11:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 21,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -14.67,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "공포지수(VIX) −14.67%"
     ]
    }
   },
@@ -473,8 +532,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 0.2,
+    "score": 21,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -486,6 +545,175 @@
     },
     "why": [
      "공포지수(VIX) −14.67%"
+    ]
+   }
+  },
+  {
+   "id": "2kjgwq",
+   "title": "[사설]한국은행도 지방 이전 예외 없다",
+   "firstSeen": "2026-12-20T00:30:00.000Z",
+   "lastSeen": "2026-12-20T22:30:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한국은행 지방 이전 갈등 격화...1400명 반대 집회, 이재명 대통령 \"협조...",
+     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=77570",
+     "host": "newswhoplus.com",
+     "at": "2026-12-20T22:30:00.000Z"
+    },
+    {
+     "title": "한은 지방 이전 놓고 찬반 논리 팽팽…핵심은 ‘효율성·독립성’ 여부",
+     "link": "https://www.khan.co.kr/article/202612210600061",
+     "host": "khan.co.kr",
+     "at": "2026-12-20T21:00:00.000Z"
+    },
+    {
+     "title": "[출근길 브리핑-12월 21일] 한은 지방 이전 갈등·2027 경제정책방향·반...",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907444",
+     "host": "newsworks.co.kr",
+     "at": "2026-12-20T21:00:00.000Z"
+    },
+    {
+     "title": "[씨줄날줄] 한은 독립성과 지방 이전",
+     "link": "https://www.seoul.co.kr/news/editOpinion/weft-column/2026/12/21/20261221027005?wlog_tag3=naver",
+     "host": "seoul.co.kr",
+     "at": "2026-12-20T20:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 0.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "1x0md76",
+   "title": "[주간증시전망] 숨 고른 국내 증시, 이번주 연말 ‘산타랠리’ 시험대",
+   "firstSeen": "2026-12-19T21:01:00.000Z",
+   "lastSeen": "2026-12-20T22:33:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "AI 우려 완화…뉴욕증시, 연말까지 단기 반등 기대감 [마켓 브리핑]",
+     "link": "https://biz.sbs.co.kr/article_hub/20000353967?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-20T22:33:00.000Z"
+    },
+    {
+     "title": "엔비디아·테슬라 반등에 살아난 뉴욕증시…산타랠리 기대감",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98270",
+     "host": "thefairnews.co.kr",
+     "at": "2026-12-20T15:00:00.000Z"
+    },
+    {
+     "title": "[주간증시전망]연말 반등 모색 코스피…'산타랠리' 기대감",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=932782",
+     "host": "namdonews.com",
+     "at": "2026-12-20T08:14:00.000Z"
+    },
+    {
+     "title": "[주간 증시 전망대] 코스피 연말 반등 시험대… 반도체 수출·美 PCE 촉각",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733727",
+     "host": "the-biz.co.kr",
+     "at": "2026-12-20T08:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "ikh3tr",
+   "title": "미 국방수권법 65년 만에 연내 처리 무산...트럼프, 부정선거론 만지작",
+   "firstSeen": "2026-12-20T20:55:00.000Z",
+   "lastSeen": "2026-12-20T22:40:00.000Z",
+   "count": 5,
+   "sources": 4,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미 상원 국방수권법 필리버스터 종결 4표 부족…65년 초당적 처리 관행...",
+     "link": "https://www.wikitree.co.kr/articles/1184901",
+     "host": "wikitree.co.kr",
+     "at": "2026-12-20T22:40:00.000Z"
+    },
+    {
+     "title": "美 국방수권법 연내 처리 무산…주한미군 감축 견제 공백",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261221073834ZBy",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-20T22:39:00.000Z"
+    },
+    {
+     "title": "미 국방수권법 65년 만에 연내 처리 무산...트럼프, 부정선거론 만지작",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612210702079085",
+     "host": "ytn.co.kr",
+     "at": "2026-12-20T22:02:00.000Z"
+    },
+    {
+     "title": "미 국방수권법, 65년 만에 연내처리 사실상 무산…주한미군감축 견제 ‘...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743679&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-20T21:13:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 0.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
     ]
    }
   },
@@ -546,166 +774,6 @@
    }
   },
   {
-   "id": "1e04k5w",
-   "title": "코스피 반등 불씨 살릴까…수출·美 물가·외국인 수급 '변수'",
-   "firstSeen": "2026-12-20T03:16:00.000Z",
-   "lastSeen": "2026-12-20T21:00:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "trade",
-    "market",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[미리보는 증시재료] 산타랠리 불씨 살릴까…韓 수출·美 물가 관건",
-     "link": "https://www.newspim.com/news/view/20261218001009",
-     "host": "newspim.com",
-     "at": "2026-12-20T21:00:00.000Z"
-    },
-    {
-     "title": "코스피 반등 불씨 살릴까…수출·美 물가·외국인 수급 '변수'",
-     "link": "https://www.news2day.co.kr/article/20261220500076",
-     "host": "news2day.co.kr",
-     "at": "2026-12-20T19:22:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 15,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "2kjgwq",
-   "title": "[사설]한국은행도 지방 이전 예외 없다",
-   "firstSeen": "2026-12-20T00:30:00.000Z",
-   "lastSeen": "2026-12-20T21:00:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[출근길 브리핑-12월 21일] 한은 지방 이전 갈등·2027 경제정책방향·반...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907444",
-     "host": "newsworks.co.kr",
-     "at": "2026-12-20T21:00:00.000Z"
-    },
-    {
-     "title": "한은 지방 이전 놓고 찬반 논리 팽팽…핵심은 ‘효율성·독립성’ 여부",
-     "link": "https://www.khan.co.kr/article/202612210600061",
-     "host": "khan.co.kr",
-     "at": "2026-12-20T21:00:00.000Z"
-    },
-    {
-     "title": "[씨줄날줄] 한은 독립성과 지방 이전",
-     "link": "https://www.seoul.co.kr/news/editOpinion/weft-column/2026/12/21/20261221027005?wlog_tag3=naver",
-     "host": "seoul.co.kr",
-     "at": "2026-12-20T20:12:00.000Z"
-    },
-    {
-     "title": "[사설]한국은행도 지방 이전 예외 없다",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095387",
-     "host": "jnilbo.com",
-     "at": "2026-12-20T06:27:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 13,
-    "spike": 0.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.46,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "S&P500 +1.46%"
-    ]
-   }
-  },
-  {
-   "id": "zlf2wz",
-   "title": "미국 증시 날았는데 코스피는 ‘찔끔’…이번 주 산타랠리 올까",
-   "firstSeen": "2026-12-20T00:02:00.000Z",
-   "lastSeen": "2026-12-20T21:16:00.000Z",
-   "count": 4,
-   "sources": 3,
-   "topics": [
-    "rates",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "연말 '산타랠리' 올까‥열쇠는 '외국인 수급'",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001956_37012.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-20T21:16:00.000Z"
-    },
-    {
-     "title": "연말 '산타랠리' 올까‥열쇠는 '외국인 수급'",
-     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001913_37004.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-20T11:10:00.000Z"
-    },
-    {
-     "title": "코스피 ‘산타랠리’ 올까… 수출 실적에 주목 [주간 증시 전망]",
-     "link": "https://www.fnnews.com/news/202612201825345775",
-     "host": "fnnews.com",
-     "at": "2026-12-20T09:26:00.000Z"
-    },
-    {
-     "title": "미국 증시 날았는데 코스피는 ‘찔끔’…이번 주 산타랠리 올까",
-     "link": "https://magazine.hankyung.com/business/article/202612201089b",
-     "host": "magazine.hankyung.com",
-     "at": "2026-12-20T06:27:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 12,
-    "spike": 0.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
    "id": "r141as",
    "title": "후티 \"사우디 항구서 당장 떠나라\"…홍해 항만 타격 예고",
    "firstSeen": "2026-12-19T23:26:00.000Z",
@@ -740,8 +808,109 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 12,
-    "spike": 0.2,
+    "score": 15,
+    "spike": 0.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -14.67,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "공포지수(VIX) −14.67%"
+    ]
+   }
+  },
+  {
+   "id": "1vs0vji",
+   "title": "美 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디...",
+   "firstSeen": "2026-12-20T00:40:00.000Z",
+   "lastSeen": "2026-12-20T15:20:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "AI 투자 확대의 역설…금리 인상 부담 커져",
+     "link": "http://www.kjdaily.com/article.php?aid=1797779715695838276",
+     "host": "kjdaily.com",
+     "at": "2026-12-20T15:20:00.000Z"
+    },
+    {
+     "title": "ECB 금리 인상에 글로벌 돈줄 조인다…국내 증시 수혜주는?",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516001",
+     "host": "pinpointnews.co.kr",
+     "at": "2026-12-20T15:00:00.000Z"
+    },
+    {
+     "title": "美 10년물 국채금리 5% 육박…ECB 금리 인상에 유럽 국채금리도 급등[디...",
+     "link": "https://biz.heraldcorp.com/article/10974196?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-20T02:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 14,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -14.67,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "공포지수(VIX) −14.67%"
+    ]
+   }
+  },
+  {
+   "id": "14qudw3",
+   "title": "[재계핫이슈] 마이크론 주가 급락의 3가지 비밀…삼전닉스와 코스피도 ...",
+   "firstSeen": "2026-12-19T00:16:00.000Z",
+   "lastSeen": "2026-12-20T22:46:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[구리 시황] 마이크론 급락에 AI 수요 우려 재부상…JP모건·골드만삭스...",
+     "link": "https://kidd.co.kr/news/248554",
+     "host": "kidd.co.kr",
+     "at": "2026-12-20T22:46:00.000Z"
+    },
+    {
+     "title": "[굿모닝 오늘의 증시] 뉴욕증시 훈풍 속 반도체 혼조…마이크론 급락·...",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988156",
+     "host": "mbnmoney.mbn.co.kr",
+     "at": "2026-12-20T22:32:00.000Z"
+    },
+    {
+     "title": "[재계핫이슈] 마이크론 주가 급락의 3가지 비밀…삼전닉스와 코스피도 ...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134811",
+     "host": "pennmike.com",
+     "at": "2026-12-20T04:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 14,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -780,125 +949,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 12,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "1ea802v",
-   "title": "[김대호 진단] 미-중 무역전쟁 휴전시한 종료...퍼펙트스톰 오나?",
-   "firstSeen": "2026-12-20T15:00:00.000Z",
-   "lastSeen": "2026-12-20T15:00:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[김대호 진단] 미-중 무역전쟁 휴전시한 종료...퍼펙트스톰 오나?",
-     "link": "https://www.g-enews.com/view.php?ud=20261219151754602906806b77b_1",
-     "host": "g-enews.com",
-     "at": "2026-12-20T15:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 12,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "sfjqh8",
-   "title": "삼전·SK하닉 PER 2배까지 추락…코스피 바닥론 힘 받을까",
-   "firstSeen": "2026-12-20T21:02:00.000Z",
-   "lastSeen": "2026-12-20T21:02:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "삼전·SK하닉 PER 2배까지 추락…코스피 바닥론 힘 받을까",
-     "link": "https://www.etoday.co.kr/news/view/2663071",
-     "host": "etoday.co.kr",
-     "at": "2026-12-20T21:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 12,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "ao8bj7",
-   "title": "[핫이슈] '몰랐다'는 젠슨 황의 직속 보고자 60명…잡스 애플은 15명이었...",
-   "firstSeen": "2026-12-20T21:50:00.000Z",
-   "lastSeen": "2026-12-20T21:50:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[핫이슈] '몰랐다'는 젠슨 황의 직속 보고자 60명…잡스 애플은 15명이었...",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95478",
-     "host": "the-today.com",
-     "at": "2026-12-20T21:50:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 12,
-    "spike": 0.9,
+    "score": 14,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
