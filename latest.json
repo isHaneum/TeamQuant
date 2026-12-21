@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-21T04:15:52.684Z",
+ "updatedAt": "2026-12-21T04:30:49.972Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,8 +10,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-21",
-   "last": 5239.39990234375,
-   "change": 1.73,
+   "last": 5241.5498046875,
+   "change": 1.77,
    "z": 0.5,
    "sd": 3.251246232685315,
    "source": "Yahoo",
@@ -23,8 +23,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-21",
-   "last": 758.5999755859375,
-   "change": 1.56,
+   "last": 758.4500122070312,
+   "change": 1.54,
    "z": 0.5,
    "sd": 3.2629012026615496,
    "source": "Yahoo",
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-21",
-   "last": 1335.1800537109375,
-   "change": -0.27,
-   "z": -0.5,
+   "last": 1333.97998046875,
+   "change": -0.36,
+   "z": -0.6,
    "sd": 0.5809587723341807,
    "source": "Yahoo"
   },
@@ -74,8 +74,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-20",
-   "last": 81.22000122070312,
-   "change": -0.04,
+   "last": 81.31999969482422,
+   "change": 0.09,
    "z": 0,
    "sd": 2.7689096681038086,
    "source": "Yahoo"
@@ -86,8 +86,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-20",
-   "last": 3673,
-   "change": -0.13,
+   "last": 3670.89990234375,
+   "change": -0.19,
    "z": -0.1,
    "sd": 1.6839124526539977,
    "source": "Yahoo"
@@ -119,30 +119,30 @@
   }
  ],
  "spikes": {
-  "war": 0.2,
-  "politics": 0.2,
-  "rates": -0.1,
+  "war": 0,
+  "politics": 0,
+  "rates": 0,
   "trade": 1.2,
   "fx": 1.3,
-  "energy": -0.2,
-  "market": 1,
+  "energy": -0.3,
+  "market": 0.7,
   "credit": -0.2,
   "disaster": 0,
   "policy": 0.8
  },
  "rates": {
   "war": {
-   "rate": 1.6,
+   "rate": 1.4,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 1,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 1.9,
+   "rate": 2,
    "saturated": 0,
    "queries": 3
   },
@@ -157,13 +157,13 @@
    "queries": 1
   },
   "energy": {
-   "rate": 2.3,
+   "rate": 2,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 3.8,
-   "saturated": 1,
+   "rate": 3.4,
+   "saturated": 0,
    "queries": 3
   },
   "credit": {
@@ -231,11 +231,67 @@
    }
   },
   {
+   "id": "tndcqa",
+   "title": "코스피, 美 기술주 강세에 장초반 1%대 상승...5200선 회복",
+   "firstSeen": "2026-12-21T00:24:00.000Z",
+   "lastSeen": "2026-12-21T03:36:00.000Z",
+   "count": 14,
+   "sources": 13,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피, 미 증시 강세에 상승…5,200선 재탈환",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261221123515M7t",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-21T03:36:00.000Z"
+    },
+    {
+     "title": "기관 매수세에…코스피 지수 1.14% 상승, 5200선 등락",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/21/FM6UAGB3LRGWTGDUWSTZK2T2DE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-21T03:02:00.000Z"
+    },
+    {
+     "title": "개인·기관 '사자' 코스피 장중 5200 넘어…코스닥 초반 2% 급등",
+     "link": "https://biz.sbs.co.kr/article_hub/20000354050?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-21T02:38:00.000Z"
+    },
+    {
+     "title": "코스피, 장중 1% 안팎 강세…외국인 매도 지속에 상승 제약",
+     "link": "https://www.yna.co.kr/view/AKR20261221069800008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-21T02:26:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 0.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -14.67,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "공포지수(VIX) −14.67%"
+    ]
+   }
+  },
+  {
    "id": "ikh3tr",
-   "title": "미 국방수권법, 65년 만에 연내처리 사실상 무산…주한미군감축 견제 ‘...",
+   "title": "미 국방수권법 65년 만에 연내 처리 무산...트럼프, 부정선거론 만지작",
    "firstSeen": "2026-12-20T20:55:00.000Z",
    "lastSeen": "2026-12-21T03:20:00.000Z",
-   "count": 9,
+   "count": 8,
    "sources": 4,
    "topics": [
     "politics",
@@ -271,64 +327,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 23,
+    "score": 22,
     "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.46,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "S&P500 +1.46%"
-    ]
-   }
-  },
-  {
-   "id": "tndcqa",
-   "title": "코스피, 美 기술주 강세에 장초반 1%대 상승...5200선 회복",
-   "firstSeen": "2026-12-21T00:24:00.000Z",
-   "lastSeen": "2026-12-21T03:36:00.000Z",
-   "count": 12,
-   "sources": 11,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 미 증시 강세에 상승…5,200선 재탈환",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261221123515M7t",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-21T03:36:00.000Z"
-    },
-    {
-     "title": "기관 매수세에…코스피 지수 1.14% 상승, 5200선 등락",
-     "link": "https://biz.chosun.com/stock/stock_general/2026/12/21/FM6UAGB3LRGWTGDUWSTZK2T2DE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-21T03:02:00.000Z"
-    },
-    {
-     "title": "코스피, 장중 1% 안팎 강세…외국인 매도 지속에 상승 제약",
-     "link": "https://www.yna.co.kr/view/AKR20261221069800008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-21T02:26:00.000Z"
-    },
-    {
-     "title": "코스피 미국 증시 훈풍에 장중 5180선 소폭 상승, 코스닥도 1%대 올라",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454934",
-     "host": "businesspost.co.kr",
-     "at": "2026-12-21T01:58:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 20,
-    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -446,158 +446,6 @@
    }
   },
   {
-   "id": "1n97rkh",
-   "title": "美상원, 中 반도체 수출통제법 만장일치 가결",
-   "firstSeen": "2026-12-21T01:32:00.000Z",
-   "lastSeen": "2026-12-21T04:02:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미국 상원, 대중국 반도체 통제 강화",
-     "link": "https://www.naeil.com/news/read/613096?ref=naver",
-     "host": "naeil.com",
-     "at": "2026-12-21T04:02:00.000Z"
-    },
-    {
-     "title": "美 상원, 대중국 AI 반도체 수출통제 강화법 만장일치 가결…반도체 위...",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43335",
-     "host": "aitimes.kr",
-     "at": "2026-12-21T02:46:00.000Z"
-    },
-    {
-     "title": "美상원, 中 반도체 수출통제법 만장일치 가결",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003818",
-     "host": "it.chosun.com",
-     "at": "2026-12-21T01:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 19,
-    "spike": 1.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 1.46,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "S&P500 +1.46%"
-    ]
-   }
-  },
-  {
-   "id": "l4p8bu",
-   "title": "[KDF 시황] 코스피, 장 초반 5200선 안팎서 오름폭 축소… 외국인 12거래...",
-   "firstSeen": "2026-12-21T01:58:00.000Z",
-   "lastSeen": "2026-12-21T03:14:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피 1% 안팎 상승세...변동성 속 산타랠리 기대감",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612211214343381",
-     "host": "ytn.co.kr",
-     "at": "2026-12-21T03:14:00.000Z"
-    },
-    {
-     "title": "코스피 5200선 안팎 등락…외국인 매도에도 현대차 10% 급등",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095697",
-     "host": "jnilbo.com",
-     "at": "2026-12-21T02:31:00.000Z"
-    },
-    {
-     "title": "[KDF 시황] 코스피, 장 초반 5200선 안팎서 오름폭 축소… 외국인 12거래...",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192555",
-     "host": "kdfnews.com",
-     "at": "2026-12-21T01:58:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 19,
-    "spike": 1,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "m8eoml",
-   "title": "후티, 홍해 연안 사우디 항구 전체 “공격 목표” 경고…노동자·주민에...",
-   "firstSeen": "2026-12-20T04:40:00.000Z",
-   "lastSeen": "2026-12-21T01:38:00.000Z",
-   "count": 3,
-   "sources": 2,
-   "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "사우디 연합군 “후티 드론이 제다 LPG 업체 공격”…후티는 송유관 펌...",
-     "link": "https://www.wikitree.co.kr/articles/1184976",
-     "host": "wikitree.co.kr",
-     "at": "2026-12-21T01:38:00.000Z"
-    },
-    {
-     "title": "후티 드론 제다 타격에 리야드행 요격까지…홍해·사우디 긴장 확대",
-     "link": "https://www.radiokorea.com/news/article.php?uid=513192",
-     "host": "radiokorea.com",
-     "at": "2026-12-20T12:10:00.000Z"
-    },
-    {
-     "title": "후티, 홍해 연안 사우디 항구 전체 “공격 목표” 경고…노동자·주민에...",
-     "link": "https://www.wikitree.co.kr/articles/1184795",
-     "host": "wikitree.co.kr",
-     "at": "2026-12-20T04:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 17,
-    "spike": 1,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
    "id": "1op6sti",
    "title": "[국제금융리포트] 美 물가 둔화에도 금리인상 전망…달러 강세·금융시...",
    "firstSeen": "2026-12-20T23:32:00.000Z",
@@ -649,125 +497,41 @@
    }
   },
   {
-   "id": "f5zzxs",
-   "title": "조희대부터 지지율까지…귀국한 이 대통령 '내치 시험대'",
-   "firstSeen": "2026-12-20T21:02:00.000Z",
-   "lastSeen": "2026-12-21T02:32:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "bv34wi",
+   "title": "코스피, 외국인 12거래일 연속 매도에도 5,200선 등락...현대차그룹주 급...",
+   "firstSeen": "2026-12-19T22:00:00.000Z",
+   "lastSeen": "2026-12-21T02:45:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
-    "politics",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[무등의 아침] “호남 민심마저 돌아서나…이 대통령 지지율 14%p 급락”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744094&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-21T02:32:00.000Z"
-    },
-    {
-     "title": "조희대부터 지지율까지…귀국한 이 대통령 '내치 시험대'",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324847&inflow=N",
-     "host": "newstomato.com",
-     "at": "2026-12-20T21:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 16,
-    "spike": 1,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "12jxya2",
-   "title": "美증시, 기술주 반등에 사흘 연속 상승-[글로벌 마감 시황]",
-   "firstSeen": "2026-12-20T21:52:00.000Z",
-   "lastSeen": "2026-12-21T04:04:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[이번 주 증시 전망] 기술주 반등에 산타랠리 기대해도 될까…미국 물가...",
-     "link": "https://www.naeil.com/news/read/613142?ref=naver",
-     "host": "naeil.com",
-     "at": "2026-12-21T04:04:00.000Z"
-    },
-    {
-     "title": "美증시, 기술주 반등에 사흘 연속 상승-[글로벌 마감 시황]",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210006&t=NN",
+     "title": "외국인 매도세에 코스피 5,200선 공방…현대차는 10% '껑충'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210096&t=NN",
      "host": "wowtv.co.kr",
-     "at": "2026-12-20T21:52:00.000Z"
+     "at": "2026-12-21T02:45:00.000Z"
+    },
+    {
+     "title": "코스피 5200선 안팎 등락…외국인 매도에도 현대차 10% 급등",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095697",
+     "host": "jnilbo.com",
+     "at": "2026-12-21T02:31:00.000Z"
+    },
+    {
+     "title": "코스피, 외국인 12거래일 연속 매도에도 5,200선 등락...현대차그룹주 급...",
+     "link": "https://www.m-economynews.com/news/article.html?no=74652",
+     "host": "m-economynews.com",
+     "at": "2026-12-21T01:28:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 16,
-    "spike": 1,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "12jofh6",
-   "title": "[굿모닝 오늘의 증시] 뉴욕증시 훈풍 속 반도체 혼조…마이크론 급락·...",
-   "firstSeen": "2026-12-20T04:04:00.000Z",
-   "lastSeen": "2026-12-20T22:46:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[구리 시황] 마이크론 급락에 AI 수요 우려 재부상…JP모건·골드만삭스...",
-     "link": "https://kidd.co.kr/news/248554",
-     "host": "kidd.co.kr",
-     "at": "2026-12-20T22:46:00.000Z"
-    },
-    {
-     "title": "[굿모닝 오늘의 증시] 뉴욕증시 훈풍 속 반도체 혼조…마이크론 급락·...",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988156",
-     "host": "mbnmoney.mbn.co.kr",
-     "at": "2026-12-20T22:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 16,
-    "spike": 1,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -872,37 +636,235 @@
    }
   },
   {
-   "id": "1w9thul",
-   "title": "내년 1분기 전기요금 동결…연료비 조정단가 +5원 유지",
-   "firstSeen": "2026-12-21T00:01:00.000Z",
-   "lastSeen": "2026-12-21T01:24:00.000Z",
+   "id": "1n97rkh",
+   "title": "美상원, 中 반도체 수출통제법 만장일치 가결",
+   "firstSeen": "2026-12-21T01:32:00.000Z",
+   "lastSeen": "2026-12-21T04:20:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
-    "war",
-    "energy",
-    "market"
+    "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "한전, 내년 1분기 전기요금 동결…연료비 조정단가 '＋5원' 유지",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91892",
-     "host": "industrynews.co.kr",
-     "at": "2026-12-21T01:24:00.000Z"
+     "title": "美상원, 반도체 수출통제법 통과…韓 영향도 주목",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261221131948pm4",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-21T04:20:00.000Z"
     },
     {
-     "title": "내년 1분기 전기요금 동결…연료비 조정단가 +5원 유지",
-     "link": "https://biz.chosun.com/industry/company/2026/12/21/IZVG655AXRATDEU7LY6LCQ7RVU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-21T00:01:00.000Z"
+     "title": "美상원, 中 반도체 수출통제법 만장일치 가결",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003818",
+     "host": "it.chosun.com",
+     "at": "2026-12-21T01:32:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 16,
-    "spike": 1,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "1sds3r9",
+   "title": "[2027 전망]⑦ 中 공세 맞선 현대차·기아…신차·보조금으로 반격",
+   "firstSeen": "2026-12-20T22:00:00.000Z",
+   "lastSeen": "2026-12-20T22:00:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[2027 전망]⑦ 中 공세 맞선 현대차·기아…신차·보조금으로 반격",
+     "link": "https://www.ceoscoredaily.com/page/view/2026121615461357021",
+     "host": "ceoscoredaily.com",
+     "at": "2026-12-20T22:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 15,
+    "spike": 1.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -14.67,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "공포지수(VIX) −14.67%"
+    ]
+   }
+  },
+  {
+   "id": "1ujoz5y",
+   "title": "[오늘의 투자전략] 美 증시보다 덜 오른 코스피⋯“연말 회복세 이어갈...",
+   "firstSeen": "2026-12-20T23:08:00.000Z",
+   "lastSeen": "2026-12-20T23:08:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "fx",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[오늘의 투자전략] 美 증시보다 덜 오른 코스피⋯“연말 회복세 이어갈...",
+     "link": "https://www.etoday.co.kr/news/view/2663155",
+     "host": "etoday.co.kr",
+     "at": "2026-12-20T23:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 15,
+    "spike": 1.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -14.67,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "공포지수(VIX) −14.67%"
+    ]
+   }
+  },
+  {
+   "id": "11lx2ud",
+   "title": "[굿모닝! 글로벌 뉴욕증시] AI주 다시 달린다…앤스로픽 사상 최고·나스...",
+   "firstSeen": "2026-12-20T23:10:00.000Z",
+   "lastSeen": "2026-12-20T23:10:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates",
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[굿모닝! 글로벌 뉴욕증시] AI주 다시 달린다…앤스로픽 사상 최고·나스...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307468",
+     "host": "newsquest.co.kr",
+     "at": "2026-12-20T23:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 15,
+    "spike": 1.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -14.67,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "공포지수(VIX) −14.67%"
+    ]
+   }
+  },
+  {
+   "id": "14eunf1",
+   "title": "亞증시, AI 투자 낙관론에 상승…닛케이 1%, 나스닥 선물 0.2% ↑",
+   "firstSeen": "2026-12-21T00:47:00.000Z",
+   "lastSeen": "2026-12-21T00:47:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates",
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "亞증시, AI 투자 낙관론에 상승…닛케이 1%, 나스닥 선물 0.2% ↑",
+     "link": "https://www.news1.kr/world/international-economy/6393283",
+     "host": "news1.kr",
+     "at": "2026-12-21T00:47:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 15,
+    "spike": 1.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -14.67,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "공포지수(VIX) −14.67%"
+    ]
+   }
+  },
+  {
+   "id": "1d4t3q0",
+   "title": "[글로벌 경제 이슈] 블룸버그 \"내년 AI 거품 꺼지면 한국경제 심각한 타...",
+   "firstSeen": "2026-12-21T01:44:00.000Z",
+   "lastSeen": "2026-12-21T01:44:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "fx",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[글로벌 경제 이슈] 블룸버그 \"내년 AI 거품 꺼지면 한국경제 심각한 타...",
+     "link": "https://www.kbiznews.co.kr/news/articleView.html?idxno=200077",
+     "host": "kbiznews.co.kr",
+     "at": "2026-12-21T01:44:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 15,
+    "spike": 1.3,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
