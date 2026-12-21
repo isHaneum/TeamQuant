@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-21T08:18:38.238Z",
+ "updatedAt": "2026-12-21T08:31:42.260Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-21",
-   "last": 1334.530029296875,
+   "last": 1334.47998046875,
    "change": -0.32,
-   "z": -0.5,
+   "z": -0.6,
    "sd": 0.5809587723341807,
    "source": "Yahoo"
   },
@@ -74,8 +74,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-21",
-   "last": 80.56999969482422,
-   "change": -0.84,
+   "last": 80.55999755859375,
+   "change": -0.85,
    "z": -0.3,
    "sd": 2.7689096681038086,
    "source": "Yahoo"
@@ -86,8 +86,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-21",
-   "last": 3661.89990234375,
-   "change": -0.44,
+   "last": 3661.5,
+   "change": -0.45,
    "z": -0.3,
    "sd": 1.6839124526539977,
    "source": "Yahoo"
@@ -97,11 +97,11 @@
    "label": "공포지수(VIX)",
    "unit": "%",
    "available": true,
-   "date": "2026-12-18",
-   "last": 17.389999389648438,
-   "change": -14.67,
-   "z": -1.1,
-   "sd": 13.877515519805847,
+   "date": "2026-12-21",
+   "last": 17.729999542236328,
+   "change": 1.96,
+   "z": 0.1,
+   "sd": 14.006305735044553,
    "source": "Yahoo",
    "checked": true
   },
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": -0.3,
+  "war": -0.1,
   "politics": -0.1,
   "rates": 0,
   "trade": 3.2,
   "fx": 0.5,
   "energy": 0,
   "market": 0.9,
-  "credit": 0.2,
+  "credit": 0.1,
   "disaster": 0,
   "policy": 0.7
  },
  "rates": {
   "war": {
-   "rate": 1.1,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
@@ -142,7 +142,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 1.9,
+   "rate": 2,
    "saturated": 0,
    "queries": 3
   },
@@ -167,7 +167,7 @@
    "queries": 3
   },
   "credit": {
-   "rate": 0.3,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 2
   },
@@ -187,14 +187,20 @@
    "id": "1szkhkl",
    "title": "미국 상원, 대중국 반도체 통제 강화",
    "firstSeen": "2026-12-20T21:56:00.000Z",
-   "lastSeen": "2026-12-21T07:50:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "lastSeen": "2026-12-21T08:29:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
     "trade"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "중국, 미국 상원 수출통제법 통과에 “불법 제재…단호한 조치”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744292&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-21T08:29:00.000Z"
+    },
     {
      "title": "미 상원, 대중 반도체 수출통제법 통과…K반도체 영향은",
      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988761",
@@ -212,6 +218,57 @@
      "link": "https://www.naeil.com/news/read/613096?ref=naver",
      "host": "naeil.com",
      "at": "2026-12-21T04:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 37,
+    "spike": 3.2,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "기사 급증",
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "1n97rkh",
+   "title": "美상원, 中 반도체 수출통제법 만장일치 가결",
+   "firstSeen": "2026-12-21T01:32:00.000Z",
+   "lastSeen": "2026-12-21T08:25:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"단호히 조치할 것\" 中, 美상원 반도체 수출통제법 통과 반발",
+     "link": "https://biz.sbs.co.kr/article_hub/20000354162?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-21T08:25:00.000Z"
+    },
+    {
+     "title": "中, 美상원 반도체 수출통제법 통과에 반발…\"단호히 조치할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221145300083?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-21T08:16:00.000Z"
+    },
+    {
+     "title": "美상원, 中 반도체 수출통제법 만장일치 가결",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003818",
+     "host": "it.chosun.com",
+     "at": "2026-12-21T01:32:00.000Z"
     }
    ],
    "assess": {
@@ -239,7 +296,7 @@
    "title": "[종합] 美, 대중 반도체 봉쇄망 더 촘촘히…AI칩부터 첨단 패키징 장비...",
    "firstSeen": "2026-12-21T02:12:00.000Z",
    "lastSeen": "2026-12-21T08:02:00.000Z",
-   "count": 2,
+   "count": 3,
    "sources": 2,
    "topics": [
     "war",
@@ -247,6 +304,12 @@
    ],
    "critical": [],
    "links": [
+    {
+     "title": "中 자립 속도내는데…설 곳 좁아지는 K-소부장 [美, 대중 반도체 봉쇄 강...",
+     "link": "https://www.etoday.co.kr/news/view/2663444",
+     "host": "etoday.co.kr",
+     "at": "2026-12-21T08:02:00.000Z"
+    },
     {
      "title": "AI칩 추적부터 장비 수리 제한까지⋯美, 中 반도체 3중 봉쇄 [美, 대중 ...",
      "link": "https://www.etoday.co.kr/news/view/2663483",
@@ -261,22 +324,22 @@
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
+    "level": "caution",
+    "label": "주의",
+    "score": 32,
     "spike": 3.2,
-    "news": false,
+    "news": true,
     "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
      "unit": "%",
-     "z": -1.1,
+     "z": 1,
      "date": "2026-12-18"
     },
     "why": [
      "기사 급증",
-     "공포지수(VIX) −14.67%"
+     "S&P500 +1.46%"
     ]
    }
   },
@@ -306,51 +369,6 @@
      "link": "https://biz.chosun.com/international/international_economy/2026/12/21/HBTNDZZPYBDYZFS3SXPXRTRDCI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "host": "biz.chosun.com",
      "at": "2026-12-21T02:19:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 3.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "기사 급증",
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "1n97rkh",
-   "title": "美상원, 中 반도체 수출통제법 만장일치 가결",
-   "firstSeen": "2026-12-21T01:32:00.000Z",
-   "lastSeen": "2026-12-21T08:16:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "中, 美상원 반도체 수출통제법 통과에 반발…\"단호히 조치할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221145300083?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-21T08:16:00.000Z"
-    },
-    {
-     "title": "美상원, 中 반도체 수출통제법 만장일치 가결",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003818",
-     "host": "it.chosun.com",
-     "at": "2026-12-21T01:32:00.000Z"
     }
    ],
    "assess": {
@@ -421,6 +439,51 @@
    }
   },
   {
+   "id": "tndcqa",
+   "title": "[마감 시황] 기관 1.3조 '사자'에 코스피 5,290선 탈환… 코스닥도 3거래...",
+   "firstSeen": "2026-12-21T00:24:00.000Z",
+   "lastSeen": "2026-12-21T08:28:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "기관 '사자'에 코스피 5200선 회복…CES 기대감도 한몫",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907577",
+     "host": "newsworks.co.kr",
+     "at": "2026-12-21T08:28:00.000Z"
+    },
+    {
+     "title": "[마감 시황] 기관 1.3조 '사자'에 코스피 5,290선 탈환… 코스닥도 3거래...",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284296",
+     "host": "businesskorea.co.kr",
+     "at": "2026-12-21T08:14:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 3.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "기사 급증",
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
    "id": "uosvtl",
    "title": "'AI 뱅크런' 우려… 유동성 '일중 관리' 절실",
    "firstSeen": "2026-12-20T18:00:00.000Z",
@@ -444,60 +507,59 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
-    "spike": 0.2,
+    "score": 29,
+    "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
      "unit": "%",
-     "z": -1.1,
+     "z": 1,
      "date": "2026-12-18"
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "공포지수(VIX) −14.67%"
+     "S&P500 +1.46%"
     ]
    }
   },
   {
-   "id": "sfjqh8",
-   "title": "삼전·SK하닉 PER 2배까지 추락…코스피 바닥론 힘 받을까",
-   "firstSeen": "2026-12-20T21:02:00.000Z",
-   "lastSeen": "2026-12-20T21:02:00.000Z",
+   "id": "11s1vr2",
+   "title": "[미리보는 이데일리 신문]무역적자 청구서 내민 美…혹 떼려다 혹 붙였...",
+   "firstSeen": "2026-12-20T11:16:00.000Z",
+   "lastSeen": "2026-12-20T11:16:00.000Z",
    "count": 1,
    "sources": 1,
    "topics": [
-    "war",
     "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "삼전·SK하닉 PER 2배까지 추락…코스피 바닥론 힘 받을까",
-     "link": "https://www.etoday.co.kr/news/view/2663071",
-     "host": "etoday.co.kr",
-     "at": "2026-12-20T21:02:00.000Z"
+     "title": "[미리보는 이데일리 신문]무역적자 청구서 내민 美…혹 떼려다 혹 붙였...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01961446645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-20T11:16:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
+    "score": 28,
     "spike": 3.2,
     "news": false,
     "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
      "unit": "%",
-     "z": -1.1,
+     "z": 1,
      "date": "2026-12-18"
     },
     "why": [
      "기사 급증",
-     "공포지수(VIX) −14.67%"
+     "S&P500 +1.46%"
     ]
    }
   },
@@ -524,20 +586,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
+    "score": 28,
     "spike": 3.2,
     "news": false,
     "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
      "unit": "%",
-     "z": -1.1,
+     "z": 1,
      "date": "2026-12-18"
     },
     "why": [
      "기사 급증",
-     "공포지수(VIX) −14.67%"
+     "S&P500 +1.46%"
     ]
    }
   },
@@ -566,20 +628,100 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
+    "score": 28,
     "spike": 3.2,
     "news": false,
     "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
      "unit": "%",
-     "z": -1.1,
+     "z": 1,
      "date": "2026-12-18"
     },
     "why": [
      "기사 급증",
-     "공포지수(VIX) −14.67%"
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "2huoip",
+   "title": "[이슈체크] 美-中 ‘반도체 수출통제 3법’의 역설…한국 영향권은?",
+   "firstSeen": "2026-12-20T21:47:00.000Z",
+   "lastSeen": "2026-12-21T03:20:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[이슈체크] 美-中 ‘반도체 수출통제 3법’의 역설…한국 영향권은?",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209912",
+     "host": "tfmedia.co.kr",
+     "at": "2026-12-21T03:20:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 3.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "기사 급증",
+     "S&P500 +1.46%"
+    ]
+   }
+  },
+  {
+   "id": "ctftt8",
+   "title": "아시아 로그 21 | 파키스탄, ‘테러 지원국’과 ‘테러 피해국’의 간극...",
+   "firstSeen": "2026-12-21T04:36:00.000Z",
+   "lastSeen": "2026-12-21T04:36:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "disaster"
+   ],
+   "critical": [
+    "disaster"
+   ],
+   "links": [
+    {
+     "title": "아시아 로그 21 | 파키스탄, ‘테러 지원국’과 ‘테러 피해국’의 간극...",
+     "link": "http://kor.theasian.asia/archives/426266",
+     "host": "kor.theasian.asia",
+     "at": "2026-12-21T04:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-18"
+    },
+    "why": [
+     "큰 사건 단어 '테러'",
+     "S&P500 +1.46%"
     ]
    }
   },
@@ -606,20 +748,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
+    "score": 28,
     "spike": 3.2,
     "news": false,
     "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
      "unit": "%",
-     "z": -1.1,
+     "z": 1,
      "date": "2026-12-18"
     },
     "why": [
      "기사 급증",
-     "공포지수(VIX) −14.67%"
+     "S&P500 +1.46%"
     ]
    }
   },
@@ -647,20 +789,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
+    "score": 28,
     "spike": 3.2,
     "news": false,
     "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
      "unit": "%",
-     "z": -1.1,
+     "z": 1,
      "date": "2026-12-18"
     },
     "why": [
      "기사 급증",
-     "공포지수(VIX) −14.67%"
+     "S&P500 +1.46%"
     ]
    }
   },
@@ -688,177 +830,49 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 3.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "기사 급증",
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "fl4krw",
-   "title": "이준영의 WE(66회)",
-   "firstSeen": "2026-12-21T06:40:00.000Z",
-   "lastSeen": "2026-12-21T06:40:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "이준영의 WE(66회)",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547680",
-     "host": "obsnews.co.kr",
-     "at": "2026-12-21T06:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 3.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "기사 급증",
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "tf5yu6",
-   "title": "외인 매도 줄고 기관 매수 유입…코스피, 2.7% 오른 5290선 마감",
-   "firstSeen": "2026-12-21T07:00:00.000Z",
-   "lastSeen": "2026-12-21T08:16:00.000Z",
-   "count": 13,
-   "sources": 13,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[증시in&put] 코스피, 기관 매수에 2%대↑···5290선 마감",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270628",
-     "host": "finomy.com",
-     "at": "2026-12-21T08:16:00.000Z"
-    },
-    {
-     "title": "[증시마감] 코스피 2.72% 급등…기관 1.3조원 매수에 반도체·자동차주 ...",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327897",
-     "host": "ppss.kr",
-     "at": "2026-12-21T08:02:00.000Z"
-    },
-    {
-     "title": "코스피 2.72% 올라 5290 마감… 산타랠리 기대감 살아나",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459293",
-     "host": "newscj.com",
-     "at": "2026-12-21T07:56:00.000Z"
-    },
-    {
-     "title": "코스피, 기관 1.4조 매수에 2.72% 급등…5290선 마감",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294705",
-     "host": "goodkyung.com",
-     "at": "2026-12-21T07:54:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 29,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-18"
-    },
-    "why": [
-     "공포지수(VIX) −14.67%"
-    ]
-   }
-  },
-  {
-   "id": "1utgufe",
-   "title": "코스피 2.72% 급등한 5290.34 마감…현대차 15% 폭등",
-   "firstSeen": "2026-12-21T01:46:00.000Z",
-   "lastSeen": "2026-12-21T08:08:00.000Z",
-   "count": 9,
-   "sources": 9,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[오늘의 주목주] '로봇 기대' 현대차 주가 15%대 올라, 코스피 '기관 매...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454985",
-     "host": "businesspost.co.kr",
-     "at": "2026-12-21T08:08:00.000Z"
-    },
-    {
-     "title": "외인 매도 숨고르기·현대차 15% 폭등…코스피 5,290선 안착",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026122116371015407cc35ccc5c_29",
-     "host": "globalepic.co.kr",
-     "at": "2026-12-21T07:44:00.000Z"
-    },
-    {
-     "title": "[마감] 코스피, 기관 1.3조 순매수 5300선 턱밑… 현대차 급등",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003880",
-     "host": "it.chosun.com",
-     "at": "2026-12-21T07:42:00.000Z"
-    },
-    {
-     "title": "[오늘증시] 코스피 2.72% 급등 5290선 마감…현대차·반도체 강세에 장중...",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468312",
-     "host": "queen.co.kr",
-     "at": "2026-12-21T07:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
     "score": 28,
-    "spike": 0.9,
+    "spike": 3.2,
     "news": false,
     "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -14.67,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 1.46,
      "unit": "%",
-     "z": -1.1,
+     "z": 1,
      "date": "2026-12-18"
     },
     "why": [
-     "공포지수(VIX) −14.67%"
+     "기사 급증",
+     "S&P500 +1.46%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-21T08:31:42.260Z",
+   "id": "1n97rkh",
+   "level": "caution",
+   "title": "美상원, 中 반도체 수출통제법 만장일치 가결",
+   "why": [
+    "기사 급증",
+    "S&P500 +1.46%"
+   ],
+   "link": "https://biz.sbs.co.kr/article_hub/20000354162?division=NAVER",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-21T08:31:42.260Z",
+   "id": "9p6znz",
+   "level": "caution",
+   "title": "[종합] 美, 대중 반도체 봉쇄망 더 촘촘히…AI칩부터 첨단 패키징 장비...",
+   "why": [
+    "기사 급증",
+    "S&P500 +1.46%"
+   ],
+   "link": "https://www.etoday.co.kr/news/view/2663444",
+   "delivered": false
+  },
   {
    "at": "2026-12-21T08:18:38.238Z",
    "id": "1szkhkl",
@@ -1071,30 +1085,6 @@
    "why": [
     "큰 사건 단어 '호르무즈'",
     "금 −2.19%"
-   ],
-   "link": "https://www.gokorea.kr/news/articleView.html?idxno=889764",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-18T13:05:54.758Z",
-   "id": "1yr4wd4",
-   "level": "urgent",
-   "title": "중동 유조선 8척 피격에 국제유가 4% 급등",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "S&P500 +3.19%(평소의 2.4배)"
-   ],
-   "link": "https://www.donga.com/news/Economy/article/all/20261218/135226263/1",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-18T12:16:38.052Z",
-   "id": "1tn5ahd",
-   "level": "caution",
-   "title": "이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계”",
-   "why": [
-    "큰 사건 단어 '호르무즈'",
-    "S&P500 +3.19%(평소의 2.4배)"
    ],
    "link": "https://www.gokorea.kr/news/articleView.html?idxno=889764",
    "delivered": false
