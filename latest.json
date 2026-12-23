@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-23T13:12:25.296Z",
+ "updatedAt": "2026-12-23T13:27:24.435Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 81.98999786376953,
-   "change": -2.79,
+   "last": 81.91000366210938,
+   "change": -2.88,
    "z": -1,
    "sd": 2.7866305041534396,
    "source": "Yahoo"
@@ -88,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 3615.39990234375,
-   "change": 0.22,
+   "last": 3612.39990234375,
+   "change": 0.14,
    "z": 0.1,
    "sd": 1.6309025318317503,
    "source": "Yahoo"
@@ -100,9 +100,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 17.18000030517578,
-   "change": 1.06,
-   "z": 0.1,
+   "last": 17.110000610351562,
+   "change": 0.65,
+   "z": 0,
    "sd": 13.98266314647122,
    "source": "Yahoo",
    "checked": true
@@ -121,20 +121,20 @@
   }
  ],
  "spikes": {
-  "war": 0,
+  "war": 0.1,
   "politics": -0.3,
   "rates": 0.3,
   "trade": 0.3,
   "fx": -0.3,
-  "energy": -1,
-  "market": -0.4,
+  "energy": -0.8,
+  "market": -0.5,
   "credit": -0.1,
   "disaster": 0,
   "policy": -0.3
  },
  "rates": {
   "war": {
-   "rate": 1.2,
+   "rate": 1.4,
    "saturated": 0,
    "queries": 3
   },
@@ -159,12 +159,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 0.3,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 1.4,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
@@ -230,20 +230,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 40,
-    "spike": 0,
+    "score": 41,
+    "spike": 0.1,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": -2.79,
+     "change": -2.88,
      "unit": "%",
      "z": -1,
      "date": "2026-12-23"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) −2.79%"
+     "유가(WTI) −2.88%"
     ]
    }
   },
@@ -278,14 +278,98 @@
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": -2.79,
+     "change": -2.88,
      "unit": "%",
      "z": -1,
      "date": "2026-12-23"
     },
     "why": [
      "큰 사건 단어 '전면전'",
-     "유가(WTI) −2.79%"
+     "유가(WTI) −2.88%"
+    ]
+   }
+  },
+  {
+   "id": "et3wou",
+   "title": "우크라 “자체 미사일 공격 첫 성공”…러시아도 공습 지속",
+   "firstSeen": "2026-12-23T05:42:00.000Z",
+   "lastSeen": "2026-12-23T05:42:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "우크라 “자체 미사일 공격 첫 성공”…러시아도 공습 지속",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746418&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-23T05:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -2.88,
+     "unit": "%",
+     "z": -1,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "큰 사건 단어 '미사일 공격'",
+     "유가(WTI) −2.88%"
+    ]
+   }
+  },
+  {
+   "id": "d85tf0",
+   "title": "호르무즈 불안에 다시 뛴 유가…트럼프는 \"이란전 계획 당장 없다\"",
+   "firstSeen": "2026-12-23T06:12:00.000Z",
+   "lastSeen": "2026-12-23T06:12:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "energy"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "호르무즈 불안에 다시 뛴 유가…트럼프는 \"이란전 계획 당장 없다\"",
+     "link": "https://www.mt.co.kr/world/2026/12/23/2026122314282578687",
+     "host": "mt.co.kr",
+     "at": "2026-12-23T06:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -2.88,
+     "unit": "%",
+     "z": -1,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "유가(WTI) −2.88%"
     ]
    }
   },
@@ -320,98 +404,14 @@
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": -2.79,
+     "change": -2.88,
      "unit": "%",
      "z": -1,
      "date": "2026-12-23"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "유가(WTI) −2.79%"
-    ]
-   }
-  },
-  {
-   "id": "et3wou",
-   "title": "우크라 “자체 미사일 공격 첫 성공”…러시아도 공습 지속",
-   "firstSeen": "2026-12-23T05:42:00.000Z",
-   "lastSeen": "2026-12-23T05:42:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "우크라 “자체 미사일 공격 첫 성공”…러시아도 공습 지속",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746418&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-23T05:42:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -2.79,
-     "unit": "%",
-     "z": -1,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "큰 사건 단어 '미사일 공격'",
-     "유가(WTI) −2.79%"
-    ]
-   }
-  },
-  {
-   "id": "d85tf0",
-   "title": "호르무즈 불안에 다시 뛴 유가…트럼프는 \"이란전 계획 당장 없다\"",
-   "firstSeen": "2026-12-23T06:12:00.000Z",
-   "lastSeen": "2026-12-23T06:12:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "politics",
-    "energy"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "호르무즈 불안에 다시 뛴 유가…트럼프는 \"이란전 계획 당장 없다\"",
-     "link": "https://www.mt.co.kr/world/2026/12/23/2026122314282578687",
-     "host": "mt.co.kr",
-     "at": "2026-12-23T06:12:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -2.79,
-     "unit": "%",
-     "z": -1,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "유가(WTI) −2.79%"
+     "유가(WTI) −2.88%"
     ]
    }
   },
@@ -723,65 +723,6 @@
    }
   },
   {
-   "id": "1g6pv86",
-   "title": "서명해도 거부해도 부담…트럼프, 반도체 수출통제법 딜레마",
-   "firstSeen": "2026-12-23T02:13:00.000Z",
-   "lastSeen": "2026-12-23T13:00:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "war",
-    "politics",
-    "trade",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프 \"대중 반도체 수출 규제법, 대규모 무역전쟁 초래할 것\"",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451103",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-23T13:00:00.000Z"
-    },
-    {
-     "title": "트럼프 \"대중국 수출통제법, 대규모 무역전쟁 촉발할 것\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390322.html",
-     "host": "news.tvchosun.com",
-     "at": "2026-12-23T12:10:00.000Z"
-    },
-    {
-     "title": "트럼프 “대중국 수출통제법, 대규모 무역전쟁 초래…반도체 시장도 폭...",
-     "link": "https://www.hani.co.kr/arti/international/international_general/1293433.html",
-     "host": "hani.co.kr",
-     "at": "2026-12-23T12:00:00.000Z"
-    },
-    {
-     "title": "中, 다시 '희토류 카드' 꺼내나…\"무역전쟁 촉발\" 트럼프도 우려",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230177&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-23T11:58:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 18,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -2.79,
-     "unit": "%",
-     "z": -1,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "유가(WTI) −2.79%"
-    ]
-   }
-  },
-  {
    "id": "y5cg1l",
    "title": "코스피, 美반도체 충격에도 0.97% 올라...외국인, 14거래일 만에 '사자'",
    "firstSeen": "2026-12-23T08:18:00.000Z",
@@ -857,15 +798,15 @@
      "at": "2026-12-23T12:40:00.000Z"
     },
     {
-     "title": "[마감시황]코스피, 기관 매수세에 1% 반등…5,223.44 마감",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=933132",
-     "host": "namdonews.com",
-     "at": "2026-12-23T09:46:00.000Z"
-    },
-    {
      "title": "코스피, 기관 매수에 0.97% 반등…5,223.44 마감",
      "link": "https://www.jemin.com/news/articleView.html?idxno=854614",
      "host": "jemin.com",
+     "at": "2026-12-23T09:46:00.000Z"
+    },
+    {
+     "title": "[마감시황]코스피, 기관 매수세에 1% 반등…5,223.44 마감",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=933132",
+     "host": "namdonews.com",
      "at": "2026-12-23T09:46:00.000Z"
     },
     {
@@ -884,13 +825,72 @@
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": -2.79,
+     "change": -2.88,
      "unit": "%",
      "z": -1,
      "date": "2026-12-23"
     },
     "why": [
-     "유가(WTI) −2.79%"
+     "유가(WTI) −2.88%"
+    ]
+   }
+  },
+  {
+   "id": "1g6pv86",
+   "title": "서명해도 거부해도 부담…트럼프, 반도체 수출통제법 딜레마",
+   "firstSeen": "2026-12-23T02:13:00.000Z",
+   "lastSeen": "2026-12-23T13:00:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war",
+    "politics",
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프 \"대중 반도체 수출 규제법, 대규모 무역전쟁 초래할 것\"",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451103",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-23T13:00:00.000Z"
+    },
+    {
+     "title": "트럼프 \"대중국 수출통제법, 대규모 무역전쟁 촉발할 것\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390322.html",
+     "host": "news.tvchosun.com",
+     "at": "2026-12-23T12:10:00.000Z"
+    },
+    {
+     "title": "트럼프 “對中 반도체 수출통제법, 대규모 무역전쟁 촉발”",
+     "link": "https://www.dailian.co.kr/news/view/1731391/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-23T11:27:00.000Z"
+    },
+    {
+     "title": "서명해도 거부해도 부담…트럼프, 반도체 수출통제법 딜레마",
+     "link": "https://www.khan.co.kr/article/202612231453011",
+     "host": "khan.co.kr",
+     "at": "2026-12-23T05:53:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 14,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -2.88,
+     "unit": "%",
+     "z": -1,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "유가(WTI) −2.88%"
     ]
    }
   },
@@ -954,6 +954,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-23T13:27:24.435Z",
+   "id": "14l7mzp",
+   "level": "caution",
+   "title": "[속보] 국제유가, 중동 공습 격화에 3%대 상승⋯WTI 3.3%↑",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "유가(WTI) −2.88%"
+   ],
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638612",
+   "delivered": false
+  },
   {
    "at": "2026-12-23T12:17:28.108Z",
    "id": "14l7mzp",
@@ -1180,18 +1192,6 @@
     "코스피 +1.68%"
    ],
    "link": "https://imnews.imbc.com/news/2026/world/article/10002583_36925.html",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-23T00:29:31.146Z",
-   "id": "18wfo3",
-   "level": "caution",
-   "title": "[속보] 국제유가, 중동 공습 격화에 3%대 상승⋯WTI 3.3%↑",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "달러 환율 +0.61%"
-   ],
-   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098364",
    "delivered": false
   }
  ],
