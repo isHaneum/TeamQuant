@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-23T08:29:51.178Z",
+ "updatedAt": "2026-12-23T08:47:40.038Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -64,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 1339.5999755859375,
-   "change": 0.61,
-   "z": 1.1,
+   "last": 1339.4200439453125,
+   "change": 0.59,
+   "z": 1,
    "sd": 0.5767112332165814,
    "source": "Yahoo"
   },
@@ -76,8 +76,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 82.9000015258789,
-   "change": -1.71,
+   "last": 82.88999938964844,
+   "change": -1.72,
    "z": -0.6,
    "sd": 2.7866305041534396,
    "source": "Yahoo"
@@ -88,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 3621.800048828125,
-   "change": 0.4,
+   "last": 3617.5,
+   "change": 0.28,
    "z": 0.2,
    "sd": 1.6309025318317503,
    "source": "Yahoo"
@@ -99,13 +99,12 @@
    "label": "공포지수(VIX)",
    "unit": "%",
    "available": true,
-   "date": "2026-12-22",
-   "last": 17.35,
-   "change": 2.06,
+   "date": "2026-12-23",
+   "last": 17.290000915527344,
+   "change": 1.71,
    "z": 0.1,
-   "sd": 14.006305735044553,
-   "source": "네이버 현재가",
-   "live": false,
+   "sd": 13.98266314647122,
+   "source": "Yahoo",
    "checked": true
   },
   {
@@ -122,20 +121,20 @@
   }
  ],
  "spikes": {
-  "war": 0,
+  "war": 0.3,
   "politics": 0.4,
   "rates": 1.1,
-  "trade": 0.1,
+  "trade": 0.3,
   "fx": -0.4,
-  "energy": 1.6,
+  "energy": 1.3,
   "market": 1.6,
-  "credit": 0.1,
+  "credit": 0.3,
   "disaster": 0,
-  "policy": 0.7
+  "policy": 0.1
  },
  "rates": {
   "war": {
-   "rate": 1.3,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
@@ -150,7 +149,7 @@
    "queries": 3
   },
   "trade": {
-   "rate": 3.5,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 2
   },
@@ -160,7 +159,7 @@
    "queries": 1
   },
   "energy": {
-   "rate": 6,
+   "rate": 5.3,
    "saturated": 0,
    "queries": 1
   },
@@ -170,7 +169,7 @@
    "queries": 3
   },
   "credit": {
-   "rate": 0.2,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 2
   },
@@ -180,7 +179,7 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0.7,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 1
   }
@@ -231,63 +230,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 54,
+    "score": 53,
     "spike": 1.6,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.61,
+     "change": 0.59,
      "unit": "%",
-     "z": 1.1,
+     "z": 1,
      "date": "2026-12-23"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "달러 환율 +0.61%"
-    ]
-   }
-  },
-  {
-   "id": "d85tf0",
-   "title": "호르무즈 불안에 다시 뛴 유가…트럼프는 \"이란전 계획 당장 없다\"",
-   "firstSeen": "2026-12-23T06:12:00.000Z",
-   "lastSeen": "2026-12-23T06:12:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "politics",
-    "energy"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "호르무즈 불안에 다시 뛴 유가…트럼프는 \"이란전 계획 당장 없다\"",
-     "link": "https://www.mt.co.kr/world/2026/12/23/2026122314282578687",
-     "host": "mt.co.kr",
-     "at": "2026-12-23T06:12:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 42,
-    "spike": 1.6,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.61,
-     "unit": "%",
-     "z": 1.1,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "달러 환율 +0.61%"
+     "달러 환율 +0.59%"
     ]
    }
   },
@@ -322,14 +278,14 @@
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": -1.71,
+     "change": -1.72,
      "unit": "%",
      "z": -0.6,
      "date": "2026-12-23"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "유가(WTI) −1.71%"
+     "유가(WTI) −1.72%"
     ]
    }
   },
@@ -375,28 +331,130 @@
    }
   },
   {
-   "id": "n8zlny",
-   "title": "“기관 1조원 가까이 사들였다”…코스피, 5300선 터치 후 5220선 마감",
-   "firstSeen": "2026-12-23T00:52:00.000Z",
-   "lastSeen": "2026-12-23T08:26:00.000Z",
-   "count": 11,
-   "sources": 11,
+   "id": "d85tf0",
+   "title": "호르무즈 불안에 다시 뛴 유가…트럼프는 \"이란전 계획 당장 없다\"",
+   "firstSeen": "2026-12-23T06:12:00.000Z",
+   "lastSeen": "2026-12-23T06:12:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "energy"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "호르무즈 불안에 다시 뛴 유가…트럼프는 \"이란전 계획 당장 없다\"",
+     "link": "https://www.mt.co.kr/world/2026/12/23/2026122314282578687",
+     "host": "mt.co.kr",
+     "at": "2026-12-23T06:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 1.3,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.59,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "달러 환율 +0.59%"
+    ]
+   }
+  },
+  {
+   "id": "1mqtlg2",
+   "title": "외인 돌아서자 반등 탄력 '뚝'⋯코스피 '5200선' 마감",
+   "firstSeen": "2026-12-23T07:10:00.000Z",
+   "lastSeen": "2026-12-23T08:44:00.000Z",
+   "count": 12,
+   "sources": 12,
+   "topics": [
+    "rates",
+    "trade",
+    "market",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[마감시황] 코스피 0.97% 상승, 5223.44 마감…미래기금 투자 개시에 기...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751531",
+     "host": "polinews.co.kr",
+     "at": "2026-12-23T08:44:00.000Z"
+    },
+    {
+     "title": "코스피, 기관 '사자'에 5200선 탈환",
+     "link": "https://news.mtn.co.kr/article/2026122316040125417",
+     "host": "news.mtn.co.kr",
+     "at": "2026-12-23T08:34:00.000Z"
+    },
+    {
+     "title": "미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907192&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-23T08:21:00.000Z"
+    },
+    {
+     "title": "외인 매도 멈춤, 비반도체 온기 확산…연말 코스피 반등 '탐색중'",
+     "link": "https://www.news1.kr/finance/general-stock/6396953",
+     "host": "news1.kr",
+     "at": "2026-12-23T08:04:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 33,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.59,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "달러 환율 +0.59%"
+    ]
+   }
+  },
+  {
+   "id": "11ndz2l",
+   "title": "[속보]코스피, 반도체株 혼조에도 순환매에 5200선 회복",
+   "firstSeen": "2026-12-23T06:36:00.000Z",
+   "lastSeen": "2026-12-23T08:38:00.000Z",
+   "count": 10,
+   "sources": 10,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "코스피, 기관 9600억원 매수에 5220선 회복…코스닥은 하락",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294803",
-     "host": "goodkyung.com",
-     "at": "2026-12-23T08:26:00.000Z"
+     "title": "[마감 시황] 기관 1조원대 매수에 코스피 5,220선 반등…코스닥은 740선...",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284564",
+     "host": "businesskorea.co.kr",
+     "at": "2026-12-23T08:38:00.000Z"
     },
     {
-     "title": "코스피, 5300선 찍고 5220선으로…반도체 부진에 상승폭 반납",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103756",
-     "host": "newsian.co.kr",
-     "at": "2026-12-23T08:26:00.000Z"
+     "title": "[증시 인싸잇] 기관 매수에 코스피 5200선 회복... 외국인 매도에 상승폭...",
+     "link": "https://www.mediawatch.kr/news/article.html?no=262247",
+     "host": "mediawatch.kr",
+     "at": "2026-12-23T08:36:00.000Z"
     },
     {
      "title": "코스피, 美 반도체 급락 뚫고 반등...외국인 '매수 전환'에 5220선 상승 ...",
@@ -405,10 +463,10 @@
      "at": "2026-12-23T08:26:00.000Z"
     },
     {
-     "title": "코스피, 기관 1조 투입에 반등···5220선 회복",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508039",
-     "host": "enewstoday.co.kr",
-     "at": "2026-12-23T07:58:00.000Z"
+     "title": "코스피, 기관 9600억원 매수에 5220선 회복…코스닥은 하락",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294803",
+     "host": "goodkyung.com",
+     "at": "2026-12-23T08:26:00.000Z"
     }
    ],
    "assess": {
@@ -461,77 +519,19 @@
     "level": "watch",
     "label": "참고",
     "score": 31,
-    "spike": 0,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.61,
+     "change": 0.59,
      "unit": "%",
-     "z": 1.1,
+     "z": 1,
      "date": "2026-12-23"
     },
     "why": [
      "큰 사건 단어 '미사일 공격'",
-     "달러 환율 +0.61%"
-    ]
-   }
-  },
-  {
-   "id": "11ndz2l",
-   "title": "[속보]코스피, 반도체株 혼조에도 순환매에 5200선 회복",
-   "firstSeen": "2026-12-23T06:36:00.000Z",
-   "lastSeen": "2026-12-23T07:48:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "rates",
-    "trade",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[증시in&put]코스피, 기관 매수에 5200선 회복",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270942",
-     "host": "finomy.com",
-     "at": "2026-12-23T07:48:00.000Z"
-    },
-    {
-     "title": "[마감시황] 삼전·닉스 힘 빠졌지만…기관 매수에 코스피 5200선 회복",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098823",
-     "host": "shinailbo.co.kr",
-     "at": "2026-12-23T07:46:00.000Z"
-    },
-    {
-     "title": "코스피 1% 반등 5200선 회복…기관 1조 육박 순매수 [투자360]",
-     "link": "https://biz.heraldcorp.com/article/10978809?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-23T07:40:00.000Z"
-    },
-    {
-     "title": "외인 돌아서자 반등 탄력 '뚝'⋯코스피 '5200선' 마감",
-     "link": "http://www.inews24.com/view/9991460",
-     "host": "inews24.com",
-     "at": "2026-12-23T07:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 1.6,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.61,
-     "unit": "%",
-     "z": 1.1,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "달러 환율 +0.61%"
+     "달러 환율 +0.59%"
     ]
    }
   },
@@ -559,8 +559,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
-    "spike": 0.1,
+    "score": 30,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -577,47 +577,31 @@
    }
   },
   {
-   "id": "8lg9td",
-   "title": "미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑(종합)",
-   "firstSeen": "2026-12-23T07:06:00.000Z",
-   "lastSeen": "2026-12-23T08:21:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "lyjepa",
+   "title": "AI에 수익만 좇게 했더니…멀쩡한 은행도 ‘뱅크런’ 위기",
+   "firstSeen": "2026-12-23T08:37:00.000Z",
+   "lastSeen": "2026-12-23T08:37:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "market"
+    "credit"
    ],
-   "critical": [],
+   "critical": [
+    "credit"
+   ],
    "links": [
     {
-     "title": "미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907192&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-23T08:21:00.000Z"
-    },
-    {
-     "title": "코스피, 미래대응기금 투자 개시·외인 14일 만의 '사자'에 0.97% 반등…...",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331170",
-     "host": "pointdaily.co.kr",
-     "at": "2026-12-23T07:56:00.000Z"
-    },
-    {
-     "title": "[증시 프리즘] 미래기금 39조 투자에 코스피 반등…외인 14일 만에 '사자...",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9969",
-     "host": "moneystorm.kr",
-     "at": "2026-12-23T07:36:00.000Z"
-    },
-    {
-     "title": "코스피, 래기금 투자 개시, 외인·기관 '사자'에 상승 마감... 0.97%↑",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891787",
-     "host": "getnews.co.kr",
-     "at": "2026-12-23T07:28:00.000Z"
+     "title": "AI에 수익만 좇게 했더니…멀쩡한 은행도 ‘뱅크런’ 위기",
+     "link": "https://www.sedaily.com/article/20130390?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-23T08:37:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 1.6,
+    "score": 30,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -628,15 +612,16 @@
      "date": "2026-12-23"
     },
     "why": [
+     "큰 사건 단어 '뱅크런'",
      "코스피 −1.26%"
     ]
    }
   },
   {
-   "id": "1u0eqia",
-   "title": "한은 “금리 0.75%p 인상시 서울 집값 11.3% 하락 효과”",
+   "id": "5ky2wi",
+   "title": "한은 \"기준금리 0.75%p 올리면 서울 아파트값 11% 하락 효과\"",
    "firstSeen": "2026-12-23T02:02:00.000Z",
-   "lastSeen": "2026-12-23T08:11:00.000Z",
+   "lastSeen": "2026-12-23T08:44:00.000Z",
    "count": 8,
    "sources": 8,
    "topics": [
@@ -645,28 +630,28 @@
    "critical": [],
    "links": [
     {
+     "title": "한은 \"기준금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과\"",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891818",
+     "host": "getnews.co.kr",
+     "at": "2026-12-23T08:44:00.000Z"
+    },
+    {
+     "title": "\"금리 세 번 인상, 서울 10억 아파트 1억 하락하는 효과\"",
+     "link": "https://www.hankyung.com/article/2026122388031",
+     "host": "hankyung.com",
+     "at": "2026-12-23T08:43:00.000Z"
+    },
+    {
+     "title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
+     "link": "https://www.mk.co.kr/article/12241478",
+     "host": "mk.co.kr",
+     "at": "2026-12-23T08:34:00.000Z"
+    },
+    {
      "title": "한은 “금리 인상, 시차 두고 주택 가격 하락 효과”",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746493&ref=A",
      "host": "news.kbs.co.kr",
      "at": "2026-12-23T08:11:00.000Z"
-    },
-    {
-     "title": "한은 \"수도권 집값 상승 둔화…서울 가격 부담은 여전히 높아\"",
-     "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=422087",
-     "host": "bizwork.co.kr",
-     "at": "2026-12-23T07:58:00.000Z"
-    },
-    {
-     "title": "한은 “서울 아파트값, 2028년 하반기 10% 이상 하락”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261223/135254067/1",
-     "host": "donga.com",
-     "at": "2026-12-23T07:48:00.000Z"
-    },
-    {
-     "title": "한은 \"금리 0.75%p 인상 시 서울 집값 11.3% 하락 효과\"",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319767",
-     "host": "mediaus.co.kr",
-     "at": "2026-12-23T07:20:00.000Z"
     }
    ],
    "assess": {
@@ -692,7 +677,7 @@
    "id": "1in24pr",
    "title": "뉴욕증시 프리뷰, 美 대중 반도체 규제 강화에 나스닥 선물 1%대 급락…...",
    "firstSeen": "2026-12-22T13:51:00.000Z",
-   "lastSeen": "2026-12-23T08:04:00.000Z",
+   "lastSeen": "2026-12-23T07:48:00.000Z",
    "count": 4,
    "sources": 4,
    "topics": [
@@ -702,12 +687,6 @@
    ],
    "critical": [],
    "links": [
-    {
-     "title": "미국 대중 반도체 규제 강화…주성엔지니어링·원익IPS 영향권",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517378",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-23T08:04:00.000Z"
-    },
     {
      "title": "대만 가권지수, 美 반도체 수출 규제 우려에 3%대 급락",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451083",
@@ -721,6 +700,12 @@
      "at": "2026-12-23T07:41:00.000Z"
     },
     {
+     "title": "뉴욕증시, 반도체 규제·엔비디아 강등에 하락…나스닥 1.08%↓",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890225",
+     "host": "gokorea.kr",
+     "at": "2026-12-23T01:34:00.000Z"
+    },
+    {
      "title": "뉴욕증시 프리뷰, 美 대중 반도체 규제 강화에 나스닥 선물 1%대 급락…...",
      "link": "https://www.newspim.com/news/view/20261222001193",
      "host": "newspim.com",
@@ -730,133 +715,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 26,
-    "spike": 1.6,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.61,
-     "unit": "%",
-     "z": 1.1,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "달러 환율 +0.61%"
-    ]
-   }
-  },
-  {
-   "id": "1s0o3hd",
-   "title": "[이시각헤드라인] 12월 23일 라이브투데이",
-   "firstSeen": "2026-12-22T22:29:00.000Z",
-   "lastSeen": "2026-12-23T00:48:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "오늘 금(금값, 금시세) 12월 23일 순금·18K·14K 등 얼마?",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638566",
-     "host": "cbci.co.kr",
-     "at": "2026-12-23T00:48:00.000Z"
-    },
-    {
-     "title": "금시세·금값 23일",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612230038",
-     "host": "bntnews.co.kr",
-     "at": "2026-12-23T00:24:00.000Z"
-    },
-    {
-     "title": "[조간신문 뉴스라인]광주·전남 23일(수)",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790066",
-     "host": "gukjenews.com",
-     "at": "2026-12-22T23:42:00.000Z"
-    },
-    {
-     "title": "[이시각헤드라인] 12월 23일 라이브투데이",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261223072857oS5",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-22T22:29:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
     "score": 25,
     "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -1.71,
-     "unit": "%",
-     "z": -0.6,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "유가(WTI) −1.71%"
-    ]
-   }
-  },
-  {
-   "id": "m1fzd8",
-   "title": "S&P, 엔비디아 신용등급 'AA-'로 한 계단 강등",
-   "firstSeen": "2026-12-22T17:51:00.000Z",
-   "lastSeen": "2026-12-23T08:28:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "trade",
-    "credit",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "S&P, 엔비디아 신용등급 AA-로 강등…경영 관리 부실 지적",
-     "link": "https://news.appstory.co.kr/daily19829",
-     "host": "news.appstory.co.kr",
-     "at": "2026-12-23T08:28:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 반도체 규제·엔비디아 강등에 하락…나스닥 1.08%↓",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890225",
-     "host": "gokorea.kr",
-     "at": "2026-12-23T01:34:00.000Z"
-    },
-    {
-     "title": "[잠든 사이 월가] 칩 수출통제법·신용등급 강등에 엔비디아 4.6% 하락…...",
-     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=39021",
-     "host": "junggi.co.kr",
-     "at": "2026-12-23T00:30:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 반도체통제법·엔비디아 강등에 하락 [굿모닝 마켓]",
-     "link": "https://biz.sbs.co.kr/article_hub/20000354535?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-22T23:37:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 0.7,
-    "news": false,
-    "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.61,
+     "change": 0.59,
      "unit": "%",
-     "z": 1.1,
+     "z": 1,
      "date": "2026-12-23"
     },
     "why": [
-     "달러 환율 +0.61%"
+     "달러 환율 +0.59%"
     ]
    }
   },
@@ -957,6 +828,113 @@
     },
     "why": [
      "코스피 −1.26%"
+    ]
+   }
+  },
+  {
+   "id": "1kk3z9a",
+   "title": "원·달러 환율의 저점 형성과 반등 가능성",
+   "firstSeen": "2026-12-23T03:36:00.000Z",
+   "lastSeen": "2026-12-23T08:40:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "달러 강세에도 원·달러 환율 1338.9원으로 하락…코스피 반등 영향",
+     "link": "https://www.betanews.net/article/view/beta202612230148",
+     "host": "betanews.net",
+     "at": "2026-12-23T08:40:00.000Z"
+    },
+    {
+     "title": "미 반도체주 급락… 원·달러 환율 1337원대",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088196",
+     "host": "newsclaim.co.kr",
+     "at": "2026-12-23T04:36:00.000Z"
+    },
+    {
+     "title": "원·달러 환율의 저점 형성과 반등 가능성",
+     "link": "https://www.dentalnews.or.kr/news/article.html?no=49146",
+     "host": "dentalnews.or.kr",
+     "at": "2026-12-23T03:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.59,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "달러 환율 +0.59%"
+    ]
+   }
+  },
+  {
+   "id": "b8ptg0",
+   "title": "금감원·국책은행은 남고 한은은 세종으로… 이전 둘러싼 갈등 본격화",
+   "firstSeen": "2026-12-23T02:12:00.000Z",
+   "lastSeen": "2026-12-23T08:44:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"총재 반대에도 밀어붙였다\"…한은 세종 이전, 외신도 주목",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=05090566645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-23T08:44:00.000Z"
+    },
+    {
+     "title": "외신도 한은 이전 주목⋯독립성 훼손ㆍ금융인재 이탈 우려 [공공기관 대...",
+     "link": "https://www.etoday.co.kr/news/view/2664779",
+     "host": "etoday.co.kr",
+     "at": "2026-12-23T08:38:00.000Z"
+    },
+    {
+     "title": "산은·수은은 서울, 한은은 세종 … 기준 알 수 없는 공공기관 이전 [사...",
+     "link": "https://www.mk.co.kr/article/12241420",
+     "host": "mk.co.kr",
+     "at": "2026-12-23T08:11:00.000Z"
+    },
+    {
+     "title": "금감원·국책은행은 남고 한은은 세종으로… 이전 둘러싼 갈등 본격화",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365000",
+     "host": "biztribune.co.kr",
+     "at": "2026-12-23T07:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 21,
+    "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 3.1,
+     "unit": "bp",
+     "z": 0.5,
+     "date": "2026-12-21"
+    },
+    "why": [
+     "미국 10년 금리 +0.03%p"
     ]
    }
   }
