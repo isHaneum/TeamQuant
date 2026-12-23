@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-23T03:14:20.952Z",
+ "updatedAt": "2026-12-23T03:30:41.011Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,11 +10,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 5212.9501953125,
-   "change": -1.46,
-   "z": -0.4,
+   "last": 5177.49,
+   "change": 0.08,
+   "z": 0,
    "sd": 3.299720551443656,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": true,
    "checked": true
   },
   {
@@ -23,9 +24,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 735.8300170898438,
-   "change": -3.08,
-   "z": -0.9,
+   "last": 735.3699951171875,
+   "change": -3.14,
+   "z": -1,
    "sd": 3.294412196218484,
    "source": "Yahoo",
    "checked": true
@@ -62,9 +63,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 1338.27001953125,
-   "change": 0.51,
-   "z": 0.9,
+   "last": 1337.93994140625,
+   "change": 0.48,
+   "z": 0.8,
    "sd": 0.5767112332165814,
    "source": "Yahoo"
   },
@@ -74,8 +75,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-22",
-   "last": 84.08000183105469,
-   "change": -0.31,
+   "last": 84.08999633789062,
+   "change": -0.3,
    "z": -0.1,
    "sd": 2.7866305041534396,
    "source": "Yahoo"
@@ -86,8 +87,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-22",
-   "last": 3617.800048828125,
-   "change": 0.29,
+   "last": 3618.699951171875,
+   "change": 0.32,
    "z": 0.2,
    "sd": 1.6309025318317503,
    "source": "Yahoo"
@@ -119,9 +120,9 @@
   }
  ],
  "spikes": {
-  "war": 0.9,
-  "politics": 0.1,
-  "rates": 2.1,
+  "war": 0.7,
+  "politics": 0,
+  "rates": 1.7,
   "trade": 0.3,
   "fx": 0.6,
   "energy": 2,
@@ -132,17 +133,17 @@
  },
  "rates": {
   "war": {
-   "rate": 2.3,
+   "rate": 2.1,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.7,
+   "rate": 0.6,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 4.8,
+   "rate": 4.2,
    "saturated": 1,
    "queries": 3
   },
@@ -187,9 +188,9 @@
    "id": "1m7gatc",
    "title": "[속보] 국제유가, 중동 공습 격화에 3%대 상승⋯WTI 3.3%↑",
    "firstSeen": "2026-12-22T21:02:00.000Z",
-   "lastSeen": "2026-12-23T01:48:00.000Z",
-   "count": 7,
-   "sources": 7,
+   "lastSeen": "2026-12-23T03:13:00.000Z",
+   "count": 8,
+   "sources": 8,
    "topics": [
     "war",
     "rates",
@@ -201,6 +202,12 @@
     "war"
    ],
    "links": [
+    {
+     "title": "국제유가, 중동 무력 충돌 격화에 3%대 급등…브렌트유 94달러 육박",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751491",
+     "host": "polinews.co.kr",
+     "at": "2026-12-23T03:13:00.000Z"
+    },
     {
      "title": "브렌트 93.90달러·WTI 84.34달러…중동 공격 격화에 유가 3%대 급등, 3주...",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638612",
@@ -218,38 +225,32 @@
      "link": "https://www.news2day.co.kr/article/20261223500086",
      "host": "news2day.co.kr",
      "at": "2026-12-23T00:18:00.000Z"
-    },
-    {
-     "title": "중동 무력 충돌 격화에 국제유가 급등…브렌트유 94달러 육박",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=158105",
-     "host": "ziksir.com",
-     "at": "2026-12-23T00:00:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
     "score": 59,
-    "spike": 2.1,
+    "spike": 2,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.51,
+     "change": 0.48,
      "unit": "%",
-     "z": 0.9,
+     "z": 0.8,
      "date": "2026-12-23"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "달러 환율 +0.51%"
+     "달러 환율 +0.48%"
     ]
    }
   },
   {
-   "id": "74hdeo",
+   "id": "bz8u9z",
    "title": "[금/유가] 호르무즈 인근 유조선 공격 격화에 유가 3% 급등...금값 3주래...",
-   "firstSeen": "2026-12-22T20:19:00.000Z",
+   "firstSeen": "2026-12-22T21:02:00.000Z",
    "lastSeen": "2026-12-23T01:56:00.000Z",
    "count": 2,
    "sources": 2,
@@ -281,16 +282,16 @@
     "spike": 2,
     "news": true,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.46,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.42,
      "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-23"
+     "z": -0.3,
+     "date": "2026-12-22"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "코스피 −1.46%"
+     "S&P500 −0.42%"
     ]
    }
   },
@@ -339,15 +340,15 @@
     "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.46,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.42,
      "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-23"
+     "z": -0.3,
+     "date": "2026-12-22"
     },
     "why": [
-     "코스피 −1.46%"
+     "S&P500 −0.42%"
     ]
    }
   },
@@ -395,73 +396,15 @@
     "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.46,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.42,
      "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-23"
+     "z": -0.3,
+     "date": "2026-12-22"
     },
     "why": [
-     "코스피 −1.46%"
-    ]
-   }
-  },
-  {
-   "id": "m1fzd8",
-   "title": "S&P, 엔비디아 신용등급 'AA-'로 한 계단 강등",
-   "firstSeen": "2026-12-22T17:51:00.000Z",
-   "lastSeen": "2026-12-23T02:57:00.000Z",
-   "count": 9,
-   "sources": 8,
-   "topics": [
-    "trade",
-    "market",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "S&P, 엔비디아 신용등급 'AA-'로 하향…추가 강등 가능성도",
-     "link": "https://biz.sbs.co.kr/article_hub/20000354622?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-23T02:57:00.000Z"
-    },
-    {
-     "title": "S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95843",
-     "host": "seouleconews.com",
-     "at": "2026-12-23T02:56:00.000Z"
-    },
-    {
-     "title": "엔비디아, 中 수출규제에 신용등급 강등까지…삼전닉스 영향은",
-     "link": "https://dealsite.co.kr/articles/175183",
-     "host": "dealsite.co.kr",
-     "at": "2026-12-23T02:12:00.000Z"
-    },
-    {
-     "title": "[잠든 사이 월가] 칩 수출통제법·신용등급 강등에 엔비디아 4.6% 하락…...",
-     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=39021",
-     "host": "junggi.co.kr",
-     "at": "2026-12-23T00:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 32,
-    "spike": 1.6,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.51,
-     "unit": "%",
-     "z": 0.9,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "달러 환율 +0.51%"
+     "S&P500 −0.42%"
     ]
    }
   },
@@ -469,14 +412,20 @@
    "id": "5ky2wi",
    "title": "한은 \"금리 0.75%p 인상하면 서울 아파트값 11.3% 하락 효과\"",
    "firstSeen": "2026-12-23T02:02:00.000Z",
-   "lastSeen": "2026-12-23T02:45:00.000Z",
-   "count": 7,
-   "sources": 4,
+   "lastSeen": "2026-12-23T03:13:00.000Z",
+   "count": 8,
+   "sources": 5,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "한은 “금리 인상, 시차 두고 주택 가격 하락 효과”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746353&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-23T03:13:00.000Z"
+    },
     {
      "title": "\"금리 0.75%P 인상 시 서울 아파트값 2년 뒤 11.3% 하락\"",
      "link": "http://www.yonhapnewstv.co.kr/news/AKR20261223114410uSc",
@@ -494,30 +443,82 @@
      "link": "https://www.econovill.com/news/articleView.html?idxno=762021",
      "host": "econovill.com",
      "at": "2026-12-23T02:44:00.000Z"
-    },
-    {
-     "title": "한은 \"금리 0.75%p 인상하면 서울 아파트값 11.3% 하락 효과\"",
-     "link": "https://www.yna.co.kr/view/PYH20261223090200013?input=1196m",
-     "host": "yna.co.kr",
-     "at": "2026-12-23T02:32:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 32,
-    "spike": 2.1,
+    "spike": 1.7,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.46,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.42,
      "unit": "%",
-     "z": -0.4,
+     "z": -0.3,
+     "date": "2026-12-22"
+    },
+    "why": [
+     "S&P500 −0.42%"
+    ]
+   }
+  },
+  {
+   "id": "m1fzd8",
+   "title": "S&P, 엔비디아 신용등급 'AA-'로 한 계단 강등",
+   "firstSeen": "2026-12-22T17:51:00.000Z",
+   "lastSeen": "2026-12-23T02:57:00.000Z",
+   "count": 8,
+   "sources": 7,
+   "topics": [
+    "trade",
+    "market",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "S&P, 엔비디아 신용등급 'AA-'로 하향…추가 강등 가능성도",
+     "link": "https://biz.sbs.co.kr/article_hub/20000354622?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-23T02:57:00.000Z"
+    },
+    {
+     "title": "엔비디아, 中 수출규제에 신용등급 강등까지…삼전닉스 영향은",
+     "link": "https://dealsite.co.kr/articles/175183",
+     "host": "dealsite.co.kr",
+     "at": "2026-12-23T02:12:00.000Z"
+    },
+    {
+     "title": "[잠든 사이 월가] 칩 수출통제법·신용등급 강등에 엔비디아 4.6% 하락…...",
+     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=39021",
+     "host": "junggi.co.kr",
+     "at": "2026-12-23T00:30:00.000Z"
+    },
+    {
+     "title": "[국제금융 브리핑] S&P, 엔비디아 신용등급 강등...美 소비자신뢰지수 ...",
+     "link": "https://www.tokenpost.kr/news/economy/459123",
+     "host": "tokenpost.kr",
+     "at": "2026-12-22T23:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.48,
+     "unit": "%",
+     "z": 0.8,
      "date": "2026-12-23"
     },
     "why": [
-     "코스피 −1.46%"
+     "달러 환율 +0.48%"
     ]
    }
   },
@@ -570,23 +571,23 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.51,
+     "change": 0.48,
      "unit": "%",
-     "z": 0.9,
+     "z": 0.8,
      "date": "2026-12-23"
     },
     "why": [
-     "달러 환율 +0.51%"
+     "달러 환율 +0.48%"
     ]
    }
   },
   {
-   "id": "1fu41wg",
-   "title": "[개장시황] 코스피, 美 반도체 급락에도 2%대 상승…장중 5300선 터치",
-   "firstSeen": "2026-12-22T04:57:00.000Z",
+   "id": "r85809",
+   "title": "코스피, 美 반도체주 급락에도 2%대 반등…장중 5300선 회복",
+   "firstSeen": "2026-12-22T21:44:00.000Z",
    "lastSeen": "2026-12-23T02:02:00.000Z",
-   "count": 7,
-   "sources": 7,
+   "count": 6,
+   "sources": 6,
    "topics": [
     "market"
    ],
@@ -620,75 +621,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
+    "score": 29,
     "spike": 1.6,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.46,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.42,
      "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-23"
+     "z": -0.3,
+     "date": "2026-12-22"
     },
     "why": [
-     "코스피 −1.46%"
-    ]
-   }
-  },
-  {
-   "id": "x3deg4",
-   "title": "국내 정보보호산업 매출 사상 첫 20조 돌파…수출은 7% 감소",
-   "firstSeen": "2026-12-23T03:00:00.000Z",
-   "lastSeen": "2026-12-23T03:08:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "지난해 정보보호산업 매출 첫 20조 돌파…수출은 7% 뒷걸음",
-     "link": "https://www.dt.co.kr/article/12102131?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-12-23T03:08:00.000Z"
-    },
-    {
-     "title": "한국 정보보호산업 매출액 20조 돌파…\"정보보호 수요 확대\"",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451037",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-23T03:02:00.000Z"
-    },
-    {
-     "title": "정보보호산업 매출 첫 20조 돌파…보안컨설팅 매출 40% 급증",
-     "link": "https://www.etoday.co.kr/news/view/2664504",
-     "host": "etoday.co.kr",
-     "at": "2026-12-23T03:02:00.000Z"
-    },
-    {
-     "title": "국내 정보보호산업 매출 첫 20조 돌파…수출은 7% 감소",
-     "link": "https://www.news1.kr/it-science/cc-newmedia/6396135",
-     "host": "news1.kr",
-     "at": "2026-12-23T03:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 1.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.46,
-     "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "코스피 −1.46%"
+     "S&P500 −0.42%"
     ]
    }
   },
@@ -720,16 +665,16 @@
     "spike": 0.1,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.46,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.42,
      "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-23"
+     "z": -0.3,
+     "date": "2026-12-22"
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "코스피 −1.46%"
+     "S&P500 −0.42%"
     ]
    }
   },
@@ -779,13 +724,13 @@
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 0.29,
+     "change": 0.32,
      "unit": "%",
      "z": 0.2,
      "date": "2026-12-22"
     },
     "why": [
-     "금 +0.29%"
+     "금 +0.32%"
     ]
    }
   },
@@ -793,14 +738,20 @@
    "id": "5ky2wi",
    "title": "한국은행 기준금리 인상의 두 얼굴…서울 아파트값 낮추고 가계 부담 높...",
    "firstSeen": "2026-12-23T02:02:00.000Z",
-   "lastSeen": "2026-12-23T03:04:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "lastSeen": "2026-12-23T03:20:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "한은 “기준금리 0.75%포인트 올리면 2년 후 서울 아파트 가격 11%↓\"",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/5PUWSOAKJVD57OIPD3JJSYOAUM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-23T03:20:00.000Z"
+    },
     {
      "title": "한은 \"기준금리 0.75%p 인상 시 2년 뒤 서울 아파트값 11.3% 하락\"",
      "link": "https://www.youthdaily.co.kr/news/article.html?no=231567",
@@ -824,127 +775,18 @@
     "level": "watch",
     "label": "참고",
     "score": 26,
-    "spike": 2.1,
+    "spike": 1.7,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.46,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.42,
      "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-23"
+     "z": -0.3,
+     "date": "2026-12-22"
     },
     "why": [
-     "코스피 −1.46%"
-    ]
-   }
-  },
-  {
-   "id": "qtjxq7",
-   "title": "빚에 눌린 취약 자영업자, 연체율 12% 상회⋯1년새 연 이자 14% 증가 [금...",
-   "firstSeen": "2026-12-23T02:30:00.000Z",
-   "lastSeen": "2026-12-23T02:53:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "취약 자영업자 이자부담 ‘소득의 60%’… 평균의 1.5배",
-     "link": "https://www.munhwa.com/article/11640766?ref=naver",
-     "host": "munhwa.com",
-     "at": "2026-12-23T02:53:00.000Z"
-    },
-    {
-     "title": "3차례 기준금리 인상…자영업자 이자 20%↑",
-     "link": "https://biz.heraldcorp.com/article/10978382?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-23T02:32:00.000Z"
-    },
-    {
-     "title": "빚에 눌린 취약 자영업자, 연체율 12% 상회⋯1년새 연 이자 14% 증가 [금...",
-     "link": "https://www.etoday.co.kr/news/view/2664499",
-     "host": "etoday.co.kr",
-     "at": "2026-12-23T02:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 26,
-    "spike": 2.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.46,
-     "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "코스피 −1.46%"
-    ]
-   }
-  },
-  {
-   "id": "xn1ler",
-   "title": "美 국채 10년물 금리 이틀째 5% 상회…PCE 물가 발표 촉각",
-   "firstSeen": "2026-12-22T11:58:00.000Z",
-   "lastSeen": "2026-12-22T23:44:00.000Z",
-   "count": 4,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "fx",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "국채선물, 美 국채 혼조 속 10년물 1틱↓",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450940",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-22T23:44:00.000Z"
-    },
-    {
-     "title": "[뉴욕채권] 국채가 보합권 혼조…증시 5일만에 하락 vs 유가 급등",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450924",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-22T22:46:00.000Z"
-    },
-    {
-     "title": "[채권/외환] 유가 급등·증시 약세에 국채 금리 혼조…달러는 PCE 앞두고...",
-     "link": "https://www.newspim.com/news/view/20261223000067",
-     "host": "newspim.com",
-     "at": "2026-12-22T22:27:00.000Z"
-    },
-    {
-     "title": "美 국채 10년물 금리 이틀째 5% 상회…PCE 물가 발표 촉각",
-     "link": "https://www.newspim.com/news/view/20261222001160",
-     "host": "newspim.com",
-     "at": "2026-12-22T11:58:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 25,
-    "spike": 2.1,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.51,
-     "unit": "%",
-     "z": 0.9,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "달러 환율 +0.51%"
+     "S&P500 −0.42%"
     ]
    }
   },
@@ -997,18 +839,196 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.51,
+     "change": 0.48,
      "unit": "%",
-     "z": 0.9,
+     "z": 0.8,
      "date": "2026-12-23"
     },
     "why": [
-     "달러 환율 +0.51%"
+     "달러 환율 +0.48%"
+    ]
+   }
+  },
+  {
+   "id": "xn1ler",
+   "title": "美 국채 10년물 금리 이틀째 5% 상회…PCE 물가 발표 촉각",
+   "firstSeen": "2026-12-22T11:58:00.000Z",
+   "lastSeen": "2026-12-22T23:44:00.000Z",
+   "count": 4,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "fx",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "국채선물, 美 국채 혼조 속 10년물 1틱↓",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450940",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-22T23:44:00.000Z"
+    },
+    {
+     "title": "[뉴욕채권] 국채가 보합권 혼조…증시 5일만에 하락 vs 유가 급등",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450924",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-22T22:46:00.000Z"
+    },
+    {
+     "title": "[채권/외환] 유가 급등·증시 약세에 국채 금리 혼조…달러는 PCE 앞두고...",
+     "link": "https://www.newspim.com/news/view/20261223000067",
+     "host": "newspim.com",
+     "at": "2026-12-22T22:27:00.000Z"
+    },
+    {
+     "title": "美 국채 10년물 금리 이틀째 5% 상회…PCE 물가 발표 촉각",
+     "link": "https://www.newspim.com/news/view/20261222001160",
+     "host": "newspim.com",
+     "at": "2026-12-22T11:58:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 24,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.48,
+     "unit": "%",
+     "z": 0.8,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "달러 환율 +0.48%"
+    ]
+   }
+  },
+  {
+   "id": "1wc8chm",
+   "title": "코스피, 2%대 강세 5,300선 넘봐…삼전닉스 2∼3% 반등",
+   "firstSeen": "2026-12-23T00:19:00.000Z",
+   "lastSeen": "2026-12-23T02:36:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피 5,300선 돌파…외국인 13거래일 매도 행진 끊고 반도체株 반등",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854478",
+     "host": "jemin.com",
+     "at": "2026-12-23T02:36:00.000Z"
+    },
+    {
+     "title": "미 반도체주 하락에도 증시 강세…5,300선 회복",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612231020584B5",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-23T01:21:00.000Z"
+    },
+    {
+     "title": "코스피, 2%대 강세 5,300선 넘봐…삼전닉스 2∼3% 반등",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95833",
+     "host": "seouleconews.com",
+     "at": "2026-12-23T01:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.42,
+     "unit": "%",
+     "z": -0.3,
+     "date": "2026-12-22"
+    },
+    "why": [
+     "S&P500 −0.42%"
+    ]
+   }
+  },
+  {
+   "id": "bjvpsg",
+   "title": "[100세시대 재테크]2027년 정미년, 세계 경제의 8대 위험과 자산배분 전...",
+   "firstSeen": "2026-12-23T02:00:00.000Z",
+   "lastSeen": "2026-12-23T03:06:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "세계 중앙은행, 2027년 5대 난제 직면…고물가·AI 투자 붕괴 위험·정치...",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009636",
+     "host": "asiatoday.co.kr",
+     "at": "2026-12-23T03:06:00.000Z"
+    },
+    {
+     "title": "[100세시대 재테크]2027년 정미년, 세계 경제의 8대 위험과 자산배분 전...",
+     "link": "https://view.asiae.co.kr/article/2026122113504397089",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-23T02:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.42,
+     "unit": "%",
+     "z": -0.3,
+     "date": "2026-12-22"
+    },
+    "why": [
+     "S&P500 −0.42%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-23T03:30:41.011Z",
+   "id": "1m7gatc",
+   "level": "caution",
+   "title": "[속보] 국제유가, 중동 공습 격화에 3%대 상승⋯WTI 3.3%↑",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "달러 환율 +0.48%"
+   ],
+   "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751491",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-23T03:30:41.011Z",
+   "id": "bz8u9z",
+   "level": "caution",
+   "title": "[금/유가] 호르무즈 인근 유조선 공격 격화에 유가 3% 급등...금값 3주래...",
+   "why": [
+    "큰 사건 단어 '호르무즈'",
+    "S&P500 −0.42%"
+   ],
+   "link": "https://www.hankyung.com/article/202612237422i",
+   "delivered": false
+  },
   {
    "at": "2026-12-23T02:30:15.850Z",
    "id": "1m7gatc",
@@ -1223,30 +1243,6 @@
    "why": [
     "큰 사건 단어 '탄핵소추'",
     "금 −1.27%"
-   ],
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612220052",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-22T12:17:06.544Z",
-   "id": "18wfo3",
-   "level": "caution",
-   "title": "국제유가, 중동 공습·공급과잉 전망 속 등락…소폭 상승 마감",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "달러 환율 −0.29%"
-   ],
-   "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547912",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-22T11:47:39.272Z",
-   "id": "16wl1vk",
-   "level": "caution",
-   "title": "중앙신문이 본 12월 22일 주요 아침뉴스...대학가 탄핵소추 반발 확산, ...",
-   "why": [
-    "큰 사건 단어 '탄핵소추'",
-    "코스피 −2.21%"
    ],
    "link": "https://www.bntnews.co.kr/article/view/bnt202612220052",
    "delivered": false
