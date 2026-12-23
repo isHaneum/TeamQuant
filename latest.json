@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-23T05:47:32.221Z",
+ "updatedAt": "2026-12-23T06:20:41.512Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,8 +10,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 5219.330078125,
-   "change": -1.34,
+   "last": 5227.91015625,
+   "change": -1.18,
    "z": -0.4,
    "sd": 3.299720551443656,
    "source": "Yahoo",
@@ -23,11 +23,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 739.0399780273438,
-   "change": -2.65,
-   "z": -0.8,
+   "last": 740,
+   "change": -0.57,
+   "z": -0.2,
    "sd": 3.294412196218484,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": true,
    "checked": true
   },
   {
@@ -64,9 +65,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 1339.25,
-   "change": 0.58,
-   "z": 1,
+   "last": 1339.8800048828125,
+   "change": 0.63,
+   "z": 1.1,
    "sd": 0.5767112332165814,
    "source": "Yahoo"
   },
@@ -76,8 +77,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 83.7300033569336,
-   "change": -0.72,
+   "last": 83.73999786376953,
+   "change": -0.71,
    "z": -0.3,
    "sd": 2.7866305041534396,
    "source": "Yahoo"
@@ -88,8 +89,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 3607.300048828125,
-   "change": 0,
+   "last": 3606.300048828125,
+   "change": -0.03,
    "z": 0,
    "sd": 1.6309025318317503,
    "source": "Yahoo"
@@ -100,11 +101,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-22",
-   "last": 17.350000381469727,
+   "last": 17.35,
    "change": 2.06,
    "z": 0.1,
-   "sd": 13.98266314647122,
-   "source": "Yahoo",
+   "sd": 14.006305735044553,
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -112,29 +114,29 @@
    "label": "미국 10년 금리",
    "unit": "bp",
    "available": true,
-   "date": "2026-12-22",
-   "last": 5.011000156402588,
-   "change": 0.1,
-   "z": 0,
-   "sd": 5.652707678969298,
+   "date": "2026-12-21",
+   "last": 5.010000228881836,
+   "change": 3.1,
+   "z": 0.5,
+   "sd": 5.644747771862188,
    "source": "Yahoo"
   }
  ],
  "spikes": {
-  "war": 0.5,
+  "war": 0.7,
   "politics": 0.3,
   "rates": 0.8,
   "trade": 0.2,
   "fx": 0,
-  "energy": 0.3,
-  "market": 1.2,
+  "energy": 0.7,
+  "market": 1.1,
   "credit": 0.3,
   "disaster": 0,
   "policy": 0.1
  },
  "rates": {
   "war": {
-   "rate": 1.8,
+   "rate": 2.1,
    "saturated": 0,
    "queries": 3
   },
@@ -159,12 +161,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 3,
+   "rate": 4,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 4,
+   "rate": 3.8,
    "saturated": 1,
    "queries": 3
   },
@@ -232,19 +234,19 @@
     "level": "caution",
     "label": "주의",
     "score": 52,
-    "spike": 1.2,
+    "spike": 1.1,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.58,
+     "change": 0.63,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-23"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "달러 환율 +0.58%"
+     "달러 환율 +0.63%"
     ]
    }
   },
@@ -279,73 +281,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 41,
-    "spike": 1.2,
+    "score": 40,
+    "spike": 1.1,
     "news": true,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": -1.34,
+     "change": -1.18,
      "unit": "%",
      "z": -0.4,
      "date": "2026-12-23"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "코스피 −1.34%"
-    ]
-   }
-  },
-  {
-   "id": "pmzpdd",
-   "title": "\"우크라 개발 미사일, 러 목표물 첫 타격… 美 요격 미사일도 곧 도착\"",
-   "firstSeen": "2026-12-23T00:26:00.000Z",
-   "lastSeen": "2026-12-23T05:18:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "우크라이나, 자체 개발 탄도미사일 FP-7로 러시아군 타격…\"첫 실전 공격...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=410621",
-     "host": "fntoday.co.kr",
-     "at": "2026-12-23T05:18:00.000Z"
-    },
-    {
-     "title": "우크라 “자체 미사일 공격 첫 성공”…러시아도 공습 지속",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746357&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-23T03:21:00.000Z"
-    },
-    {
-     "title": "\"우크라 개발 미사일, 러 목표물 첫 타격… 美 요격 미사일도 곧 도착\"",
-     "link": "https://www.hankookilbo.com/news/article/A2026122308430004283?did=NA",
-     "host": "hankookilbo.com",
-     "at": "2026-12-23T00:26:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 38,
-    "spike": 0.5,
-    "news": true,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.58,
-     "unit": "%",
-     "z": 1,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "큰 사건 단어 '미사일 공격'",
-     "달러 환율 +0.58%"
+     "코스피 −1.18%"
     ]
    }
   },
@@ -373,62 +322,110 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 1.2,
+    "score": 37,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": -1.34,
+     "change": -1.18,
      "unit": "%",
      "z": -0.4,
      "date": "2026-12-23"
     },
     "why": [
      "큰 사건 단어 '사이드카'",
-     "코스피 −1.34%"
+     "코스피 −1.18%"
     ]
    }
   },
   {
-   "id": "2vlcoy",
-   "title": "중국산 공습에 美 규제까지...K반도체장비 수출길 막히나",
-   "firstSeen": "2026-12-23T05:29:00.000Z",
-   "lastSeen": "2026-12-23T05:29:00.000Z",
-   "count": 1,
+   "id": "et3wou",
+   "title": "우크라 “자체 미사일 공격 첫 성공”…러시아도 공습 지속",
+   "firstSeen": "2026-12-23T03:21:00.000Z",
+   "lastSeen": "2026-12-23T05:42:00.000Z",
+   "count": 2,
    "sources": 1,
    "topics": [
-    "war",
-    "policy"
+    "war"
    ],
    "critical": [
     "war"
    ],
    "links": [
     {
-     "title": "중국산 공습에 美 규제까지...K반도체장비 수출길 막히나",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03991766645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-23T05:29:00.000Z"
+     "title": "우크라 “자체 미사일 공격 첫 성공”…러시아도 공습 지속",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746418&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-23T05:42:00.000Z"
+    },
+    {
+     "title": "우크라 “자체 미사일 공격 첫 성공”…러시아도 공습 지속",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746357&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-23T03:21:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 0.5,
+    "score": 36,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.58,
+     "change": 0.63,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-23"
     },
     "why": [
-     "큰 사건 단어 '공습'",
-     "달러 환율 +0.58%"
+     "큰 사건 단어 '미사일 공격'",
+     "달러 환율 +0.63%"
+    ]
+   }
+  },
+  {
+   "id": "d85tf0",
+   "title": "호르무즈 불안에 다시 뛴 유가…트럼프는 \"이란전 계획 당장 없다\"",
+   "firstSeen": "2026-12-23T06:12:00.000Z",
+   "lastSeen": "2026-12-23T06:12:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "energy"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "호르무즈 불안에 다시 뛴 유가…트럼프는 \"이란전 계획 당장 없다\"",
+     "link": "https://www.mt.co.kr/world/2026/12/23/2026122314282578687",
+     "host": "mt.co.kr",
+     "at": "2026-12-23T06:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 35,
+    "spike": 0.7,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.63,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "달러 환율 +0.63%"
     ]
    }
   },
@@ -462,34 +459,40 @@
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": -1.34,
+     "change": -1.18,
      "unit": "%",
      "z": -0.4,
      "date": "2026-12-23"
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "코스피 −1.34%"
+     "코스피 −1.18%"
     ]
    }
   },
   {
-   "id": "5ky2wi",
-   "title": "[금융안정보고서] 금리 0.75%p 인상 땐…서울 아파트값 하락 효과 전국의...",
+   "id": "1u0eqia",
+   "title": "한은 \"금리 0.75%p 올리면 2년 뒤 서울 아파트값 11.3% 하락 효과\"",
    "firstSeen": "2026-12-23T02:02:00.000Z",
-   "lastSeen": "2026-12-23T05:36:00.000Z",
-   "count": 11,
-   "sources": 11,
+   "lastSeen": "2026-12-23T06:06:00.000Z",
+   "count": 8,
+   "sources": 8,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "금리 0.75%P 올리면 수도권 집값 2년 뒤 9.6% 하락 효과",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=109203",
-     "host": "newskr.kr",
-     "at": "2026-12-23T05:36:00.000Z"
+     "title": "한은 \"올해 금리 0.75%p 인상...2년뒤 서울 아파트값 11.3% 하락효과\"",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95852",
+     "host": "seouleconews.com",
+     "at": "2026-12-23T06:06:00.000Z"
+    },
+    {
+     "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 최대 11.3% 하락\"",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=135027",
+     "host": "efnews.co.kr",
+     "at": "2026-12-23T06:00:00.000Z"
     },
     {
      "title": "한은 \"금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과\"",
@@ -498,34 +501,28 @@
      "at": "2026-12-23T05:36:00.000Z"
     },
     {
-     "title": "한은 \"기준금리 0.75%포인트 인상 시 서울 집값 11.3% 하락 효과\"",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=733158",
-     "host": "cstimes.com",
-     "at": "2026-12-23T05:34:00.000Z"
-    },
-    {
-     "title": "금리 0.75%p 올리면 서울 아파트값 10%↓…자영업자 이자 부담 연1700만원",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04021286645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-23T05:32:00.000Z"
+     "title": "금리 0.75%P 올리면 수도권 집값 2년 뒤 9.6% 하락 효과",
+     "link": "http://www.newskr.kr/news/articleView.html?idxno=109203",
+     "host": "newskr.kr",
+     "at": "2026-12-23T05:36:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 26,
+    "score": 24,
     "spike": 0.8,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.34,
-     "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-23"
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 3.1,
+     "unit": "bp",
+     "z": 0.5,
+     "date": "2026-12-21"
     },
     "why": [
-     "코스피 −1.34%"
+     "미국 10년 금리 +0.03%p"
     ]
    }
   },
@@ -533,21 +530,15 @@
    "id": "m1fzd8",
    "title": "S&P, 엔비디아 신용등급 'AA-'로 한 계단 강등",
    "firstSeen": "2026-12-22T17:51:00.000Z",
-   "lastSeen": "2026-12-23T05:24:00.000Z",
-   "count": 10,
-   "sources": 9,
+   "lastSeen": "2026-12-23T05:18:00.000Z",
+   "count": 9,
+   "sources": 8,
    "topics": [
     "trade",
     "policy"
    ],
    "critical": [],
    "links": [
-    {
-     "title": "S&P, 엔비디아 신용등급 'AA-'로 하향",
-     "link": "https://www.thelec.kr/news/articleView.html?idxno=67307",
-     "host": "thelec.kr",
-     "at": "2026-12-23T05:24:00.000Z"
-    },
     {
      "title": "S&P, 엔비디아 신용등급 ‘AA-’로 강등...월가 “재정 아닌 평판 리스크...",
      "link": "https://www.etoday.co.kr/news/view/2664604",
@@ -565,6 +556,12 @@
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=890225",
      "host": "gokorea.kr",
      "at": "2026-12-23T01:34:00.000Z"
+    },
+    {
+     "title": "[잠든 사이 월가] 칩 수출통제법·신용등급 강등에 엔비디아 4.6% 하락…...",
+     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=39021",
+     "host": "junggi.co.kr",
+     "at": "2026-12-23T00:30:00.000Z"
     }
    ],
    "assess": {
@@ -576,19 +573,75 @@
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.58,
+     "change": 0.63,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-23"
     },
     "why": [
-     "달러 환율 +0.58%"
+     "달러 환율 +0.63%"
+    ]
+   }
+  },
+  {
+   "id": "1s0o3hd",
+   "title": "[이시각헤드라인] 12월 23일 라이브투데이",
+   "firstSeen": "2026-12-22T22:29:00.000Z",
+   "lastSeen": "2026-12-23T05:41:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "폴리뉴스 모닝브리핑 12월 23일 수요일",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751526",
+     "host": "polinews.co.kr",
+     "at": "2026-12-23T05:41:00.000Z"
+    },
+    {
+     "title": "오늘 금(금값, 금시세) 12월 23일 순금·18K·14K 등 얼마?",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638566",
+     "host": "cbci.co.kr",
+     "at": "2026-12-23T00:48:00.000Z"
+    },
+    {
+     "title": "금시세·금값 23일",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612230038",
+     "host": "bntnews.co.kr",
+     "at": "2026-12-23T00:24:00.000Z"
+    },
+    {
+     "title": "[조간신문 뉴스라인]광주·전남 23일(수)",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790066",
+     "host": "gukjenews.com",
+     "at": "2026-12-22T23:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 21,
+    "spike": 0.7,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -0.71,
+     "unit": "%",
+     "z": -0.3,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "유가(WTI) −0.71%"
     ]
    }
   },
   {
    "id": "zoiovl",
-   "title": "정부, 내년 성장률 3.9% 전망…민생 회복에 50조원 재정 투입",
+   "title": "정부, 내년 경제성장률 3.9% 전망...민생 안정에 50조원 투입",
    "firstSeen": "2026-12-22T06:18:00.000Z",
    "lastSeen": "2026-12-22T11:52:00.000Z",
    "count": 4,
@@ -611,84 +664,34 @@
      "at": "2026-12-22T07:48:00.000Z"
     },
     {
+     "title": "정부, 내년 경제성장률 3.9%…반도체 훈풍 내수로 잇는다",
+     "link": "https://www.newstree.kr/article/view/ntr202612220015",
+     "host": "newstree.kr",
+     "at": "2026-12-22T06:56:00.000Z"
+    },
+    {
      "title": "정부, 내년 경제성장률 3.9% 전망...민생 안정에 50조원 투입",
      "link": "https://www.m-economynews.com/news/article.html?no=74710",
      "host": "m-economynews.com",
      "at": "2026-12-22T06:30:00.000Z"
-    },
-    {
-     "title": "정부, 내년 성장률 3.9% 전망…민생 회복에 50조원 재정 투입",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890145",
-     "host": "gokorea.kr",
-     "at": "2026-12-22T06:18:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
-    "spike": 1.2,
+    "score": 21,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
      "label": "코스피",
-     "change": -1.34,
+     "change": -1.18,
      "unit": "%",
      "z": -0.4,
      "date": "2026-12-23"
     },
     "why": [
-     "코스피 −1.34%"
-    ]
-   }
-  },
-  {
-   "id": "24qxpl",
-   "title": "정부, 내년 3.9% 성장 전망…'K자 양극화' 해소에 50조 원 투입",
-   "firstSeen": "2026-12-22T09:00:00.000Z",
-   "lastSeen": "2026-12-23T03:06:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "내년 패션시장 성장률 2.2%로 둔화…명품·대중 브랜드 양극화",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124757",
-     "host": "4th.kr",
-     "at": "2026-12-23T03:06:00.000Z"
-    },
-    {
-     "title": "반도체 호황에 내년 성장률 3.9% 전망...정부, 양극화 해소에 50조 투입...",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612230729194812",
-     "host": "ytn.co.kr",
-     "at": "2026-12-22T22:29:00.000Z"
-    },
-    {
-     "title": "정부, 내년 3.9% 성장 전망…'K자 양극화' 해소에 50조 원 투입",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095310",
-     "host": "kyongbuk.co.kr",
-     "at": "2026-12-22T09:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 19,
-    "spike": 1.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.34,
-     "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "코스피 −1.34%"
+     "코스피 −1.18%"
     ]
    }
   },
@@ -729,74 +732,68 @@
     "level": "watch",
     "label": "참고",
     "score": 19,
-    "spike": 1.2,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.58,
+     "change": 0.63,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-23"
     },
     "why": [
-     "달러 환율 +0.58%"
+     "달러 환율 +0.63%"
     ]
    }
   },
   {
-   "id": "1ycqn1q",
-   "title": "[이시각헤드라인] 12월 23일 라이브투데이",
-   "firstSeen": "2026-12-22T20:26:00.000Z",
-   "lastSeen": "2026-12-23T05:41:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "24qxpl",
+   "title": "정부, 내년 3.9% 성장 전망…'K자 양극화' 해소에 50조 원 투입",
+   "firstSeen": "2026-12-22T09:00:00.000Z",
+   "lastSeen": "2026-12-23T03:06:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
-    "energy"
+    "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "폴리뉴스 모닝브리핑 12월 23일 수요일",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751526",
-     "host": "polinews.co.kr",
-     "at": "2026-12-23T05:41:00.000Z"
+     "title": "내년 패션시장 성장률 2.2%로 둔화…명품·대중 브랜드 양극화",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124757",
+     "host": "4th.kr",
+     "at": "2026-12-23T03:06:00.000Z"
     },
     {
-     "title": "오늘 금(금값, 금시세) 12월 23일 순금·18K·14K 등 얼마?",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638566",
-     "host": "cbci.co.kr",
-     "at": "2026-12-23T00:48:00.000Z"
+     "title": "반도체 호황에 내년 성장률 3.9% 전망...정부, 양극화 해소에 50조 투입...",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612230729194812",
+     "host": "ytn.co.kr",
+     "at": "2026-12-22T22:29:00.000Z"
     },
     {
-     "title": "금시세·금값 23일",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612230038",
-     "host": "bntnews.co.kr",
-     "at": "2026-12-23T00:24:00.000Z"
-    },
-    {
-     "title": "[조간신문 뉴스라인]광주·전남 23일(수)",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790066",
-     "host": "gukjenews.com",
-     "at": "2026-12-22T23:42:00.000Z"
+     "title": "정부, 내년 3.9% 성장 전망…'K자 양극화' 해소에 50조 원 투입",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095310",
+     "host": "kyongbuk.co.kr",
+     "at": "2026-12-22T09:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 17,
-    "spike": 0.3,
+    "score": 18,
+    "spike": 1.1,
     "news": false,
     "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -0.72,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.18,
      "unit": "%",
-     "z": -0.3,
+     "z": -0.4,
      "date": "2026-12-23"
     },
     "why": [
-     "유가(WTI) −0.72%"
+     "코스피 −1.18%"
     ]
    }
   },
@@ -838,18 +835,18 @@
     "level": "watch",
     "label": "참고",
     "score": 17,
-    "spike": 1.2,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.58,
+     "change": 0.63,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-23"
     },
     "why": [
-     "달러 환율 +0.58%"
+     "달러 환율 +0.63%"
     ]
    }
   },
@@ -883,18 +880,18 @@
     "level": "watch",
     "label": "참고",
     "score": 16,
-    "spike": 1.2,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.58,
+     "change": 0.63,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-23"
     },
     "why": [
-     "달러 환율 +0.58%"
+     "달러 환율 +0.63%"
     ]
    }
   },
@@ -928,23 +925,47 @@
     "level": "watch",
     "label": "참고",
     "score": 16,
-    "spike": 1.2,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": 0.58,
+     "change": 0.63,
      "unit": "%",
-     "z": 1,
+     "z": 1.1,
      "date": "2026-12-23"
     },
     "why": [
-     "달러 환율 +0.58%"
+     "달러 환율 +0.63%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-23T06:20:41.512Z",
+   "id": "14l7mzp",
+   "level": "caution",
+   "title": "[속보] 국제유가, 중동 공습 격화에 3%대 상승⋯WTI 3.3%↑",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "달러 환율 +0.63%"
+   ],
+   "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751491",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-23T06:20:41.512Z",
+   "id": "bz8u9z",
+   "level": "caution",
+   "title": "[금/유가] 호르무즈 인근 유조선 공격 격화에 유가 3% 급등...금값 3주래...",
+   "why": [
+    "큰 사건 단어 '호르무즈'",
+    "코스피 −1.18%"
+   ],
+   "link": "https://www.hankyung.com/article/202612237422i",
+   "delivered": false
+  },
   {
    "at": "2026-12-23T05:13:06.661Z",
    "id": "pmzpdd",
@@ -1161,30 +1182,6 @@
     "코스피 −2.21%"
    ],
    "link": "http://www.yonhapnewstv.co.kr/news/MYH20261222072203kPA",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-22T22:11:41.032Z",
-   "id": "18wfo3",
-   "level": "caution",
-   "title": "국제유가, 소폭 상승 마감...중동 공습·공급과잉 전망 속 등락",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) +3.15%"
-   ],
-   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450912",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-22T22:11:41.032Z",
-   "id": "xksjrw",
-   "level": "caution",
-   "title": "우크라 자체 탄도미사일 첫 실전 타격 성공…美 방공 지원·포로 교환도...",
-   "why": [
-    "큰 사건 단어 '미사일 공격'",
-    "유가(WTI) +3.15%"
-   ],
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745932&ref=A",
    "delivered": false
   }
  ],
