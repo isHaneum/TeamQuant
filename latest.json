@@ -1,7 +1,7 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-23T23:31:58.439Z",
- "mode": "briefing",
+ "updatedAt": "2026-12-23T23:47:30.154Z",
+ "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
   {
@@ -88,8 +88,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-23",
-   "last": 3641.800048828125,
-   "change": 0.96,
+   "last": 3640,
+   "change": 0.91,
    "z": 0.6,
    "sd": 1.6309025318317503,
    "source": "Yahoo"
@@ -123,12 +123,12 @@
  "spikes": {
   "war": 2.9,
   "politics": 1.6,
-  "rates": 2.4,
-  "trade": 2.2,
+  "rates": 2.9,
+  "trade": 2.7,
   "fx": -0.3,
   "energy": 1.9,
   "market": 1.5,
-  "credit": 0.3,
+  "credit": 0.6,
   "disaster": 0,
   "policy": -0.3
  },
@@ -144,12 +144,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 5.3,
-   "saturated": 1,
+   "rate": 6,
+   "saturated": 2,
    "queries": 3
   },
   "trade": {
-   "rate": 5.7,
+   "rate": 6.3,
    "saturated": 1,
    "queries": 2
   },
@@ -169,7 +169,7 @@
    "queries": 3
   },
   "credit": {
-   "rate": 0.3,
+   "rate": 0.5,
    "saturated": 0,
    "queries": 2
   },
@@ -186,12 +186,133 @@
  },
  "issues": [
   {
+   "id": "1cchqnt",
+   "title": "미국은 반도체, 중국은 희토류…미중 기술전쟁의 숨은 무기",
+   "firstSeen": "2026-12-23T09:08:00.000Z",
+   "lastSeen": "2026-12-23T23:38:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "war",
+    "politics",
+    "trade",
+    "market",
+    "policy"
+   ],
+   "critical": [
+    "trade"
+   ],
+   "links": [
+    {
+     "title": "로이터 \"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\"",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891848",
+     "host": "getnews.co.kr",
+     "at": "2026-12-23T23:38:00.000Z"
+    },
+    {
+     "title": "[동북아 정세 브리핑·12.24] 中 희토류 수출금지 검토·트럼프 반도체법...",
+     "link": "http://kor.theasian.asia/archives/427032",
+     "host": "kor.theasian.asia",
+     "at": "2026-12-23T23:22:00.000Z"
+    },
+    {
+     "title": "미 반도체법 칼 빼들자 중국 “희토류 전면 금지” 만지작…글로벌 장비...",
+     "link": "https://www.g-enews.com/view.php?ud=202612240747573597fda4f5ab74_1",
+     "host": "g-enews.com",
+     "at": "2026-12-23T23:16:00.000Z"
+    },
+    {
+     "title": "중국의 희토류 보복 우려, 국내 대체기업 급등 [애프터마켓 리뷰]",
+     "link": "https://biz.sbs.co.kr/article_hub/20000354786?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-23T22:48:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 68,
+    "spike": 2.9,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -3.71,
+     "unit": "%",
+     "z": -1.3,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "큰 사건 단어 '수출금지'",
+     "유가(WTI) −3.71%"
+    ]
+   }
+  },
+  {
+   "id": "10nnzu5",
+   "title": "뉴욕증시, 반도체주 반등 힘입어 상승⋯엔비디아 4%대, AMD는 2%대 상승-...",
+   "firstSeen": "2026-12-23T21:10:00.000Z",
+   "lastSeen": "2026-12-23T23:44:00.000Z",
+   "count": 16,
+   "sources": 16,
+   "topics": [
+    "war",
+    "trade",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "뉴욕증시, 반도체주 반등에 산타랠리 기대…나스닥 1.14%↑",
+     "link": "https://www.sidae.com/article/2026122408401936569",
+     "host": "sidae.com",
+     "at": "2026-12-23T23:44:00.000Z"
+    },
+    {
+     "title": "[해외시황] 뉴욕증시, 미·중 무역휴전 연장·반도체주 강세에 '반등'…...",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760608",
+     "host": "newsprime.co.kr",
+     "at": "2026-12-23T23:34:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 기술주 강세에 상승 마감",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733262",
+     "host": "cstimes.com",
+     "at": "2026-12-23T23:32:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 기술주 강세에 하루 만에 반등 [굿모닝 마켓]",
+     "link": "https://biz.sbs.co.kr/article_hub/20000354796?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-23T23:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 48,
+    "spike": 2.9,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -3.71,
+     "unit": "%",
+     "z": -1.3,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "유가(WTI) −3.71%"
+    ]
+   }
+  },
+  {
    "id": "ffs7cz",
    "title": "미·중 무역휴전 6개월 연장…2027년 7월 10일까지 [증시전략]",
    "firstSeen": "2026-12-23T21:58:00.000Z",
-   "lastSeen": "2026-12-23T23:31:00.000Z",
-   "count": 13,
-   "sources": 13,
+   "lastSeen": "2026-12-23T23:44:00.000Z",
+   "count": 11,
+   "sources": 11,
    "topics": [
     "war",
     "politics",
@@ -201,27 +322,27 @@
    "critical": [],
    "links": [
     {
-     "title": "美·中 무역휴전 내년 7월까지 연장…중국 보복, 일단 수면 아래로",
-     "link": "https://www.kmib.co.kr/article/20261224500058",
-     "host": "kmib.co.kr",
-     "at": "2026-12-23T23:31:00.000Z"
+     "title": "반도체 반등에 미·중 휴전 연장까지...나스닥 1.14%↑ [뉴욕증시]",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2034949",
+     "host": "m-i.kr",
+     "at": "2026-12-23T23:44:00.000Z"
     },
     {
-     "title": "美·中 무역휴전 6개월 연장…관세 불확실성 줄었지만 반도체 갈등 여전",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90902",
-     "host": "press9.kr",
-     "at": "2026-12-23T23:30:00.000Z"
-    },
-    {
-     "title": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891847",
-     "host": "getnews.co.kr",
-     "at": "2026-12-23T23:28:00.000Z"
+     "title": "미중, 무역 휴전 6개월 연장 합의…내년 7월10일까지",
+     "link": "https://www.sidae.com/article/2026122408311019104",
+     "host": "sidae.com",
+     "at": "2026-12-23T23:39:00.000Z"
     },
     {
      "title": "미·중 무역 휴전 6개월 연장…원전·건설주도 수혜 '모락모락'",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517538",
      "host": "pinpointnews.co.kr",
+     "at": "2026-12-23T23:28:00.000Z"
+    },
+    {
+     "title": "미중, 무역 휴전 6개월 연장 합의…내년 7월 10일까지",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246972",
+     "host": "ngonews.kr",
      "at": "2026-12-23T23:28:00.000Z"
     }
    ],
@@ -248,9 +369,9 @@
    "id": "112uckf",
    "title": "트럼프 \"미·중 무역휴전 연장으로 추가 관세 갈등 피할 것\"",
    "firstSeen": "2026-12-23T22:24:00.000Z",
-   "lastSeen": "2026-12-23T23:05:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "lastSeen": "2026-12-23T23:42:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
     "war",
     "politics",
@@ -258,6 +379,12 @@
    ],
    "critical": [],
    "links": [
+    {
+     "title": "트럼프 \"무역휴전 연장으로 미중 추가 긴장 고조 피할 것\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907848&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-23T23:42:00.000Z"
+    },
     {
      "title": "트럼프 “무역휴전 연장…미중 추가 긴장 고조 피할 것”",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747156&ref=A",
@@ -275,18 +402,12 @@
      "link": "https://biz.heraldcorp.com/article/10979197?ref=naver",
      "host": "biz.heraldcorp.com",
      "at": "2026-12-23T22:58:00.000Z"
-    },
-    {
-     "title": "트럼프 \"무역휴전 연장으로 미중 추가 긴장 고조 피할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224016600071?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-23T22:46:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 44,
+    "score": 45,
     "spike": 2.9,
     "news": false,
     "reaction": {
@@ -303,12 +424,12 @@
    }
   },
   {
-   "id": "k0a0xk",
-   "title": "[오늘의 증시]美 기술주 강세…코스피, 반등 이어갈까",
-   "firstSeen": "2026-12-23T21:43:00.000Z",
-   "lastSeen": "2026-12-23T23:20:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "id": "5qykvh",
+   "title": "美 근원 PCE 물가 3.4% ↑…3년 만에 최고, 추가 긴축에 무게",
+   "firstSeen": "2026-12-23T13:47:00.000Z",
+   "lastSeen": "2026-12-23T23:32:00.000Z",
+   "count": 5,
+   "sources": 5,
    "topics": [
     "war",
     "trade"
@@ -316,34 +437,34 @@
    "critical": [],
    "links": [
     {
-     "title": "뉴욕증시, 기술주 주도로 하루 만에 반등…나스닥 1.14% 상승",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49945",
-     "host": "newstopkorea.com",
-     "at": "2026-12-23T23:20:00.000Z"
+     "title": "[국제금융 브리핑] 미·중 무역휴전 6개월 연장...미 근원 PCE 3년 만에 최...",
+     "link": "https://www.tokenpost.kr/news/economy/459865",
+     "host": "tokenpost.kr",
+     "at": "2026-12-23T23:32:00.000Z"
     },
     {
-     "title": "[마켓뷰] 미중 무역휴전 연장·美기술주 강세…코스피 상승 이어갈까",
-     "link": "https://www.yna.co.kr/view/AKR20261224021100008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-23T23:11:00.000Z"
+     "title": "[투자 체크 포인트] PCE 3.4% 3년래 최고...반도체 수출통제법 향방",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308543",
+     "host": "financialpost.co.kr",
+     "at": "2026-12-23T22:24:00.000Z"
     },
     {
-     "title": "기술주 강세에 뉴욕증시 상승…나스닥 1%↑",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368002",
-     "host": "smedaily.co.kr",
-     "at": "2026-12-23T23:10:00.000Z"
+     "title": "다우 5만 탈환…물가 3년래 최고에도 엔비디아 4%↑[월스트리트in]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02177926645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-23T21:53:00.000Z"
     },
     {
-     "title": "뉴욕증시 AI 기술주 강세에 하루 만에 반등…3대 지수 모두 상승",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000097374",
-     "host": "jnilbo.com",
-     "at": "2026-12-23T23:06:00.000Z"
+     "title": "미국 11월 PCE 물가는 3.8% 올라…근원 물가 3.4%로 '3년 만에 최고'",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854731",
+     "host": "jemin.com",
+     "at": "2026-12-23T21:08:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 44,
+    "score": 43,
     "spike": 2.9,
     "news": false,
     "reaction": {
@@ -360,57 +481,68 @@
    }
   },
   {
-   "id": "1vc2ies",
-   "title": "미 반도체법 칼 빼들자 중국 “희토류 전면 금지” 만지작…글로벌 장비...",
-   "firstSeen": "2026-12-23T10:38:00.000Z",
-   "lastSeen": "2026-12-23T23:22:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "5qykvh",
+   "title": "[뉴욕증시 개장] 근원 PCE 3.4% 예상 웃돌아도 오름세…한국선 삼성전자...",
+   "firstSeen": "2026-12-23T13:47:00.000Z",
+   "lastSeen": "2026-12-23T23:23:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
-    "politics"
+    "rates",
+    "fx",
+    "energy"
    ],
-   "critical": [
-    "trade"
-   ],
+   "critical": [],
    "links": [
     {
-     "title": "[동북아 정세 브리핑·12.24] 中 희토류 수출금지 검토·트럼프 반도체법...",
-     "link": "http://kor.theasian.asia/archives/427032",
-     "host": "kor.theasian.asia",
-     "at": "2026-12-23T23:22:00.000Z"
+     "title": "[모닝 리포트] 美 PCE 예상 상회에 달러 강세...유가는 확전 우려 완화에...",
+     "link": "https://www.newspim.com/news/view/20261224000089",
+     "host": "newspim.com",
+     "at": "2026-12-23T23:23:00.000Z"
     },
     {
-     "title": "미 반도체법 칼 빼들자 중국 “희토류 전면 금지” 만지작…글로벌 장비...",
-     "link": "https://www.g-enews.com/view.php?ud=202612240747573597fda4f5ab74_1",
-     "host": "g-enews.com",
-     "at": "2026-12-23T23:16:00.000Z"
+     "title": "美 국채수익률 상승…PCE 물가 예상 상회에 10년물 5.03%",
+     "link": "https://www.news1.kr/world/international-economy/6397293",
+     "host": "news1.kr",
+     "at": "2026-12-23T20:48:00.000Z"
+    },
+    {
+     "title": "미 국채가 약보합…근원 PCE 예상 상회에 추가 인상 경계감",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451111",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-23T16:24:00.000Z"
+    },
+    {
+     "title": "[뉴욕증시 개장] 근원 PCE 3.4% 예상 웃돌아도 오름세…한국선 삼성전자...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98735",
+     "host": "thefairnews.co.kr",
+     "at": "2026-12-23T15:26:00.000Z"
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 44,
-    "spike": 1.6,
-    "news": true,
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 2.9,
+    "news": false,
     "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.42,
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -3.71,
      "unit": "%",
-     "z": 0.7,
+     "z": -1.3,
      "date": "2026-12-23"
     },
     "why": [
-     "큰 사건 단어 '수출금지'",
-     "달러 환율 +0.42%"
+     "유가(WTI) −3.71%"
     ]
    }
   },
   {
-   "id": "1dcp8vs",
-   "title": "[뉴욕증시] 美-中 무역휴전·산타랠리 기대…다우 5만선 회복",
-   "firstSeen": "2026-12-23T02:26:00.000Z",
-   "lastSeen": "2026-12-23T23:28:00.000Z",
+   "id": "nhrkcv",
+   "title": "나스닥 1.14% 반등…코스피 5300선 재도전",
+   "firstSeen": "2026-12-23T21:40:00.000Z",
+   "lastSeen": "2026-12-23T23:44:00.000Z",
    "count": 4,
    "sources": 4,
    "topics": [
@@ -419,6 +551,69 @@
    ],
    "critical": [],
    "links": [
+    {
+     "title": "[마켓 프리뷰] 美기술주 반등에 코스피 훈풍…외국인 매수세 이어질까",
+     "link": "https://www.ajunews.com/view/20261224084100391",
+     "host": "ajunews.com",
+     "at": "2026-12-23T23:44:00.000Z"
+    },
+    {
+     "title": "미중 무역휴전 연장에 반도체 반등 기대…“외국인 수급 주목”",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02709286645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-23T23:18:00.000Z"
+    },
+    {
+     "title": "코스피, 美 반도체주 반등에 5300선 재도전…외국인 수급 관건",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=792083",
+     "host": "slist.kr",
+     "at": "2026-12-23T22:22:00.000Z"
+    },
+    {
+     "title": "나스닥 1.14% 반등…코스피 5300선 재도전",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95661",
+     "host": "the-today.com",
+     "at": "2026-12-23T21:40:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 2.9,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -3.71,
+     "unit": "%",
+     "z": -1.3,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "유가(WTI) −3.71%"
+    ]
+   }
+  },
+  {
+   "id": "1dcp8vs",
+   "title": "[뉴욕증시] 美-中 무역휴전·산타랠리 기대…다우 5만선 회복",
+   "firstSeen": "2026-12-23T02:26:00.000Z",
+   "lastSeen": "2026-12-23T23:36:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "뉴욕증시, 다우 9거래일 만에 5만선 탈환·나스닥 1.14%↑",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791821",
+     "host": "gukjenews.com",
+     "at": "2026-12-23T23:36:00.000Z"
+    },
     {
      "title": "미·중 무역 휴전 연장에 뉴욕증시 반등…다우 5만선 돌파",
      "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82979",
@@ -430,12 +625,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261224080606aWd",
      "host": "yonhapnewstv.co.kr",
      "at": "2026-12-23T23:07:00.000Z"
-    },
-    {
-     "title": "뉴욕증시 3대 지수 동반 반등…다우 5만선 회복",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=158293",
-     "host": "ziksir.com",
-     "at": "2026-12-23T22:56:00.000Z"
     },
     {
      "title": "[뉴욕증시] 美-中 무역휴전·산타랠리 기대…다우 5만선 회복",
@@ -546,48 +735,151 @@
    }
   },
   {
-   "id": "10nnzu5",
-   "title": "뉴욕증시, 반도체주 반등 힘입어 상승⋯엔비디아 4%대, AMD는 2%대 상승-...",
-   "firstSeen": "2026-12-23T21:10:00.000Z",
-   "lastSeen": "2026-12-23T23:27:00.000Z",
-   "count": 9,
-   "sources": 9,
+   "id": "112uckf",
+   "title": "AI 반도체 주식 반등…무역휴전 연장, 트럼프 \"수출통제 나쁜 상황\"",
+   "firstSeen": "2026-12-23T22:24:00.000Z",
+   "lastSeen": "2026-12-23T23:45:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
-    "trade",
-    "market"
+    "war",
+    "politics",
+    "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "뉴욕증시, 반도체주 반등에 ‘산타랠리’ 기대…나스닥 1.14%↑",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582533&class=53&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-12-23T23:27:00.000Z"
+     "title": "'무역휴전 연장' 숨통 트인 트럼프, 반도체 수출통제는 또다른 '난제'",
+     "link": "https://www.nocutnews.co.kr/news/6626589?utm_source=naver&utm_medium=article&utm_campaign=20261224084412",
+     "host": "nocutnews.co.kr",
+     "at": "2026-12-23T23:45:00.000Z"
     },
     {
-     "title": "엔비디아 4.36% 급등…뉴욕증시, 기술주 반등에 일제히 상승",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246971",
-     "host": "ngonews.kr",
-     "at": "2026-12-23T23:20:00.000Z"
+     "title": "美·中 무역휴전 내년 7월10일까지 연장...트럼프, AI 반도체 수출통제법...",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=208013",
+     "host": "livebiz.today",
+     "at": "2026-12-23T23:40:00.000Z"
     },
     {
-     "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑",
-     "link": "https://www.joongang.co.kr/article/25490469",
-     "host": "joongang.co.kr",
-     "at": "2026-12-23T23:20:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907750&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-23T22:49:00.000Z"
+     "title": "AI 반도체 주식 반등…무역휴전 연장, 트럼프 \"수출통제 나쁜 상황\"",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56373",
+     "host": "koreareport.co.kr",
+     "at": "2026-12-23T22:54:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 37,
-    "spike": 2.2,
+    "spike": 2.9,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -3.71,
+     "unit": "%",
+     "z": -1.3,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "유가(WTI) −3.71%"
+    ]
+   }
+  },
+  {
+   "id": "m3uvhn",
+   "title": "[속보] 삼전닉스 프리장 2%↑ … 美 물가 상승 압력에도 엔비디아 4.36%↑",
+   "firstSeen": "2026-12-23T21:22:00.000Z",
+   "lastSeen": "2026-12-23T23:37:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미중 무역휴전 연장에 삼전닉스 '훈풍'…프리마켓서 2% 안팎 상승",
+     "link": "https://www.news1.kr/finance/market-exr/6397382",
+     "host": "news1.kr",
+     "at": "2026-12-23T23:37:00.000Z"
+    },
+    {
+     "title": "엔비디아 4%대 반등에…삼전닉스 2% 안팎 상승 [코주부]",
+     "link": "https://www.sedaily.com/article/20130541?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-23T23:31:00.000Z"
+    },
+    {
+     "title": "[속보] 삼전닉스 프리장 2%↑ … 美 물가 상승 압력에도 엔비디아 4.36%↑",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450028.html",
+     "host": "biz.newdaily.co.kr",
+     "at": "2026-12-23T23:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 37,
+    "spike": 2.9,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -3.71,
+     "unit": "%",
+     "z": -1.3,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "유가(WTI) −3.71%"
+    ]
+   }
+  },
+  {
+   "id": "7uswkg",
+   "title": "美 11월 PCE 3.8% 상승…전망치 웃돌며 금리 인상에 무게",
+   "firstSeen": "2026-12-23T13:54:00.000Z",
+   "lastSeen": "2026-12-23T22:25:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[채권/외환] 美 국채 금리·달러 동반 상승…물가 압력에 1월 금리 인상...",
+     "link": "https://www.newspim.com/news/view/20261224000025",
+     "host": "newspim.com",
+     "at": "2026-12-23T22:25:00.000Z"
+    },
+    {
+     "title": "美증시, 엔비디아 4.4% 급반등…금리 인상 우려는 여전",
+     "link": "https://www.dailian.co.kr/news/view/1731455/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-23T22:02:00.000Z"
+    },
+    {
+     "title": "미국 11월 PCE 물가 3.8%…연준 1월 금리 인상 가능성 커져",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98737",
+     "host": "thefairnews.co.kr",
+     "at": "2026-12-23T15:58:00.000Z"
+    },
+    {
+     "title": "美 11월 PCE 3.8% 상승…전망치 웃돌며 금리 인상에 무게",
+     "link": "https://www.sedaily.com/article/20130509?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-23T13:54:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 35,
+    "spike": 2.9,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
@@ -603,244 +895,31 @@
    }
   },
   {
-   "id": "bpvxyk",
-   "title": "국제유가 4% 급락…뉴욕증시 반등 산타랠리 기대감",
-   "firstSeen": "2026-12-23T09:48:00.000Z",
-   "lastSeen": "2026-12-23T22:56:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "759j5t",
+   "title": "비트코인 산타 랠리 기대 꺾였다…연말 유동성 고갈에 연쇄 손절매 경고",
+   "firstSeen": "2026-12-23T22:38:00.000Z",
+   "lastSeen": "2026-12-23T23:43:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
     "war",
     "politics",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프 \"당장 이란 공격 계획 없다\" 한마디에…국제유가 3% 급락",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70174",
-     "host": "newsroad.co.kr",
-     "at": "2026-12-23T22:56:00.000Z"
-    },
-    {
-     "title": "국제유가, 중동 확전 우려 완화에 하루 만에 급락⋯WTI 3.6%↓ [상보]",
-     "link": "https://www.etoday.co.kr/news/view/2664852",
-     "host": "etoday.co.kr",
-     "at": "2026-12-23T21:54:00.000Z"
-    },
-    {
-     "title": "국제유가 4% 급락…뉴욕증시 반등 산타랠리 기대감",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98734",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-23T15:24:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 2.9,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -3.71,
-     "unit": "%",
-     "z": -1.3,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "유가(WTI) −3.71%"
-    ]
-   }
-  },
-  {
-   "id": "nhrkcv",
-   "title": "나스닥 1.14% 반등…코스피 5300선 재도전",
-   "firstSeen": "2026-12-23T21:40:00.000Z",
-   "lastSeen": "2026-12-23T23:18:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미중 무역휴전 연장에 반도체 반등 기대…“외국인 수급 주목”",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02709286645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-23T23:18:00.000Z"
-    },
-    {
-     "title": "코스피, 美 반도체주 반등에 5300선 재도전…외국인 수급 관건",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=792083",
-     "host": "slist.kr",
-     "at": "2026-12-23T22:22:00.000Z"
-    },
-    {
-     "title": "나스닥 1.14% 반등…코스피 5300선 재도전",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95661",
-     "host": "the-today.com",
-     "at": "2026-12-23T21:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 2.9,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -3.71,
-     "unit": "%",
-     "z": -1.3,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "유가(WTI) −3.71%"
-    ]
-   }
-  },
-  {
-   "id": "1uypuq8",
-   "title": "위험선호 회복에도 강달러 부담 여전⋯\"1330원 중반서 등락\" [환율전망]",
-   "firstSeen": "2026-12-23T23:06:00.000Z",
-   "lastSeen": "2026-12-23T23:14:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "trade",
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "원/달러 환율, 위험선호 회복·연말 네고에 1330원대 중반 전망",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734035",
-     "host": "the-biz.co.kr",
-     "at": "2026-12-23T23:14:00.000Z"
-    },
-    {
-     "title": "미·중 무역휴전 연장에 연말 네고까지…환율 1330원대 중반 등락[외환...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02683046645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-23T23:12:00.000Z"
-    },
-    {
-     "title": "위험선호 회복에도 강달러 부담 여전⋯\"1330원 중반서 등락\" [환율전망]",
-     "link": "https://www.etoday.co.kr/news/view/2664875",
-     "host": "etoday.co.kr",
-     "at": "2026-12-23T23:06:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 2.9,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -3.71,
-     "unit": "%",
-     "z": -1.3,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "유가(WTI) −3.71%"
-    ]
-   }
-  },
-  {
-   "id": "5qykvh",
-   "title": "[뉴욕증시 개장] 근원 PCE 3.4% 예상 웃돌아도 오름세…한국선 삼성전자...",
-   "firstSeen": "2026-12-23T13:47:00.000Z",
-   "lastSeen": "2026-12-23T23:23:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
     "rates",
-    "fx",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[모닝 리포트] 美 PCE 예상 상회에 달러 강세...유가는 확전 우려 완화에...",
-     "link": "https://www.newspim.com/news/view/20261224000089",
-     "host": "newspim.com",
-     "at": "2026-12-23T23:23:00.000Z"
-    },
-    {
-     "title": "美 국채수익률 상승…PCE 물가 예상 상회에 10년물 5.03%",
-     "link": "https://www.news1.kr/world/international-economy/6397293",
-     "host": "news1.kr",
-     "at": "2026-12-23T20:48:00.000Z"
-    },
-    {
-     "title": "미 국채가 약보합…근원 PCE 예상 상회에 추가 인상 경계감",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451111",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-23T16:24:00.000Z"
-    },
-    {
-     "title": "[뉴욕증시 개장] 근원 PCE 3.4% 예상 웃돌아도 오름세…한국선 삼성전자...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98735",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-23T15:26:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 36,
-    "spike": 2.4,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -3.71,
-     "unit": "%",
-     "z": -1.3,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "유가(WTI) −3.71%"
-    ]
-   }
-  },
-  {
-   "id": "7vi1d8",
-   "title": "유조선 피격 확산에 브렌트유 닷새 새 13% 급등…이란 '고통스러운 보복...",
-   "firstSeen": "2026-12-23T10:44:00.000Z",
-   "lastSeen": "2026-12-23T22:48:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "중국의 희토류 보복 우려, 국내 대체기업 급등 [애프터마켓 리뷰]",
-     "link": "https://biz.sbs.co.kr/article_hub/20000354786?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-23T22:48:00.000Z"
+     "title": "비트코인, 보안 우려 완화에 6300만원선…산타 랠리 기대감",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922293",
+     "host": "newsis.com",
+     "at": "2026-12-23T23:43:00.000Z"
     },
     {
-     "title": "유조선 피격 확산에 브렌트유 닷새 새 13% 급등…이란 '고통스러운 보복...",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890339",
-     "host": "gokorea.kr",
-     "at": "2026-12-23T10:44:00.000Z"
+     "title": "비트코인 산타 랠리 기대 꺾였다…연말 유동성 고갈에 연쇄 손절매 경고",
+     "link": "http://coinreaders.com/280888",
+     "host": "coinreaders.com",
+     "at": "2026-12-23T22:38:00.000Z"
     }
    ],
    "assess": {
@@ -863,74 +942,30 @@
    }
   },
   {
-   "id": "142kn8w",
-   "title": "[글로벌 마켓시황] 3대 지수 하루 만에 반등…미·중 관세 휴전 6개월 연...",
-   "firstSeen": "2026-12-23T22:41:00.000Z",
-   "lastSeen": "2026-12-23T22:52:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美·中 ‘무역 휴전’ 6개월 연장… 봉합된 관세 전쟁과 수면 아래의 ‘...",
-     "link": "https://www.g-enews.com/view.php?ud=2026122407480878480c8c1c064d_1",
-     "host": "g-enews.com",
-     "at": "2026-12-23T22:52:00.000Z"
-    },
-    {
-     "title": "[글로벌 마켓시황] 3대 지수 하루 만에 반등…미·중 관세 휴전 6개월 연...",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907587&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-23T22:41:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 2.9,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -3.71,
-     "unit": "%",
-     "z": -1.3,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "유가(WTI) −3.71%"
-    ]
-   }
-  },
-  {
-   "id": "gk5w2n",
-   "title": "미국 희토류 주, 장중 급등했다가 휴전 연장에 급랭",
-   "firstSeen": "2026-12-23T22:00:00.000Z",
+   "id": "qe6t8f",
+   "title": "“반도체 시장 무너진다” 트럼프 거부권 시사·미중 휴전 연장…뉴욕증...",
+   "firstSeen": "2026-12-23T22:30:00.000Z",
    "lastSeen": "2026-12-23T23:16:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
     "war",
-    "market"
+    "politics",
+    "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "美 희토류주, 中 금수설에 급등했다 휴전 연장에 급랭",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891846",
-     "host": "getnews.co.kr",
+     "title": "[박정식의 국내 주식시황] 트럼프 '칩 수출통제법' 거부권 행사 가능성...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307707",
+     "host": "newsquest.co.kr",
      "at": "2026-12-23T23:16:00.000Z"
     },
     {
-     "title": "미국 희토류 주, 장중 급등했다가 휴전 연장에 급랭",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612240747070028",
-     "host": "ytn.co.kr",
-     "at": "2026-12-23T22:47:00.000Z"
+     "title": "“반도체 시장 무너진다” 트럼프 거부권 시사·미중 휴전 연장…뉴욕증...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567067416040",
+     "host": "megaeconomy.co.kr",
+     "at": "2026-12-23T22:58:00.000Z"
     }
    ],
    "assess": {
@@ -954,6 +989,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-23T23:47:30.154Z",
+   "id": "1cchqnt",
+   "level": "caution",
+   "title": "미국은 반도체, 중국은 희토류…미중 기술전쟁의 숨은 무기",
+   "why": [
+    "큰 사건 단어 '수출금지'",
+    "유가(WTI) −3.71%"
+   ],
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891848",
+   "delivered": false
+  },
   {
    "at": "2026-12-23T23:31:58.439Z",
    "id": "1vc2ies",
@@ -1178,18 +1225,6 @@
    "why": [
     "큰 사건 단어 '공습'",
     "달러 환율 +0.49%"
-   ],
-   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638612",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-23T02:16:58.017Z",
-   "id": "s0yncs",
-   "level": "caution",
-   "title": "[속보] 국제유가, 중동 공습 격화에 3%대 상승⋯WTI 3.3%↑",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "달러 환율 +0.52%"
    ],
    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638612",
    "delivered": false
