@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-24T06:20:43.303Z",
+ "updatedAt": "2026-12-24T06:36:11.862Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,11 +10,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-24",
-   "last": 5261.35986328125,
-   "change": 0.73,
-   "z": 0.2,
+   "last": 5246.43,
+   "change": 0.44,
+   "z": 0.1,
    "sd": 3.271489292090862,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": false,
    "checked": true
   },
   {
@@ -23,10 +24,10 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-24",
-   "last": 737.780029296875,
-   "change": -0.87,
-   "z": -0.3,
-   "sd": 3.3026598596647094,
+   "last": 737.6199951171875,
+   "change": -0.39,
+   "z": -0.1,
+   "sd": 3.2748426259267593,
    "source": "Yahoo",
    "checked": true
   },
@@ -62,9 +63,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-24",
-   "last": 1335.1800537109375,
-   "change": -0.09,
-   "z": -0.2,
+   "last": 1335.489990234375,
+   "change": -0.06,
+   "z": -0.1,
    "sd": 0.5728396735647434,
    "source": "Yahoo"
   },
@@ -74,8 +75,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-24",
-   "last": 80.5999984741211,
-   "change": -0.85,
+   "last": 80.58999633789062,
+   "change": -0.86,
    "z": -0.3,
    "sd": 2.7895275869987075,
    "source": "Yahoo"
@@ -86,9 +87,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-24",
-   "last": 3669,
-   "change": 1.39,
-   "z": 0.9,
+   "last": 3675.699951171875,
+   "change": 1.58,
+   "z": 1,
    "sd": 1.6311300866493657,
    "source": "Yahoo"
   },
@@ -119,21 +120,21 @@
   }
  ],
  "spikes": {
-  "war": 1.1,
+  "war": 1.2,
   "politics": -0.7,
-  "rates": -0.4,
-  "trade": 0.5,
+  "rates": -0.2,
+  "trade": 0.7,
   "fx": -0.3,
   "energy": -0.2,
-  "market": -0.1,
+  "market": 0.1,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.3
  },
  "rates": {
   "war": {
-   "rate": 2.7,
-   "saturated": 0,
+   "rate": 2.9,
+   "saturated": 1,
    "queries": 3
   },
   "politics": {
@@ -142,12 +143,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 1.4,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 4,
+   "rate": 4.2,
    "saturated": 1,
    "queries": 2
   },
@@ -162,7 +163,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 2.1,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 3
   },
@@ -184,56 +185,14 @@
  },
  "issues": [
   {
-   "id": "1h8t6fr",
-   "title": "성탄휴전 직전까지 공습… ‘48시간 중단’ 아슬아슬",
-   "firstSeen": "2026-12-24T02:40:00.000Z",
-   "lastSeen": "2026-12-24T02:40:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "성탄휴전 직전까지 공습… ‘48시간 중단’ 아슬아슬",
-     "link": "https://www.munhwa.com/article/11641072?ref=naver",
-     "host": "munhwa.com",
-     "at": "2026-12-24T02:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 1.39,
-     "unit": "%",
-     "z": 0.9,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "금 +1.39%"
-    ]
-   }
-  },
-  {
    "id": "10nnzu5",
    "title": "[뉴욕증시 마감] 반도체주 반등에 일제히 상승…나스닥 1.14%↑",
    "firstSeen": "2026-12-23T21:10:00.000Z",
-   "lastSeen": "2026-12-24T06:20:00.000Z",
-   "count": 28,
+   "lastSeen": "2026-12-24T06:35:00.000Z",
+   "count": 29,
    "sources": 24,
    "topics": [
     "war",
-    "politics",
     "trade",
     "market",
     "policy"
@@ -241,46 +200,46 @@
    "critical": [],
    "links": [
     {
+     "title": "미중 \"무역휴전 내년 7월 10일까지 6개월 연장 합의\"",
+     "link": "https://www.fnnews.com/news/202612241453434742",
+     "host": "fnnews.com",
+     "at": "2026-12-24T06:35:00.000Z"
+    },
+    {
+     "title": "美中, 무역휴전 내년 7월까지 연장...반도체·희토류 패권 경쟁은 계속",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196939",
+     "host": "wikileaks-kr.org",
+     "at": "2026-12-24T06:34:00.000Z"
+    },
+    {
+     "title": "미중, 무역휴전 6개월 연장... 내년 7월 10일까지",
+     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102908",
+     "host": "weeklytrade.co.kr",
+     "at": "2026-12-24T06:24:00.000Z"
+    },
+    {
      "title": "미·중 무역휴전 6개월 연장 합의… 반도체 수출통제법 영향은?",
      "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102907",
      "host": "weeklytrade.co.kr",
      "at": "2026-12-24T06:20:00.000Z"
-    },
-    {
-     "title": "미·중 긴장 속 중국도 무역휴전 연장 발표 “공감대 잘 유지하길”",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04034406645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-24T06:15:00.000Z"
-    },
-    {
-     "title": "美·中 무역휴전 6개월 연장…반도체·희토류 갈등 불씨 여전",
-     "link": "https://www.mk.co.kr/article/12242253",
-     "host": "mk.co.kr",
-     "at": "2026-12-24T05:50:00.000Z"
-    },
-    {
-     "title": "미중 무역휴전 6개월 연장 발표... 반도체 갈등은 여전",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297149&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "host": "ohmynews.com",
-     "at": "2026-12-24T05:41:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
-    "spike": 1.1,
+    "score": 30,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.39,
+     "change": 1.58,
      "unit": "%",
-     "z": 0.9,
+     "z": 1,
      "date": "2026-12-24"
     },
     "why": [
-     "금 +1.39%"
+     "금 +1.58%"
     ]
    }
   },
@@ -288,9 +247,9 @@
    "id": "ffs7cz",
    "title": "[잠든 사이 월가] 미·중 무역 휴전 7월 10일까지 6개월 연장한다",
    "firstSeen": "2026-12-23T21:58:00.000Z",
-   "lastSeen": "2026-12-24T06:17:00.000Z",
-   "count": 9,
-   "sources": 9,
+   "lastSeen": "2026-12-24T06:34:00.000Z",
+   "count": 11,
+   "sources": 11,
    "topics": [
     "war",
     "rates",
@@ -298,6 +257,18 @@
    ],
    "critical": [],
    "links": [
+    {
+     "title": "미·중 무역 휴전 6개월 연장…한국 반도체·희토류 공급망 불안 여전",
+     "link": "https://www.dailyt.co.kr/article/view/dlt202612240018",
+     "host": "dailyt.co.kr",
+     "at": "2026-12-24T06:34:00.000Z"
+    },
+    {
+     "title": "[서학개미 레이더] 미·중 휴전 연장에도 희토류 변수…코스피 0.84%↑",
+     "link": "http://coinreaders.com/280981",
+     "host": "coinreaders.com",
+     "at": "2026-12-24T06:26:00.000Z"
+    },
     {
      "title": "美中, 무역 휴전 6개월 연장… 반도체·희토류 갈등은 '아슬아슬'",
      "link": "https://www.hankookilbo.com/news/article/A2026122408250002857?did=NA",
@@ -309,36 +280,24 @@
      "link": "https://www.ajunews.com/view/20261224150209377",
      "host": "ajunews.com",
      "at": "2026-12-24T06:08:00.000Z"
-    },
-    {
-     "title": "미·중 무역 휴전 내년 7월까지 이어진다…中도 합의 공식화",
-     "link": "https://view.asiae.co.kr/article/2026122414375238883",
-     "host": "view.asiae.co.kr",
-     "at": "2026-12-24T05:41:00.000Z"
-    },
-    {
-     "title": "미·중 무역 휴전 내년 7월 10일까지 연장 합의",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726701",
-     "host": "newstown.co.kr",
-     "at": "2026-12-24T05:29:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 1.1,
+    "score": 30,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.39,
+     "change": 1.58,
      "unit": "%",
-     "z": 0.9,
+     "z": 1,
      "date": "2026-12-24"
     },
     "why": [
-     "금 +1.39%"
+     "금 +1.58%"
     ]
    }
   },
@@ -366,8 +325,49 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 0,
+    "score": 29,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -9.63,
+     "unit": "%",
+     "z": -0.7,
+     "date": "2026-12-23"
+    },
+    "why": [
+     "큰 사건 단어 '사이드카'",
+     "공포지수(VIX) −9.63%"
+    ]
+   }
+  },
+  {
+   "id": "16by6n4",
+   "title": "사이드카 107번 울려도, 롤러코스피 못 막았다...손질 해법 막막",
+   "firstSeen": "2026-12-23T18:34:00.000Z",
+   "lastSeen": "2026-12-23T18:34:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "market"
+   ],
+   "critical": [
+    "market"
+   ],
+   "links": [
+    {
+     "title": "사이드카 107번 울려도, 롤러코스피 못 막았다...손질 해법 막막",
+     "link": "https://www.mt.co.kr/stock/2026/12/24/2026122319211151240",
+     "host": "mt.co.kr",
+     "at": "2026-12-23T18:34:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -420,47 +420,6 @@
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "공포지수(VIX) −9.63%"
-    ]
-   }
-  },
-  {
-   "id": "16by6n4",
-   "title": "사이드카 107번 울려도, 롤러코스피 못 막았다...손질 해법 막막",
-   "firstSeen": "2026-12-23T18:34:00.000Z",
-   "lastSeen": "2026-12-23T18:34:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "사이드카 107번 울려도, 롤러코스피 못 막았다...손질 해법 막막",
-     "link": "https://www.mt.co.kr/stock/2026/12/24/2026122319211151240",
-     "host": "mt.co.kr",
-     "at": "2026-12-23T18:34:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": -9.63,
-     "unit": "%",
-     "z": -0.7,
-     "date": "2026-12-23"
-    },
-    "why": [
-     "큰 사건 단어 '사이드카'",
      "공포지수(VIX) −9.63%"
     ]
    }
@@ -527,15 +486,15 @@
      "at": "2026-12-24T04:06:00.000Z"
     },
     {
-     "title": "뉴욕증시, AI·반도체주 반등에 일제히 상승…나스닥 1.14%↑",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333034",
-     "host": "thepublic.kr",
-     "at": "2026-12-24T00:44:00.000Z"
-    },
-    {
      "title": "뉴욕증시, 기술주 반등에 일제 상승…앤트로픽10.9%↑·엔비디아 4.4%↑",
      "link": "https://www.tjb.co.kr/news05/bodo/view/id/107620",
      "host": "tjb.co.kr",
+     "at": "2026-12-24T00:44:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, AI·반도체주 반등에 일제히 상승…나스닥 1.14%↑",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333034",
+     "host": "thepublic.kr",
      "at": "2026-12-24T00:44:00.000Z"
     },
     {
@@ -548,19 +507,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 1.1,
+    "score": 25,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.39,
+     "change": 1.58,
      "unit": "%",
-     "z": 0.9,
+     "z": 1,
      "date": "2026-12-24"
     },
     "why": [
-     "금 +1.39%"
+     "금 +1.58%"
     ]
    }
   },
@@ -568,14 +527,20 @@
    "id": "13go03a",
    "title": "소비심리 석 달째 후퇴…집값 상승 기대 9개월만에 최대 낙폭",
    "firstSeen": "2026-12-24T01:20:00.000Z",
-   "lastSeen": "2026-12-24T06:15:00.000Z",
-   "count": 8,
-   "sources": 8,
+   "lastSeen": "2026-12-24T06:34:00.000Z",
+   "count": 9,
+   "sources": 9,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "“집값 더 오른다” 기대 한풀 꺾였다…9개월 만에 최대폭 하락",
+     "link": "https://www.joongang.co.kr/article/25490607",
+     "host": "joongang.co.kr",
+     "at": "2026-12-24T06:34:00.000Z"
+    },
     {
      "title": "소비심리 석달째 후퇴…집값 상승 전망도 9개월만에 최대폭 하락",
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490168.html",
@@ -593,19 +558,13 @@
      "link": "http://www.newsprime.co.kr/news/article.html?no=760702",
      "host": "newsprime.co.kr",
      "at": "2026-12-24T04:28:00.000Z"
-    },
-    {
-     "title": "소비심리 석달째 후퇴…집값 상승기대 9개월만에 최대폭 하락",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95875",
-     "host": "seouleconews.com",
-     "at": "2026-12-24T02:52:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 0,
+    "score": 20,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
@@ -617,6 +576,57 @@
     },
     "why": [
      "공포지수(VIX) −9.63%"
+    ]
+   }
+  },
+  {
+   "id": "135tegg",
+   "title": "코스피, 성탄연휴 앞두고 1%안팎 강세…코스닥는 약세 전환",
+   "firstSeen": "2026-12-24T00:12:00.000Z",
+   "lastSeen": "2026-12-24T04:58:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[食전食후] 코스피, 장 초반 상승세 주춤…코스닥은 하락 전환",
+     "link": "https://www.ajunews.com/view/20261224135425134",
+     "host": "ajunews.com",
+     "at": "2026-12-24T04:58:00.000Z"
+    },
+    {
+     "title": "기관 1조원 순매수에 코스피 5250선 강보합⋯코스닥 하락 전환",
+     "link": "https://www.etoday.co.kr/news/view/2665084",
+     "host": "etoday.co.kr",
+     "at": "2026-12-24T03:36:00.000Z"
+    },
+    {
+     "title": "코스피, 성탄연휴 앞두고 1%안팎 강세…코스닥는 약세 전환",
+     "link": "https://www.yna.co.kr/view/AKR20261224074000008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-24T02:24:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 19,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 1.58,
+     "unit": "%",
+     "z": 1,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "금 +1.58%"
     ]
    }
   },
@@ -657,19 +667,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 1.1,
+    "score": 19,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.39,
+     "change": 1.58,
      "unit": "%",
-     "z": 0.9,
+     "z": 1,
      "date": "2026-12-24"
     },
     "why": [
-     "금 +1.39%"
+     "금 +1.58%"
     ]
    }
   },
@@ -713,8 +723,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 16,
-    "spike": 0.5,
+    "score": 18,
+    "spike": 0.7,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -759,19 +769,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 15,
-    "spike": 1.1,
+    "score": 16,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.39,
+     "change": 1.58,
      "unit": "%",
-     "z": 0.9,
+     "z": 1,
      "date": "2026-12-24"
     },
     "why": [
-     "금 +1.39%"
+     "금 +1.58%"
     ]
    }
   },
@@ -804,19 +814,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 15,
-    "spike": 1.1,
+    "score": 16,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.39,
+     "change": 1.58,
      "unit": "%",
-     "z": 0.9,
+     "z": 1,
      "date": "2026-12-24"
     },
     "why": [
-     "금 +1.39%"
+     "금 +1.58%"
     ]
    }
   },
@@ -851,19 +861,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 15,
-    "spike": 1.1,
+    "score": 16,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.39,
+     "change": 1.58,
      "unit": "%",
-     "z": 0.9,
+     "z": 1,
      "date": "2026-12-24"
     },
     "why": [
-     "금 +1.39%"
+     "금 +1.58%"
     ]
    }
   },
@@ -896,19 +906,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 15,
-    "spike": 1.1,
+    "score": 16,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": 1.39,
+     "change": 1.58,
      "unit": "%",
-     "z": 0.9,
+     "z": 1,
      "date": "2026-12-24"
     },
     "why": [
-     "금 +1.39%"
+     "금 +1.58%"
     ]
    }
   }
