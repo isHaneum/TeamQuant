@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-25T12:31:58.195Z",
+ "updatedAt": "2026-12-25T12:47:38.478Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,10 +119,10 @@
   }
  ],
  "spikes": {
-  "war": -0.7,
+  "war": -0.6,
   "politics": -0.5,
   "rates": -0.6,
-  "trade": -0.6,
+  "trade": -0.2,
   "fx": -0.2,
   "energy": -0.9,
   "market": -1.2,
@@ -132,7 +132,7 @@
  },
  "rates": {
   "war": {
-   "rate": 0.6,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
@@ -147,8 +147,8 @@
    "queries": 3
   },
   "trade": {
-   "rate": 2.8,
-   "saturated": 0,
+   "rate": 3.3,
+   "saturated": 1,
    "queries": 2
   },
   "fx": {
@@ -225,6 +225,64 @@
     "level": "watch",
     "label": "참고",
     "score": 20,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.44,
+     "unit": "%",
+     "z": 0.8,
+     "date": "2026-12-25"
+    },
+    "why": [
+     "달러 환율 +0.44%"
+    ]
+   }
+  },
+  {
+   "id": "1lwodyn",
+   "title": "트럼프, 대중 반도체 수출통제법 서명 방침⋯“거부권 행사 안하겠다”",
+   "firstSeen": "2026-12-24T18:14:00.000Z",
+   "lastSeen": "2026-12-25T12:43:00.000Z",
+   "count": 8,
+   "sources": 6,
+   "topics": [
+    "politics",
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프 \"반도체 통제법 서명\"…중국 \"단호히 대응\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909941&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-25T12:43:00.000Z"
+    },
+    {
+     "title": "‘거부권->서명’ 돌아선 트럼프…“세부사항은 대통령에게”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748565&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-25T12:15:00.000Z"
+    },
+    {
+     "title": "트럼프 반도체 수출제한법 서명 예고에 中 \"단호한 반격\" 경고",
+     "link": "https://www.newspim.com/news/view/20261225000143",
+     "host": "newspim.com",
+     "at": "2026-12-25T11:47:00.000Z"
+    },
+    {
+     "title": "트럼프 \"대중 반도체 수출통제법 서명…재량 발휘할 것\"",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548361",
+     "host": "obsnews.co.kr",
+     "at": "2026-12-25T10:58:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
     "spike": 0,
     "news": false,
     "reaction": {
@@ -415,120 +473,6 @@
    }
   },
   {
-   "id": "nx52ua",
-   "title": "[중국증시-마감] 트럼프의 칩 통제법 서명 예고에 하락…선전 2%대↓",
-   "firstSeen": "2026-12-25T08:48:00.000Z",
-   "lastSeen": "2026-12-25T12:15:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "politics",
-    "trade",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "‘거부권->서명’ 돌아선 트럼프…“세부사항은 대통령에게”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748565&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-25T12:15:00.000Z"
-    },
-    {
-     "title": "트럼프 반도체 수출제한법 서명 예고에 中 \"단호한 반격\" 경고",
-     "link": "https://www.newspim.com/news/view/20261225000143",
-     "host": "newspim.com",
-     "at": "2026-12-25T11:47:00.000Z"
-    },
-    {
-     "title": "中 외교부, 트럼프 반도체 수출통제 법안 서명 예고에 “강력 대응” 경...",
-     "link": "https://www.newsis.com/view/NISX20261225_0003924112",
-     "host": "newsis.com",
-     "at": "2026-12-25T10:15:00.000Z"
-    },
-    {
-     "title": "트럼프, 對中 반도체 수출통제 강화법 서명 예고…“세부사항은 대통령...",
-     "link": "https://www.munhwa.com/article/11641276?ref=naver",
-     "host": "munhwa.com",
-     "at": "2026-12-25T09:41:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 15,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.44,
-     "unit": "%",
-     "z": 0.8,
-     "date": "2026-12-25"
-    },
-    "why": [
-     "달러 환율 +0.44%"
-    ]
-   }
-  },
-  {
-   "id": "1odso3k",
-   "title": "中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"(종합)",
-   "firstSeen": "2026-12-25T08:08:00.000Z",
-   "lastSeen": "2026-12-25T10:45:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "中, 美 반도체법 겨냥 \"외부 압박은 기술 혁신의 디딤돌 될 것\"",
-     "link": "https://www.hankyung.com/article/2026122524907",
-     "host": "hankyung.com",
-     "at": "2026-12-25T10:45:00.000Z"
-    },
-    {
-     "title": "중국 관영매체, 미국 반도체법에 \"중국 기술혁신의 디딤돌 될 것\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909923&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-25T10:24:00.000Z"
-    },
-    {
-     "title": "중국 관영매체, 미국 반도체법에 “중국 기술혁신의 디딤돌 될 것”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748537&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-25T10:00:00.000Z"
-    },
-    {
-     "title": "中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"",
-     "link": "https://imnews.imbc.com/news/2026/world/article/10003197_36925.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-25T09:31:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 15,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.44,
-     "unit": "%",
-     "z": 0.8,
-     "date": "2026-12-25"
-    },
-    "why": [
-     "달러 환율 +0.44%"
-    ]
-   }
-  },
-  {
    "id": "1nnwbqs",
    "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브...",
    "firstSeen": "2026-12-24T18:25:00.000Z",
@@ -563,63 +507,6 @@
      "link": "https://www.hankyung.com/article/2026122517667",
      "host": "hankyung.com",
      "at": "2026-12-24T22:23:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 12,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": 0.44,
-     "unit": "%",
-     "z": 0.8,
-     "date": "2026-12-25"
-    },
-    "why": [
-     "달러 환율 +0.44%"
-    ]
-   }
-  },
-  {
-   "id": "rcp5w",
-   "title": "\"무역휴전 연장, 반도체 수출 통제법 통과로 결렬될 뻔\"",
-   "firstSeen": "2026-12-25T03:57:00.000Z",
-   "lastSeen": "2026-12-25T10:40:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미중 무역휴전 연장 협상 \"매우 어려운 대화\"…거의 결렬될 뻔",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890573",
-     "host": "gokorea.kr",
-     "at": "2026-12-25T10:40:00.000Z"
-    },
-    {
-     "title": "미국 중국 무역휴전 연장 결렬될 뻔, \"중국 반발로 공동성명에 희토류와...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455341",
-     "host": "businesspost.co.kr",
-     "at": "2026-12-25T05:04:00.000Z"
-    },
-    {
-     "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\"",
-     "link": "https://imnews.imbc.com/news/2026/world/article/10003169_36925.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-25T04:48:00.000Z"
-    },
-    {
-     "title": "\"무역휴전 연장, 반도체 수출 통제법 통과로 결렬될 뻔\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612251347350424",
-     "host": "ytn.co.kr",
-     "at": "2026-12-25T04:47:00.000Z"
     }
    ],
    "assess": {
@@ -698,47 +585,46 @@
    }
   },
   {
-   "id": "1lwodyn",
-   "title": "트럼프, 대중 반도체 수출통제법 서명 방침⋯“거부권 행사 안하겠다”",
-   "firstSeen": "2026-12-24T18:14:00.000Z",
-   "lastSeen": "2026-12-25T10:58:00.000Z",
+   "id": "1odso3k",
+   "title": "중국 관영매체, 미국 반도체법에 “중국 기술혁신의 디딤돌 될 것”",
+   "firstSeen": "2026-12-25T08:08:00.000Z",
+   "lastSeen": "2026-12-25T12:44:00.000Z",
    "count": 4,
-   "sources": 3,
+   "sources": 4,
    "topics": [
-    "politics",
     "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "트럼프 \"대중 반도체 수출통제법 서명…재량 발휘할 것\"",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548361",
-     "host": "obsnews.co.kr",
-     "at": "2026-12-25T10:58:00.000Z"
+     "title": "中 관영매체 \"美 반도체 수출통제, 기술혁신의 디딤돌 될 것\"",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035387",
+     "host": "m-i.kr",
+     "at": "2026-12-25T12:44:00.000Z"
     },
     {
-     "title": "트럼프 “칩 수출통제법에 거부권 아닌 서명할 것”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748477&ref=A",
+     "title": "中, 美 반도체법 겨냥 \"외부 압박은 기술 혁신의 디딤돌 될 것\"",
+     "link": "https://www.hankyung.com/article/2026122524907",
+     "host": "hankyung.com",
+     "at": "2026-12-25T10:45:00.000Z"
+    },
+    {
+     "title": "중국 관영매체, 미국 반도체법에 \"중국 기술혁신의 디딤돌 될 것\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909923&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-25T10:24:00.000Z"
+    },
+    {
+     "title": "중국 관영매체, 미국 반도체법에 “중국 기술혁신의 디딤돌 될 것”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748537&ref=A",
      "host": "news.kbs.co.kr",
-     "at": "2026-12-25T03:28:00.000Z"
-    },
-    {
-     "title": "트럼프, 반도체 수출통제법 서명 결정⋯中은 ‘단호한 대응’ 경고 [종...",
-     "link": "https://www.etoday.co.kr/news/view/2665345",
-     "host": "etoday.co.kr",
-     "at": "2026-12-25T00:10:00.000Z"
-    },
-    {
-     "title": "트럼프, 대중 반도체 수출통제법 서명 방침⋯“거부권 행사 안하겠다”",
-     "link": "https://www.etoday.co.kr/news/view/2665343",
-     "host": "etoday.co.kr",
-     "at": "2026-12-24T23:30:00.000Z"
+     "at": "2026-12-25T10:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 10,
+    "score": 12,
     "spike": 0,
     "news": false,
     "reaction": {
@@ -906,6 +792,107 @@
     },
     "why": [
      "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "rcp5w",
+   "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\"",
+   "firstSeen": "2026-12-25T03:57:00.000Z",
+   "lastSeen": "2026-12-25T10:40:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미중 무역휴전 연장 협상 \"매우 어려운 대화\"…거의 결렬될 뻔",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890573",
+     "host": "gokorea.kr",
+     "at": "2026-12-25T10:40:00.000Z"
+    },
+    {
+     "title": "미국 중국 무역휴전 연장 결렬될 뻔, \"중국 반발로 공동성명에 희토류와...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455341",
+     "host": "businesspost.co.kr",
+     "at": "2026-12-25T05:04:00.000Z"
+    },
+    {
+     "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\"",
+     "link": "https://imnews.imbc.com/news/2026/world/article/10003169_36925.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-25T04:48:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 9,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.44,
+     "unit": "%",
+     "z": 0.8,
+     "date": "2026-12-25"
+    },
+    "why": [
+     "달러 환율 +0.44%"
+    ]
+   }
+  },
+  {
+   "id": "159niut",
+   "title": "러시아·우크라이나 크리스마스 휴전, 아슬하지만 유지돼",
+   "firstSeen": "2026-12-25T01:50:00.000Z",
+   "lastSeen": "2026-12-25T12:46:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "러시아, 성탄절 휴전 중 우크라이나 공격…2명 사망 6명 부상",
+     "link": "https://www.munhwa.com/article/11641291?ref=naver",
+     "host": "munhwa.com",
+     "at": "2026-12-25T12:46:00.000Z"
+    },
+    {
+     "title": "러시아, 성탄절 휴전 중 우크라이나 공격…2명 사망 6명 부상",
+     "link": "https://www.newsis.com/view/NISX20261225_0003924127",
+     "host": "newsis.com",
+     "at": "2026-12-25T11:10:00.000Z"
+    },
+    {
+     "title": "러시아·우크라이나 크리스마스 휴전, 아슬하지만 유지돼",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297389&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "host": "ohmynews.com",
+     "at": "2026-12-25T06:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 9,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": 0.44,
+     "unit": "%",
+     "z": 0.8,
+     "date": "2026-12-25"
+    },
+    "why": [
+     "달러 환율 +0.44%"
     ]
    }
   },
