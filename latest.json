@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-25T06:20:22.988Z",
+ "updatedAt": "2026-12-25T06:36:04.235Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,7 +62,7 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-25",
-   "last": 1335.72998046875,
+   "last": 1335.6700439453125,
    "change": -0.04,
    "z": -0.1,
    "sd": 0.5692884814885171,
@@ -119,10 +119,10 @@
   }
  ],
  "spikes": {
-  "war": 0.8,
+  "war": 0.2,
   "politics": -0.3,
   "rates": -0.8,
-  "trade": 0,
+  "trade": 0.2,
   "fx": -0.2,
   "energy": -0.7,
   "market": -1.1,
@@ -132,7 +132,7 @@
  },
  "rates": {
   "war": {
-   "rate": 2.6,
+   "rate": 1.8,
    "saturated": 0,
    "queries": 3
   },
@@ -147,7 +147,7 @@
    "queries": 3
   },
   "trade": {
-   "rate": 3.5,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 2
   },
@@ -225,136 +225,32 @@
    }
   },
   {
-   "id": "gmo3oi",
-   "title": "[도쿄증시-마감] 미·중 무역 휴전 연장에 상승…61,000선 탈환은 불발",
-   "firstSeen": "2026-12-24T00:42:00.000Z",
-   "lastSeen": "2026-12-25T03:26:00.000Z",
-   "count": 9,
-   "sources": 9,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프·시진핑, 미·중 무역 휴전 6개월 연장",
-     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55255",
-     "host": "fortunekorea.co.kr",
-     "at": "2026-12-25T03:26:00.000Z"
-    },
-    {
-     "title": "미·중 관세 휴전 6개월 연장…반도체 수출통제법이 새 변수",
-     "link": "https://www.sedaily.com/article/20131041?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-25T02:01:00.000Z"
-    },
-    {
-     "title": "트럼프 \"칩 통제법 서명\"… 미중 무역 휴전 연장 직후 '새 불씨'",
-     "link": "https://www.hankookilbo.com/news/article/A2026122510090002670?did=NA",
-     "host": "hankookilbo.com",
-     "at": "2026-12-25T01:57:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 미·중 무역 휴전 연장에 상승…빅테크 강세에도 반도체 ETF ...",
-     "link": "https://www.betanews.net/article/view/beta202612250001",
-     "host": "betanews.net",
-     "at": "2026-12-25T01:34:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 25,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "gmo3oi",
-   "title": "뉴욕증시 프리뷰, 미중 무역 휴전 6개월 연장에 주가지수 선물 '일제 상...",
-   "firstSeen": "2026-12-24T00:42:00.000Z",
-   "lastSeen": "2026-12-25T05:04:00.000Z",
-   "count": 9,
-   "sources": 8,
-   "topics": [
-    "war",
-    "rates",
-    "trade",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미국 중국 무역휴전 연장 결렬될 뻔, \"중국 반발로 공동성명에 희토류와...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455341",
-     "host": "businesspost.co.kr",
-     "at": "2026-12-25T05:04:00.000Z"
-    },
-    {
-     "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\"",
-     "link": "https://imnews.imbc.com/news/2026/world/article/10003169_36925.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-25T04:48:00.000Z"
-    },
-    {
-     "title": "\"무역휴전 연장, 반도체 수출 통제법 통과로 결렬될 뻔\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612251347350424",
-     "host": "ytn.co.kr",
-     "at": "2026-12-25T04:47:00.000Z"
-    },
-    {
-     "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225031900089?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-25T03:57:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 25,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
    "id": "1lwodyn",
    "title": "트럼프, 대중 반도체 수출통제법 서명 방침⋯“거부권 행사 안하겠다”",
    "firstSeen": "2026-12-24T18:14:00.000Z",
-   "lastSeen": "2026-12-25T06:01:00.000Z",
-   "count": 13,
-   "sources": 10,
+   "lastSeen": "2026-12-25T06:32:00.000Z",
+   "count": 14,
+   "sources": 11,
    "topics": [
+    "war",
     "politics",
     "trade",
     "policy"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "트럼프 \"반도체 수출통제 법안 서명할 것\"... 중국 반발",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297341&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "host": "ohmynews.com",
+     "at": "2026-12-25T06:32:00.000Z"
+    },
+    {
+     "title": "트럼프 '대중국 반도체 통제법' 통과에 \"서명할 것\" : 미-중 무역전쟁 휴...",
+     "link": "https://www.huffingtonpost.kr/article/263265",
+     "host": "huffingtonpost.kr",
+     "at": "2026-12-25T06:20:00.000Z"
+    },
     {
      "title": "트럼프 \"칩통제법 서명\"…中 \"단호한 반격\"",
      "link": "http://www.inews24.com/view/9992075",
@@ -366,25 +262,13 @@
      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449246",
      "host": "econonews.co.kr",
      "at": "2026-12-25T05:26:00.000Z"
-    },
-    {
-     "title": "트럼프 “칩 수출통제법에 거부권 아닌 서명할 것”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748498&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-25T05:04:00.000Z"
-    },
-    {
-     "title": "트럼프, 반도체 통제법 서명 방침…시행 재량 시사",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670732",
-     "host": "kfenews.co.kr",
-     "at": "2026-12-25T05:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 20,
-    "spike": 0,
+    "score": 22,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -457,6 +341,123 @@
    }
   },
   {
+   "id": "gmo3oi",
+   "title": "[도쿄증시-마감] 미·중 무역 휴전 연장에 상승…61,000선 탈환은 불발",
+   "firstSeen": "2026-12-24T00:42:00.000Z",
+   "lastSeen": "2026-12-25T03:26:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프·시진핑, 미·중 무역 휴전 6개월 연장",
+     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55255",
+     "host": "fortunekorea.co.kr",
+     "at": "2026-12-25T03:26:00.000Z"
+    },
+    {
+     "title": "미·중 관세 휴전 6개월 연장…반도체 수출통제법이 새 변수",
+     "link": "https://www.sedaily.com/article/20131041?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-25T02:01:00.000Z"
+    },
+    {
+     "title": "트럼프 \"칩 통제법 서명\"… 미중 무역 휴전 연장 직후 '새 불씨'",
+     "link": "https://www.hankookilbo.com/news/article/A2026122510090002670?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-25T01:57:00.000Z"
+    },
+    {
+     "title": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반...",
+     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80316",
+     "host": "hanyangeconomy.com",
+     "at": "2026-12-25T00:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "19h4q4r",
+   "title": "[속보]'산타랠리' 첫날 웃었다…미중 무역휴전 연장에 다우 0.86%↑",
+   "firstSeen": "2026-12-24T18:07:00.000Z",
+   "lastSeen": "2026-12-25T01:38:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "war",
+    "politics",
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "산타 랠리 첫날 다우 0.86% 상승…반도체는 트럼프 발언에 하락",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107666",
+     "host": "tjb.co.kr",
+     "at": "2026-12-25T01:38:00.000Z"
+    },
+    {
+     "title": "미국증시 산타랠리 첫날 상승…트럼프 반도체 규제에 SK하이닉스 ADR·마...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309049",
+     "host": "topstarnews.net",
+     "at": "2026-12-24T22:42:00.000Z"
+    },
+    {
+     "title": "[뉴욕증시] 산타랠리 첫날 상승, 반도체만 울상···불확실성 증대 '불...",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646862",
+     "host": "seoulfn.com",
+     "at": "2026-12-24T22:04:00.000Z"
+    },
+    {
+     "title": "산타랠리 첫날 뉴욕증시 동반 강세…반도체만 뒷걸음",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49982",
+     "host": "newstopkorea.com",
+     "at": "2026-12-24T21:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
    "id": "1o4iqkf",
    "title": "내년 美 증시 월가 전망 봤더니…'극과 극'",
    "firstSeen": "2026-12-24T23:39:00.000Z",
@@ -514,115 +515,6 @@
    }
   },
   {
-   "id": "fl9ncl",
-   "title": "[글로벌 마켓 뷰] 뉴욕증시 산타랠리 시동한다지만…빅테크 웃고 반도체...",
-   "firstSeen": "2026-12-24T19:31:00.000Z",
-   "lastSeen": "2026-12-25T01:38:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "politics",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "산타 랠리 첫날 다우 0.86% 상승…반도체는 트럼프 발언에 하락",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107666",
-     "host": "tjb.co.kr",
-     "at": "2026-12-25T01:38:00.000Z"
-    },
-    {
-     "title": "미국증시 산타랠리 첫날 상승…트럼프 반도체 규제에 SK하이닉스 ADR·마...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309049",
-     "host": "topstarnews.net",
-     "at": "2026-12-24T22:42:00.000Z"
-    },
-    {
-     "title": "[뉴욕증시] 산타랠리 첫날 상승, 반도체만 울상···불확실성 증대 '불...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646862",
-     "host": "seoulfn.com",
-     "at": "2026-12-24T22:04:00.000Z"
-    },
-    {
-     "title": "산타랠리 첫날 뉴욕증시 동반 강세…반도체만 뒷걸음",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49982",
-     "host": "newstopkorea.com",
-     "at": "2026-12-24T21:52:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 15,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1q9vfjj",
-   "title": "원유 42% 뛰고 비트코인 반토막…내년 변수는 AI·금리",
-   "firstSeen": "2026-12-24T14:08:00.000Z",
-   "lastSeen": "2026-12-25T02:56:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "rates",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "비트코인(BTC) 휴전에도 0.9%뿐…발목은 금리?",
-     "link": "http://coinreaders.com/281157",
-     "host": "coinreaders.com",
-     "at": "2026-12-25T02:56:00.000Z"
-    },
-    {
-     "title": "금리 뛰고 주가는 ‘뚝’… 소비심리 더 얼어붙었다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261224/135264951/2",
-     "host": "donga.com",
-     "at": "2026-12-24T16:41:00.000Z"
-    },
-    {
-     "title": "원유 42% 뛰고 비트코인 반토막…내년 변수는 AI·금리",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200896",
-     "host": "mstoday.co.kr",
-     "at": "2026-12-24T14:08:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 15,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
    "id": "1nnwbqs",
    "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브...",
    "firstSeen": "2026-12-24T18:25:00.000Z",
@@ -662,8 +554,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 12,
-    "spike": 0,
+    "score": 14,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -679,37 +571,48 @@
    }
   },
   {
-   "id": "1eoboq8",
-   "title": "\"트럼프 임기 말까지 아니면 연장 없다\"…결렬 직전까지 간 미중 무역협...",
-   "firstSeen": "2026-12-25T04:47:00.000Z",
-   "lastSeen": "2026-12-25T05:19:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "rcp5w",
+   "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\"",
+   "firstSeen": "2026-12-25T03:57:00.000Z",
+   "lastSeen": "2026-12-25T05:04:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
     "war",
-    "politics",
     "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "“미·중 무역 휴전 결렬 직전까지 갔다” 엔비디아 칩 갈등에 협상 파...",
-     "link": "https://www.kmib.co.kr/article/20261225500166",
-     "host": "kmib.co.kr",
-     "at": "2026-12-25T05:19:00.000Z"
+     "title": "미국 중국 무역휴전 연장 결렬될 뻔, \"중국 반발로 공동성명에 희토류와...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455341",
+     "host": "businesspost.co.kr",
+     "at": "2026-12-25T05:04:00.000Z"
     },
     {
-     "title": "\"트럼프 임기 말까지 아니면 연장 없다\"…결렬 직전까지 간 미중 무역협...",
-     "link": "https://www.news1.kr/world/northeast-asia/6398746",
-     "host": "news1.kr",
+     "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\"",
+     "link": "https://imnews.imbc.com/news/2026/world/article/10003169_36925.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-25T04:48:00.000Z"
+    },
+    {
+     "title": "\"무역휴전 연장, 반도체 수출 통제법 통과로 결렬될 뻔\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612251347350424",
+     "host": "ytn.co.kr",
      "at": "2026-12-25T04:47:00.000Z"
+    },
+    {
+     "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\"",
+     "link": "https://www.yna.co.kr/view/AKR20261225031900089?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-25T03:57:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 12,
-    "spike": 0.8,
+    "score": 14,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -725,56 +628,12 @@
    }
   },
   {
-   "id": "1jdu6qr",
-   "title": "휴전 첫날부터 또 ‘으르렁’…러·우크라, 성탄절 휴전 중 ‘상호 위반...",
-   "firstSeen": "2026-12-24T07:58:00.000Z",
-   "lastSeen": "2026-12-25T05:40:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미사일은 멈췄지만 총성은 계속됐다…우크라 ‘성탄절 48시간 휴전’ 시...",
-     "link": "https://www.joongang.co.kr/article/25490817",
-     "host": "joongang.co.kr",
-     "at": "2026-12-25T05:40:00.000Z"
-    },
-    {
-     "title": "휴전 첫날부터 또 ‘으르렁’…러·우크라, 성탄절 휴전 중 ‘상호 위반...",
-     "link": "https://nownews.seoul.co.kr/news/newsView.php?id=20261225601005&wlog_tag3=naver",
-     "host": "nownews.seoul.co.kr",
-     "at": "2026-12-25T05:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 12,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 0.78,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "금 +0.78%"
-    ]
-   }
-  },
-  {
-   "id": "1mtip6c",
-   "title": "[오늘의 신문] 美中 무역휴전 6개월 연장·대학생 공동행동 정치권 면담...",
-   "firstSeen": "2026-12-24T10:05:00.000Z",
-   "lastSeen": "2026-12-24T22:14:00.000Z",
-   "count": 2,
-   "sources": 1,
+   "id": "1qy311v",
+   "title": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발",
+   "firstSeen": "2026-12-24T07:36:00.000Z",
+   "lastSeen": "2026-12-25T04:01:00.000Z",
+   "count": 4,
+   "sources": 3,
    "topics": [
     "war",
     "trade"
@@ -782,23 +641,35 @@
    "critical": [],
    "links": [
     {
-     "title": "[동북아 정세 브리핑·12.25] 美中 무역휴전 6개월 연장·한미 외교장관...",
-     "link": "http://kor.theasian.asia/archives/427153",
-     "host": "kor.theasian.asia",
-     "at": "2026-12-24T22:14:00.000Z"
+     "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612251301036192",
+     "host": "ytn.co.kr",
+     "at": "2026-12-25T04:01:00.000Z"
     },
     {
-     "title": "[오늘의 신문] 美中 무역휴전 6개월 연장·대학생 공동행동 정치권 면담...",
-     "link": "http://kor.theasian.asia/archives/427121",
-     "host": "kor.theasian.asia",
-     "at": "2026-12-24T20:26:00.000Z"
+     "title": "[글로벌 마켓시황] 미 증시 일제히 상승…'산타 랠리' 기대감",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909319&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-24T22:46:00.000Z"
+    },
+    {
+     "title": "뉴욕 증시, 미·중 무역 휴전 연장에 상승 출발...'산타 랠리' 기대감",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612250110355473",
+     "host": "ytn.co.kr",
+     "at": "2026-12-24T16:10:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451297",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-24T14:46:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 10,
-    "spike": 0.8,
+    "score": 12,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -849,8 +720,163 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 9,
-    "spike": 0,
+    "score": 11,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1q9vfjj",
+   "title": "원유 42% 뛰고 비트코인 반토막…내년 변수는 AI·금리",
+   "firstSeen": "2026-12-24T14:08:00.000Z",
+   "lastSeen": "2026-12-25T02:56:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "rates",
+    "energy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "비트코인(BTC) 휴전에도 0.9%뿐…발목은 금리?",
+     "link": "http://coinreaders.com/281157",
+     "host": "coinreaders.com",
+     "at": "2026-12-25T02:56:00.000Z"
+    },
+    {
+     "title": "금리 뛰고 주가는 ‘뚝’… 소비심리 더 얼어붙었다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261224/135264951/2",
+     "host": "donga.com",
+     "at": "2026-12-24T16:41:00.000Z"
+    },
+    {
+     "title": "원유 42% 뛰고 비트코인 반토막…내년 변수는 AI·금리",
+     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200896",
+     "host": "mstoday.co.kr",
+     "at": "2026-12-24T14:08:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 11,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "yulm5r",
+   "title": "한 주에 한 번씩은 '출렁'…개미들 멀미 유발한 올해 코스피",
+   "firstSeen": "2026-12-24T21:00:00.000Z",
+   "lastSeen": "2026-12-25T01:56:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics",
+    "trade",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/25/QIUQ56YOPZCR7KCQDKN6PENXIM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-25T01:56:00.000Z"
+    },
+    {
+     "title": "\"올해 5500도 못 맞혔는데\"…내년 코스피 9000 전망에 싸늘한 개미들",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250007&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-24T22:44:00.000Z"
+    },
+    {
+     "title": "한 주에 한 번씩은 '출렁'…개미들 멀미 유발한 올해 코스피",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923464",
+     "host": "newsis.com",
+     "at": "2026-12-24T21:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 11,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1th99i6",
+   "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+   "firstSeen": "2026-12-24T10:08:00.000Z",
+   "lastSeen": "2026-12-25T02:12:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "trade",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "증권사 코스피 전망 줄줄이 빗나가...내년 4,300~9,000 제시",
+     "link": "https://www.m-economynews.com/news/article.html?no=74797",
+     "host": "m-economynews.com",
+     "at": "2026-12-25T02:12:00.000Z"
+    },
+    {
+     "title": "\"내년 코스피 고점은 8000선\"…대형 증권사 8곳 전망치 보니",
+     "link": "https://magazine.hankyung.com/business/article/202612251947b",
+     "host": "magazine.hankyung.com",
+     "at": "2026-12-25T01:23:00.000Z"
+    },
+    {
+     "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+     "link": "https://www.mk.co.kr/article/12242729",
+     "host": "mk.co.kr",
+     "at": "2026-12-25T00:47:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 11,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -917,43 +943,37 @@
    }
   },
   {
-   "id": "yulm5r",
-   "title": "한 주에 한 번씩은 '출렁'…개미들 멀미 유발한 올해 코스피",
-   "firstSeen": "2026-12-24T21:00:00.000Z",
-   "lastSeen": "2026-12-25T01:56:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "1eoboq8",
+   "title": "\"트럼프 임기 말까지 아니면 연장 없다\"…결렬 직전까지 간 미중 무역협...",
+   "firstSeen": "2026-12-25T04:47:00.000Z",
+   "lastSeen": "2026-12-25T05:19:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
+    "war",
     "politics",
-    "trade",
-    "market"
+    "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?",
-     "link": "https://www.chosun.com/economy/stock-finance/2026/12/25/QIUQ56YOPZCR7KCQDKN6PENXIM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "host": "chosun.com",
-     "at": "2026-12-25T01:56:00.000Z"
+     "title": "“미·중 무역 휴전 결렬 직전까지 갔다” 엔비디아 칩 갈등에 협상 파...",
+     "link": "https://www.kmib.co.kr/article/20261225500166",
+     "host": "kmib.co.kr",
+     "at": "2026-12-25T05:19:00.000Z"
     },
     {
-     "title": "\"올해 5500도 못 맞혔는데\"…내년 코스피 9000 전망에 싸늘한 개미들",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250007&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-24T22:44:00.000Z"
-    },
-    {
-     "title": "한 주에 한 번씩은 '출렁'…개미들 멀미 유발한 올해 코스피",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923464",
-     "host": "newsis.com",
-     "at": "2026-12-24T21:00:00.000Z"
+     "title": "\"트럼프 임기 말까지 아니면 연장 없다\"…결렬 직전까지 간 미중 무역협...",
+     "link": "https://www.news1.kr/world/northeast-asia/6398746",
+     "host": "news1.kr",
+     "at": "2026-12-25T04:47:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 9,
-    "spike": 0,
+    "score": 8,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
