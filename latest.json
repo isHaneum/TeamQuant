@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-24T23:47:43.810Z",
+ "updatedAt": "2026-12-25T00:30:00.649Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -63,11 +63,11 @@
    "label": "달러 환율",
    "unit": "%",
    "available": true,
-   "date": "2026-12-24",
-   "last": 1332.969970703125,
-   "change": -0.25,
+   "date": "2026-12-25",
+   "last": 1332.989990234375,
+   "change": -0.24,
    "z": -0.4,
-   "sd": 0.5728396735647434,
+   "sd": 0.5692884814885171,
    "source": "Yahoo"
   },
   {
@@ -121,35 +121,35 @@
   }
  ],
  "spikes": {
-  "war": 2.2,
-  "politics": -0.4,
-  "rates": -0.7,
-  "trade": 1.1,
+  "war": 2,
+  "politics": -0.3,
+  "rates": -0.6,
+  "trade": 1.4,
   "fx": -0.2,
   "energy": -0.8,
-  "market": 0.1,
-  "credit": -0.1,
+  "market": 0.3,
+  "credit": 0.1,
   "disaster": 0,
   "policy": -0.3
  },
  "rates": {
   "war": {
-   "rate": 4.3,
+   "rate": 4,
    "saturated": 1,
    "queries": 3
   },
   "politics": {
-   "rate": 0.3,
+   "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 0.8,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 4.7,
+   "rate": 5,
    "saturated": 1,
    "queries": 2
   },
@@ -164,12 +164,12 @@
    "queries": 1
   },
   "market": {
-   "rate": 2.4,
+   "rate": 2.6,
    "saturated": 0,
    "queries": 3
   },
   "credit": {
-   "rate": 0,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 2
   },
@@ -185,6 +185,67 @@
   }
  },
  "issues": [
+  {
+   "id": "1y40zqw",
+   "title": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+   "firstSeen": "2026-12-23T22:58:00.000Z",
+   "lastSeen": "2026-12-25T00:18:00.000Z",
+   "count": 10,
+   "sources": 10,
+   "topics": [
+    "politics",
+    "trade",
+    "policy"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "트럼프, 대중 반도체 통제법…행정부 재량 시사",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098007",
+     "host": "jnilbo.com",
+     "at": "2026-12-25T00:18:00.000Z"
+    },
+    {
+     "title": "트럼프 “대중 반도체 수출통제법 서명할 것…세부사항 대통령에 달려”",
+     "link": "https://view.asiae.co.kr/article/2026122509164928888",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-25T00:16:00.000Z"
+    },
+    {
+     "title": "트럼프 \"수출통제 현대화법 서명하겠다…거부권 행사 안해\" [이상은의 ...",
+     "link": "https://www.hankyung.com/article/202612251888i",
+     "host": "hankyung.com",
+     "at": "2026-12-25T00:13:00.000Z"
+    },
+    {
+     "title": "트럼프 \"대중국 수출통제법안에 거부권 행사 안하고 서명할 것\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261225085312ncz",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-24T23:54:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 56,
+    "spike": 1.4,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "큰 사건 단어",
+     "S&P500 +0.71%"
+    ]
+   }
+  },
   {
    "id": "5vh2jr",
    "title": "우크라이나·러시아, 미국 중재 연휴 휴전 첫날 \"대규모 공습 보고 없어...",
@@ -209,8 +270,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 46,
-    "spike": 2.2,
+    "score": 44,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
@@ -227,71 +288,12 @@
    }
   },
   {
-   "id": "1mtip6c",
-   "title": "미중 무역휴전 6개월 연장…\"추가 긴장 없을 것\"",
-   "firstSeen": "2026-12-24T00:07:00.000Z",
-   "lastSeen": "2026-12-24T22:26:00.000Z",
-   "count": 14,
-   "sources": 11,
-   "topics": [
-    "war",
-    "rates",
-    "trade",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시, 미·중 무역휴전 연장에 상승⋯산타 랠리 기대 [종합]",
-     "link": "https://www.etoday.co.kr/news/view/2665337",
-     "host": "etoday.co.kr",
-     "at": "2026-12-24T22:26:00.000Z"
-    },
-    {
-     "title": "[동북아 정세 브리핑·12.25] 美中 무역휴전 6개월 연장·한미 외교장관...",
-     "link": "http://kor.theasian.asia/archives/427153",
-     "host": "kor.theasian.asia",
-     "at": "2026-12-24T22:14:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 미중 무역휴전 연장에 상승 마감⋯나스닥 0.6%↑[상보]",
-     "link": "https://www.etoday.co.kr/news/view/2665335",
-     "host": "etoday.co.kr",
-     "at": "2026-12-24T21:54:00.000Z"
-    },
-    {
-     "title": "[美증시] 미중 무역휴전 연장에 산타랠리 '시동'…빅테크·금융주 주도",
-     "link": "https://www.mediapen.com/news/view/1147167",
-     "host": "mediapen.com",
-     "at": "2026-12-24T21:04:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 38,
-    "spike": 2.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
    "id": "gmo3oi",
    "title": "S&P500 선물, 미·중 무역 휴전 연장에 상승세…美 국채금리↑",
    "firstSeen": "2026-12-24T00:42:00.000Z",
    "lastSeen": "2026-12-24T23:16:00.000Z",
-   "count": 9,
-   "sources": 5,
+   "count": 15,
+   "sources": 9,
    "topics": [
     "war",
     "rates",
@@ -308,29 +310,29 @@
      "at": "2026-12-24T23:16:00.000Z"
     },
     {
+     "title": "뉴욕증시, 미·중 무역휴전 연장에 상승⋯산타 랠리 기대 [종합]",
+     "link": "https://www.etoday.co.kr/news/view/2665337",
+     "host": "etoday.co.kr",
+     "at": "2026-12-24T22:26:00.000Z"
+    },
+    {
      "title": "미중 휴전 연장에 뉴욕증시 웃었다…반도체주는 수출 규제에 발목",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517876",
      "host": "pinpointnews.co.kr",
      "at": "2026-12-24T22:10:00.000Z"
     },
     {
-     "title": "뉴욕 증시, 미·중 무역 휴전 연장에 상승 출발...'산타 랠리' 기대감",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612250110355473",
-     "host": "ytn.co.kr",
-     "at": "2026-12-24T16:10:00.000Z"
-    },
-    {
-     "title": "유럽증시, 미·중 '무역 휴전' 6개월 연장 호재 속 상승 마감… 은행 0....",
-     "link": "https://www.newspim.com/news/view/20261225000001",
-     "host": "newspim.com",
-     "at": "2026-12-24T15:07:00.000Z"
+     "title": "뉴욕증시, 미중 무역휴전 연장에 상승 마감⋯나스닥 0.6%↑[상보]",
+     "link": "https://www.etoday.co.kr/news/view/2665335",
+     "host": "etoday.co.kr",
+     "at": "2026-12-24T21:54:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 2.2,
+    "score": 36,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -346,11 +348,11 @@
    }
   },
   {
-   "id": "1y40zqw",
-   "title": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
-   "firstSeen": "2026-12-23T22:58:00.000Z",
-   "lastSeen": "2026-12-24T23:36:00.000Z",
-   "count": 9,
+   "id": "jahhp7",
+   "title": "트럼프, 첨단 AI칩 수출통제법 서명 예고…中 보복 경고",
+   "firstSeen": "2026-12-24T18:24:00.000Z",
+   "lastSeen": "2026-12-25T00:28:00.000Z",
+   "count": 10,
    "sources": 9,
    "topics": [
     "politics",
@@ -360,35 +362,149 @@
    "critical": [],
    "links": [
     {
-     "title": "트럼프 “반도체 통제법 서명할 것…대통령에게 달려있어”",
-     "link": "https://biz.heraldcorp.com/article/10980217?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-24T23:36:00.000Z"
+     "title": "트럼프, 中 겨냥 반도체 통제법 서명 예고… ‘느슨한 이행’ 가능성도",
+     "link": "https://biz.chosun.com/international/international_general/2026/12/25/EE44W6PUNVAPRMVOWLGYM4I6HI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-25T00:28:00.000Z"
     },
     {
-     "title": "트럼프 “반도체 수출통제법 서명할 것”…中 “단호히 대응”",
-     "link": "https://www.donga.com/news/Inter/article/all/20261225/135265577/1",
-     "host": "donga.com",
-     "at": "2026-12-24T23:30:00.000Z"
+     "title": "트럼프, 대중 반도체 수출통제법 서명 예고…中 반발",
+     "link": "https://news.tf.co.kr/read/world/2405585.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-25T00:25:00.000Z"
     },
     {
-     "title": "트럼프, 대중 반도체 수출통제법 서명 방침⋯“거부권 행사 안하겠다”",
-     "link": "https://www.etoday.co.kr/news/view/2665343",
+     "title": "美 트럼프, 하루 만에 입장 선회…中 반도체 수출통제 강화법 서명 예고",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573517",
+     "host": "joongangenews.com",
+     "at": "2026-12-25T00:20:00.000Z"
+    },
+    {
+     "title": "트럼프, 반도체 수출통제법 서명 결정⋯中은 ‘단호한 대응’ 경고 [종...",
+     "link": "https://www.etoday.co.kr/news/view/2665345",
      "host": "etoday.co.kr",
-     "at": "2026-12-24T23:30:00.000Z"
+     "at": "2026-12-25T00:10:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 31,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1nnwbqs",
+   "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브...",
+   "firstSeen": "2026-12-24T18:25:00.000Z",
+   "lastSeen": "2026-12-25T00:22:00.000Z",
+   "count": 8,
+   "sources": 8,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "뉴욕증시 3대 지수 상승 마감…'산타랠리' 기대감",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261225092146vqf",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-25T00:22:00.000Z"
     },
     {
-     "title": "[AI 예측] 트럼프 ‘서명하겠다’…AI칩 거부권 15%로 58%p 추락",
-     "link": "http://coinreaders.com/281104",
-     "host": "coinreaders.com",
-     "at": "2026-12-24T23:26:00.000Z"
+     "title": "산타랠리 첫날 나스닥 0.6% 상승… 반도체주 약세",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004191",
+     "host": "it.chosun.com",
+     "at": "2026-12-24T23:52:00.000Z"
+    },
+    {
+     "title": "‘산타랠리 기대감’ 뉴욕증시, 일제히 상승…엔트로픽 종가 사상 최대...",
+     "link": "https://biz.heraldcorp.com/article/10980199?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-24T23:18:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대에 다우 0.86%↑",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890536",
+     "host": "gokorea.kr",
+     "at": "2026-12-24T23:14:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "ny6ll0",
+   "title": "휴전연장 하루 만에 갈등 재점화…트럼프 “대중 칩통제법 서명”",
+   "firstSeen": "2026-12-24T22:26:00.000Z",
+   "lastSeen": "2026-12-25T00:26:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "주미 중국 대사관, 트럼프 칩통제법 서명 방침에 \"단호 대응\"",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005991732",
+     "host": "mbnmoney.mbn.co.kr",
+     "at": "2026-12-25T00:26:00.000Z"
+    },
+    {
+     "title": "트럼프 칩통제법 서명 예고에 中 \"단호 대응\"…무역휴전 하루 만 균열(종...",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923861",
+     "host": "newsis.com",
+     "at": "2026-12-25T00:19:00.000Z"
+    },
+    {
+     "title": "트럼프 '칩통제법' 서명 강행 방침 … 미·중 갈등 다시 격화하나",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550002.html",
+     "host": "biz.newdaily.co.kr",
+     "at": "2026-12-24T23:24:00.000Z"
+    },
+    {
+     "title": "휴전연장 하루 만에 갈등 재점화…트럼프 “대중 칩통제법 서명”",
+     "link": "https://www.joongang.co.kr/article/25490767",
+     "host": "joongang.co.kr",
+     "at": "2026-12-24T22:26:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 28,
-    "spike": 1.1,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -445,113 +561,6 @@
    }
   },
   {
-   "id": "1nnwbqs",
-   "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브...",
-   "firstSeen": "2026-12-24T18:25:00.000Z",
-   "lastSeen": "2026-12-24T23:18:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "‘산타랠리 기대감’ 뉴욕증시, 일제히 상승…엔트로픽 종가 사상 최대...",
-     "link": "https://biz.heraldcorp.com/article/10980199?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-24T23:18:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대에 다우 0.86%↑",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890536",
-     "host": "gokorea.kr",
-     "at": "2026-12-24T23:14:00.000Z"
-    },
-    {
-     "title": "[속보] 뉴욕증시, 산타 랠리 기대감 속 3대 지수 일제히 상승 마감…다...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639181",
-     "host": "cbci.co.kr",
-     "at": "2026-12-24T22:58:00.000Z"
-    },
-    {
-     "title": "[글로벌 마켓시황] 미 증시 일제히 상승…'산타 랠리' 기대감",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909319&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-24T22:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 26,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1nnwbqs",
-   "title": "뉴욕 증시 3대 지수 상승 마감...'산타 랠리' 시작",
-   "firstSeen": "2026-12-24T18:25:00.000Z",
-   "lastSeen": "2026-12-24T23:26:00.000Z",
-   "count": 3,
-   "sources": 2,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[뉴욕증시] 3대 지수 동반 상승에도 반도체지수만 0.90% 뒷걸음",
-     "link": "http://coinreaders.com/281105",
-     "host": "coinreaders.com",
-     "at": "2026-12-24T23:26:00.000Z"
-    },
-    {
-     "title": "뉴욕 증시 3대 지수 상승 마감...'산타 랠리' 시작",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612250739547786",
-     "host": "ytn.co.kr",
-     "at": "2026-12-24T22:39:00.000Z"
-    },
-    {
-     "title": "뉴욕 증시 3대 지수 상승 마감...'산타 랠리' 시작",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612250645119122",
-     "host": "ytn.co.kr",
-     "at": "2026-12-24T21:45:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 25,
-    "spike": 2.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
    "id": "13mn71a",
    "title": "[특징주] 대규모 계약 등에 방산주 강세",
    "firstSeen": "2026-12-24T00:35:00.000Z",
@@ -581,8 +590,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 2.2,
+    "score": 22,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -598,81 +607,183 @@
    }
   },
   {
-   "id": "r59zvh",
-   "title": "美 IPO 조달액 역대 최대인데 건수는 38%↓…초대형 기업 쏠림",
-   "firstSeen": "2026-12-24T21:11:00.000Z",
-   "lastSeen": "2026-12-24T22:08:00.000Z",
+   "id": "1nnwbqs",
+   "title": "뉴욕 증시 3대 지수 상승 마감...'산타 랠리' 시작",
+   "firstSeen": "2026-12-24T18:25:00.000Z",
+   "lastSeen": "2026-12-24T23:26:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
     "war",
-    "rates"
+    "trade"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[이슈체크] 美 IPO 조달액 역대 최대인데 건수 38% 감소…초대형 기업 쏠...",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=210104",
+     "title": "[뉴욕증시] 3대 지수 동반 상승에도 반도체지수만 0.90% 뒷걸음",
+     "link": "http://coinreaders.com/281105",
+     "host": "coinreaders.com",
+     "at": "2026-12-24T23:26:00.000Z"
+    },
+    {
+     "title": "뉴욕 증시 3대 지수 상승 마감...'산타 랠리' 시작",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612250739547786",
+     "host": "ytn.co.kr",
+     "at": "2026-12-24T22:39:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 22,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1q6c8r0",
+   "title": "미·중 무역휴전 6개월 연장…반도체·희토류 갈등 불씨 여전",
+   "firstSeen": "2026-12-24T12:16:00.000Z",
+   "lastSeen": "2026-12-24T18:56:00.000Z",
+   "count": 2,
+   "sources": 1,
+   "topics": [
+    "war",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미·중 무역휴전에도 기술 갈등 지속…국내 희토류 관련주 관심",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98863",
+     "host": "thefairnews.co.kr",
+     "at": "2026-12-24T18:56:00.000Z"
+    },
+    {
+     "title": "미·중 무역휴전 6개월 연장…반도체·희토류 갈등 불씨 여전",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98842",
+     "host": "thefairnews.co.kr",
+     "at": "2026-12-24T12:16:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1mtip6c",
+   "title": "[오늘의 신문] 美中 무역휴전 6개월 연장·대학생 공동행동 정치권 면담...",
+   "firstSeen": "2026-12-24T10:05:00.000Z",
+   "lastSeen": "2026-12-24T22:14:00.000Z",
+   "count": 2,
+   "sources": 1,
+   "topics": [
+    "war",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[동북아 정세 브리핑·12.25] 美中 무역휴전 6개월 연장·한미 외교장관...",
+     "link": "http://kor.theasian.asia/archives/427153",
+     "host": "kor.theasian.asia",
+     "at": "2026-12-24T22:14:00.000Z"
+    },
+    {
+     "title": "[오늘의 신문] 美中 무역휴전 6개월 연장·대학생 공동행동 정치권 면담...",
+     "link": "http://kor.theasian.asia/archives/427121",
+     "host": "kor.theasian.asia",
+     "at": "2026-12-24T20:26:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "mdeac6",
+   "title": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격",
+   "firstSeen": "2026-12-24T20:19:00.000Z",
+   "lastSeen": "2026-12-24T23:56:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "앤트로픽, 상장 후 최고가...스페이스X 바짝 추격",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148887",
+     "host": "opinionnews.co.kr",
+     "at": "2026-12-24T23:56:00.000Z"
+    },
+    {
+     "title": "앤트로픽 상장 이후 최고가...스페이스X 시총 턱밑 추격",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612250814366984",
+     "host": "ytn.co.kr",
+     "at": "2026-12-24T23:14:00.000Z"
+    },
+    {
+     "title": "앤트로픽 나스닥 상장후 최고가…스페이스X 시총 턱밑 추격",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=210107",
      "host": "tfmedia.co.kr",
-     "at": "2026-12-24T22:08:00.000Z"
+     "at": "2026-12-24T23:06:00.000Z"
     },
     {
-     "title": "美 IPO 조달액 역대 최대인데 건수는 38%↓…초대형 기업 쏠림",
-     "link": "https://www.yna.co.kr/view/AKR20261225007000072?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-24T21:11:00.000Z"
+     "title": "엔스로픽, 상장 후 최고가 경신…스페이스X 시총 추격",
+     "link": "https://www.etoday.co.kr/news/view/2665339",
+     "host": "etoday.co.kr",
+     "at": "2026-12-24T22:58:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 2.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "ny6ll0",
-   "title": "휴전연장 하루 만에 갈등 재점화…트럼프 “대중 칩통제법 서명”",
-   "firstSeen": "2026-12-24T22:26:00.000Z",
-   "lastSeen": "2026-12-24T23:24:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프 '칩통제법' 서명 강행 방침 … 미·중 갈등 다시 격화하나",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550002.html",
-     "host": "biz.newdaily.co.kr",
-     "at": "2026-12-24T23:24:00.000Z"
-    },
-    {
-     "title": "휴전연장 하루 만에 갈등 재점화…트럼프 “대중 칩통제법 서명”",
-     "link": "https://www.joongang.co.kr/article/25490767",
-     "host": "joongang.co.kr",
-     "at": "2026-12-24T22:26:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 2.2,
+    "score": 19,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -711,8 +822,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 21,
-    "spike": 2.2,
+    "score": 19,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -751,8 +862,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 21,
-    "spike": 2.2,
+    "score": 19,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -789,8 +900,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 21,
-    "spike": 2.2,
+    "score": 19,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
@@ -804,88 +915,21 @@
      "금 +0.78%"
     ]
    }
-  },
-  {
-   "id": "vgwgg9",
-   "title": "[中 증시 마감] 美와 무역휴전 연장에 상승...상용화 진전에 로봇주 강...",
-   "firstSeen": "2026-12-24T07:10:00.000Z",
-   "lastSeen": "2026-12-24T07:10:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[中 증시 마감] 美와 무역휴전 연장에 상승...상용화 진전에 로봇주 강...",
-     "link": "https://www.ajunews.com/view/20261224160548633",
-     "host": "ajunews.com",
-     "at": "2026-12-24T07:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 2.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "8xkwfe",
-   "title": "미국 시장 노리는 LIG까지… K방산 상승세에 브레이크 걸린 이유",
-   "firstSeen": "2026-12-24T07:30:00.000Z",
-   "lastSeen": "2026-12-24T07:30:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "energy",
-    "disaster"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미국 시장 노리는 LIG까지… K방산 상승세에 브레이크 걸린 이유",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517816",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-24T07:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 2.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-25T00:30:00.649Z",
+   "id": "1y40zqw",
+   "level": "caution",
+   "title": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+   "why": [
+    "큰 사건 단어",
+    "S&P500 +0.71%"
+   ],
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098007",
+   "delivered": false
+  },
   {
    "at": "2026-12-24T14:47:33.105Z",
    "id": "17zgei8",
@@ -1113,18 +1157,6 @@
     "유가(WTI) −3.71%"
    ],
    "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891848",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-23T23:31:58.439Z",
-   "id": "1vc2ies",
-   "level": "caution",
-   "title": "미 반도체법 칼 빼들자 중국 “희토류 전면 금지” 만지작…글로벌 장비...",
-   "why": [
-    "큰 사건 단어 '수출금지'",
-    "달러 환율 +0.42%"
-   ],
-   "link": "http://kor.theasian.asia/archives/427032",
    "delivered": false
   }
  ],
