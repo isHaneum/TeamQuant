@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-26T03:28:41.134Z",
+ "updatedAt": "2026-12-26T03:47:51.073Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": -0.4,
+  "war": -0.5,
   "politics": -0.2,
   "rates": -0.4,
   "trade": 0.2,
   "fx": -0.2,
   "energy": -0.5,
-  "market": -0.8,
+  "market": -1,
   "credit": -0.1,
   "disaster": 0,
   "policy": -0.3
  },
  "rates": {
   "war": {
-   "rate": 1,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
@@ -142,7 +142,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 1.1,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 0.6,
+   "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
@@ -183,6 +183,60 @@
   }
  },
  "issues": [
+  {
+   "id": "khzuo0",
+   "title": "러, 48시간 성탄 휴전 끝나자마자 키이우 미사일 공격",
+   "firstSeen": "2026-12-26T00:00:00.000Z",
+   "lastSeen": "2026-12-26T03:36:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "트럼프의 휴전 무색…러시아, 우크라에 다시 미사일 공격",
+     "link": "https://www.ekn.kr/web/view.php?key=20261226021218276",
+     "host": "ekn.kr",
+     "at": "2026-12-26T03:36:00.000Z"
+    },
+    {
+     "title": "러, 성탄절 휴전 끝나자마자 미사일 공격…우크라도 자포리자 드론 공격",
+     "link": "https://www.hankookilbo.com/news/article/A2026122610510004523?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-26T02:20:00.000Z"
+    },
+    {
+     "title": "러, 48시간 성탄 휴전 끝나자마자 키이우 미사일 공격",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612260900181565",
+     "host": "ytn.co.kr",
+     "at": "2026-12-26T00:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 34,
+    "spike": 0,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "큰 사건 단어 '미사일 공격'",
+     "S&P500 +0.71%"
+    ]
+   }
+  },
   {
    "id": "l7r79n",
    "title": "러·우크라 성탄절 휴전 종료 1시간 후 키이우 다시 공습 받아",
@@ -232,53 +286,6 @@
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "금 +0.78%"
-    ]
-   }
-  },
-  {
-   "id": "khzuo0",
-   "title": "러, 48시간 성탄 휴전 끝나자마자 키이우 미사일 공격",
-   "firstSeen": "2026-12-26T00:00:00.000Z",
-   "lastSeen": "2026-12-26T02:20:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "러, 성탄절 휴전 끝나자마자 미사일 공격…우크라도 자포리자 드론 공격",
-     "link": "https://www.hankookilbo.com/news/article/A2026122610510004523?did=NA",
-     "host": "hankookilbo.com",
-     "at": "2026-12-26T02:20:00.000Z"
-    },
-    {
-     "title": "러, 48시간 성탄 휴전 끝나자마자 키이우 미사일 공격",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612260900181565",
-     "host": "ytn.co.kr",
-     "at": "2026-12-26T00:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 31,
-    "spike": 0,
-    "news": true,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 0.78,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "큰 사건 단어 '미사일 공격'",
      "금 +0.78%"
     ]
    }
@@ -371,15 +378,21 @@
    "id": "lykbtv",
    "title": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\"",
    "firstSeen": "2026-12-25T20:41:00.000Z",
-   "lastSeen": "2026-12-26T03:18:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "lastSeen": "2026-12-26T03:34:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
     "trade",
     "policy"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "NYT \"美 칩수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것\"",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=210124",
+     "host": "tfmedia.co.kr",
+     "at": "2026-12-26T03:34:00.000Z"
+    },
     {
      "title": "미국 첨단 AI 반도체 대 중국 수출통제 강화…기술 격차 현재 6개월에서...",
      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449254",
@@ -397,18 +410,12 @@
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/26/2026122650005.html",
      "host": "biz.newdaily.co.kr",
      "at": "2026-12-26T01:56:00.000Z"
-    },
-    {
-     "title": "\"美 칩통제법, 中과 기술 격차 2개월 더 벌릴 것\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261226105121aVN",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-26T01:52:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
+    "score": 19,
     "spike": 0.2,
     "news": false,
     "reaction": {
@@ -525,51 +532,6 @@
     "label": "참고",
     "score": 15,
     "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1lwodyn",
-   "title": "트럼프 “칩 수출통제법 서명”…산타 랠리 속 반도체만 ‘주춤’ [뉴욕...",
-   "firstSeen": "2026-12-24T18:14:00.000Z",
-   "lastSeen": "2026-12-25T13:36:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612252236331142",
-     "host": "ytn.co.kr",
-     "at": "2026-12-25T13:36:00.000Z"
-    },
-    {
-     "title": "트럼프 “칩 수출통제법 서명”…산타 랠리 속 반도체만 ‘주춤’ [뉴욕...",
-     "link": "https://www.mk.co.kr/article/12242769",
-     "host": "mk.co.kr",
-     "at": "2026-12-25T03:33:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 8,
-    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -908,9 +870,77 @@
      "S&P500 +0.71%"
     ]
    }
+  },
+  {
+   "id": "e6h02l",
+   "title": "미래대응기금 운용 첫날 코스피 0.97% 상승",
+   "firstSeen": "2026-12-24T12:08:00.000Z",
+   "lastSeen": "2026-12-25T23:02:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855255",
+     "host": "jemin.com",
+     "at": "2026-12-25T23:02:00.000Z"
+    },
+    {
+     "title": "미래대응기금 운용 첫날 코스피 0.97% 상승",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333205",
+     "host": "thepublic.kr",
+     "at": "2026-12-25T22:48:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 6,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 0.78,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "금 +0.78%"
+    ]
+   }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-26T03:47:51.073Z",
+   "id": "khzuo0",
+   "level": "caution",
+   "title": "러, 48시간 성탄 휴전 끝나자마자 키이우 미사일 공격",
+   "why": [
+    "큰 사건 단어 '미사일 공격'",
+    "S&P500 +0.71%"
+   ],
+   "link": "https://www.ekn.kr/web/view.php?key=20261226021218276",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-26T03:47:51.073Z",
+   "id": "l7r79n",
+   "level": "caution",
+   "title": "러·우크라 성탄절 휴전 종료 1시간 후 키이우 다시 공습 받아",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "금 +0.78%"
+   ],
+   "link": "https://www.m-economynews.com/news/article.html?no=74820",
+   "delivered": false
+  },
   {
    "at": "2026-12-26T02:30:07.346Z",
    "id": "khzuo0",
@@ -1125,30 +1155,6 @@
     "금 +1.51%"
    ],
    "link": "https://www.newsis.com/view/NISX20261224_0003923356",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-24T03:29:23.252Z",
-   "id": "135tegg",
-   "level": "caution",
-   "title": "[증시전망대] 코스피, 성탄절 앞두고 반등 이어갈까…외국인 수급·미국...",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "공포지수(VIX) −9.63%"
-   ],
-   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=411180",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-24T02:16:56.255Z",
-   "id": "135tegg",
-   "level": "caution",
-   "title": "[증시전망대] 코스피, 성탄절 앞두고 반등 이어갈까…외국인 수급·미국...",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "공포지수(VIX) −9.63%"
-   ],
-   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=411180",
    "delivered": false
   }
  ],
