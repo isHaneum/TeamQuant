@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-26T01:12:30.848Z",
+ "updatedAt": "2026-12-26T01:27:07.287Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,10 +119,10 @@
   }
  ],
  "spikes": {
-  "war": -0.4,
-  "politics": -0.2,
+  "war": -0.2,
+  "politics": -0.1,
   "rates": -0.3,
-  "trade": -0.1,
+  "trade": 0.2,
   "fx": -0.2,
   "energy": -0.8,
   "market": -0.2,
@@ -132,12 +132,12 @@
  },
  "rates": {
   "war": {
-   "rate": 1,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.3,
+   "rate": 0.4,
    "saturated": 0,
    "queries": 3
   },
@@ -147,7 +147,7 @@
    "queries": 3
   },
   "trade": {
-   "rate": 3.3,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 2
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 1.6,
+   "rate": 1.7,
    "saturated": 0,
    "queries": 3
   },
@@ -183,6 +183,53 @@
   }
  },
  "issues": [
+  {
+   "id": "l7r79n",
+   "title": "러·우크라 성탄절 휴전 종료 1시간 후 키이우 다시 공습 받아",
+   "firstSeen": "2026-12-25T05:02:00.000Z",
+   "lastSeen": "2026-12-26T01:12:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "성탄절 휴전 끝나자마자 키이우 공습…러시아, 휴전 연장 요구엔 선 그...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793239",
+     "host": "gukjenews.com",
+     "at": "2026-12-26T01:12:00.000Z"
+    },
+    {
+     "title": "러·우크라 성탄절 휴전 종료 1시간 후 키이우 다시 공습 받아",
+     "link": "https://www.fnnews.com/news/202612260922316019",
+     "host": "fnnews.com",
+     "at": "2026-12-26T00:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 31,
+    "spike": 0,
+    "news": true,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 0.78,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "금 +0.78%"
+    ]
+   }
+  },
   {
    "id": "160yfa8",
    "title": "내년 증시 판 바뀐다…코스닥 승강제 도입·사이드카 전면 손질",
@@ -266,49 +313,8 @@
    }
   },
   {
-   "id": "l7r79n",
-   "title": "러·우크라 성탄절 휴전 종료 1시간 후 키이우 다시 공습 받아",
-   "firstSeen": "2026-12-25T05:02:00.000Z",
-   "lastSeen": "2026-12-26T00:32:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "러·우크라 성탄절 휴전 종료 1시간 후 키이우 다시 공습 받아",
-     "link": "https://www.fnnews.com/news/202612260922316019",
-     "host": "fnnews.com",
-     "at": "2026-12-26T00:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 0.78,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "금 +0.78%"
-    ]
-   }
-  },
-  {
    "id": "mdeac6",
-   "title": "지수 편입 충격 딛고 신고가..앤트로픽, 스페이스X 시총 턱밑 추격",
+   "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격",
    "firstSeen": "2026-12-24T20:19:00.000Z",
    "lastSeen": "2026-12-25T16:40:00.000Z",
    "count": 8,
@@ -338,10 +344,10 @@
      "at": "2026-12-25T14:24:00.000Z"
     },
     {
-     "title": "앤트로픽, 상장 이후 최고가 경신…스페이스X 시가총액 추격",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97427",
-     "host": "mediafine.co.kr",
-     "at": "2026-12-25T04:58:00.000Z"
+     "title": "앤스로픽 시총 이틀 새 343조원 증가…상장 후 최고가 기록",
+     "link": "https://www.donga.com/news/It/article/all/20261225/135266141/1",
+     "host": "donga.com",
+     "at": "2026-12-25T05:39:00.000Z"
     }
    ],
    "assess": {
@@ -368,8 +374,8 @@
    "title": "트럼프 “칩 수출통제법 서명”…산타 랠리 속 반도체만 ‘주춤’ [뉴욕...",
    "firstSeen": "2026-12-24T18:14:00.000Z",
    "lastSeen": "2026-12-26T00:10:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "count": 5,
+   "sources": 5,
    "topics": [
     "politics",
     "trade"
@@ -395,17 +401,17 @@
      "at": "2026-12-25T14:35:00.000Z"
     },
     {
-     "title": "‘거부권->서명’ 돌아선 트럼프…“세부사항은 대통령에게”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748565&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-25T12:15:00.000Z"
+     "title": "트럼프 반도체 수출제한법 서명 예고에 中 \"단호한 반격\" 경고",
+     "link": "https://www.newspim.com/news/view/20261225000143",
+     "host": "newspim.com",
+     "at": "2026-12-25T11:47:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 16,
-    "spike": 0,
+    "score": 17,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -417,62 +423,6 @@
     },
     "why": [
      "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "oe29dt",
-   "title": "9000 간다 vs 7000 추락… 월가도 갈린 내년 美 증시전망",
-   "firstSeen": "2026-12-25T05:48:00.000Z",
-   "lastSeen": "2026-12-25T16:44:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261225/135267569/2",
-     "host": "donga.com",
-     "at": "2026-12-25T16:44:00.000Z"
-    },
-    {
-     "title": "“AI가 증시 끌어올릴 것” vs “긴축에 하락”...월가 내년 전망 극과 ...",
-     "link": "https://www.sedaily.com/article/20131112?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-25T12:16:00.000Z"
-    },
-    {
-     "title": "내년 美증시 7000 vs 9000…전망 극과 극",
-     "link": "http://www.inews24.com/view/9992077",
-     "host": "inews24.com",
-     "at": "2026-12-25T06:16:00.000Z"
-    },
-    {
-     "title": "9000 간다 vs 7000 추락… 월가도 갈린 내년 美 증시전망",
-     "link": "https://www.segye.com/newsView/20261225503171?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-12-25T05:48:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 12,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 0.78,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "금 +0.78%"
     ]
    }
   },
@@ -516,8 +466,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 10,
-    "spike": 0,
+    "score": 12,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -566,8 +516,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 9,
-    "spike": 0,
+    "score": 11,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -635,53 +585,6 @@
     },
     "why": [
      "달러 환율 −0.01%"
-    ]
-   }
-  },
-  {
-   "id": "kch6at",
-   "title": "AI 투자 계속될까 꺾일까…삼성전자·SK하이닉스 운명 가른다",
-   "firstSeen": "2026-12-25T01:16:00.000Z",
-   "lastSeen": "2026-12-25T23:58:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "rates",
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "삼성전자 거래대금 1위 탈환…SK하이닉스 49.2%↓",
-     "link": "http://www.kjdaily.com/article.php?aid=1798243031696348276",
-     "host": "kjdaily.com",
-     "at": "2026-12-25T23:58:00.000Z"
-    },
-    {
-     "title": "AI 투자 계속될까 꺾일까…삼성전자·SK하이닉스 운명 가른다",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517903",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-25T01:16:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 6,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
     ]
    }
   },
@@ -774,6 +677,97 @@
    }
   },
   {
+   "id": "weh1k5",
+   "title": "12월 24일 이브닝 뉴스 헤드라인",
+   "firstSeen": "2026-12-25T04:00:00.000Z",
+   "lastSeen": "2026-12-25T14:50:00.000Z",
+   "count": 2,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "12월 25일 모닝뉴스 헤드라인",
+     "link": "https://www.radiokorea.com/news/article.php?uid=513844",
+     "host": "radiokorea.com",
+     "at": "2026-12-25T14:50:00.000Z"
+    },
+    {
+     "title": "12월 24일 이브닝 뉴스 헤드라인",
+     "link": "https://www.radiokorea.com/news/article.php?uid=513836",
+     "host": "radiokorea.com",
+     "at": "2026-12-25T04:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 6,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1a3mbkf",
+   "title": "내년 美증시 7000 vs 9000…전망 극과 극",
+   "firstSeen": "2026-12-24T23:03:00.000Z",
+   "lastSeen": "2026-12-25T12:16:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "“AI가 증시 끌어올릴 것” vs “긴축에 하락”...월가 내년 전망 극과 ...",
+     "link": "https://www.sedaily.com/article/20131112?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-25T12:16:00.000Z"
+    },
+    {
+     "title": "내년 美증시 7000 vs 9000…전망 극과 극",
+     "link": "http://www.inews24.com/view/9992077",
+     "host": "inews24.com",
+     "at": "2026-12-25T06:16:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 6,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
    "id": "159niut",
    "title": "러시아, 성탄절 휴전 중 우크라이나 공격…2명 사망 6명 부상",
    "firstSeen": "2026-12-25T01:50:00.000Z",
@@ -862,28 +856,28 @@
    }
   },
   {
-   "id": "g0892m",
-   "title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수",
-   "firstSeen": "2026-12-25T23:00:00.000Z",
-   "lastSeen": "2026-12-25T23:52:00.000Z",
+   "id": "e6h02l",
+   "title": "미래대응기금 운용 첫날 코스피 0.97% 상승",
+   "firstSeen": "2026-12-24T12:08:00.000Z",
+   "lastSeen": "2026-12-25T23:02:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
-    "market"
+    "war"
    ],
    "critical": [],
    "links": [
     {
-     "title": "서학개미, 한주간 3천억 쓸어담았다...'무슨 종목이길래'",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612260009&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-25T23:52:00.000Z"
+     "title": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855255",
+     "host": "jemin.com",
+     "at": "2026-12-25T23:02:00.000Z"
     },
     {
-     "title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수",
-     "link": "https://www.yna.co.kr/view/AKR20261225048300008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-25T23:00:00.000Z"
+     "title": "미래대응기금 운용 첫날 코스피 0.97% 상승",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333205",
+     "host": "thepublic.kr",
+     "at": "2026-12-25T22:48:00.000Z"
     }
    ],
    "assess": {
@@ -893,20 +887,32 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 0.78,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-24"
     },
     "why": [
-     "S&P500 +0.71%"
+     "금 +0.78%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-26T01:27:07.287Z",
+   "id": "l7r79n",
+   "level": "caution",
+   "title": "러·우크라 성탄절 휴전 종료 1시간 후 키이우 다시 공습 받아",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "금 +0.78%"
+   ],
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793239",
+   "delivered": false
+  },
   {
    "at": "2026-12-25T04:47:47.535Z",
    "id": "1sf6pat",
@@ -1133,18 +1139,6 @@
     "유가(WTI) −3.75%"
    ],
    "link": "https://www.ytn.co.kr/_ln/0104_202612240856001121",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-24T00:52:01.316Z",
-   "id": "ffs7cz",
-   "level": "caution",
-   "title": "미·중 무역휴전 6개월 연장…2027년 7월 10일까지 [증시전략]",
-   "why": [
-    "기사 급증",
-    "유가(WTI) −3.75%"
-   ],
-   "link": "https://www.news1.kr/finance/market-exr/6397522",
    "delivered": false
   }
  ],
