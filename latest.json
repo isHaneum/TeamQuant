@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-26T01:27:07.287Z",
+ "updatedAt": "2026-12-26T01:47:32.049Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -120,7 +120,7 @@
  ],
  "spikes": {
   "war": -0.2,
-  "politics": -0.1,
+  "politics": 0.2,
   "rates": -0.3,
   "trade": 0.2,
   "fx": -0.2,
@@ -128,7 +128,7 @@
   "market": -0.2,
   "credit": 0.2,
   "disaster": 0,
-  "policy": 0.2
+  "policy": -0.3
  },
  "rates": {
   "war": {
@@ -137,7 +137,7 @@
    "queries": 3
   },
   "politics": {
-   "rate": 0.4,
+   "rate": 0.6,
    "saturated": 0,
    "queries": 3
   },
@@ -177,7 +177,7 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0.3,
+   "rate": 0,
    "saturated": 0,
    "queries": 1
   }
@@ -313,12 +313,70 @@
    }
   },
   {
-   "id": "mdeac6",
-   "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격",
-   "firstSeen": "2026-12-24T20:19:00.000Z",
+   "id": "1lwodyn",
+   "title": "트럼프 “칩 수출통제법 서명”…산타 랠리 속 반도체만 ‘주춤’ [뉴욕...",
+   "firstSeen": "2026-12-24T18:14:00.000Z",
+   "lastSeen": "2026-12-26T01:36:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미중 무역휴전 연장에도 반도체 충돌…트럼프 서명 방침에 中 반격 경고",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372908",
+     "host": "ftoday.co.kr",
+     "at": "2026-12-26T01:36:00.000Z"
+    },
+    {
+     "title": "트럼프, 대중 반도체 수출통제법 서명 방침…중국은 보복 경고",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793220",
+     "host": "gukjenews.com",
+     "at": "2026-12-26T00:10:00.000Z"
+    },
+    {
+     "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응”",
+     "link": "https://www.ddaily.co.kr/page/view/2026122604570996849",
+     "host": "ddaily.co.kr",
+     "at": "2026-12-25T19:58:00.000Z"
+    },
+    {
+     "title": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612252335449132",
+     "host": "ytn.co.kr",
+     "at": "2026-12-25T14:35:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "gj5ngt",
+   "title": "'앤트로픽' 상장 뒤 최고가…스페이스X 시가총액 턱밑 추격",
+   "firstSeen": "2026-12-24T20:30:00.000Z",
    "lastSeen": "2026-12-25T16:40:00.000Z",
-   "count": 8,
-   "sources": 8,
+   "count": 6,
+   "sources": 6,
    "topics": [
     "fx",
     "market"
@@ -344,74 +402,17 @@
      "at": "2026-12-25T14:24:00.000Z"
     },
     {
-     "title": "앤스로픽 시총 이틀 새 343조원 증가…상장 후 최고가 기록",
-     "link": "https://www.donga.com/news/It/article/all/20261225/135266141/1",
-     "host": "donga.com",
-     "at": "2026-12-25T05:39:00.000Z"
+     "title": "앤트로픽, 상장 이후 최고가 경신…스페이스X 시가총액 추격",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97427",
+     "host": "mediafine.co.kr",
+     "at": "2026-12-25T04:58:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
+    "score": 16,
     "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1lwodyn",
-   "title": "트럼프 “칩 수출통제법 서명”…산타 랠리 속 반도체만 ‘주춤’ [뉴욕...",
-   "firstSeen": "2026-12-24T18:14:00.000Z",
-   "lastSeen": "2026-12-26T00:10:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프, 대중 반도체 수출통제법 서명 방침…중국은 보복 경고",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793220",
-     "host": "gukjenews.com",
-     "at": "2026-12-26T00:10:00.000Z"
-    },
-    {
-     "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응”",
-     "link": "https://www.ddaily.co.kr/page/view/2026122604570996849",
-     "host": "ddaily.co.kr",
-     "at": "2026-12-25T19:58:00.000Z"
-    },
-    {
-     "title": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612252335449132",
-     "host": "ytn.co.kr",
-     "at": "2026-12-25T14:35:00.000Z"
-    },
-    {
-     "title": "트럼프 반도체 수출제한법 서명 예고에 中 \"단호한 반격\" 경고",
-     "link": "https://www.newspim.com/news/view/20261225000143",
-     "host": "newspim.com",
-     "at": "2026-12-25T11:47:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 17,
-    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -467,6 +468,57 @@
     "level": "watch",
     "label": "참고",
     "score": 12,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "lykbtv",
+   "title": "\"美 대중 반도체 통제법, 中과 AI 격차 2.5개월 더 벌릴 것\"",
+   "firstSeen": "2026-12-25T20:41:00.000Z",
+   "lastSeen": "2026-12-26T01:44:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01252966645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-26T01:44:00.000Z"
+    },
+    {
+     "title": "\"美 대중 반도체 통제법, 中과 AI 격차 2개월 이상 더 벌릴 것\"",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908144",
+     "host": "newsworks.co.kr",
+     "at": "2026-12-26T01:44:00.000Z"
+    },
+    {
+     "title": "\"美 대중 반도체 통제법, 中과 AI 격차 2.5개월 더 벌릴 것\"",
+     "link": "https://www.news1.kr/world/usa-canada/6398950",
+     "host": "news1.kr",
+     "at": "2026-12-26T00:26:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 11,
     "spike": 0.2,
     "news": false,
     "reaction": {
@@ -585,6 +637,50 @@
     },
     "why": [
      "달러 환율 −0.01%"
+    ]
+   }
+  },
+  {
+   "id": "1tfsb01",
+   "title": "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?",
+   "firstSeen": "2026-12-25T01:56:00.000Z",
+   "lastSeen": "2026-12-25T15:35:00.000Z",
+   "count": 2,
+   "sources": 1,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "반년새 3145兆 증발… 개미들 웃다 울었다",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/26/Y7IDY3FZKVE2TPXTG5FHXJZ5Y4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-25T15:35:00.000Z"
+    },
+    {
+     "title": "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?",
+     "link": "https://www.chosun.com/economy/stock-finance/2026/12/25/QIUQ56YOPZCR7KCQDKN6PENXIM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-25T01:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 6,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
     ]
    }
   },
@@ -790,94 +886,6 @@
      "link": "https://www.newsis.com/view/NISX20261225_0003924127",
      "host": "newsis.com",
      "at": "2026-12-25T11:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 6,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 0.78,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "금 +0.78%"
-    ]
-   }
-  },
-  {
-   "id": "1lfghaj",
-   "title": "[뉴욕증시 전망] 연말 산타랠리 기대감…연준 의사록·AI 기술주 촉각",
-   "firstSeen": "2026-12-25T15:00:00.000Z",
-   "lastSeen": "2026-12-25T20:16:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[오늘의 경제뉴스] 美 증시는 연말 '산타랠리' 기대…코스피는 '반도체...",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12383",
-     "host": "newsverse.kr",
-     "at": "2026-12-25T20:16:00.000Z"
-    },
-    {
-     "title": "[뉴욕증시 전망] 연말 산타랠리 기대감…연준 의사록·AI 기술주 촉각",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98884",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-25T15:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 6,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "e6h02l",
-   "title": "미래대응기금 운용 첫날 코스피 0.97% 상승",
-   "firstSeen": "2026-12-24T12:08:00.000Z",
-   "lastSeen": "2026-12-25T23:02:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855255",
-     "host": "jemin.com",
-     "at": "2026-12-25T23:02:00.000Z"
-    },
-    {
-     "title": "미래대응기금 운용 첫날 코스피 0.97% 상승",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333205",
-     "host": "thepublic.kr",
-     "at": "2026-12-25T22:48:00.000Z"
     }
    ],
    "assess": {
