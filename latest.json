@@ -1,7 +1,7 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-27T12:47:38.951Z",
- "mode": "watch",
+ "updatedAt": "2026-12-27T13:05:01.296Z",
+ "mode": "briefing",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
   {
@@ -120,11 +120,11 @@
  ],
  "spikes": {
   "war": -0.9,
-  "politics": -0.6,
-  "rates": -0.3,
+  "politics": -0.5,
+  "rates": -0.6,
   "trade": -0.9,
   "fx": -0.1,
-  "energy": -0.7,
+  "energy": -0.9,
   "market": -1,
   "credit": -0.1,
   "disaster": 0,
@@ -137,12 +137,12 @@
    "queries": 3
   },
   "politics": {
-   "rate": 0,
+   "rate": 0.1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 1.2,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
@@ -157,7 +157,7 @@
    "queries": 1
   },
   "energy": {
-   "rate": 0.3,
+   "rate": 0,
    "saturated": 0,
    "queries": 1
   },
@@ -1175,36 +1175,36 @@
   }
  ],
  "briefing": {
-  "id": "2026-12-27-close",
+  "id": "2026-12-27-us",
   "version": "I1-2026-11-06",
-  "slot": "close",
-  "title": "국내 장 마감 브리핑",
-  "at": "2026-12-27T07:04:43.120Z",
-  "headline": "코스피 +0.44% · 코스닥 −0.45% · 달러 환율 −0.26% · 긴급·주의 이슈 없음 · 많이 나온 주제: 증시 급변, 선거·정치, 전쟁·지정학",
+  "slot": "us",
+  "title": "미국 장 브리핑",
+  "at": "2026-12-27T13:05:01.296Z",
+  "headline": "S&P500 +0.71% · 나스닥 +0.63% · 달러 환율 −0.26% · 주의 1건: 이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
   "markets": [
    {
-    "symbol": "^KS11",
-    "label": "코스피",
+    "symbol": "^GSPC",
+    "label": "S&P500",
     "unit": "%",
     "available": true,
     "date": "2026-12-24",
-    "last": 5246.43017578125,
-    "change": 0.44,
-    "z": 0.1,
-    "sd": 3.271489292090862,
+    "last": 7430.93017578125,
+    "change": 0.71,
+    "z": 0.5,
+    "sd": 1.4230128498768422,
     "source": "Yahoo",
     "checked": true
    },
    {
-    "symbol": "^KQ11",
-    "label": "코스닥",
+    "symbol": "^IXIC",
+    "label": "나스닥",
     "unit": "%",
     "available": true,
     "date": "2026-12-24",
-    "last": 737.22998046875,
-    "change": -0.45,
-    "z": -0.1,
-    "sd": 3.2748426259267593,
+    "last": 25187.150390625,
+    "change": 0.63,
+    "z": 0.3,
+    "sd": 1.940946388193287,
     "source": "Yahoo",
     "checked": true
    },
@@ -1219,19 +1219,6 @@
     "z": -0.5,
     "sd": 0.5692884814885171,
     "source": "Yahoo"
-   },
-   {
-    "symbol": "^GSPC",
-    "label": "S&P500",
-    "unit": "%",
-    "available": true,
-    "date": "2026-12-24",
-    "last": 7430.93017578125,
-    "change": 0.71,
-    "z": 0.5,
-    "sd": 1.4230128498768422,
-    "source": "Yahoo",
-    "checked": true
    },
    {
     "symbol": "CL=F",
@@ -1257,10 +1244,69 @@
     "sd": 14.048703421123768,
     "source": "Yahoo",
     "checked": true
+   },
+   {
+    "symbol": "^TNX",
+    "label": "미국 10년 금리",
+    "unit": "bp",
+    "available": true,
+    "date": "2026-12-24",
+    "last": 5.0279998779296875,
+    "change": 0,
+    "z": 0,
+    "sd": 5.601121285269076,
+    "source": "Yahoo"
    }
   ],
   "unusual": [],
   "issues": [
+   {
+    "id": "18b0p5u",
+    "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
+    "firstSeen": "2026-12-27T06:30:00.000Z",
+    "lastSeen": "2026-12-27T09:12:00.000Z",
+    "count": 2,
+    "sources": 2,
+    "topics": [
+     "war"
+    ],
+    "critical": [
+     "war"
+    ],
+    "links": [
+     {
+      "title": "이스라엘 헤즈볼라 공습, 군사령관 사망…이란 전쟁 재개 가능성은?",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311068",
+      "host": "topstarnews.net",
+      "at": "2026-12-27T09:12:00.000Z"
+     },
+     {
+      "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
+      "link": "https://www.news1.kr/world/middleeast-africa/6399475",
+      "host": "news1.kr",
+      "at": "2026-12-27T06:30:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 31,
+     "spike": 0,
+     "news": true,
+     "reaction": {
+      "symbol": "GC=F",
+      "label": "금",
+      "change": 0.91,
+      "unit": "%",
+      "z": 0.6,
+      "date": "2026-12-24"
+     },
+     "why": [
+      "큰 사건 단어 '공습'",
+      "금 +0.91%"
+     ]
+    }
+   },
    {
     "id": "1851ejl",
     "title": "\"안 울리면 허전\" 사이드카 올해 107번…'롤러코스피'에 없애자니 불안",
@@ -1344,12 +1390,184 @@
     }
    },
    {
+    "id": "118b6h3",
+    "title": "한은 “내년 물가 2% 상회… 성장·금융안정까지 고려해 금리 결정”",
+    "firstSeen": "2026-12-27T03:00:00.000Z",
+    "lastSeen": "2026-12-27T10:05:00.000Z",
+    "count": 9,
+    "sources": 9,
+    "topics": [
+     "rates"
+    ],
+    "critical": [],
+    "links": [
+     {
+      "title": "한은 “내년 물가 뛰고 성장세 견조”…금리 방향엔 원칙론만",
+      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261228.22012008743",
+      "host": "kookje.co.kr",
+      "at": "2026-12-27T10:05:00.000Z"
+     },
+     {
+      "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 판단…가계부채도 변수",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=762331",
+      "host": "econovill.com",
+      "at": "2026-12-27T09:38:00.000Z"
+     },
+     {
+      "title": "내년 '추가 인하' 문구 뺀 한은…\"종합적 고려\"",
+      "link": "https://www.sidae.com/article/2026122712573842909",
+      "host": "sidae.com",
+      "at": "2026-12-27T09:00:00.000Z"
+     },
+     {
+      "title": "한은 \"물가 목표 웃도는 오름세 상당기간\"…내년 금리 신중 운용",
+      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103919",
+      "host": "newsian.co.kr",
+      "at": "2026-12-27T08:26:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "watch",
+     "label": "참고",
+     "score": 19,
+     "spike": 0,
+     "news": false,
+     "reaction": {
+      "symbol": "^GSPC",
+      "label": "S&P500",
+      "change": 0.71,
+      "unit": "%",
+      "z": 0.5,
+      "date": "2026-12-24"
+     },
+     "why": [
+      "S&P500 +0.71%"
+     ]
+    }
+   },
+   {
+    "id": "1hfufze",
+    "title": "[주간증시전망]올해 마지막 거래 주간…코스피 상승세 이어갈까",
+    "firstSeen": "2026-12-27T01:42:00.000Z",
+    "lastSeen": "2026-12-27T10:24:00.000Z",
+    "count": 5,
+    "sources": 5,
+    "topics": [
+     "trade",
+     "policy"
+    ],
+    "critical": [],
+    "links": [
+     {
+      "title": "코스피, 한 주간 1.86% 올라 5240선…올해 마지막 주 배당락·외국인 수...",
+      "link": "https://www.pennmike.com/news/articleView.html?idxno=135375",
+      "host": "pennmike.com",
+      "at": "2026-12-27T10:24:00.000Z"
+     },
+     {
+      "title": "[이번주 증시] 마지막 주 3거래일…미중 반도체 갈등·배당락 '주목'",
+      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103911",
+      "host": "newsian.co.kr",
+      "at": "2026-12-27T06:52:00.000Z"
+     },
+     {
+      "title": "[주간 증시 전망대] 올해 마지막 3거래일…반도체 수출규제·배당락 변...",
+      "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734092",
+      "host": "the-biz.co.kr",
+      "at": "2026-12-27T05:00:00.000Z"
+     },
+     {
+      "title": "올해 코스피 상승률 24%… 마지막 주 '산타 랠리' 나타날까",
+      "link": "https://www.imaeil.com/page/view/2026122710343492278",
+      "host": "imaeil.com",
+      "at": "2026-12-27T04:47:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "watch",
+     "label": "참고",
+     "score": 15,
+     "spike": 0,
+     "news": false,
+     "reaction": {
+      "symbol": "^GSPC",
+      "label": "S&P500",
+      "change": 0.71,
+      "unit": "%",
+      "z": 0.5,
+      "date": "2026-12-24"
+     },
+     "why": [
+      "S&P500 +0.71%"
+     ]
+    }
+   },
+   {
+    "id": "1a88uch",
+    "title": "中, '무역 휴전' 분위기 속 대미 무역장벽 조사 결과 발표 보류",
+    "firstSeen": "2026-12-27T10:07:00.000Z",
+    "lastSeen": "2026-12-27T12:15:00.000Z",
+    "count": 5,
+    "sources": 5,
+    "topics": [
+     "war",
+     "trade"
+    ],
+    "critical": [],
+    "links": [
+     {
+      "title": "'무역휴전' 연장 사흘 만에… 中, 대미 무역장벽 조사결과 발표 보류",
+      "link": "https://www.hankookilbo.com/news/article/A2026122720500004317?did=NA",
+      "host": "hankookilbo.com",
+      "at": "2026-12-27T12:15:00.000Z"
+     },
+     {
+      "title": "中, 美 무역장벽 조사 2건 마무리…결과 공개는 보류",
+      "link": "https://www.fnnews.com/news/202612271945276611",
+      "host": "fnnews.com",
+      "at": "2026-12-27T10:57:00.000Z"
+     },
+     {
+      "title": "중국, ‘무역 휴전’ 분위기 속 대미 무역장벽 조사 결과 발표 보류",
+      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749072&ref=A",
+      "host": "news.kbs.co.kr",
+      "at": "2026-12-27T10:35:00.000Z"
+     },
+     {
+      "title": "중국, '무역 휴전' 분위기에 무역장벽 발표 보류",
+      "link": "https://www.ytn.co.kr/_ln/0104_202612271934120660",
+      "host": "ytn.co.kr",
+      "at": "2026-12-27T10:34:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "watch",
+     "label": "참고",
+     "score": 15,
+     "spike": 0,
+     "news": false,
+     "reaction": {
+      "symbol": "GC=F",
+      "label": "금",
+      "change": 0.91,
+      "unit": "%",
+      "z": 0.6,
+      "date": "2026-12-24"
+     },
+     "why": [
+      "금 +0.91%"
+     ]
+    }
+   }
+  ],
+  "alerts": [
+   {
     "id": "18b0p5u",
-    "title": "아이젠코트 취임 후 첫 베이루트 공습…헤즈볼라 지휘관 사망(종합)",
+    "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
     "firstSeen": "2026-12-27T06:30:00.000Z",
-    "lastSeen": "2026-12-27T06:30:00.000Z",
-    "count": 1,
-    "sources": 1,
+    "lastSeen": "2026-12-27T09:12:00.000Z",
+    "count": 2,
+    "sources": 2,
     "topics": [
      "war"
     ],
@@ -1358,18 +1576,24 @@
     ],
     "links": [
      {
-      "title": "아이젠코트 취임 후 첫 베이루트 공습…헤즈볼라 지휘관 사망(종합)",
+      "title": "이스라엘 헤즈볼라 공습, 군사령관 사망…이란 전쟁 재개 가능성은?",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311068",
+      "host": "topstarnews.net",
+      "at": "2026-12-27T09:12:00.000Z"
+     },
+     {
+      "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
       "link": "https://www.news1.kr/world/middleeast-africa/6399475",
       "host": "news1.kr",
       "at": "2026-12-27T06:30:00.000Z"
      }
     ],
     "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 28,
+     "level": "caution",
+     "label": "주의",
+     "score": 31,
      "spike": 0,
-     "news": false,
+     "news": true,
      "reaction": {
       "symbol": "GC=F",
       "label": "금",
@@ -1383,180 +1607,9 @@
       "금 +0.91%"
      ]
     }
-   },
-   {
-    "id": "1lq22fo",
-    "title": "한은 \"내년에도 물가 상당 기간 목표 웃돌 것...금융안정 함께 고려\"",
-    "firstSeen": "2026-12-27T03:00:00.000Z",
-    "lastSeen": "2026-12-27T06:38:00.000Z",
-    "count": 9,
-    "sources": 8,
-    "topics": [
-     "rates"
-    ],
-    "critical": [],
-    "links": [
-     {
-      "title": "한은, 2027년 물가 목표 상회 전망…주택·가계부채 주시",
-      "link": "https://www.news2day.co.kr/article/20261227500030",
-      "host": "news2day.co.kr",
-      "at": "2026-12-27T06:38:00.000Z"
-     },
-     {
-      "title": "한은 \"내년 기준금리, 물가·성장·금융안정 상황 종합해 결정\"",
-      "link": "https://www.nocutnews.co.kr/news/6627467?utm_source=naver&utm_medium=article&utm_campaign=20261227151851",
-      "host": "nocutnews.co.kr",
-      "at": "2026-12-27T06:19:00.000Z"
-     },
-     {
-      "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911237&plink=ORI&cooper=NAVER",
-      "host": "news.sbs.co.kr",
-      "at": "2026-12-27T05:43:00.000Z"
-     },
-     {
-      "title": "한은 \"내년 물가·금융안정 고려해 기준금리 결정\"",
-      "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323362",
-      "host": "daejonilbo.com",
-      "at": "2026-12-27T05:16:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 25,
-     "spike": 0.8,
-     "news": false,
-     "reaction": {
-      "symbol": "^GSPC",
-      "label": "S&P500",
-      "change": 0.71,
-      "unit": "%",
-      "z": 0.5,
-      "date": "2026-12-24"
-     },
-     "why": [
-      "S&P500 +0.71%"
-     ]
-    }
-   },
-   {
-    "id": "1pcxui",
-    "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목",
-    "firstSeen": "2026-12-26T23:08:00.000Z",
-    "lastSeen": "2026-12-27T03:02:00.000Z",
-    "count": 5,
-    "sources": 5,
-    "topics": [
-     "politics",
-     "rates",
-     "policy"
-    ],
-    "critical": [],
-    "links": [
-     {
-      "title": "[주간증시전망] 연말 마지막 고비…트럼프 ‘거부권’·FOMC 의사록 주목",
-      "link": "https://www.g-enews.com/view.php?ud=202612241531449844923c501012_1",
-      "host": "g-enews.com",
-      "at": "2026-12-27T03:02:00.000Z"
-     },
-     {
-      "title": "뉴욕증시, 연말 산타 랠리 이어갈까...FOMC 의사록·AI 칩 규제법 주목",
-      "link": "https://www.m-economynews.com/news/article.html?no=74836",
-      "host": "m-economynews.com",
-      "at": "2026-12-27T02:12:00.000Z"
-     },
-     {
-      "title": "[증시전망대] 한산한 연말 증시, FOMC 의사록·배당락에 쏠린 눈",
-      "link": "https://www.dt.co.kr/article/12102472?ref=naver",
-      "host": "dt.co.kr",
-      "at": "2026-12-27T00:39:00.000Z"
-     },
-     {
-      "title": "[서학개미 레이더] 인상 확률 83%·10년물 5%대…FOMC 의사록이 시험대",
-      "link": "http://coinreaders.com/281411",
-      "host": "coinreaders.com",
-      "at": "2026-12-27T00:28:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 21,
-     "spike": 0.8,
-     "news": false,
-     "reaction": {
-      "symbol": "^GSPC",
-      "label": "S&P500",
-      "change": 0.71,
-      "unit": "%",
-      "z": 0.5,
-      "date": "2026-12-24"
-     },
-     "why": [
-      "S&P500 +0.71%"
-     ]
-    }
-   },
-   {
-    "id": "1esfmkw",
-    "title": "한은, 새해도 통화 긴축 유지…기준금리 추가 인상 시사",
-    "firstSeen": "2026-12-27T03:02:00.000Z",
-    "lastSeen": "2026-12-27T05:52:00.000Z",
-    "count": 5,
-    "sources": 5,
-    "topics": [
-     "rates"
-    ],
-    "critical": [],
-    "links": [
-     {
-      "title": "'금리 인상' 문구는 없어도…한은, 내년에도 통화긴축 기조 전망",
-      "link": "https://www.mt.co.kr/economy/2026/12/27/2026122710252050014",
-      "host": "mt.co.kr",
-      "at": "2026-12-27T05:52:00.000Z"
-     },
-     {
-      "title": "내년 금리 '추가 인상' 명시 안 한 한은… 물가는 상당 기간 2% 웃돌 듯",
-      "link": "https://www.hankookilbo.com/news/article/A2026122713220003128?did=NA",
-      "host": "hankookilbo.com",
-      "at": "2026-12-27T05:11:00.000Z"
-     },
-     {
-      "title": "한은, 내년 '추가 금리 인상' 문구 뺐지만 … 0.25%p만 올라도 자영업자...",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750065.html",
-      "host": "biz.newdaily.co.kr",
-      "at": "2026-12-27T04:36:00.000Z"
-     },
-     {
-      "title": "한국은행, 내년 기준금리 인상 가능성 시사…금리 관련 소통 강화도",
-      "link": "https://www.m-i.kr/news/articleView.html?idxno=2035494",
-      "host": "m-i.kr",
-      "at": "2026-12-27T03:36:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 21,
-     "spike": 0.8,
-     "news": false,
-     "reaction": {
-      "symbol": "^GSPC",
-      "label": "S&P500",
-      "change": 0.71,
-      "unit": "%",
-      "z": 0.5,
-      "date": "2026-12-24"
-     },
-     "why": [
-      "S&P500 +0.71%"
-     ]
-    }
    }
   ],
-  "alerts": [],
-  "text": "[국내 장 마감 브리핑] 12-27 16:04\n요약: 긴급·주의 이슈 없음 · 많이 나온 주제 증시 급변, 선거·정치, 전쟁·지정학\n평소보다 크게 움직인 지표 없음\n\n시장 · 전 거래일 대비\n코스피 +0.44% · 12-24 기준\n코스닥 −0.45% · 12-24 기준\n달러 환율 −0.26%\nS&P500 +0.71% · 12-24 기준\n유가(WTI) −0.81% · 12-24 기준\n공포지수(VIX) −5.48% · 12-24 기준\n\n주요 이슈 · 긴급·주의 먼저\n1. \"안 울리면 허전\" 사이드카 올해 107번…'롤러코스피'에 없애자니 불안\n   언론사 1곳 · 증시 급변\n   https://www.news1.kr/finance/general-stock/6398351\n2. 탄핵소추로 인한 직무정지의 위험성 - 헌재 마비와 입헌민주주의 붕괴 ...\n   언론사 1곳 · 선거·정치\n   https://news.sbs.co.kr/news/endPage.do?news_id=N1008911037&plink=ORI&cooper=NAVER\n3. 아이젠코트 취임 후 첫 베이루트 공습…헤즈볼라 지휘관 사망(종합)\n   언론사 1곳 · 전쟁·지정학\n   https://www.news1.kr/world/middleeast-africa/6399475\n4. 한은 \"내년에도 물가 상당 기간 목표 웃돌 것...금융안정 함께 고려\"\n   언론사 8곳 · 금리·통화\n   https://www.news2day.co.kr/article/20261227500030\n5. 뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목\n   언론사 5곳 · 선거·정치, 금리·통화, 규제·정책\n   https://www.g-enews.com/view.php?ud=202612241531449844923c501012_1\n\n기사 제목과 시세를 정해진 규칙으로 모았습니다. 원인을 단정하지 않으며 매수·매도 권유가 아닙니다.",
+  "text": "[미국 장 브리핑] 12-27 22:05\n요약: 알림 이슈 주의 1건\n평소보다 크게 움직인 지표 없음\n\n시장 · 전 거래일 대비\nS&P500 +0.71% · 12-24 기준\n나스닥 +0.63% · 12-24 기준\n달러 환율 −0.26%\n유가(WTI) −0.81% · 12-24 기준\n공포지수(VIX) −5.48% · 12-24 기준\n미국 10년 금리 0.00%p · 12-24 기준\n\n주요 이슈 · 긴급·주의 먼저\n1. [주의] 이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)\n   언론사 2곳 · 전쟁·지정학\n   https://www.topstarnews.net/news/articleView.html?idxno=16311068\n2. \"안 울리면 허전\" 사이드카 올해 107번…'롤러코스피'에 없애자니 불안\n   언론사 1곳 · 증시 급변\n   https://www.news1.kr/finance/general-stock/6398351\n3. 탄핵소추로 인한 직무정지의 위험성 - 헌재 마비와 입헌민주주의 붕괴 ...\n   언론사 1곳 · 선거·정치\n   https://news.sbs.co.kr/news/endPage.do?news_id=N1008911037&plink=ORI&cooper=NAVER\n4. 한은 “내년 물가 2% 상회… 성장·금융안정까지 고려해 금리 결정”\n   언론사 9곳 · 금리·통화\n   http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261228.22012008743\n5. [주간증시전망]올해 마지막 거래 주간…코스피 상승세 이어갈까\n   언론사 5곳 · 관세·무역, 규제·정책\n   https://www.pennmike.com/news/articleView.html?idxno=135375\n\n기사 제목과 시세를 정해진 규칙으로 모았습니다. 원인을 단정하지 않으며 매수·매도 권유가 아닙니다.",
   "delivered": false
  },
  "problems": []
