@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-27T21:10:24.515Z",
+ "updatedAt": "2026-12-27T21:27:03.134Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": -0.5,
+  "war": -0.2,
   "politics": 0.8,
   "rates": -0.4,
-  "trade": 0.2,
+  "trade": 0.3,
   "fx": -0.1,
   "energy": -0.3,
-  "market": -0.7,
+  "market": -0.6,
   "credit": 0.2,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 0.9,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
@@ -147,7 +147,7 @@
    "queries": 3
   },
   "trade": {
-   "rate": 3.7,
+   "rate": 3.8,
    "saturated": 1,
    "queries": 2
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 0.7,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
@@ -183,6 +183,67 @@
   }
  },
  "issues": [
+  {
+   "id": "1xlmsgg",
+   "title": "트럼프 \"반도체 수출통제로 中 대만 공격 불가피…3차 세계대전 우려\"",
+   "firstSeen": "2026-12-27T20:48:00.000Z",
+   "lastSeen": "2026-12-27T21:23:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "\"中, 대만 공격 불가피\"…트럼프, 美 반도체 수출통제법에 '불만'",
+     "link": "https://www.hankyung.com/article/2026122845027",
+     "host": "hankyung.com",
+     "at": "2026-12-27T21:23:00.000Z"
+    },
+    {
+     "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…반도체주 향방 촉각",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=762369",
+     "host": "econovill.com",
+     "at": "2026-12-27T21:20:00.000Z"
+    },
+    {
+     "title": "\"트럼프, 대중 반도체 수출통제법에 반발…'中 대만 공격 불가피' 주장...",
+     "link": "https://view.asiae.co.kr/article/2026122806140934509",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-27T21:14:00.000Z"
+    },
+    {
+     "title": "트럼프 \"반도체 수출통제로 中 대만 공격 불가피…3차 세계대전 우려\"",
+     "link": "https://www.ajunews.com/view/20261228060759447",
+     "host": "ajunews.com",
+     "at": "2026-12-27T21:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 43,
+    "spike": 0.8,
+    "news": true,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 0.91,
+     "unit": "%",
+     "z": 0.6,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "큰 사건 단어 '침공'",
+     "금 +0.91%"
+    ]
+   }
+  },
   {
    "id": "1ydgag9",
    "title": "탄핵소추로 인한 직무정지의 위험성 - 헌재 마비와 입헌민주주의 붕괴 ...",
@@ -354,12 +415,53 @@
    }
   },
   {
+   "id": "uynjbw",
+   "title": "러 공습에 우크라 하루 12명 사망…새해 휴전 앞두고 공방 격화",
+   "firstSeen": "2026-12-27T21:13:00.000Z",
+   "lastSeen": "2026-12-27T21:13:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "러 공습에 우크라 하루 12명 사망…새해 휴전 앞두고 공방 격화",
+     "link": "https://www.newsis.com/view/NISX20261228_0003925045",
+     "host": "newsis.com",
+     "at": "2026-12-27T21:13:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 0.91,
+     "unit": "%",
+     "z": 0.6,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "금 +0.91%"
+    ]
+   }
+  },
+  {
    "id": "1pcxui",
    "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목",
    "firstSeen": "2026-12-26T23:08:00.000Z",
-   "lastSeen": "2026-12-27T21:00:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "lastSeen": "2026-12-27T20:35:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
     "politics",
     "rates",
@@ -367,12 +469,6 @@
    ],
    "critical": [],
    "links": [
-    {
-     "title": "[미리보는 증시재료] 연말 수급 변수에 출렁일까…FOMC·수출 지표 주목",
-     "link": "https://www.newspim.com/news/view/20261224000799",
-     "host": "newspim.com",
-     "at": "2026-12-27T21:00:00.000Z"
-    },
     {
      "title": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번...",
      "link": "https://www.mt.co.kr/world/2026/12/28/2026122620585586859",
@@ -390,13 +486,133 @@
      "link": "http://coinreaders.com/281411",
      "host": "coinreaders.com",
      "at": "2026-12-27T00:28:00.000Z"
+    },
+    {
+     "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890627",
+     "host": "gokorea.kr",
+     "at": "2026-12-26T23:08:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 21,
+    "score": 18,
     "spike": 0.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "r3z5wb",
+   "title": "\"트럼프, 공화 의원들에 '칩통제법 탓 중국의 대만공격 불가피' 경고\"",
+   "firstSeen": "2026-12-27T19:59:00.000Z",
+   "lastSeen": "2026-12-27T21:24:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"트럼프, 칩 통제법으로 중국의 타이완 공격 경고\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612280624146559",
+     "host": "ytn.co.kr",
+     "at": "2026-12-27T21:24:00.000Z"
+    },
+    {
+     "title": "\"트럼프, '中 대만공격 불가피' 與의원들에 문자 발송\"",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280003&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-27T21:20:00.000Z"
+    },
+    {
+     "title": "중국 편드는 트럼프, 與의원들에게 '中, 대만공격 불가피' 문자",
+     "link": "https://www.nocutnews.co.kr/news/6627572?utm_source=naver&utm_medium=article&utm_campaign=20261228061559",
+     "host": "nocutnews.co.kr",
+     "at": "2026-12-27T21:16:00.000Z"
+    },
+    {
+     "title": "\"트럼프, 공화 의원들에 '칩통제법 탓 중국의 대만공격 불가피' 경고\"",
+     "link": "https://imnews.imbc.com/news/2026/world/article/10003474_36925.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-27T21:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 0.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1hfufze",
+   "title": "올해 코스피 상승률 24%… 마지막 주 '산타 랠리' 나타날까",
+   "firstSeen": "2026-12-27T01:42:00.000Z",
+   "lastSeen": "2026-12-27T21:16:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "rates",
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "올해 마지막 3거래일…美 금리·반도체 규제에 쏠린 눈 [주간 증시 전망...",
+     "link": "https://www.sedaily.com/article/20131309?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-27T21:16:00.000Z"
+    },
+    {
+     "title": "코스피, 한 주간 1.86% 올라 5240선…올해 마지막 주 배당락·외국인 수...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135375",
+     "host": "pennmike.com",
+     "at": "2026-12-27T10:24:00.000Z"
+    },
+    {
+     "title": "[이번주 증시] 마지막 주 3거래일…미중 반도체 갈등·배당락 '주목'",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103911",
+     "host": "newsian.co.kr",
+     "at": "2026-12-27T06:52:00.000Z"
+    },
+    {
+     "title": "[주간 증시 전망대] 올해 마지막 3거래일…반도체 수출규제·배당락 변...",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734092",
+     "host": "the-biz.co.kr",
+     "at": "2026-12-27T05:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 17,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -416,8 +632,8 @@
    "title": "한은 “내년 물가 2% 상회… 성장·금융안정까지 고려해 금리 결정”",
    "firstSeen": "2026-12-27T03:00:00.000Z",
    "lastSeen": "2026-12-27T18:05:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "count": 6,
+   "sources": 6,
    "topics": [
     "rates"
    ],
@@ -451,7 +667,7 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 15,
+    "score": 16,
     "spike": 0,
     "news": false,
     "reaction": {
@@ -468,23 +684,19 @@
    }
   },
   {
-   "id": "r3z5wb",
-   "title": "\"공화당 의원들에 '칩통제법으로 中 대만공격 불가피'\" 경고한 트럼프",
-   "firstSeen": "2026-12-27T19:59:00.000Z",
-   "lastSeen": "2026-12-27T21:00:00.000Z",
+   "id": "1mxturx",
+   "title": "트럼프 '칩 수출 통제법' 서명 임박 … 새해 벽두 '미중 무역전쟁' 또 터...",
+   "firstSeen": "2026-12-27T00:30:00.000Z",
+   "lastSeen": "2026-12-27T20:54:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
-    "politics"
+    "war",
+    "politics",
+    "trade"
    ],
    "critical": [],
    "links": [
-    {
-     "title": "\"트럼프, 공화 의원들에 '칩통제법 탓 중국의 대만공격 불가피' 경고\"",
-     "link": "https://imnews.imbc.com/news/2026/world/article/10003474_36925.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-27T21:00:00.000Z"
-    },
     {
      "title": "칩 통제법 서명 시사한 트럼프, 與의원들에 ‘中 대만공격 불가피’ 경...",
      "link": "https://biz.heraldcorp.com/article/10981036?ref=naver",
@@ -492,10 +704,16 @@
      "at": "2026-12-27T20:54:00.000Z"
     },
     {
-     "title": "\"공화당 의원들에 '칩통제법으로 中 대만공격 불가피'\" 경고한 트럼프",
-     "link": "https://www.fnnews.com/news/202612280531084098",
-     "host": "fnnews.com",
-     "at": "2026-12-27T20:47:00.000Z"
+     "title": "트럼프, 칩 수출통제법 서명 임박…中 \"단호히 반격\"",
+     "link": "https://www.asiatime.co.kr/article/20261227500038",
+     "host": "asiatime.co.kr",
+     "at": "2026-12-27T01:38:00.000Z"
+    },
+    {
+     "title": "트럼프 '칩 수출 통제법' 서명 임박 … 새해 벽두 '미중 무역전쟁' 또 터...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750020.html",
+     "host": "biz.newdaily.co.kr",
+     "at": "2026-12-27T00:30:00.000Z"
     }
    ],
    "assess": {
@@ -505,128 +723,15 @@
     "spike": 0.8,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 0.91,
      "unit": "%",
-     "z": 0.5,
+     "z": 0.6,
      "date": "2026-12-24"
     },
     "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1hfufze",
-   "title": "올해 코스피 상승률 24%… 마지막 주 '산타 랠리' 나타날까",
-   "firstSeen": "2026-12-27T01:42:00.000Z",
-   "lastSeen": "2026-12-27T10:24:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "trade",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피, 한 주간 1.86% 올라 5240선…올해 마지막 주 배당락·외국인 수...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135375",
-     "host": "pennmike.com",
-     "at": "2026-12-27T10:24:00.000Z"
-    },
-    {
-     "title": "[이번주 증시] 마지막 주 3거래일…미중 반도체 갈등·배당락 '주목'",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103911",
-     "host": "newsian.co.kr",
-     "at": "2026-12-27T06:52:00.000Z"
-    },
-    {
-     "title": "[주간 증시 전망대] 올해 마지막 3거래일…반도체 수출규제·배당락 변...",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734092",
-     "host": "the-biz.co.kr",
-     "at": "2026-12-27T05:00:00.000Z"
-    },
-    {
-     "title": "올해 코스피 상승률 24%… 마지막 주 '산타 랠리' 나타날까",
-     "link": "https://www.imaeil.com/page/view/2026122710343492278",
-     "host": "imaeil.com",
-     "at": "2026-12-27T04:47:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 14,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1kzekx0",
-   "title": "미·중 반도체 갈등 재점화…코스피 연말 랠리 시험대",
-   "firstSeen": "2026-12-26T21:12:00.000Z",
-   "lastSeen": "2026-12-27T09:04:00.000Z",
-   "count": 5,
-   "sources": 4,
-   "topics": [
-    "fx"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "배당락·미중 반도체 갈등… 연말 이중 부담 [주간 증시 전망]",
-     "link": "https://www.fnnews.com/news/202612271802292235",
-     "host": "fnnews.com",
-     "at": "2026-12-27T09:04:00.000Z"
-    },
-    {
-     "title": "[주간환율전망] 연말 수급에 갇힌 원화···美긴축·반도체 갈등 변수",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646901",
-     "host": "seoulfn.com",
-     "at": "2026-12-27T08:00:00.000Z"
-    },
-    {
-     "title": "[주간증시전망] 5200선 되찾은 코스피···배당락·美中 반도체 갈등 '...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646915",
-     "host": "seoulfn.com",
-     "at": "2026-12-27T08:00:00.000Z"
-    },
-    {
-     "title": "美中 반도체 갈등에 발목 잡힌 코스피…연말 증시 '살얼음판'",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270005&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-26T22:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 13,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.26,
-     "unit": "%",
-     "z": -0.5,
-     "date": "2026-12-27"
-    },
-    "why": [
-     "달러 환율 −0.26%"
+     "금 +0.91%"
     ]
    }
   },
@@ -732,81 +837,41 @@
    }
   },
   {
-   "id": "1mxturx",
-   "title": "트럼프 '칩 수출 통제법' 서명 임박 … 새해 벽두 '미중 무역전쟁' 또 터...",
-   "firstSeen": "2026-12-27T00:30:00.000Z",
-   "lastSeen": "2026-12-27T01:38:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "1kzekx0",
+   "title": "美中 반도체 갈등에 발목 잡힌 코스피…연말 증시 '살얼음판'",
+   "firstSeen": "2026-12-26T21:12:00.000Z",
+   "lastSeen": "2026-12-27T09:04:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
-    "war",
-    "politics",
-    "trade"
+    "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "트럼프, 칩 수출통제법 서명 임박…中 \"단호히 반격\"",
-     "link": "https://www.asiatime.co.kr/article/20261227500038",
-     "host": "asiatime.co.kr",
-     "at": "2026-12-27T01:38:00.000Z"
+     "title": "배당락·미중 반도체 갈등… 연말 이중 부담 [주간 증시 전망]",
+     "link": "https://www.fnnews.com/news/202612271802292235",
+     "host": "fnnews.com",
+     "at": "2026-12-27T09:04:00.000Z"
     },
     {
-     "title": "트럼프 '칩 수출 통제법' 서명 임박 … 새해 벽두 '미중 무역전쟁' 또 터...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750020.html",
-     "host": "biz.newdaily.co.kr",
-     "at": "2026-12-27T00:30:00.000Z"
+     "title": "[주간증시전망] 5200선 되찾은 코스피···배당락·美中 반도체 갈등 '...",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646915",
+     "host": "seoulfn.com",
+     "at": "2026-12-27T08:00:00.000Z"
+    },
+    {
+     "title": "美中 반도체 갈등에 발목 잡힌 코스피…연말 증시 '살얼음판'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270005&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-26T22:46:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 12,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 0.91,
-     "unit": "%",
-     "z": 0.6,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "금 +0.91%"
-    ]
-   }
-  },
-  {
-   "id": "1xlmsgg",
-   "title": "“트럼프, 공화당 의원에 문자…‘칩 통제법으로 중국의 대만 공격 불가...",
-   "firstSeen": "2026-12-27T20:48:00.000Z",
-   "lastSeen": "2026-12-27T20:53:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "“이제 중국의 대만 공격 불가피”… 트럼프, 칩통제법에 경고",
-     "link": "https://www.kmib.co.kr/article/20261228500011",
-     "host": "kmib.co.kr",
-     "at": "2026-12-27T20:53:00.000Z"
-    },
-    {
-     "title": "“트럼프, 공화당 의원에 문자…‘칩 통제법으로 중국의 대만 공격 불가...",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749188&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-27T20:48:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 12,
-    "spike": 0.8,
+    "score": 9,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -858,45 +923,6 @@
     "label": "참고",
     "score": 9,
     "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1owm63h",
-   "title": "美 증시엔 산타 왔는데…코스피, 내년 초에야 매수 확대 기대 [선데이 머...",
-   "firstSeen": "2026-12-26T05:56:00.000Z",
-   "lastSeen": "2026-12-26T22:01:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "politics",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美 증시엔 산타 왔는데…코스피, 내년 초에야 매수 확대 기대 [선데이 머...",
-     "link": "https://www.sedaily.com/article/20131110?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-26T22:01:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 9,
-    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
