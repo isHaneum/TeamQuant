@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-27T06:19:13.200Z",
+ "updatedAt": "2026-12-27T06:34:11.324Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,9 +119,9 @@
   }
  ],
  "spikes": {
-  "war": -1,
-  "politics": -0.2,
-  "rates": 0.9,
+  "war": -0.9,
+  "politics": -0.5,
+  "rates": 1.1,
   "trade": -0.7,
   "fx": -0.1,
   "energy": -0.4,
@@ -132,17 +132,17 @@
  },
  "rates": {
   "war": {
-   "rate": 0.2,
-   "saturated": 0,
-   "queries": 3
-  },
-  "politics": {
    "rate": 0.3,
    "saturated": 0,
    "queries": 3
   },
+  "politics": {
+   "rate": 0.1,
+   "saturated": 0,
+   "queries": 3
+  },
   "rates": {
-   "rate": 2.9,
+   "rate": 3.1,
    "saturated": 0,
    "queries": 3
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 1,
+   "rate": 1.1,
    "saturated": 0,
    "queries": 3
   },
@@ -183,6 +183,62 @@
   }
  },
  "issues": [
+  {
+   "id": "zkzkgk",
+   "title": "한은, 내년 통화정책 키워드는 ‘물가·금융안정’…지방 중기 지원 늘...",
+   "firstSeen": "2026-12-27T03:00:00.000Z",
+   "lastSeen": "2026-12-27T06:19:00.000Z",
+   "count": 10,
+   "sources": 9,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한은 \"내년 기준금리, 물가·성장·금융안정 상황 종합해 결정\"",
+     "link": "https://www.nocutnews.co.kr/news/6627467?utm_source=naver&utm_medium=article&utm_campaign=20261227151851",
+     "host": "nocutnews.co.kr",
+     "at": "2026-12-27T06:19:00.000Z"
+    },
+    {
+     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911237&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-27T05:43:00.000Z"
+    },
+    {
+     "title": "한은 \"내년 물가·금융안정 고려해 기준금리 결정\"",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323362",
+     "host": "daejonilbo.com",
+     "at": "2026-12-27T05:16:00.000Z"
+    },
+    {
+     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911174&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-27T05:06:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
   {
    "id": "1851ejl",
    "title": "\"안 울리면 허전\" 사이드카 올해 107번…'롤러코스피'에 없애자니 불안",
@@ -266,58 +322,43 @@
    }
   },
   {
-   "id": "zkzkgk",
-   "title": "한은, 내년 통화정책 키워드는 ‘물가·금융안정’…지방 중기 지원 늘...",
-   "firstSeen": "2026-12-27T03:00:00.000Z",
-   "lastSeen": "2026-12-27T05:43:00.000Z",
-   "count": 7,
-   "sources": 6,
+   "id": "18b0p5u",
+   "title": "아이젠코트 취임 후 첫 베이루트 공습…헤즈볼라 지휘관 사망(종합)",
+   "firstSeen": "2026-12-27T06:30:00.000Z",
+   "lastSeen": "2026-12-27T06:30:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "rates"
+    "war"
    ],
-   "critical": [],
+   "critical": [
+    "war"
+   ],
    "links": [
     {
-     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911237&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-27T05:43:00.000Z"
-    },
-    {
-     "title": "한은 \"내년 물가·금융안정 고려해 기준금리 결정\"",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323362",
-     "host": "daejonilbo.com",
-     "at": "2026-12-27T05:16:00.000Z"
-    },
-    {
-     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911174&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-27T05:06:00.000Z"
-    },
-    {
-     "title": "한은 “내년 물가 2% 상회… 성장·금융안정까지 고려해 금리 결정”",
-     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/27/EKY5KNGP5NFTLFCYFMWM26P5NA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-27T04:30:00.000Z"
+     "title": "아이젠코트 취임 후 첫 베이루트 공습…헤즈볼라 지휘관 사망(종합)",
+     "link": "https://www.news1.kr/world/middleeast-africa/6399475",
+     "host": "news1.kr",
+     "at": "2026-12-27T06:30:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 0.9,
+    "score": 28,
+    "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.26,
      "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
+     "z": -0.5,
+     "date": "2026-12-26"
     },
     "why": [
-     "S&P500 +0.71%"
+     "큰 사건 단어 '공습'",
+     "달러 환율 −0.26%"
     ]
    }
   },
@@ -363,8 +404,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
-    "spike": 0.9,
+    "score": 24,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -384,8 +425,8 @@
    "title": "한은, 새해도 통화 긴축 유지…기준금리 추가 인상 시사",
    "firstSeen": "2026-12-27T03:02:00.000Z",
    "lastSeen": "2026-12-27T05:52:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "count": 5,
+   "sources": 5,
    "topics": [
     "rates"
    ],
@@ -398,6 +439,12 @@
      "at": "2026-12-27T05:52:00.000Z"
     },
     {
+     "title": "내년 금리 '추가 인상' 명시 안 한 한은… 물가는 상당 기간 2% 웃돌 듯",
+     "link": "https://www.hankookilbo.com/news/article/A2026122713220003128?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-27T05:11:00.000Z"
+    },
+    {
      "title": "한은, 내년 '추가 금리 인상' 문구 뺐지만 … 0.25%p만 올라도 자영업자...",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750065.html",
      "host": "biz.newdaily.co.kr",
@@ -408,19 +455,13 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2035494",
      "host": "m-i.kr",
      "at": "2026-12-27T03:36:00.000Z"
-    },
-    {
-     "title": "한은, 새해도 통화 긴축 유지…기준금리 추가 인상 시사",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293801.html",
-     "host": "hani.co.kr",
-     "at": "2026-12-27T03:02:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 19,
-    "spike": 0.9,
+    "score": 24,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -470,58 +511,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 16,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1lq22fo",
-   "title": "한은 “상당 기간 물가상승률 2% 웃돌 것”",
-   "firstSeen": "2026-12-27T03:00:00.000Z",
-   "lastSeen": "2026-12-27T05:11:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "내년 금리 '추가 인상' 명시 안 한 한은… 물가는 상당 기간 2% 웃돌 듯",
-     "link": "https://www.hankookilbo.com/news/article/A2026122713220003128?did=NA",
-     "host": "hankookilbo.com",
-     "at": "2026-12-27T05:11:00.000Z"
-    },
-    {
-     "title": "한은 \"내년에도 물가 상당 기간 목표 웃돌 것...금융안정 함께 고려\"",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612271235319540",
-     "host": "ytn.co.kr",
-     "at": "2026-12-27T03:35:00.000Z"
-    },
-    {
-     "title": "한은 “상당 기간 물가상승률 2% 웃돌 것”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749007&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-27T03:04:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 16,
-    "spike": 0.9,
+    "score": 18,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -565,8 +556,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 13,
-    "spike": 0.9,
+    "score": 15,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -609,8 +600,53 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 13,
-    "spike": 0.9,
+    "score": 15,
+    "spike": 1.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "pmg78n",
+   "title": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
+   "firstSeen": "2026-12-27T04:37:00.000Z",
+   "lastSeen": "2026-12-27T04:53:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "월가, 2027년 증시 주도주로 'AI 하이퍼스케일러' 낙점",
+     "link": "https://www.mt.co.kr/world/2026/12/27/2026122711223356358",
+     "host": "mt.co.kr",
+     "at": "2026-12-27T04:53:00.000Z"
+    },
+    {
+     "title": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
+     "link": "https://www.hankyung.com/article/202612273876i",
+     "host": "hankyung.com",
+     "at": "2026-12-27T04:37:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 15,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -647,8 +683,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 10,
-    "spike": 0.9,
+    "score": 12,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -685,8 +721,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 10,
-    "spike": 0.9,
+    "score": 12,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -724,8 +760,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 10,
-    "spike": 0.9,
+    "score": 12,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -763,8 +799,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 10,
-    "spike": 0.9,
+    "score": 12,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -802,46 +838,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 10,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "tufqru",
-   "title": "금리에 울고 AI에 뺨 맞고…비트코인, 내년엔 달라질까",
-   "firstSeen": "2026-12-25T02:56:00.000Z",
-   "lastSeen": "2026-12-27T00:00:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "금리에 울고 AI에 뺨 맞고…비트코인, 내년엔 달라질까",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922913",
-     "host": "newsis.com",
-     "at": "2026-12-27T00:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 10,
-    "spike": 0.9,
+    "score": 12,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
