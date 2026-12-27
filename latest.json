@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-27T02:47:52.431Z",
+ "updatedAt": "2026-12-27T03:15:34.900Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,9 +119,9 @@
   }
  ],
  "spikes": {
-  "war": 0.1,
-  "politics": -0.1,
-  "rates": 0.5,
+  "war": -0.2,
+  "politics": -0.4,
+  "rates": 2,
   "trade": 0.3,
   "fx": 0.3,
   "energy": -0.4,
@@ -132,18 +132,18 @@
  },
  "rates": {
   "war": {
-   "rate": 1.6,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.4,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 2.3,
-   "saturated": 0,
+   "rate": 4.3,
+   "saturated": 1,
    "queries": 3
   },
   "trade": {
@@ -184,6 +184,63 @@
  },
  "issues": [
   {
+   "id": "118b6h3",
+   "title": "한은, 내년 금리 결정에 물가·금융안정 고려…외환 쏠림엔 적극 대응",
+   "firstSeen": "2026-12-27T03:00:00.000Z",
+   "lastSeen": "2026-12-27T03:02:00.000Z",
+   "count": 9,
+   "sources": 9,
+   "topics": [
+    "rates",
+    "fx"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한은 \"내년 물가 상당기간 목표 상회\"…금리 결정에 성장·금융안정 종...",
+     "link": "https://www.ajunews.com/view/20261224153410471",
+     "host": "ajunews.com",
+     "at": "2026-12-27T03:02:00.000Z"
+    },
+    {
+     "title": "한국은행, 물가·성장 흐름 고려해 기준금리 운용…금융안정 강화",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127112",
+     "host": "news.bbsi.co.kr",
+     "at": "2026-12-27T03:00:00.000Z"
+    },
+    {
+     "title": "한은, 내년에도 물가·성장·금융안정 보며 기준금리 결정",
+     "link": "https://www.dt.co.kr/article/12102495?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-27T03:00:00.000Z"
+    },
+    {
+     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+     "link": "https://www.yna.co.kr/view/AKR20261226048700002?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-27T03:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 35,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
    "id": "khzuo0",
    "title": "트럼프의 휴전 무색…러시아, 우크라에 다시 미사일 공격",
    "firstSeen": "2026-12-26T00:00:00.000Z",
@@ -220,8 +277,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 35,
-    "spike": 0.1,
+    "score": 34,
+    "spike": 0,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
@@ -238,33 +295,47 @@
    }
   },
   {
-   "id": "151k6nl",
-   "title": "[한국경제 판 바뀌었다①] 호르무즈 봉쇄에 요동친 K산업…공급망 다시...",
-   "firstSeen": "2026-12-26T03:00:00.000Z",
-   "lastSeen": "2026-12-26T03:00:00.000Z",
-   "count": 1,
-   "sources": 1,
+   "id": "1lq22fo",
+   "title": "한은, 내년 물가 상당 기간 2% 웃돌 전망…금융불균형에도 촉각",
+   "firstSeen": "2026-12-27T03:00:00.000Z",
+   "lastSeen": "2026-12-27T03:04:00.000Z",
+   "count": 5,
+   "sources": 5,
    "topics": [
-    "fx",
-    "energy",
-    "market"
+    "rates"
    ],
-   "critical": [
-    "energy"
-   ],
+   "critical": [],
    "links": [
     {
-     "title": "[한국경제 판 바뀌었다①] 호르무즈 봉쇄에 요동친 K산업…공급망 다시...",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=761525",
-     "host": "econovill.com",
-     "at": "2026-12-26T03:00:00.000Z"
+     "title": "한은 “상당 기간 물가상승률 2% 웃돌 것”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749007&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-27T03:04:00.000Z"
+    },
+    {
+     "title": "한은 “물가 상당 기간 2% 웃돌 것”…내년 금리 방향 열어둬",
+     "link": "https://www.metroseoul.co.kr/article/20261224500542",
+     "host": "metroseoul.co.kr",
+     "at": "2026-12-27T03:02:00.000Z"
+    },
+    {
+     "title": "물가 높은데…한은, 내년 금리 운용방향서 '추가 인상' 뺐다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01466166645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-27T03:02:00.000Z"
+    },
+    {
+     "title": "한은 \"내년 물가 상당 기간 2% 상회\"…추가 금리 인상 가능성",
+     "link": "https://www.news1.kr/economy/trend/6399260",
+     "host": "news1.kr",
+     "at": "2026-12-27T03:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 0.3,
+    "score": 31,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -275,7 +346,62 @@
      "date": "2026-12-24"
     },
     "why": [
-     "큰 사건 단어 '호르무즈'",
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "zkzkgk",
+   "title": "한은 \"내년 통화정책, 물가안정에 방점\"",
+   "firstSeen": "2026-12-27T03:00:00.000Z",
+   "lastSeen": "2026-12-27T03:01:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "물가 뛰고 성장세 견조…한은, 내년 통화정책 무게추 옮기나",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582640&class=18&grp=",
+     "host": "joseilbo.com",
+     "at": "2026-12-27T03:01:00.000Z"
+    },
+    {
+     "title": "한은 긴축 기조 완화 신호?…내년 통화정책 보고서에 ‘인상’ 빠졌다",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/27/H3W5IU6I35CR7P2REOVBCTME2M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "host": "chosun.com",
+     "at": "2026-12-27T03:01:00.000Z"
+    },
+    {
+     "title": "\"물가 상당기간 목표 웃돌 듯\"⋯한은, 내년 통화정책 '신중 모드'",
+     "link": "https://www.etoday.co.kr/news/view/2665464",
+     "host": "etoday.co.kr",
+     "at": "2026-12-27T03:00:00.000Z"
+    },
+    {
+     "title": "한은 \"내년 통화정책, 물가안정에 방점\"",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646853",
+     "host": "seoulfn.com",
+     "at": "2026-12-27T03:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
      "S&P500 +0.71%"
     ]
    }
@@ -304,8 +430,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 29,
-    "spike": 0.1,
+    "score": 28,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
@@ -404,12 +530,63 @@
    }
   },
   {
+   "id": "zxut4p",
+   "title": "[투자전략]삼성전자 등 배당락·FOMC 의사록…연말 장세 점검",
+   "firstSeen": "2026-12-26T20:46:00.000Z",
+   "lastSeen": "2026-12-27T03:02:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[주간증시전망] 연말 마지막 고비…트럼프 ‘거부권’·FOMC 의사록 주목",
+     "link": "https://www.g-enews.com/view.php?ud=202612241531449844923c501012_1",
+     "host": "g-enews.com",
+     "at": "2026-12-27T03:02:00.000Z"
+    },
+    {
+     "title": "[증시전망대] 한산한 연말 증시, FOMC 의사록·배당락에 쏠린 눈",
+     "link": "https://www.dt.co.kr/article/12102472?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-27T00:39:00.000Z"
+    },
+    {
+     "title": "[투자전략]삼성전자 등 배당락·FOMC 의사록…연말 장세 점검",
+     "link": "https://www.jasm.co.kr/news/view/329191/?sc=Naver",
+     "host": "jasm.co.kr",
+     "at": "2026-12-26T20:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 25,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
    "id": "1pcxui",
    "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목",
    "firstSeen": "2026-12-26T23:08:00.000Z",
    "lastSeen": "2026-12-27T02:12:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "count": 3,
+   "sources": 3,
    "topics": [
     "rates",
     "policy"
@@ -429,23 +606,17 @@
      "at": "2026-12-27T00:28:00.000Z"
     },
     {
-     "title": "[이번주 증시 전망]연말 수급·반도체 규제 촉각",
-     "link": "http://www.kjdaily.com/article.php?aid=1798329009696379276",
-     "host": "kjdaily.com",
-     "at": "2026-12-26T23:52:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 연준 의사록·대중 AI 칩 규제 촉각…연말 랠리 시험대",
-     "link": "https://www.betanews.net/article/view/beta202612270004",
-     "host": "betanews.net",
-     "at": "2026-12-26T23:16:00.000Z"
+     "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890627",
+     "host": "gokorea.kr",
+     "at": "2026-12-26T23:08:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 19,
-    "spike": 0.5,
+    "score": 25,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -461,221 +632,36 @@
    }
   },
   {
-   "id": "nx52ua",
-   "title": "트럼프 '칩 수출 통제법' 서명 임박 … 새해 벽두 '미중 무역전쟁' 또 터...",
-   "firstSeen": "2026-12-25T08:48:00.000Z",
-   "lastSeen": "2026-12-27T01:40:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프, 中 반도체 수출통제법 서명 예고..국내 산업계 공급망 변수로",
-     "link": "https://kpenews.com/View.aspx?No=4375302",
-     "host": "kpenews.com",
-     "at": "2026-12-27T01:40:00.000Z"
-    },
-    {
-     "title": "트럼프, 칩 수출통제법 서명 임박…中 \"단호히 반격\"",
-     "link": "https://www.asiatime.co.kr/article/20261227500038",
-     "host": "asiatime.co.kr",
-     "at": "2026-12-27T01:38:00.000Z"
-    },
-    {
-     "title": "트럼프 '칩 수출 통제법' 서명 임박 … 새해 벽두 '미중 무역전쟁' 또 터...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750020.html",
-     "host": "biz.newdaily.co.kr",
-     "at": "2026-12-27T00:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 11,
-    "spike": 0.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1vihec3",
-   "title": "“올해만 세 차례 인상” 기준금리 긴축 기조 뚜렷…내년 물가·美금리...",
-   "firstSeen": "2026-12-26T02:51:00.000Z",
-   "lastSeen": "2026-12-26T22:02:00.000Z",
+   "id": "3igcn0",
+   "title": "[이번주 증시 전망]연말 수급·반도체 규제 촉각",
+   "firstSeen": "2026-12-26T23:52:00.000Z",
+   "lastSeen": "2026-12-27T02:45:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
     "rates",
-    "market"
+    "policy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(...",
-     "link": "https://www.yna.co.kr/view/AKR20261225024700008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-26T22:02:00.000Z"
+     "title": "산타랠리 물 건너갔나…美금리·연말 수급에 달렸다[주간증시전망]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01423526645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-27T02:45:00.000Z"
     },
     {
-     "title": "“올해만 세 차례 인상” 기준금리 긴축 기조 뚜렷…내년 물가·美금리...",
-     "link": "https://biz.heraldcorp.com/article/10980281?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-26T02:51:00.000Z"
+     "title": "[이번주 증시 전망]연말 수급·반도체 규제 촉각",
+     "link": "http://www.kjdaily.com/article.php?aid=1798329009696379276",
+     "host": "kjdaily.com",
+     "at": "2026-12-26T23:52:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 10,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "mxmicb",
-   "title": "10월 트리플 감소 딛고 반등할까… 다음 주 경제지표 주목",
-   "firstSeen": "2026-12-26T04:00:00.000Z",
-   "lastSeen": "2026-12-27T00:55:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "산업활동 ‘트리플 감소’ 반전했나… 12월 물가도 주목 [한동훈의 위클...",
-     "link": "https://www.sedaily.com/article/20131226?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-27T00:55:00.000Z"
-    },
-    {
-     "title": "10월 트리플 감소 딛고 반등할까… 다음 주 경제지표 주목",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3460764",
-     "host": "newscj.com",
-     "at": "2026-12-26T04:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 10,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "zxut4p",
-   "title": "[투자전략]삼성전자 등 배당락·FOMC 의사록…연말 장세 점검",
-   "firstSeen": "2026-12-26T20:46:00.000Z",
-   "lastSeen": "2026-12-27T00:39:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[증시전망대] 한산한 연말 증시, FOMC 의사록·배당락에 쏠린 눈",
-     "link": "https://www.dt.co.kr/article/12102472?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-12-27T00:39:00.000Z"
-    },
-    {
-     "title": "[투자전략]삼성전자 등 배당락·FOMC 의사록…연말 장세 점검",
-     "link": "https://www.jasm.co.kr/news/view/329191/?sc=Naver",
-     "host": "jasm.co.kr",
-     "at": "2026-12-26T20:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 10,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "19i52qo",
-   "title": "[증시 전망]코스피 5246 마감 연말 마지막 3거래일…29일 배당락·31일 F...",
-   "firstSeen": "2026-12-26T22:48:00.000Z",
-   "lastSeen": "2026-12-26T23:44:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[증시전망] 29일 배당락·30일 폐장...연말 수급 개선 기대",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725502",
-     "host": "digitaltoday.co.kr",
-     "at": "2026-12-26T23:44:00.000Z"
-    },
-    {
-     "title": "[증시 전망]코스피 5246 마감 연말 마지막 3거래일…29일 배당락·31일 F...",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088582",
-     "host": "newsclaim.co.kr",
-     "at": "2026-12-26T22:48:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 10,
-    "spike": 0.5,
+    "score": 22,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -718,8 +704,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 10,
-    "spike": 0.5,
+    "score": 22,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -735,41 +721,29 @@
    }
   },
   {
-   "id": "1d9kgb8",
-   "title": "증시 순환매 속 빚투 다시 증가…26조원 돌파",
-   "firstSeen": "2026-12-26T15:20:00.000Z",
-   "lastSeen": "2026-12-27T02:02:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "1lfghaj",
+   "title": "美 증시, 연말 앞두고 연준 의사록 주목…2027년 금리경로 가늠",
+   "firstSeen": "2026-12-25T15:00:00.000Z",
+   "lastSeen": "2026-12-26T04:00:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "market"
+    "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "증시 비반도체로 순환매 유입",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368075",
-     "host": "smedaily.co.kr",
-     "at": "2026-12-27T02:02:00.000Z"
-    },
-    {
-     "title": "외국인 반도체 매도세 속 ‘빚투’ 다시 증가…비반도체 순환매 확산",
-     "link": "https://www.viva100.com/article/20261227500160",
-     "host": "viva100.com",
-     "at": "2026-12-27T00:54:00.000Z"
-    },
-    {
-     "title": "증시 순환매 속 빚투 다시 증가…26조원 돌파",
-     "link": "http://www.kjdaily.com/article.php?aid=1798298301696370276",
-     "host": "kjdaily.com",
-     "at": "2026-12-26T15:20:00.000Z"
+     "title": "美 증시, 연말 앞두고 연준 의사록 주목…2027년 금리경로 가늠",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=682460",
+     "host": "bloter.net",
+     "at": "2026-12-26T04:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 9,
-    "spike": 0,
+    "score": 19,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -785,80 +759,106 @@
    }
   },
   {
-   "id": "15na977",
-   "title": "美 반도체 장비 통제 확대 추진…삼성·SK 中 공장 예외 여지",
-   "firstSeen": "2026-12-26T18:26:00.000Z",
-   "lastSeen": "2026-12-27T01:28:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "q8sgbq",
+   "title": "2027년 경영 성과, 고금리·해킹 대응에 달렸다[한상춘의 국제경제 심층...",
+   "firstSeen": "2026-12-26T08:23:00.000Z",
+   "lastSeen": "2026-12-26T08:23:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "policy"
+    "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "삼성·SK 중국 공장, 법안 예외에도 31일 허가 만료",
-     "link": "http://coinreaders.com/281418",
-     "host": "coinreaders.com",
-     "at": "2026-12-27T01:28:00.000Z"
-    },
-    {
-     "title": "美 반도체 장비 통제 확대 추진…삼성·SK 中 공장 예외 여지",
-     "link": "https://www.g-enews.com/view.php?ud=20261226171412953fbbec65dfb_1",
-     "host": "g-enews.com",
-     "at": "2026-12-26T18:26:00.000Z"
+     "title": "2027년 경영 성과, 고금리·해킹 대응에 달렸다[한상춘의 국제경제 심층...",
+     "link": "https://magazine.hankyung.com/business/article/202612176261b",
+     "host": "magazine.hankyung.com",
+     "at": "2026-12-26T08:23:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 8,
-    "spike": 0.2,
+    "score": 19,
+    "spike": 2,
     "news": false,
     "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": 0.44,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
      "unit": "%",
-     "z": 0.1,
+     "z": 0.5,
      "date": "2026-12-24"
     },
     "why": [
-     "코스피 +0.44%"
+     "S&P500 +0.71%"
     ]
    }
   },
   {
-   "id": "exs9cb",
-   "title": "‘AI 칩 봉쇄법’에 흔들리는 무역 휴전… 中, ‘희토류 전면 금지’ 카...",
-   "firstSeen": "2026-12-25T15:40:00.000Z",
-   "lastSeen": "2026-12-27T01:28:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "hf019k",
+   "title": "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담",
+   "firstSeen": "2026-12-26T20:47:00.000Z",
+   "lastSeen": "2026-12-26T20:47:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "war",
-    "trade"
+    "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "중국 희토류 ‘전면 금지’ 검토…반도체법 보복 카드",
-     "link": "http://coinreaders.com/281417",
-     "host": "coinreaders.com",
-     "at": "2026-12-27T01:28:00.000Z"
-    },
-    {
-     "title": "‘AI 칩 봉쇄법’에 흔들리는 무역 휴전… 中, ‘희토류 전면 금지’ 카...",
-     "link": "https://www.g-enews.com/view.php?ud=202612261644025100c8c1c064d_1",
-     "host": "g-enews.com",
-     "at": "2026-12-26T20:26:00.000Z"
+     "title": "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담",
+     "link": "https://www.yna.co.kr/view/AKR20261226038900002?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-26T20:47:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 8,
-    "spike": 0.3,
+    "score": 19,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1xg1tym",
+   "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피",
+   "firstSeen": "2026-12-25T21:42:00.000Z",
+   "lastSeen": "2026-12-26T22:02:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피",
+     "link": "https://www.yna.co.kr/view/AKR20261225005800008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-26T22:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 19,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
