@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-27T04:47:34.530Z",
+ "updatedAt": "2026-12-27T05:12:06.622Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -74,9 +74,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-24",
-   "last": 80.93000030517578,
-   "change": -0.44,
-   "z": -0.2,
+   "last": 80.62999725341797,
+   "change": -0.81,
+   "z": -0.3,
    "sd": 2.7895275869987075,
    "source": "Yahoo"
   },
@@ -122,13 +122,13 @@
   "war": -0.8,
   "politics": -0.4,
   "rates": 1.5,
-  "trade": -0.6,
+  "trade": -0.4,
   "fx": -0.1,
   "energy": -0.6,
   "market": -0.4,
   "credit": -0.1,
   "disaster": 0,
-  "policy": 0.2
+  "policy": -0.2
  },
  "rates": {
   "war": {
@@ -147,7 +147,7 @@
    "queries": 3
   },
   "trade": {
-   "rate": 2.8,
+   "rate": 3,
    "saturated": 0,
    "queries": 2
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 1.2,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
@@ -177,19 +177,75 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0.3,
+   "rate": 0,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
   {
+   "id": "1lq22fo",
+   "title": "한은 “물가 상당 기간 2% 웃돌 것”…내년 금리 방향 열어둬",
+   "firstSeen": "2026-12-27T03:00:00.000Z",
+   "lastSeen": "2026-12-27T05:11:00.000Z",
+   "count": 10,
+   "sources": 10,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "내년 금리 '추가 인상' 명시 안 한 한은… 물가는 상당 기간 2% 웃돌 듯",
+     "link": "https://www.hankookilbo.com/news/article/A2026122713220003128?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-27T05:11:00.000Z"
+    },
+    {
+     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911174&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2026-12-27T05:06:00.000Z"
+    },
+    {
+     "title": "한은 “내년 물가 2% 상회… 성장·금융안정까지 고려해 금리 결정”",
+     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/27/EKY5KNGP5NFTLFCYFMWM26P5NA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "host": "biz.chosun.com",
+     "at": "2026-12-27T04:30:00.000Z"
+    },
+    {
+     "title": "한은 \"내년 성장세 견조…물가·성장·금융안정 고려해 기준금리 결정\"",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992664",
+     "host": "mbnmoney.mbn.co.kr",
+     "at": "2026-12-27T04:14:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 32,
+    "spike": 1.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
    "id": "khzuo0",
-   "title": "성탄절의 평화는 48시간뿐… 휴전 끝나자 러, 키이우 미사일 공격",
+   "title": "러, 성탄 휴전 끝나자 1시간 만에 키이우 공습…11명 부상·좌안 단수",
    "firstSeen": "2026-12-26T00:00:00.000Z",
    "lastSeen": "2026-12-26T20:18:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "count": 2,
+   "sources": 2,
    "topics": [
     "war"
    ],
@@ -208,18 +264,12 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=855313",
      "host": "jemin.com",
      "at": "2026-12-26T05:28:00.000Z"
-    },
-    {
-     "title": "성탄절의 평화는 48시간뿐… 휴전 끝나자 러, 키이우 미사일 공격",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3460785",
-     "host": "newscj.com",
-     "at": "2026-12-26T05:02:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 34,
+    "score": 31,
     "spike": 0,
     "news": true,
     "reaction": {
@@ -231,64 +281,8 @@
      "date": "2026-12-26"
     },
     "why": [
-     "큰 사건 단어 '미사일 공격'",
+     "큰 사건 단어 '공습'",
      "달러 환율 −0.26%"
-    ]
-   }
-  },
-  {
-   "id": "1lq22fo",
-   "title": "한은, 내년 물가 상당 기간 2% 웃돌 전망…금융불균형에도 촉각",
-   "firstSeen": "2026-12-27T03:00:00.000Z",
-   "lastSeen": "2026-12-27T04:30:00.000Z",
-   "count": 7,
-   "sources": 7,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "한은 “내년 물가 2% 상회… 성장·금융안정까지 고려해 금리 결정”",
-     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/27/EKY5KNGP5NFTLFCYFMWM26P5NA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "host": "biz.chosun.com",
-     "at": "2026-12-27T04:30:00.000Z"
-    },
-    {
-     "title": "한은 \"내년에도 물가 상당 기간 목표 웃돌 것...금융안정 함께 고려\"",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612271235319540",
-     "host": "ytn.co.kr",
-     "at": "2026-12-27T03:35:00.000Z"
-    },
-    {
-     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355125?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-27T03:27:00.000Z"
-    },
-    {
-     "title": "한은 “상당 기간 물가상승률 2% 웃돌 것”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749007&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-27T03:04:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 29,
-    "spike": 1.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
     ]
    }
   },
@@ -375,40 +369,42 @@
    }
   },
   {
-   "id": "zkzkgk",
-   "title": "물가 뛰고 성장세 견조…한은, 내년 통화정책 무게추 옮기나",
-   "firstSeen": "2026-12-27T03:00:00.000Z",
-   "lastSeen": "2026-12-27T04:14:00.000Z",
+   "id": "1pcxui",
+   "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목",
+   "firstSeen": "2026-12-26T23:08:00.000Z",
+   "lastSeen": "2026-12-27T03:02:00.000Z",
    "count": 4,
    "sources": 4,
    "topics": [
-    "rates"
+    "politics",
+    "rates",
+    "policy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "한은 \"내년 성장세 견조…물가·성장·금융안정 고려해 기준금리 결정\"",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992664",
-     "host": "mbnmoney.mbn.co.kr",
-     "at": "2026-12-27T04:14:00.000Z"
+     "title": "[주간증시전망] 연말 마지막 고비…트럼프 ‘거부권’·FOMC 의사록 주목",
+     "link": "https://www.g-enews.com/view.php?ud=202612241531449844923c501012_1",
+     "host": "g-enews.com",
+     "at": "2026-12-27T03:02:00.000Z"
     },
     {
-     "title": "韓銀 \"내년 물가 목표 상회…성장세 견조\"",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670750",
-     "host": "kfenews.co.kr",
-     "at": "2026-12-27T04:10:00.000Z"
+     "title": "뉴욕증시, 연말 산타 랠리 이어갈까...FOMC 의사록·AI 칩 규제법 주목",
+     "link": "https://www.m-economynews.com/news/article.html?no=74836",
+     "host": "m-economynews.com",
+     "at": "2026-12-27T02:12:00.000Z"
     },
     {
-     "title": "한은, 내년 통화정책 키워드는 ‘물가·금융안정’…지방 중기 지원 늘...",
-     "link": "http://www.segyebiz.com/newsView/20261227504629?OutUrl=naver",
-     "host": "segyebiz.com",
-     "at": "2026-12-27T03:16:00.000Z"
+     "title": "[서학개미 레이더] 인상 확률 83%·10년물 5%대…FOMC 의사록이 시험대",
+     "link": "http://coinreaders.com/281411",
+     "host": "coinreaders.com",
+     "at": "2026-12-27T00:28:00.000Z"
     },
     {
-     "title": "물가 뛰고 성장세 견조…한은, 내년 통화정책 무게추 옮기나",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582640&class=18&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-12-27T03:01:00.000Z"
+     "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890627",
+     "host": "gokorea.kr",
+     "at": "2026-12-26T23:08:00.000Z"
     }
    ],
    "assess": {
@@ -487,109 +483,7 @@
    }
   },
   {
-   "id": "zxut4p",
-   "title": "[투자전략]삼성전자 등 배당락·FOMC 의사록…연말 장세 점검",
-   "firstSeen": "2026-12-26T20:46:00.000Z",
-   "lastSeen": "2026-12-27T03:02:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[주간증시전망] 연말 마지막 고비…트럼프 ‘거부권’·FOMC 의사록 주목",
-     "link": "https://www.g-enews.com/view.php?ud=202612241531449844923c501012_1",
-     "host": "g-enews.com",
-     "at": "2026-12-27T03:02:00.000Z"
-    },
-    {
-     "title": "[증시전망대] 한산한 연말 증시, FOMC 의사록·배당락에 쏠린 눈",
-     "link": "https://www.dt.co.kr/article/12102472?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2026-12-27T00:39:00.000Z"
-    },
-    {
-     "title": "[투자전략]삼성전자 등 배당락·FOMC 의사록…연말 장세 점검",
-     "link": "https://www.jasm.co.kr/news/view/329191/?sc=Naver",
-     "host": "jasm.co.kr",
-     "at": "2026-12-26T20:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 1.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1pcxui",
-   "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목",
-   "firstSeen": "2026-12-26T23:08:00.000Z",
-   "lastSeen": "2026-12-27T02:12:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "rates",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "뉴욕증시, 연말 산타 랠리 이어갈까...FOMC 의사록·AI 칩 규제법 주목",
-     "link": "https://www.m-economynews.com/news/article.html?no=74836",
-     "host": "m-economynews.com",
-     "at": "2026-12-27T02:12:00.000Z"
-    },
-    {
-     "title": "[서학개미 레이더] 인상 확률 83%·10년물 5%대…FOMC 의사록이 시험대",
-     "link": "http://coinreaders.com/281411",
-     "host": "coinreaders.com",
-     "at": "2026-12-27T00:28:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890627",
-     "host": "gokorea.kr",
-     "at": "2026-12-26T23:08:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 21,
-    "spike": 1.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "3igcn0",
+   "id": "52cgez",
    "title": "[이번주 증시 전망]연말 수급·반도체 규제 촉각",
    "firstSeen": "2026-12-26T23:52:00.000Z",
    "lastSeen": "2026-12-27T04:02:00.000Z",
@@ -640,6 +534,50 @@
    }
   },
   {
+   "id": "zxut4p",
+   "title": "[투자전략]삼성전자 등 배당락·FOMC 의사록…연말 장세 점검",
+   "firstSeen": "2026-12-26T20:46:00.000Z",
+   "lastSeen": "2026-12-27T00:39:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[증시전망대] 한산한 연말 증시, FOMC 의사록·배당락에 쏠린 눈",
+     "link": "https://www.dt.co.kr/article/12102472?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2026-12-27T00:39:00.000Z"
+    },
+    {
+     "title": "[투자전략]삼성전자 등 배당락·FOMC 의사록…연말 장세 점검",
+     "link": "https://www.jasm.co.kr/news/view/329191/?sc=Naver",
+     "host": "jasm.co.kr",
+     "at": "2026-12-26T20:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 1.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
    "id": "1xg1tym",
    "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피",
    "firstSeen": "2026-12-25T21:42:00.000Z",
@@ -663,6 +601,50 @@
      "link": "https://www.yna.co.kr/view/AKR20261225005800008?input=1195m",
      "host": "yna.co.kr",
      "at": "2026-12-26T22:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 1.5,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1hfufze",
+   "title": "[주간증시전망]올해 마지막 거래 주간…코스피 상승세 이어갈까",
+   "firstSeen": "2026-12-27T01:42:00.000Z",
+   "lastSeen": "2026-12-27T04:47:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "올해 코스피 상승률 24%… 마지막 주 '산타 랠리' 나타날까",
+     "link": "https://www.imaeil.com/page/view/2026122710343492278",
+     "host": "imaeil.com",
+     "at": "2026-12-27T04:47:00.000Z"
+    },
+    {
+     "title": "[주간증시전망]올해 마지막 거래 주간…코스피 상승세 이어갈까",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=933210",
+     "host": "namdonews.com",
+     "at": "2026-12-27T01:42:00.000Z"
     }
    ],
    "assess": {
