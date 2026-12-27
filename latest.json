@@ -1,7 +1,7 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-27T23:27:44.760Z",
- "mode": "watch",
+ "updatedAt": "2026-12-27T23:31:40.384Z",
+ "mode": "briefing",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
   {
@@ -64,7 +64,7 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-27",
-   "last": 1333.1300048828125,
+   "last": 1333.1400146484375,
    "change": -0.23,
    "z": -0.4,
    "sd": 0.5692884814885171,
@@ -76,9 +76,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-27",
-   "last": 80.22000122070312,
-   "change": -0.88,
-   "z": -0.3,
+   "last": 80.4000015258789,
+   "change": -0.65,
+   "z": -0.2,
    "sd": 2.7847124818660056,
    "source": "Yahoo"
   },
@@ -88,9 +88,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-27",
-   "last": 3643.10009765625,
-   "change": -0.1,
-   "z": -0.1,
+   "last": 3644.800048828125,
+   "change": -0.05,
+   "z": 0,
    "sd": 1.635515050682734,
    "source": "Yahoo"
   },
@@ -121,20 +121,20 @@
   }
  ],
  "spikes": {
-  "war": 0.8,
+  "war": 1.2,
   "politics": 0.6,
-  "rates": 1.3,
-  "trade": 1.1,
+  "rates": 1.4,
+  "trade": 1.4,
   "fx": 0.3,
-  "energy": 0.2,
-  "market": 0.3,
+  "energy": 0.4,
+  "market": 0.4,
   "credit": 0.2,
   "disaster": 0,
   "policy": 0.2
  },
  "rates": {
   "war": {
-   "rate": 2.6,
+   "rate": 3.1,
    "saturated": 0,
    "queries": 3
   },
@@ -144,12 +144,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 3.4,
+   "rate": 3.6,
    "saturated": 1,
    "queries": 3
   },
   "trade": {
-   "rate": 4.7,
+   "rate": 5,
    "saturated": 1,
    "queries": 2
   },
@@ -159,12 +159,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 2.3,
+   "rate": 2.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 2.4,
+   "rate": 2.6,
    "saturated": 0,
    "queries": 3
   },
@@ -185,6 +185,61 @@
   }
  },
  "issues": [
+  {
+   "id": "r3z5wb",
+   "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
+   "firstSeen": "2026-12-27T19:59:00.000Z",
+   "lastSeen": "2026-12-27T23:28:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "politics",
+    "trade"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "트럼프 \"칩 수출통제법에 中의 대만 공격 불가피해져…3차대전 위험\"(종...",
+     "link": "https://www.news1.kr/world/usa-canada/6399712",
+     "host": "news1.kr",
+     "at": "2026-12-27T23:28:00.000Z"
+    },
+    {
+     "title": "\"트럼프, 與의원들에 '반도체 수출통제법, 中의 대만 침공 불가피' 경고...",
+     "link": "https://www.newspim.com/news/view/20261228000065",
+     "host": "newspim.com",
+     "at": "2026-12-27T23:16:00.000Z"
+    },
+    {
+     "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=762369",
+     "host": "econovill.com",
+     "at": "2026-12-27T21:20:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 45,
+    "spike": 1.4,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "큰 사건 단어 '침공'",
+     "S&P500 +0.71%"
+    ]
+   }
+  },
   {
    "id": "uynjbw",
    "title": "러 공습에 우크라 하루 12명 사망…새해 휴전 앞두고 공방 격화",
@@ -221,8 +276,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 40,
-    "spike": 0.8,
+    "score": 44,
+    "spike": 1.2,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
@@ -235,55 +290,6 @@
     "why": [
      "큰 사건 단어 '공습'",
      "달러 환율 −0.23%"
-    ]
-   }
-  },
-  {
-   "id": "r3z5wb",
-   "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
-   "firstSeen": "2026-12-27T19:59:00.000Z",
-   "lastSeen": "2026-12-27T23:16:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "politics",
-    "trade"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "\"트럼프, 與의원들에 '반도체 수출통제법, 中의 대만 침공 불가피' 경고...",
-     "link": "https://www.newspim.com/news/view/20261228000065",
-     "host": "newspim.com",
-     "at": "2026-12-27T23:16:00.000Z"
-    },
-    {
-     "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=762369",
-     "host": "econovill.com",
-     "at": "2026-12-27T21:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 40,
-    "spike": 1.1,
-    "news": true,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "큰 사건 단어 '침공'",
-     "S&P500 +0.71%"
     ]
    }
   },
@@ -317,8 +323,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 37,
-    "spike": 0.8,
+    "score": 41,
+    "spike": 1.2,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
@@ -330,6 +336,47 @@
     },
     "why": [
      "큰 사건 단어 '공습'",
+     "달러 환율 −0.23%"
+    ]
+   }
+  },
+  {
+   "id": "1yq3kze",
+   "title": "[사설] 미국의 쿠바 침공 위협 규탄한다",
+   "firstSeen": "2026-12-27T22:28:00.000Z",
+   "lastSeen": "2026-12-27T22:28:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "[사설] 미국의 쿠바 침공 위협 규탄한다",
+     "link": "https://vop.co.kr/A00001698324.html",
+     "host": "vop.co.kr",
+     "at": "2026-12-27T22:28:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 38,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "KRW=X",
+     "label": "달러 환율",
+     "change": -0.23,
+     "unit": "%",
+     "z": -0.4,
+     "date": "2026-12-27"
+    },
+    "why": [
+     "큰 사건 단어 '침공'",
      "달러 환율 −0.23%"
     ]
    }
@@ -379,47 +426,6 @@
     "why": [
      "큰 사건 단어 '탄핵소추'",
      "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1yq3kze",
-   "title": "[사설] 미국의 쿠바 침공 위협 규탄한다",
-   "firstSeen": "2026-12-27T22:28:00.000Z",
-   "lastSeen": "2026-12-27T22:28:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "[사설] 미국의 쿠바 침공 위협 규탄한다",
-     "link": "https://vop.co.kr/A00001698324.html",
-     "host": "vop.co.kr",
-     "at": "2026-12-27T22:28:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 34,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.23,
-     "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-27"
-    },
-    "why": [
-     "큰 사건 단어 '침공'",
-     "달러 환율 −0.23%"
     ]
    }
   },
@@ -488,8 +494,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 0.3,
+    "score": 31,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -506,23 +512,75 @@
    }
   },
   {
+   "id": "1b0wn94",
+   "title": "트럼프 \"수출통제법 서명 안 해\"…떠밀리듯 中·쿠바 압박 [글로벌 뉴스...",
+   "firstSeen": "2026-12-27T21:21:00.000Z",
+   "lastSeen": "2026-12-27T23:28:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "politics",
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "\"위험한 법\" 발 뺀 트럼프…대중 반도체법, 서명없이 자동 발효",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280018&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-27T23:28:00.000Z"
+    },
+    {
+     "title": "美트럼프 \"대중 반도체 수출통제 법안 서명 않겠다\"…발효는 허용",
+     "link": "https://zdnet.co.kr/view/?no=20261228082024",
+     "host": "zdnet.co.kr",
+     "at": "2026-12-27T23:27:00.000Z"
+    },
+    {
+     "title": "트럼프 “반도체법 서명 않고 발효 허용”…산타랠리 안착 주목[뉴스새...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01948326645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-27T23:20:00.000Z"
+    },
+    {
+     "title": "트럼프 \"대중 반도체 수출통제법 서명 안 해...발효는 허용\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612280816159931",
+     "host": "ytn.co.kr",
+     "at": "2026-12-27T23:16:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
    "id": "118b6h3",
    "title": "한은 “내년 물가 2% 상회… 성장·금융안정까지 고려해 금리 결정”",
    "firstSeen": "2026-12-27T03:00:00.000Z",
-   "lastSeen": "2026-12-27T22:14:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "lastSeen": "2026-12-27T22:00:00.000Z",
+   "count": 5,
+   "sources": 5,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
-    {
-     "title": "한은 '견조한 성장' 전망 vs 기업들 새해 '먹구름'",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318625",
-     "host": "straightnews.co.kr",
-     "at": "2026-12-27T22:14:00.000Z"
-    },
     {
      "title": "한은 \"물가 목표 웃돌지만 성장 견조\"…기준금리, 집값·가계부채까지 ...",
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70305",
@@ -540,13 +598,19 @@
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261228.22012008743",
      "host": "kookje.co.kr",
      "at": "2026-12-27T10:05:00.000Z"
+    },
+    {
+     "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 판단…가계부채도 변수",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=762331",
+     "host": "econovill.com",
+     "at": "2026-12-27T09:38:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 26,
-    "spike": 1.3,
+    "spike": 1.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -565,9 +629,9 @@
    "id": "19i52qo",
    "title": "[주간 증시 전망대] 올해 마지막 3거래일…반도체 수출규제·배당락 변...",
    "firstSeen": "2026-12-26T22:48:00.000Z",
-   "lastSeen": "2026-12-27T23:20:00.000Z",
-   "count": 6,
-   "sources": 6,
+   "lastSeen": "2026-12-27T23:29:00.000Z",
+   "count": 5,
+   "sources": 5,
    "topics": [
     "rates",
     "trade",
@@ -575,6 +639,12 @@
    ],
    "critical": [],
    "links": [
+    {
+     "title": "올해 코스피 마지막 사흘…배당락·美금리·FOMC 의사록 외인 수급은?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582658&class=53&grp=",
+     "host": "joseilbo.com",
+     "at": "2026-12-27T23:29:00.000Z"
+    },
     {
      "title": "올해 마지막 거래 주간⋯FOMC 의사록ㆍ미국 국채 입찰 주목 [뉴욕 인사이...",
      "link": "https://www.etoday.co.kr/news/view/2665586",
@@ -588,81 +658,17 @@
      "at": "2026-12-27T22:37:00.000Z"
     },
     {
-     "title": "올해 증시 단 3일…코스피, 배당락·반도체 규제 '이중 부담'",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735263",
-     "host": "ebn.co.kr",
-     "at": "2026-12-27T21:44:00.000Z"
-    },
-    {
-     "title": "올해 마지막 3거래일…美 금리·반도체 규제에 쏠린 눈 [주간 증시 전망...",
-     "link": "https://www.sedaily.com/article/20131309?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-27T21:16:00.000Z"
+     "title": "코스피, 한 주간 1.86% 올라 5240선…올해 마지막 주 배당락·외국인 수...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135375",
+     "host": "pennmike.com",
+     "at": "2026-12-27T10:24:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 26,
-    "spike": 1.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1b0wn94",
-   "title": "트럼프 \"수출통제법 서명 안 해\"…떠밀리듯 中·쿠바 압박 [글로벌 뉴스...",
-   "firstSeen": "2026-12-27T21:21:00.000Z",
-   "lastSeen": "2026-12-27T23:27:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "politics",
-    "trade",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美트럼프, \"대중 반도체 수출통제 법안 서명 않겠다\"…발효는 허용",
-     "link": "https://zdnet.co.kr/view/?no=20261228082024",
-     "host": "zdnet.co.kr",
-     "at": "2026-12-27T23:27:00.000Z"
-    },
-    {
-     "title": "트럼프 “반도체법 서명 않고 발효 허용”…산타랠리 안착 주목[뉴스새...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01948326645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-27T23:20:00.000Z"
-    },
-    {
-     "title": "트럼프 \"대중 반도체 수출통제법 서명 안 해...발효는 허용\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612280816159931",
-     "host": "ytn.co.kr",
-     "at": "2026-12-27T23:16:00.000Z"
-    },
-    {
-     "title": "[굿모닝 오늘의 증시] 美 수출통제법 여파 지속…트럼프 서명 거부에도...",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992956",
-     "host": "mbnmoney.mbn.co.kr",
-     "at": "2026-12-27T22:24:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 1.1,
+    "spike": 1.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -718,8 +724,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 23,
-    "spike": 1.3,
+    "score": 24,
+    "spike": 1.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -735,9 +741,9 @@
    }
   },
   {
-   "id": "gjdlsu",
+   "id": "upbrg1",
    "title": "美 반도체 수출 규제 강화…어플라이드머티리얼즈 주가 9% 급락",
-   "firstSeen": "2026-12-26T06:22:00.000Z",
+   "firstSeen": "2026-12-27T15:00:00.000Z",
    "lastSeen": "2026-12-27T23:22:00.000Z",
    "count": 4,
    "sources": 3,
@@ -777,8 +783,58 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 19,
-    "spike": 1.1,
+    "score": 21,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "4l4w89",
+   "title": "중국, 대미 무역장벽 조사 2건 완료…\"결론은 적절한 시점에 공개\"",
+   "firstSeen": "2026-12-27T17:38:00.000Z",
+   "lastSeen": "2026-12-27T23:28:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "中, 美 무역장벽 조사 끝내고도 \"결론은 나중에\"…보복카드 쥐었나",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-27T23:28:00.000Z"
+    },
+    {
+     "title": "중국, 미국 무역장벽 조사 완료…결과는 공개 유보",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111557",
+     "host": "theguru.co.kr",
+     "at": "2026-12-27T23:12:00.000Z"
+    },
+    {
+     "title": "중국, 대미 무역장벽 조사 2건 완료…\"결론은 적절한 시점에 공개\"",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855614",
+     "host": "jemin.com",
+     "at": "2026-12-27T17:38:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 1.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -827,8 +883,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 19,
-    "spike": 1.3,
+    "score": 20,
+    "spike": 1.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -878,53 +934,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 18,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "zxut4p",
-   "title": "[주간증시전망] 연말 마지막 고비…트럼프 ‘거부권’·FOMC 의사록 주목",
-   "firstSeen": "2026-12-26T20:46:00.000Z",
-   "lastSeen": "2026-12-27T21:59:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "美 FOMC 의사록·中 제조업 PMI…韓 새해 첫 수출 발표 [주간경제일정]",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355190?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-27T21:59:00.000Z"
-    },
-    {
-     "title": "[주간증시전망] 연말 마지막 고비…트럼프 ‘거부권’·FOMC 의사록 주목",
-     "link": "https://www.g-enews.com/view.php?ud=202612241531449844923c501012_1",
-     "host": "g-enews.com",
-     "at": "2026-12-27T03:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 16,
-    "spike": 1.3,
+    "score": 20,
+    "spike": 1.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -1183,12 +1194,12 @@
   }
  ],
  "briefing": {
-  "id": "2026-12-27-us",
+  "id": "2026-12-28-pre",
   "version": "I1-2026-11-06",
-  "slot": "us",
-  "title": "미국 장 브리핑",
-  "at": "2026-12-27T13:05:01.296Z",
-  "headline": "S&P500 +0.71% · 나스닥 +0.63% · 달러 환율 −0.26% · 주의 1건: 이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
+  "slot": "pre",
+  "title": "장 전 브리핑",
+  "at": "2026-12-27T23:31:40.384Z",
+  "headline": "S&P500 +0.71% · 나스닥 +0.63% · 달러 환율 −0.23% · 주의 4건: 트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
   "markets": [
    {
     "symbol": "^GSPC",
@@ -1221,10 +1232,10 @@
     "label": "달러 환율",
     "unit": "%",
     "available": true,
-    "date": "2026-12-26",
-    "last": 1332.780029296875,
-    "change": -0.26,
-    "z": -0.5,
+    "date": "2026-12-27",
+    "last": 1333.1400146484375,
+    "change": -0.23,
+    "z": -0.4,
     "sd": 0.5692884814885171,
     "source": "Yahoo"
    },
@@ -1233,11 +1244,11 @@
     "label": "유가(WTI)",
     "unit": "%",
     "available": true,
-    "date": "2026-12-24",
-    "last": 80.62999725341797,
-    "change": -0.81,
-    "z": -0.3,
-    "sd": 2.7895275869987075,
+    "date": "2026-12-27",
+    "last": 80.4000015258789,
+    "change": -0.65,
+    "z": -0.2,
+    "sd": 2.7847124818660056,
     "source": "Yahoo"
    },
    {
@@ -1269,10 +1280,118 @@
   "unusual": [],
   "issues": [
    {
+    "id": "r3z5wb",
+    "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
+    "firstSeen": "2026-12-27T19:59:00.000Z",
+    "lastSeen": "2026-12-27T23:28:00.000Z",
+    "count": 3,
+    "sources": 3,
+    "topics": [
+     "war",
+     "politics",
+     "trade"
+    ],
+    "critical": [
+     "war"
+    ],
+    "links": [
+     {
+      "title": "트럼프 \"칩 수출통제법에 中의 대만 공격 불가피해져…3차대전 위험\"(종...",
+      "link": "https://www.news1.kr/world/usa-canada/6399712",
+      "host": "news1.kr",
+      "at": "2026-12-27T23:28:00.000Z"
+     },
+     {
+      "title": "\"트럼프, 與의원들에 '반도체 수출통제법, 中의 대만 침공 불가피' 경고...",
+      "link": "https://www.newspim.com/news/view/20261228000065",
+      "host": "newspim.com",
+      "at": "2026-12-27T23:16:00.000Z"
+     },
+     {
+      "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=762369",
+      "host": "econovill.com",
+      "at": "2026-12-27T21:20:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 45,
+     "spike": 1.4,
+     "news": true,
+     "reaction": {
+      "symbol": "^GSPC",
+      "label": "S&P500",
+      "change": 0.71,
+      "unit": "%",
+      "z": 0.5,
+      "date": "2026-12-24"
+     },
+     "why": [
+      "큰 사건 단어 '침공'",
+      "S&P500 +0.71%"
+     ]
+    }
+   },
+   {
+    "id": "uynjbw",
+    "title": "러 공습에 우크라 하루 12명 사망…새해 휴전 앞두고 공방 격화",
+    "firstSeen": "2026-12-27T21:13:00.000Z",
+    "lastSeen": "2026-12-27T22:30:00.000Z",
+    "count": 3,
+    "sources": 3,
+    "topics": [
+     "war"
+    ],
+    "critical": [
+     "war"
+    ],
+    "links": [
+     {
+      "title": "휴전 끝난 직후 우크라 또 피격",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3461059",
+      "host": "newscj.com",
+      "at": "2026-12-27T22:30:00.000Z"
+     },
+     {
+      "title": "'성탄 휴전' 끝나자 난타전‥우크라서 12명 사망",
+      "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003483_37012.html",
+      "host": "imnews.imbc.com",
+      "at": "2026-12-27T21:39:00.000Z"
+     },
+     {
+      "title": "러 공습에 우크라 하루 12명 사망…새해 휴전 앞두고 공방 격화",
+      "link": "https://www.newsis.com/view/NISX20261228_0003925045",
+      "host": "newsis.com",
+      "at": "2026-12-27T21:13:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 44,
+     "spike": 1.2,
+     "news": true,
+     "reaction": {
+      "symbol": "KRW=X",
+      "label": "달러 환율",
+      "change": -0.23,
+      "unit": "%",
+      "z": -0.4,
+      "date": "2026-12-27"
+     },
+     "why": [
+      "큰 사건 단어 '공습'",
+      "달러 환율 −0.23%"
+     ]
+    }
+   },
+   {
     "id": "18b0p5u",
-    "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
+    "title": "이스라엘 헤즈볼라 공습, 군사령관 사망…이란 전쟁 재개 가능성은?",
     "firstSeen": "2026-12-27T06:30:00.000Z",
-    "lastSeen": "2026-12-27T09:12:00.000Z",
+    "lastSeen": "2026-12-27T22:22:00.000Z",
     "count": 2,
     "sources": 2,
     "topics": [
@@ -1283,65 +1402,113 @@
     ],
     "links": [
      {
+      "title": "이스라엘, 헤즈볼라 군사령관 아부 이사 제거 등 연이틀 공습…헤즈볼라...",
+      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010705",
+      "host": "asiatoday.co.kr",
+      "at": "2026-12-27T22:22:00.000Z"
+     },
+     {
       "title": "이스라엘 헤즈볼라 공습, 군사령관 사망…이란 전쟁 재개 가능성은?",
       "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311068",
       "host": "topstarnews.net",
       "at": "2026-12-27T09:12:00.000Z"
-     },
-     {
-      "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
-      "link": "https://www.news1.kr/world/middleeast-africa/6399475",
-      "host": "news1.kr",
-      "at": "2026-12-27T06:30:00.000Z"
      }
     ],
     "assess": {
      "level": "caution",
      "label": "주의",
-     "score": 31,
-     "spike": 0,
+     "score": 41,
+     "spike": 1.2,
      "news": true,
      "reaction": {
-      "symbol": "GC=F",
-      "label": "금",
-      "change": 0.91,
+      "symbol": "KRW=X",
+      "label": "달러 환율",
+      "change": -0.23,
       "unit": "%",
-      "z": 0.6,
-      "date": "2026-12-24"
+      "z": -0.4,
+      "date": "2026-12-27"
      },
      "why": [
       "큰 사건 단어 '공습'",
-      "금 +0.91%"
+      "달러 환율 −0.23%"
      ]
     }
    },
    {
-    "id": "1851ejl",
-    "title": "\"안 울리면 허전\" 사이드카 올해 107번…'롤러코스피'에 없애자니 불안",
-    "firstSeen": "2026-12-26T21:00:00.000Z",
-    "lastSeen": "2026-12-26T21:00:00.000Z",
+    "id": "1yq3kze",
+    "title": "[사설] 미국의 쿠바 침공 위협 규탄한다",
+    "firstSeen": "2026-12-27T22:28:00.000Z",
+    "lastSeen": "2026-12-27T22:28:00.000Z",
     "count": 1,
     "sources": 1,
     "topics": [
-     "market"
+     "war"
     ],
     "critical": [
-     "market"
+     "war"
     ],
     "links": [
      {
-      "title": "\"안 울리면 허전\" 사이드카 올해 107번…'롤러코스피'에 없애자니 불안",
-      "link": "https://www.news1.kr/finance/general-stock/6398351",
-      "host": "news1.kr",
-      "at": "2026-12-26T21:00:00.000Z"
+      "title": "[사설] 미국의 쿠바 침공 위협 규탄한다",
+      "link": "https://vop.co.kr/A00001698324.html",
+      "host": "vop.co.kr",
+      "at": "2026-12-27T22:28:00.000Z"
      }
     ],
     "assess": {
      "level": "watch",
      "label": "참고",
-     "score": 28,
-     "spike": 0,
+     "score": 38,
+     "spike": 1.2,
      "news": false,
+     "reaction": {
+      "symbol": "KRW=X",
+      "label": "달러 환율",
+      "change": -0.23,
+      "unit": "%",
+      "z": -0.4,
+      "date": "2026-12-27"
+     },
+     "why": [
+      "큰 사건 단어 '침공'",
+      "달러 환율 −0.23%"
+     ]
+    }
+   },
+   {
+    "id": "6fjsfo",
+    "title": "[아시아엔 선정 2026 국내 10대 뉴스] 대법원장 탄핵소추·대학생 시국선...",
+    "firstSeen": "2026-12-27T19:36:00.000Z",
+    "lastSeen": "2026-12-27T22:02:00.000Z",
+    "count": 2,
+    "sources": 2,
+    "topics": [
+     "politics",
+     "market"
+    ],
+    "critical": [
+     "politics"
+    ],
+    "links": [
+     {
+      "title": "[2026 국내 10대 뉴스] 대법원장 탄핵소추·AI 부정행위·코스피 급등락...",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3460980",
+      "host": "newscj.com",
+      "at": "2026-12-27T22:02:00.000Z"
+     },
+     {
+      "title": "[아시아엔 선정 2026 국내 10대 뉴스] 대법원장 탄핵소추·대학생 시국선...",
+      "link": "http://kor.theasian.asia/archives/427508",
+      "host": "kor.theasian.asia",
+      "at": "2026-12-27T19:36:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 36,
+     "spike": 0.6,
+     "news": true,
      "reaction": {
       "symbol": "^GSPC",
       "label": "S&P500",
@@ -1351,7 +1518,7 @@
       "date": "2026-12-24"
      },
      "why": [
-      "큰 사건 단어 '사이드카'",
+      "큰 사건 단어 '탄핵소추'",
       "S&P500 +0.71%"
      ]
     }
@@ -1380,8 +1547,8 @@
     "assess": {
      "level": "watch",
      "label": "참고",
-     "score": 28,
-     "spike": 0,
+     "score": 33,
+     "spike": 0.6,
      "news": false,
      "reaction": {
       "symbol": "^GSPC",
@@ -1396,184 +1563,122 @@
       "S&P500 +0.71%"
      ]
     }
-   },
-   {
-    "id": "118b6h3",
-    "title": "한은 “내년 물가 2% 상회… 성장·금융안정까지 고려해 금리 결정”",
-    "firstSeen": "2026-12-27T03:00:00.000Z",
-    "lastSeen": "2026-12-27T10:05:00.000Z",
-    "count": 9,
-    "sources": 9,
-    "topics": [
-     "rates"
-    ],
-    "critical": [],
-    "links": [
-     {
-      "title": "한은 “내년 물가 뛰고 성장세 견조”…금리 방향엔 원칙론만",
-      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261228.22012008743",
-      "host": "kookje.co.kr",
-      "at": "2026-12-27T10:05:00.000Z"
-     },
-     {
-      "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 판단…가계부채도 변수",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=762331",
-      "host": "econovill.com",
-      "at": "2026-12-27T09:38:00.000Z"
-     },
-     {
-      "title": "내년 '추가 인하' 문구 뺀 한은…\"종합적 고려\"",
-      "link": "https://www.sidae.com/article/2026122712573842909",
-      "host": "sidae.com",
-      "at": "2026-12-27T09:00:00.000Z"
-     },
-     {
-      "title": "한은 \"물가 목표 웃도는 오름세 상당기간\"…내년 금리 신중 운용",
-      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103919",
-      "host": "newsian.co.kr",
-      "at": "2026-12-27T08:26:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 19,
-     "spike": 0,
-     "news": false,
-     "reaction": {
-      "symbol": "^GSPC",
-      "label": "S&P500",
-      "change": 0.71,
-      "unit": "%",
-      "z": 0.5,
-      "date": "2026-12-24"
-     },
-     "why": [
-      "S&P500 +0.71%"
-     ]
-    }
-   },
-   {
-    "id": "1hfufze",
-    "title": "[주간증시전망]올해 마지막 거래 주간…코스피 상승세 이어갈까",
-    "firstSeen": "2026-12-27T01:42:00.000Z",
-    "lastSeen": "2026-12-27T10:24:00.000Z",
-    "count": 5,
-    "sources": 5,
-    "topics": [
-     "trade",
-     "policy"
-    ],
-    "critical": [],
-    "links": [
-     {
-      "title": "코스피, 한 주간 1.86% 올라 5240선…올해 마지막 주 배당락·외국인 수...",
-      "link": "https://www.pennmike.com/news/articleView.html?idxno=135375",
-      "host": "pennmike.com",
-      "at": "2026-12-27T10:24:00.000Z"
-     },
-     {
-      "title": "[이번주 증시] 마지막 주 3거래일…미중 반도체 갈등·배당락 '주목'",
-      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103911",
-      "host": "newsian.co.kr",
-      "at": "2026-12-27T06:52:00.000Z"
-     },
-     {
-      "title": "[주간 증시 전망대] 올해 마지막 3거래일…반도체 수출규제·배당락 변...",
-      "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734092",
-      "host": "the-biz.co.kr",
-      "at": "2026-12-27T05:00:00.000Z"
-     },
-     {
-      "title": "올해 코스피 상승률 24%… 마지막 주 '산타 랠리' 나타날까",
-      "link": "https://www.imaeil.com/page/view/2026122710343492278",
-      "host": "imaeil.com",
-      "at": "2026-12-27T04:47:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 15,
-     "spike": 0,
-     "news": false,
-     "reaction": {
-      "symbol": "^GSPC",
-      "label": "S&P500",
-      "change": 0.71,
-      "unit": "%",
-      "z": 0.5,
-      "date": "2026-12-24"
-     },
-     "why": [
-      "S&P500 +0.71%"
-     ]
-    }
-   },
-   {
-    "id": "1a88uch",
-    "title": "中, '무역 휴전' 분위기 속 대미 무역장벽 조사 결과 발표 보류",
-    "firstSeen": "2026-12-27T10:07:00.000Z",
-    "lastSeen": "2026-12-27T12:15:00.000Z",
-    "count": 5,
-    "sources": 5,
-    "topics": [
-     "war",
-     "trade"
-    ],
-    "critical": [],
-    "links": [
-     {
-      "title": "'무역휴전' 연장 사흘 만에… 中, 대미 무역장벽 조사결과 발표 보류",
-      "link": "https://www.hankookilbo.com/news/article/A2026122720500004317?did=NA",
-      "host": "hankookilbo.com",
-      "at": "2026-12-27T12:15:00.000Z"
-     },
-     {
-      "title": "中, 美 무역장벽 조사 2건 마무리…결과 공개는 보류",
-      "link": "https://www.fnnews.com/news/202612271945276611",
-      "host": "fnnews.com",
-      "at": "2026-12-27T10:57:00.000Z"
-     },
-     {
-      "title": "중국, ‘무역 휴전’ 분위기 속 대미 무역장벽 조사 결과 발표 보류",
-      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749072&ref=A",
-      "host": "news.kbs.co.kr",
-      "at": "2026-12-27T10:35:00.000Z"
-     },
-     {
-      "title": "중국, '무역 휴전' 분위기에 무역장벽 발표 보류",
-      "link": "https://www.ytn.co.kr/_ln/0104_202612271934120660",
-      "host": "ytn.co.kr",
-      "at": "2026-12-27T10:34:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 15,
-     "spike": 0,
-     "news": false,
-     "reaction": {
-      "symbol": "GC=F",
-      "label": "금",
-      "change": 0.91,
-      "unit": "%",
-      "z": 0.6,
-      "date": "2026-12-24"
-     },
-     "why": [
-      "금 +0.91%"
-     ]
-    }
    }
   ],
   "alerts": [
    {
+    "id": "r3z5wb",
+    "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
+    "firstSeen": "2026-12-27T19:59:00.000Z",
+    "lastSeen": "2026-12-27T23:28:00.000Z",
+    "count": 3,
+    "sources": 3,
+    "topics": [
+     "war",
+     "politics",
+     "trade"
+    ],
+    "critical": [
+     "war"
+    ],
+    "links": [
+     {
+      "title": "트럼프 \"칩 수출통제법에 中의 대만 공격 불가피해져…3차대전 위험\"(종...",
+      "link": "https://www.news1.kr/world/usa-canada/6399712",
+      "host": "news1.kr",
+      "at": "2026-12-27T23:28:00.000Z"
+     },
+     {
+      "title": "\"트럼프, 與의원들에 '반도체 수출통제법, 中의 대만 침공 불가피' 경고...",
+      "link": "https://www.newspim.com/news/view/20261228000065",
+      "host": "newspim.com",
+      "at": "2026-12-27T23:16:00.000Z"
+     },
+     {
+      "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=762369",
+      "host": "econovill.com",
+      "at": "2026-12-27T21:20:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 45,
+     "spike": 1.4,
+     "news": true,
+     "reaction": {
+      "symbol": "^GSPC",
+      "label": "S&P500",
+      "change": 0.71,
+      "unit": "%",
+      "z": 0.5,
+      "date": "2026-12-24"
+     },
+     "why": [
+      "큰 사건 단어 '침공'",
+      "S&P500 +0.71%"
+     ]
+    }
+   },
+   {
+    "id": "uynjbw",
+    "title": "러 공습에 우크라 하루 12명 사망…새해 휴전 앞두고 공방 격화",
+    "firstSeen": "2026-12-27T21:13:00.000Z",
+    "lastSeen": "2026-12-27T22:30:00.000Z",
+    "count": 3,
+    "sources": 3,
+    "topics": [
+     "war"
+    ],
+    "critical": [
+     "war"
+    ],
+    "links": [
+     {
+      "title": "휴전 끝난 직후 우크라 또 피격",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3461059",
+      "host": "newscj.com",
+      "at": "2026-12-27T22:30:00.000Z"
+     },
+     {
+      "title": "'성탄 휴전' 끝나자 난타전‥우크라서 12명 사망",
+      "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003483_37012.html",
+      "host": "imnews.imbc.com",
+      "at": "2026-12-27T21:39:00.000Z"
+     },
+     {
+      "title": "러 공습에 우크라 하루 12명 사망…새해 휴전 앞두고 공방 격화",
+      "link": "https://www.newsis.com/view/NISX20261228_0003925045",
+      "host": "newsis.com",
+      "at": "2026-12-27T21:13:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 44,
+     "spike": 1.2,
+     "news": true,
+     "reaction": {
+      "symbol": "KRW=X",
+      "label": "달러 환율",
+      "change": -0.23,
+      "unit": "%",
+      "z": -0.4,
+      "date": "2026-12-27"
+     },
+     "why": [
+      "큰 사건 단어 '공습'",
+      "달러 환율 −0.23%"
+     ]
+    }
+   },
+   {
     "id": "18b0p5u",
-    "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
+    "title": "이스라엘 헤즈볼라 공습, 군사령관 사망…이란 전쟁 재개 가능성은?",
     "firstSeen": "2026-12-27T06:30:00.000Z",
-    "lastSeen": "2026-12-27T09:12:00.000Z",
+    "lastSeen": "2026-12-27T22:22:00.000Z",
     "count": 2,
     "sources": 2,
     "topics": [
@@ -1584,40 +1689,88 @@
     ],
     "links": [
      {
+      "title": "이스라엘, 헤즈볼라 군사령관 아부 이사 제거 등 연이틀 공습…헤즈볼라...",
+      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010705",
+      "host": "asiatoday.co.kr",
+      "at": "2026-12-27T22:22:00.000Z"
+     },
+     {
       "title": "이스라엘 헤즈볼라 공습, 군사령관 사망…이란 전쟁 재개 가능성은?",
       "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311068",
       "host": "topstarnews.net",
       "at": "2026-12-27T09:12:00.000Z"
-     },
-     {
-      "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
-      "link": "https://www.news1.kr/world/middleeast-africa/6399475",
-      "host": "news1.kr",
-      "at": "2026-12-27T06:30:00.000Z"
      }
     ],
     "assess": {
      "level": "caution",
      "label": "주의",
-     "score": 31,
-     "spike": 0,
+     "score": 41,
+     "spike": 1.2,
      "news": true,
      "reaction": {
-      "symbol": "GC=F",
-      "label": "금",
-      "change": 0.91,
+      "symbol": "KRW=X",
+      "label": "달러 환율",
+      "change": -0.23,
       "unit": "%",
-      "z": 0.6,
-      "date": "2026-12-24"
+      "z": -0.4,
+      "date": "2026-12-27"
      },
      "why": [
       "큰 사건 단어 '공습'",
-      "금 +0.91%"
+      "달러 환율 −0.23%"
+     ]
+    }
+   },
+   {
+    "id": "6fjsfo",
+    "title": "[아시아엔 선정 2026 국내 10대 뉴스] 대법원장 탄핵소추·대학생 시국선...",
+    "firstSeen": "2026-12-27T19:36:00.000Z",
+    "lastSeen": "2026-12-27T22:02:00.000Z",
+    "count": 2,
+    "sources": 2,
+    "topics": [
+     "politics",
+     "market"
+    ],
+    "critical": [
+     "politics"
+    ],
+    "links": [
+     {
+      "title": "[2026 국내 10대 뉴스] 대법원장 탄핵소추·AI 부정행위·코스피 급등락...",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3460980",
+      "host": "newscj.com",
+      "at": "2026-12-27T22:02:00.000Z"
+     },
+     {
+      "title": "[아시아엔 선정 2026 국내 10대 뉴스] 대법원장 탄핵소추·대학생 시국선...",
+      "link": "http://kor.theasian.asia/archives/427508",
+      "host": "kor.theasian.asia",
+      "at": "2026-12-27T19:36:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 36,
+     "spike": 0.6,
+     "news": true,
+     "reaction": {
+      "symbol": "^GSPC",
+      "label": "S&P500",
+      "change": 0.71,
+      "unit": "%",
+      "z": 0.5,
+      "date": "2026-12-24"
+     },
+     "why": [
+      "큰 사건 단어 '탄핵소추'",
+      "S&P500 +0.71%"
      ]
     }
    }
   ],
-  "text": "[미국 장 브리핑] 12-27 22:05\n요약: 알림 이슈 주의 1건\n평소보다 크게 움직인 지표 없음\n\n시장 · 전 거래일 대비\nS&P500 +0.71% · 12-24 기준\n나스닥 +0.63% · 12-24 기준\n달러 환율 −0.26%\n유가(WTI) −0.81% · 12-24 기준\n공포지수(VIX) −5.48% · 12-24 기준\n미국 10년 금리 0.00%p · 12-24 기준\n\n주요 이슈 · 긴급·주의 먼저\n1. [주의] 이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)\n   언론사 2곳 · 전쟁·지정학\n   https://www.topstarnews.net/news/articleView.html?idxno=16311068\n2. \"안 울리면 허전\" 사이드카 올해 107번…'롤러코스피'에 없애자니 불안\n   언론사 1곳 · 증시 급변\n   https://www.news1.kr/finance/general-stock/6398351\n3. 탄핵소추로 인한 직무정지의 위험성 - 헌재 마비와 입헌민주주의 붕괴 ...\n   언론사 1곳 · 선거·정치\n   https://news.sbs.co.kr/news/endPage.do?news_id=N1008911037&plink=ORI&cooper=NAVER\n4. 한은 “내년 물가 2% 상회… 성장·금융안정까지 고려해 금리 결정”\n   언론사 9곳 · 금리·통화\n   http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261228.22012008743\n5. [주간증시전망]올해 마지막 거래 주간…코스피 상승세 이어갈까\n   언론사 5곳 · 관세·무역, 규제·정책\n   https://www.pennmike.com/news/articleView.html?idxno=135375\n\n기사 제목과 시세를 정해진 규칙으로 모았습니다. 원인을 단정하지 않으며 매수·매도 권유가 아닙니다.",
+  "text": "[장 전 브리핑] 12-28 08:31\n요약: 알림 이슈 주의 4건\n평소보다 크게 움직인 지표 없음\n\n시장 · 전 거래일 대비\nS&P500 +0.71% · 12-24 기준\n나스닥 +0.63% · 12-24 기준\n달러 환율 −0.23% · 12-27 기준\n유가(WTI) −0.65% · 12-27 기준\n공포지수(VIX) −5.48% · 12-24 기준\n미국 10년 금리 0.00%p · 12-24 기준\n\n주요 이슈 · 긴급·주의 먼저\n1. [주의] 트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...\n   언론사 3곳 · 전쟁·지정학, 선거·정치, 관세·무역\n   https://www.news1.kr/world/usa-canada/6399712\n2. [주의] 러 공습에 우크라 하루 12명 사망…새해 휴전 앞두고 공방 격화\n   언론사 3곳 · 전쟁·지정학\n   https://www.newscj.com/news/articleView.html?idxno=3461059\n3. [주의] 이스라엘 헤즈볼라 공습, 군사령관 사망…이란 전쟁 재개 가능성은?\n   언론사 2곳 · 전쟁·지정학\n   https://www.asiatoday.co.kr/kn/view.php?key=20261228010010705\n4. [주의] [아시아엔 선정 2026 국내 10대 뉴스] 대법원장 탄핵소추·대학생 시국선...\n   언론사 2곳 · 선거·정치, 증시 급변\n   https://www.newscj.com/news/articleView.html?idxno=3460980\n5. [사설] 미국의 쿠바 침공 위협 규탄한다\n   언론사 1곳 · 전쟁·지정학\n   https://vop.co.kr/A00001698324.html\n\n기사 제목과 시세를 정해진 규칙으로 모았습니다. 원인을 단정하지 않으며 매수·매도 권유가 아닙니다.",
   "delivered": false
  },
  "problems": []
