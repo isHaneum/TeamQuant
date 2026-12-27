@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-27T09:12:20.167Z",
+ "updatedAt": "2026-12-27T09:27:17.066Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": -0.5,
+  "war": -0.4,
   "politics": -0.5,
-  "rates": 0.5,
+  "rates": 0.4,
   "trade": 0.2,
   "fx": -0.1,
-  "energy": -0.7,
-  "market": -0.3,
+  "energy": -0.5,
+  "market": -0.2,
   "credit": -0.1,
   "disaster": 0,
-  "policy": -0.2
+  "policy": 0.2
  },
  "rates": {
   "war": {
-   "rate": 0.8,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
@@ -142,7 +142,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 2.3,
+   "rate": 2.1,
    "saturated": 0,
    "queries": 3
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 0.3,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 1.4,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
@@ -177,12 +177,59 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
+  {
+   "id": "18b0p5u",
+   "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
+   "firstSeen": "2026-12-27T06:30:00.000Z",
+   "lastSeen": "2026-12-27T09:12:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "이스라엘 헤즈볼라 공습, 군사령관 사망…이란 전쟁 재개 가능성은?",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311068",
+     "host": "topstarnews.net",
+     "at": "2026-12-27T09:12:00.000Z"
+    },
+    {
+     "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
+     "link": "https://www.news1.kr/world/middleeast-africa/6399475",
+     "host": "news1.kr",
+     "at": "2026-12-27T06:30:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 31,
+    "spike": 0,
+    "news": true,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": 0.91,
+     "unit": "%",
+     "z": 0.6,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "금 +0.91%"
+    ]
+   }
+  },
   {
    "id": "1851ejl",
    "title": "\"안 울리면 허전\" 사이드카 올해 107번…'롤러코스피'에 없애자니 불안",
@@ -266,47 +313,6 @@
    }
   },
   {
-   "id": "18b0p5u",
-   "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
-   "firstSeen": "2026-12-27T06:30:00.000Z",
-   "lastSeen": "2026-12-27T06:30:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
-     "link": "https://www.news1.kr/world/middleeast-africa/6399475",
-     "host": "news1.kr",
-     "at": "2026-12-27T06:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": 0.91,
-     "unit": "%",
-     "z": 0.6,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "금 +0.91%"
-    ]
-   }
-  },
-  {
    "id": "118b6h3",
    "title": "한은 “내년 물가 2% 상회… 성장·금융안정까지 고려해 금리 결정”",
    "firstSeen": "2026-12-27T03:00:00.000Z",
@@ -346,8 +352,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 0.5,
+    "score": 23,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -404,65 +410,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 19,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "pzgk02",
-   "title": "[증시전망] 29일 배당락·30일 폐장...연말 수급 개선 기대",
-   "firstSeen": "2026-12-26T23:44:00.000Z",
-   "lastSeen": "2026-12-27T04:02:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[채권-주간] 연말 수급 장세 지속…연초효과 기대도 유효",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451373",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-27T04:02:00.000Z"
-    },
-    {
-     "title": "산타랠리 물 건너갔나…美금리·연말 수급에 달렸다[주간증시전망]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01423526645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-27T02:45:00.000Z"
-    },
-    {
-     "title": "[이번주 증시 전망]연말 수급·반도체 규제 촉각",
-     "link": "http://www.kjdaily.com/article.php?aid=1798329009696379276",
-     "host": "kjdaily.com",
-     "at": "2026-12-26T23:52:00.000Z"
-    },
-    {
-     "title": "[증시전망] 29일 배당락·30일 폐장...연말 수급 개선 기대",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725502",
-     "host": "digitaltoday.co.kr",
-     "at": "2026-12-26T23:44:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 16,
-    "spike": 0.5,
+    "score": 18,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -587,140 +536,6 @@
    }
   },
   {
-   "id": "1xg1tym",
-   "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피",
-   "firstSeen": "2026-12-25T21:42:00.000Z",
-   "lastSeen": "2026-12-27T04:44:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "'9천피' 찍고 '5천피'로…천당·지옥 오간 2026 코스피",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890641",
-     "host": "gokorea.kr",
-     "at": "2026-12-27T04:44:00.000Z"
-    },
-    {
-     "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피",
-     "link": "https://www.yna.co.kr/view/AKR20261225005800008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-26T22:02:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 10,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "pmg78n",
-   "title": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
-   "firstSeen": "2026-12-27T04:37:00.000Z",
-   "lastSeen": "2026-12-27T04:53:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "월가, 2027년 증시 주도주로 'AI 하이퍼스케일러' 낙점",
-     "link": "https://www.mt.co.kr/world/2026/12/27/2026122711223356358",
-     "host": "mt.co.kr",
-     "at": "2026-12-27T04:53:00.000Z"
-    },
-    {
-     "title": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
-     "link": "https://www.hankyung.com/article/202612273876i",
-     "host": "hankyung.com",
-     "at": "2026-12-27T04:37:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 10,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1kzekx0",
-   "title": "연말 관망세 짙어진 코스피…새해 반등 열쇠는 '반도체·금리'",
-   "firstSeen": "2026-12-26T21:12:00.000Z",
-   "lastSeen": "2026-12-27T08:00:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "연말 반등 발판…코스피 다시 날개 펼까",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340231",
-     "host": "incheonilbo.com",
-     "at": "2026-12-27T08:00:00.000Z"
-    },
-    {
-     "title": "연말 관망세 짙어진 코스피…새해 반등 열쇠는 '반도체·금리'",
-     "link": "https://www.ajunews.com/view/20261227130535624",
-     "host": "ajunews.com",
-     "at": "2026-12-27T07:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 10,
-    "spike": 0.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
    "id": "1kzekx0",
    "title": "미·중 반도체 갈등 재점화…코스피 연말 랠리 시험대",
    "firstSeen": "2026-12-26T21:12:00.000Z",
@@ -790,7 +605,7 @@
      "at": "2026-12-27T08:47:00.000Z"
     },
     {
-     "title": "\"1억 벌었는데 9100만원 잃었다\"…외신도 놀란 올해 'K-증시' 롤러코스터",
+     "title": "\"1억 벌었는데 9100만원 잃었다\"…외신도 놀란 '한국인 좌절' 증시 롤러...",
      "link": "https://view.asiae.co.kr/article/2026122715445397103",
      "host": "view.asiae.co.kr",
      "at": "2026-12-27T06:47:00.000Z"
@@ -822,35 +637,215 @@
    }
   },
   {
-   "id": "1esfmkw",
-   "title": "한은, 새해도 통화 긴축 유지…기준금리 추가 인상 시사",
-   "firstSeen": "2026-12-27T03:02:00.000Z",
-   "lastSeen": "2026-12-27T09:02:00.000Z",
+   "id": "1xg1tym",
+   "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피",
+   "firstSeen": "2026-12-25T21:42:00.000Z",
+   "lastSeen": "2026-12-27T04:44:00.000Z",
    "count": 2,
-   "sources": 1,
+   "sources": 2,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "'9천피' 찍고 '5천피'로…천당·지옥 오간 2026 코스피",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890641",
+     "host": "gokorea.kr",
+     "at": "2026-12-27T04:44:00.000Z"
+    },
+    {
+     "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피",
+     "link": "https://www.yna.co.kr/view/AKR20261225005800008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-26T22:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 9,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "52cgez",
+   "title": "[이번주 증시 전망]연말 수급·반도체 규제 촉각",
+   "firstSeen": "2026-12-26T23:52:00.000Z",
+   "lastSeen": "2026-12-27T02:45:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "산타랠리 물 건너갔나…美금리·연말 수급에 달렸다[주간증시전망]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01423526645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-27T02:45:00.000Z"
+    },
+    {
+     "title": "[이번주 증시 전망]연말 수급·반도체 규제 촉각",
+     "link": "http://www.kjdaily.com/article.php?aid=1798329009696379276",
+     "host": "kjdaily.com",
+     "at": "2026-12-26T23:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 9,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "pmg78n",
+   "title": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
+   "firstSeen": "2026-12-27T04:37:00.000Z",
+   "lastSeen": "2026-12-27T04:53:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "월가, 2027년 증시 주도주로 'AI 하이퍼스케일러' 낙점",
+     "link": "https://www.mt.co.kr/world/2026/12/27/2026122711223356358",
+     "host": "mt.co.kr",
+     "at": "2026-12-27T04:53:00.000Z"
+    },
+    {
+     "title": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
+     "link": "https://www.hankyung.com/article/202612273876i",
+     "host": "hankyung.com",
+     "at": "2026-12-27T04:37:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 9,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1kzekx0",
+   "title": "연말 관망세 짙어진 코스피…새해 반등 열쇠는 '반도체·금리'",
+   "firstSeen": "2026-12-26T21:12:00.000Z",
+   "lastSeen": "2026-12-27T08:00:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
     "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[사설] 한은 새해도 ‘금리인상’ 시사, 취약계층 고통 살피길",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1293845.html",
-     "host": "hani.co.kr",
-     "at": "2026-12-27T09:02:00.000Z"
+     "title": "연말 반등 발판…코스피 다시 날개 펼까",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340231",
+     "host": "incheonilbo.com",
+     "at": "2026-12-27T08:00:00.000Z"
     },
     {
-     "title": "한은, 새해도 통화 긴축 유지…기준금리 추가 인상 시사",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293801.html",
-     "host": "hani.co.kr",
-     "at": "2026-12-27T03:02:00.000Z"
+     "title": "연말 관망세 짙어진 코스피…새해 반등 열쇠는 '반도체·금리'",
+     "link": "https://www.ajunews.com/view/20261227130535624",
+     "host": "ajunews.com",
+     "at": "2026-12-27T07:30:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 9,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "pzgk02",
+   "title": "[증시전망] 29일 배당락·30일 폐장...연말 수급 개선 기대",
+   "firstSeen": "2026-12-26T23:44:00.000Z",
+   "lastSeen": "2026-12-27T04:02:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[채권-주간] 연말 수급 장세 지속…연초효과 기대도 유효",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451373",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-27T04:02:00.000Z"
+    },
+    {
+     "title": "[증시전망] 29일 배당락·30일 폐장...연말 수급 개선 기대",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725502",
+     "host": "digitaltoday.co.kr",
+     "at": "2026-12-26T23:44:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 8,
-    "spike": 0.5,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -912,6 +907,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-27T09:27:17.066Z",
+   "id": "18b0p5u",
+   "level": "caution",
+   "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "금 +0.91%"
+   ],
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311068",
+   "delivered": false
+  },
   {
    "at": "2026-12-27T05:27:12.445Z",
    "id": "khzuo0",
@@ -1138,18 +1145,6 @@
     "달러 환율 −0.26%"
    ],
    "link": "https://www.jemin.com/news/articleView.html?idxno=855313",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-26T06:18:46.054Z",
-   "id": "khzuo0",
-   "level": "caution",
-   "title": "러, 48시간 성탄 휴전 끝나자마자 키이우 미사일 공격",
-   "why": [
-    "큰 사건 단어 '미사일 공격'",
-    "S&P500 +0.71%"
-   ],
-   "link": "https://www.newscj.com/news/articleView.html?idxno=3460785",
    "delivered": false
   }
  ],
