@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-27T03:30:33.731Z",
+ "updatedAt": "2026-12-27T03:47:48.096Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": -0.3,
+  "war": -0.4,
   "politics": -0.1,
   "rates": 1.8,
   "trade": 0.3,
   "fx": 0.3,
-  "energy": -0.4,
-  "market": -0.7,
+  "energy": -0.6,
+  "market": -0.6,
   "credit": 0.1,
   "disaster": 0,
   "policy": 0.2
  },
  "rates": {
   "war": {
-   "rate": 1.1,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
@@ -142,7 +142,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 4.1,
+   "rate": 4,
    "saturated": 1,
    "queries": 3
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 1,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 0.8,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
@@ -185,17 +185,22 @@
  "issues": [
   {
    "id": "1lq22fo",
-   "title": "한은 “상당 기간 고물가 지속…물가·성장 고려해 금리 결정”",
+   "title": "한은 \"내년 물가 상당 기간 2% 웃돌 것\"…수요 압력 확대 경계",
    "firstSeen": "2026-12-27T03:00:00.000Z",
-   "lastSeen": "2026-12-27T03:27:00.000Z",
-   "count": 12,
-   "sources": 11,
+   "lastSeen": "2026-12-27T03:35:00.000Z",
+   "count": 11,
+   "sources": 10,
    "topics": [
-    "rates",
-    "fx"
+    "rates"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "한은 \"내년에도 물가 상당 기간 목표 웃돌 것...금융안정 함께 고려\"",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612271235319540",
+     "host": "ytn.co.kr",
+     "at": "2026-12-27T03:35:00.000Z"
+    },
     {
      "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
      "link": "https://biz.sbs.co.kr/article_hub/20000355125?division=NAVER",
@@ -212,12 +217,6 @@
      "title": "물가 높은데…한은, 내년 금리 운용방향서 '추가 인상' 뺐다",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01466166645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "host": "edaily.co.kr",
-     "at": "2026-12-27T03:02:00.000Z"
-    },
-    {
-     "title": "한은 \"내년 물가 상당기간 목표 상회\"…금리 결정에 성장·금융안정 종...",
-     "link": "https://www.ajunews.com/view/20261224153410471",
-     "host": "ajunews.com",
      "at": "2026-12-27T03:02:00.000Z"
     }
    ],
@@ -242,14 +241,13 @@
   },
   {
    "id": "khzuo0",
-   "title": "트럼프의 휴전 무색…러시아, 우크라에 다시 미사일 공격",
+   "title": "성탄절의 평화는 48시간뿐… 휴전 끝나자 러, 키이우 미사일 공격",
    "firstSeen": "2026-12-26T00:00:00.000Z",
    "lastSeen": "2026-12-26T20:18:00.000Z",
    "count": 3,
    "sources": 3,
    "topics": [
-    "war",
-    "politics"
+    "war"
    ],
    "critical": [
     "war"
@@ -262,16 +260,16 @@
      "at": "2026-12-26T20:18:00.000Z"
     },
     {
+     "title": "러, 성탄 휴전 끝나자 1시간 만에 키이우 공습…11명 부상·좌안 단수",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855313",
+     "host": "jemin.com",
+     "at": "2026-12-26T05:28:00.000Z"
+    },
+    {
      "title": "성탄절의 평화는 48시간뿐… 휴전 끝나자 러, 키이우 미사일 공격",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3460785",
      "host": "newscj.com",
      "at": "2026-12-26T05:02:00.000Z"
-    },
-    {
-     "title": "트럼프의 휴전 무색…러시아, 우크라에 다시 미사일 공격",
-     "link": "https://www.ekn.kr/web/view.php?key=20261226021218276",
-     "host": "ekn.kr",
-     "at": "2026-12-26T03:36:00.000Z"
     }
    ],
    "assess": {
@@ -281,47 +279,6 @@
     "spike": 0,
     "news": true,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "큰 사건 단어 '미사일 공격'",
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "khzuo0",
-   "title": "러, 성탄 휴전 끝나자 1시간 만에 키이우 공습…11명 부상·좌안 단수",
-   "firstSeen": "2026-12-26T00:00:00.000Z",
-   "lastSeen": "2026-12-26T05:28:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "러, 성탄 휴전 끝나자 1시간 만에 키이우 공습…11명 부상·좌안 단수",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855313",
-     "host": "jemin.com",
-     "at": "2026-12-26T05:28:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
      "change": -0.26,
@@ -330,7 +287,7 @@
      "date": "2026-12-26"
     },
     "why": [
-     "큰 사건 단어 '공습'",
+     "큰 사건 단어 '미사일 공격'",
      "달러 환율 −0.26%"
     ]
    }
@@ -413,62 +370,6 @@
     },
     "why": [
      "큰 사건 단어 '탄핵소추'",
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "zkzkgk",
-   "title": "한은, 내년 물가·금융안정에 방점…30조 금융중개지원대출 개편",
-   "firstSeen": "2026-12-27T03:00:00.000Z",
-   "lastSeen": "2026-12-27T03:16:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "한은, 내년 통화정책 키워드는 ‘물가·금융안정’…지방 중기 지원 늘...",
-     "link": "http://www.segyebiz.com/newsView/20261227504629?OutUrl=naver",
-     "host": "segyebiz.com",
-     "at": "2026-12-27T03:16:00.000Z"
-    },
-    {
-     "title": "물가 뛰고 성장세 견조…한은, 내년 통화정책 무게추 옮기나",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582640&class=18&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-12-27T03:01:00.000Z"
-    },
-    {
-     "title": "한은 \"내년 통화정책, 물가안정에 방점\"",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646853",
-     "host": "seoulfn.com",
-     "at": "2026-12-27T03:00:00.000Z"
-    },
-    {
-     "title": "한은, 내년 물가·금융안정에 방점…30조 금융중개지원대출 개편",
-     "link": "https://www.mt.co.kr/economy/2026/12/27/2026122709135893828",
-     "host": "mt.co.kr",
-     "at": "2026-12-27T03:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 26,
-    "spike": 1.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
      "S&P500 +0.71%"
     ]
    }
@@ -576,6 +477,56 @@
    }
   },
   {
+   "id": "1lq22fo",
+   "title": "\"물가 상당기간 목표 웃돌 듯\"⋯한은, 내년 통화정책 '신중 모드'",
+   "firstSeen": "2026-12-27T03:00:00.000Z",
+   "lastSeen": "2026-12-27T03:16:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한은, 내년 통화정책 키워드는 ‘물가·금융안정’…지방 중기 지원 늘...",
+     "link": "http://www.segyebiz.com/newsView/20261227504629?OutUrl=naver",
+     "host": "segyebiz.com",
+     "at": "2026-12-27T03:16:00.000Z"
+    },
+    {
+     "title": "물가 뛰고 성장세 견조…한은, 내년 통화정책 무게추 옮기나",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582640&class=18&grp=",
+     "host": "joseilbo.com",
+     "at": "2026-12-27T03:01:00.000Z"
+    },
+    {
+     "title": "\"물가 상당기간 목표 웃돌 듯\"⋯한은, 내년 통화정책 '신중 모드'",
+     "link": "https://www.etoday.co.kr/news/view/2665464",
+     "host": "etoday.co.kr",
+     "at": "2026-12-27T03:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 23,
+    "spike": 1.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
    "id": "3igcn0",
    "title": "[이번주 증시 전망]연말 수급·반도체 규제 촉각",
    "firstSeen": "2026-12-26T23:52:00.000Z",
@@ -643,6 +594,50 @@
      "link": "https://www.ekn.kr/web/view.php?key=20261227026598291",
      "host": "ekn.kr",
      "at": "2026-12-27T00:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 1.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1esfmkw",
+   "title": "한은, 새해도 통화 긴축 유지…기준금리 추가 인상 시사",
+   "firstSeen": "2026-12-27T03:02:00.000Z",
+   "lastSeen": "2026-12-27T03:36:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "한국은행, 내년 기준금리 인상 가능성 시사…금리 관련 소통 강화도",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035494",
+     "host": "m-i.kr",
+     "at": "2026-12-27T03:36:00.000Z"
+    },
+    {
+     "title": "한은, 새해도 통화 긴축 유지…기준금리 추가 인상 시사",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293801.html",
+     "host": "hani.co.kr",
+     "at": "2026-12-27T03:02:00.000Z"
     }
    ],
    "assess": {
