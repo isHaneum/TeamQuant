@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-28T09:47:26.684Z",
+ "updatedAt": "2026-12-28T10:12:54.350Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-28",
-   "last": 1340.280029296875,
-   "change": 0.3,
-   "z": 0.5,
+   "last": 1339.6199951171875,
+   "change": 0.25,
+   "z": 0.4,
    "sd": 0.5692884814885171,
    "source": "Yahoo"
   },
@@ -74,8 +74,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-28",
-   "last": 81.18000030517578,
-   "change": 0.31,
+   "last": 81.19000244140625,
+   "change": 0.32,
    "z": 0.1,
    "sd": 2.7847124818660056,
    "source": "Yahoo"
@@ -86,8 +86,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-28",
-   "last": 3615.300048828125,
-   "change": -0.86,
+   "last": 3617.199951171875,
+   "change": -0.81,
    "z": -0.5,
    "sd": 1.635515050682734,
    "source": "Yahoo"
@@ -98,8 +98,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-28",
-   "last": 17.15999984741211,
-   "change": 15.79,
+   "last": 17.149999618530273,
+   "change": 15.72,
    "z": 1.1,
    "sd": 14.071890339776033,
    "source": "Yahoo",
@@ -119,21 +119,21 @@
   }
  ],
  "spikes": {
-  "war": 2.3,
+  "war": 2,
   "politics": 0.4,
-  "rates": 0.7,
+  "rates": 0.4,
   "trade": 0.3,
   "fx": 0.3,
   "energy": 0.1,
-  "market": 1.4,
+  "market": 1.2,
   "credit": -0.1,
   "disaster": 0,
   "policy": 0.8
  },
  "rates": {
   "war": {
-   "rate": 4.7,
-   "saturated": 1,
+   "rate": 4.3,
+   "saturated": 0,
    "queries": 3
   },
   "politics": {
@@ -142,7 +142,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 2.6,
+   "rate": 2.2,
    "saturated": 0,
    "queries": 3
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 4.1,
+   "rate": 3.8,
    "saturated": 1,
    "queries": 3
   },
@@ -183,6 +183,67 @@
   }
  },
  "issues": [
+  {
+   "id": "1w7dk37",
+   "title": "코스피, 2%대 하락해 5130선 마감...개인 2조원대 매도·반도체株 급락",
+   "firstSeen": "2026-12-28T07:12:00.000Z",
+   "lastSeen": "2026-12-28T09:44:00.000Z",
+   "count": 7,
+   "sources": 6,
+   "topics": [
+    "war",
+    "politics",
+    "market"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "트럼프 “F-35 동원해 쿠바 공습”…또 전쟁 터졌나? 개인 2.2조 매도 폭...",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355318?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-28T09:44:00.000Z"
+    },
+    {
+     "title": "'양도세 피하자' 개인 2조 넘게 매도…코스피 2% 밀려 [마켓인사이트]",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280172&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-28T08:54:00.000Z"
+    },
+    {
+     "title": "[마감시황] 미·중 반도체 전운과 개인 2.1조 '팔자'에 코스피 2% 급락 5...",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789",
+     "host": "businesskorea.co.kr",
+     "at": "2026-12-28T08:54:00.000Z"
+    },
+    {
+     "title": "미-중 반도체 분쟁 우려…개인 매도에 코스피 2% '뚝'",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355422?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-28T08:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 60,
+    "spike": 2,
+    "news": true,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 15.72,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-28"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "공포지수(VIX) +15.72%"
+    ]
+   }
+  },
   {
    "id": "1s51cdl",
    "title": "트럼프 쿠바 공습 소식에 달러강세·가상화폐 가격 하락",
@@ -227,20 +288,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 57,
-    "spike": 2.3,
+    "score": 55,
+    "spike": 2,
     "news": true,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": 15.79,
+     "change": 15.72,
      "unit": "%",
      "z": 1.1,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "공포지수(VIX) +15.79%"
+     "공포지수(VIX) +15.72%"
     ]
    }
   },
@@ -288,20 +349,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 57,
-    "spike": 2.3,
+    "score": 55,
+    "spike": 2,
     "news": true,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": 15.79,
+     "change": 15.72,
      "unit": "%",
      "z": 1.1,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "공포지수(VIX) +15.79%"
+     "공포지수(VIX) +15.72%"
     ]
    }
   },
@@ -309,8 +370,8 @@
    "id": "1430yxm",
    "title": "美 쿠바 공습에 글로벌 금융시장 긴장⋯유가ㆍ물류 불안 고조",
    "firstSeen": "2026-12-28T08:50:00.000Z",
-   "lastSeen": "2026-12-28T09:38:00.000Z",
-   "count": 3,
+   "lastSeen": "2026-12-28T09:56:00.000Z",
+   "count": 4,
    "sources": 3,
    "topics": [
     "war",
@@ -322,6 +383,12 @@
     "war"
    ],
    "links": [
+    {
+     "title": "美 쿠바 공습에 금융시장 긴장…증시·환율 흔든 지정학적 변수(종합)",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=762517",
+     "host": "econovill.com",
+     "at": "2026-12-28T09:56:00.000Z"
+    },
     {
      "title": "미국 쿠바 공습에 환율 1340원 위협…금융시장 긴장 고조",
      "link": "https://www.econovill.com/news/articleView.html?idxno=762501",
@@ -344,68 +411,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 54,
-    "spike": 2.3,
+    "score": 53,
+    "spike": 2,
     "news": true,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": 15.79,
+     "change": 15.72,
      "unit": "%",
      "z": 1.1,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "공포지수(VIX) +15.79%"
-    ]
-   }
-  },
-  {
-   "id": "zxv3ge",
-   "title": "트럼프의 '쿠바 군사 개입' 카드… 중국·러시아 견제 노렸지만 실현 가...",
-   "firstSeen": "2026-12-28T03:50:00.000Z",
-   "lastSeen": "2026-12-28T09:05:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "\"턱밑에 드론부대\" 중국·러시아도 견제…트럼프 쿠바 공습 이유",
-     "link": "https://www.mt.co.kr/world/2026/12/28/2026122816323545053",
-     "host": "mt.co.kr",
-     "at": "2026-12-28T09:05:00.000Z"
-    },
-    {
-     "title": "트럼프의 '쿠바 군사 개입' 카드… 중국·러시아 견제 노렸지만 실현 가...",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=488520",
-     "host": "news.ifm.kr",
-     "at": "2026-12-28T06:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 51,
-    "spike": 2.3,
-    "news": true,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": 15.79,
-     "unit": "%",
-     "z": 1.1,
-     "date": "2026-12-28"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "공포지수(VIX) +15.79%"
+     "공포지수(VIX) +15.72%"
     ]
    }
   },
@@ -413,9 +432,9 @@
    "id": "1s51cdl",
    "title": "트럼프, 쿠바 공습 발표…\"아바나항 군사시설·해군 조선소 파괴\"",
    "firstSeen": "2026-12-28T07:16:00.000Z",
-   "lastSeen": "2026-12-28T07:58:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "lastSeen": "2026-12-28T10:11:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
     "war",
     "politics"
@@ -424,6 +443,12 @@
     "war"
    ],
    "links": [
+    {
+     "title": "트럼프 “쿠바 군사시설·아바나 조선소 파괴…해방시킬 기회”",
+     "link": "https://www.sedaily.com/article/20131846?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-28T10:11:00.000Z"
+    },
     {
      "title": "트럼프 \"쿠바 군사시설·해군 조선소 정밀 타격\"…증시 괜찮을까",
      "link": "https://www.ddaily.co.kr/page/view/2026122816251695903",
@@ -440,20 +465,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 51,
-    "spike": 2.3,
+    "score": 52,
+    "spike": 2,
     "news": true,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": 15.79,
+     "change": 15.72,
      "unit": "%",
      "z": 1.1,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "공포지수(VIX) +15.79%"
+     "공포지수(VIX) +15.72%"
     ]
    }
   },
@@ -489,20 +514,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 51,
-    "spike": 2.3,
+    "score": 49,
+    "spike": 2,
     "news": true,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": 15.79,
+     "change": 15.72,
      "unit": "%",
      "z": 1.1,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "공포지수(VIX) +15.79%"
+     "공포지수(VIX) +15.72%"
     ]
    }
   },
@@ -530,20 +555,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 2.3,
+    "score": 46,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": 15.79,
+     "change": 15.72,
      "unit": "%",
      "z": 1.1,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "공포지수(VIX) +15.79%"
+     "공포지수(VIX) +15.72%"
     ]
    }
   },
@@ -571,20 +596,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 2.3,
+    "score": 46,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": 15.79,
+     "change": 15.72,
      "unit": "%",
      "z": 1.1,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "공포지수(VIX) +15.79%"
+     "공포지수(VIX) +15.72%"
     ]
    }
   },
@@ -612,20 +637,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 2.3,
+    "score": 46,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": 15.79,
+     "change": 15.72,
      "unit": "%",
      "z": 1.1,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "공포지수(VIX) +15.79%"
+     "공포지수(VIX) +15.72%"
     ]
    }
   },
@@ -654,20 +679,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 2.3,
+    "score": 46,
+    "spike": 2,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": 15.79,
+     "change": 15.72,
      "unit": "%",
      "z": 1.1,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "공포지수(VIX) +15.79%"
+     "공포지수(VIX) +15.72%"
     ]
    }
   },
@@ -702,78 +727,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 44,
-    "spike": 1.4,
+    "score": 42,
+    "spike": 1.2,
     "news": true,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": 15.79,
+     "change": 15.72,
      "unit": "%",
      "z": 1.1,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '탄핵소추'",
-     "공포지수(VIX) +15.79%"
-    ]
-   }
-  },
-  {
-   "id": "1w7dk37",
-   "title": "코스피, 2%대 하락해 5130선 마감...개인 2조원대 매도·반도체株 급락",
-   "firstSeen": "2026-12-28T07:12:00.000Z",
-   "lastSeen": "2026-12-28T08:54:00.000Z",
-   "count": 8,
-   "sources": 8,
-   "topics": [
-    "war",
-    "fx",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[마감시황] 미·중 반도체 전운과 개인 2.1조 '팔자'에 코스피 2% 급락 5...",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789",
-     "host": "businesskorea.co.kr",
-     "at": "2026-12-28T08:54:00.000Z"
-    },
-    {
-     "title": "'양도세 피하자' 개인 2조 넘게 매도…코스피 2% 밀려 [마켓인사이트]",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280172&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-28T08:54:00.000Z"
-    },
-    {
-     "title": "美·中 반도체 갈등에 코스피 2% '급락'…환율도 1천335원대로 '상승'",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231740",
-     "host": "youthdaily.co.kr",
-     "at": "2026-12-28T08:52:00.000Z"
-    },
-    {
-     "title": "미-중 반도체 분쟁 우려…개인 매도에 코스피 2% '뚝'",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355422?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-28T08:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 38,
-    "spike": 2.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": 15.79,
-     "unit": "%",
-     "z": 1.1,
-     "date": "2026-12-28"
-    },
-    "why": [
-     "공포지수(VIX) +15.79%"
+     "공포지수(VIX) +15.72%"
     ]
    }
   },
@@ -781,9 +748,9 @@
    "id": "9131n9",
    "title": "美 국채 입찰·FOMC 의사록 촉각 … 반도체 수출 규제·배당락에 연말증...",
    "firstSeen": "2026-12-28T00:56:00.000Z",
-   "lastSeen": "2026-12-28T09:10:00.000Z",
-   "count": 7,
-   "sources": 7,
+   "lastSeen": "2026-12-28T07:50:00.000Z",
+   "count": 6,
+   "sources": 6,
    "topics": [
     "rates",
     "trade",
@@ -792,12 +759,6 @@
    ],
    "critical": [],
    "links": [
-    {
-     "title": "[중국증시-마감] 美 반도체 규제 우려에 하락",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451543",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-28T09:10:00.000Z"
-    },
     {
      "title": "[증시in&put]코스피, 美 대중 반도체 규제 우려···5130선 마감",
      "link": "http://www.finomy.com/news/articleView.html?idxno=271213",
@@ -815,82 +776,30 @@
      "link": "https://www.ddaily.co.kr/page/view/2026122815544370353",
      "host": "ddaily.co.kr",
      "at": "2026-12-28T07:04:00.000Z"
+    },
+    {
+     "title": "FOMC 의사록 앞두고 비트코인 1%대 하락",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088785",
+     "host": "newsclaim.co.kr",
+     "at": "2026-12-28T04:28:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 1.4,
+    "score": 27,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": 15.79,
+     "change": 15.72,
      "unit": "%",
      "z": 1.1,
      "date": "2026-12-28"
     },
     "why": [
-     "공포지수(VIX) +15.79%"
-    ]
-   }
-  },
-  {
-   "id": "1jex0kv",
-   "title": "[굿모닝! 글로벌 뉴욕증시] 무역 휴전은 연장, 반도체 규제는 강화…엇...",
-   "firstSeen": "2026-12-27T23:16:00.000Z",
-   "lastSeen": "2026-12-28T08:58:00.000Z",
-   "count": 4,
-   "sources": 3,
-   "topics": [
-    "war",
-    "trade",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[박승찬의 미중 대결과 공존③] 휴전은 연장, 빗장은 강화: G2 만찬이 남...",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010011001",
-     "host": "asiatoday.co.kr",
-     "at": "2026-12-28T08:58:00.000Z"
-    },
-    {
-     "title": "미·중 휴전에도 반도체 규제에 발목...코스피 2% 하락 [마감시황]",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035941",
-     "host": "m-i.kr",
-     "at": "2026-12-28T07:18:00.000Z"
-    },
-    {
-     "title": "[박정식의 국내 주식시황] 美·中 무역은 휴전, 반도체는 전쟁…코스피...",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307783",
-     "host": "newsquest.co.kr",
-     "at": "2026-12-27T23:22:00.000Z"
-    },
-    {
-     "title": "[굿모닝! 글로벌 뉴욕증시] 무역 휴전은 연장, 반도체 규제는 강화…엇...",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307781",
-     "host": "newsquest.co.kr",
-     "at": "2026-12-27T23:16:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 2.3,
-    "news": false,
-    "reaction": {
-     "symbol": "^VIX",
-     "label": "공포지수(VIX)",
-     "change": 15.79,
-     "unit": "%",
-     "z": 1.1,
-     "date": "2026-12-28"
-    },
-    "why": [
-     "공포지수(VIX) +15.79%"
+     "공포지수(VIX) +15.72%"
     ]
    }
   },
@@ -935,24 +844,132 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 1.4,
+    "score": 26,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "^VIX",
      "label": "공포지수(VIX)",
-     "change": 15.79,
+     "change": 15.72,
      "unit": "%",
      "z": 1.1,
      "date": "2026-12-28"
     },
     "why": [
-     "공포지수(VIX) +15.79%"
+     "공포지수(VIX) +15.72%"
+    ]
+   }
+  },
+  {
+   "id": "1jex0kv",
+   "title": "[굿모닝! 글로벌 뉴욕증시] 무역 휴전은 연장, 반도체 규제는 강화…엇...",
+   "firstSeen": "2026-12-27T23:16:00.000Z",
+   "lastSeen": "2026-12-28T07:18:00.000Z",
+   "count": 3,
+   "sources": 2,
+   "topics": [
+    "war",
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "미·중 휴전에도 반도체 규제에 발목...코스피 2% 하락 [마감시황]",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035941",
+     "host": "m-i.kr",
+     "at": "2026-12-28T07:18:00.000Z"
+    },
+    {
+     "title": "[박정식의 국내 주식시황] 美·中 무역은 휴전, 반도체는 전쟁…코스피...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307783",
+     "host": "newsquest.co.kr",
+     "at": "2026-12-27T23:22:00.000Z"
+    },
+    {
+     "title": "[굿모닝! 글로벌 뉴욕증시] 무역 휴전은 연장, 반도체 규제는 강화…엇...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307781",
+     "host": "newsquest.co.kr",
+     "at": "2026-12-27T23:16:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 25,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 15.72,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-28"
+    },
+    "why": [
+     "공포지수(VIX) +15.72%"
+    ]
+   }
+  },
+  {
+   "id": "r5c3ho",
+   "title": "9000피 뚫고 반토막 난 코스피… 美-이란 전쟁에 세계경제 휘청",
+   "firstSeen": "2026-12-27T19:33:00.000Z",
+   "lastSeen": "2026-12-28T02:02:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451459",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-28T02:02:00.000Z"
+    },
+    {
+     "title": "9000피 뚫고 반토막 난 코스피… 美-이란 전쟁에 세계경제 휘청",
+     "link": "https://www.donga.com/news/Society/article/all/20261228/135273331/2",
+     "host": "donga.com",
+     "at": "2026-12-27T19:33:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 24,
+    "spike": 2,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": 15.72,
+     "unit": "%",
+     "z": 1.1,
+     "date": "2026-12-28"
+    },
+    "why": [
+     "공포지수(VIX) +15.72%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-28T10:12:54.350Z",
+   "id": "1w7dk37",
+   "level": "caution",
+   "title": "코스피, 2%대 하락해 5130선 마감...개인 2조원대 매도·반도체株 급락",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "공포지수(VIX) +15.72%"
+   ],
+   "link": "https://biz.sbs.co.kr/article_hub/20000355318?division=NAVER",
+   "delivered": false
+  },
   {
    "at": "2026-12-28T09:31:57.410Z",
    "id": "6fjsfo",
@@ -1179,18 +1196,6 @@
     "S&P500 +0.71%"
    ],
    "link": "https://www.joongang.co.kr/article/25491253",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-28T01:47:44.346Z",
-   "id": "18b0p5u",
-   "level": "caution",
-   "title": "이스라엘 헤즈볼라 공습, 군사령관 사망…이란 전쟁 재개 가능성은?",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "공포지수(VIX) −5.48%"
-   ],
-   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010705",
    "delivered": false
   }
  ],
