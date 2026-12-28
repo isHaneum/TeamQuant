@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-28T03:33:04.774Z",
+ "updatedAt": "2026-12-28T03:47:47.487Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,8 +10,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-28",
-   "last": 5202.72998046875,
-   "change": -0.83,
+   "last": 5193.64013671875,
+   "change": -1.01,
    "z": -0.3,
    "sd": 3.2732821534835006,
    "source": "Yahoo",
@@ -23,9 +23,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-28",
-   "last": 742.1300048828125,
-   "change": 0.66,
-   "z": 0.2,
+   "last": 740.6300048828125,
+   "change": 0.46,
+   "z": 0.1,
    "sd": 3.274226080453789,
    "source": "Yahoo",
    "checked": true
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-28",
-   "last": 1336.0999755859375,
-   "change": -0.01,
-   "z": 0,
+   "last": 1335.6800537109375,
+   "change": -0.04,
+   "z": -0.1,
    "sd": 0.5692884814885171,
    "source": "Yahoo"
   },
@@ -74,9 +74,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-27",
-   "last": 80.69000244140625,
-   "change": -0.3,
-   "z": -0.1,
+   "last": 80.58000183105469,
+   "change": -0.43,
+   "z": -0.2,
    "sd": 2.7847124818660056,
    "source": "Yahoo"
   },
@@ -86,8 +86,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-27",
-   "last": 3606.39990234375,
-   "change": -1.11,
+   "last": 3605.39990234375,
+   "change": -1.13,
    "z": -0.7,
    "sd": 1.635515050682734,
    "source": "Yahoo"
@@ -119,31 +119,31 @@
   }
  ],
  "spikes": {
-  "war": 1.3,
-  "politics": 0.8,
-  "rates": 1.5,
+  "war": 1.1,
+  "politics": 0.5,
+  "rates": 1.4,
   "trade": 0.3,
   "fx": -0.1,
-  "energy": 1,
-  "market": 0.5,
+  "energy": 0.9,
+  "market": 0.3,
   "credit": -0.1,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 3.3,
+   "rate": 3.1,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 1,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.8,
-   "saturated": 1,
+   "rate": 3.6,
+   "saturated": 0,
    "queries": 3
   },
   "trade": {
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 4,
+   "rate": 3.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 2.6,
+   "rate": 2.4,
    "saturated": 0,
    "queries": 3
   },
@@ -184,9 +184,57 @@
  },
  "issues": [
   {
-   "id": "18b0p5u",
+   "id": "r3z5wb",
+   "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
+   "firstSeen": "2026-12-27T19:59:00.000Z",
+   "lastSeen": "2026-12-28T02:38:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "코스피 장중 5200 밑으로…반도체주 약세·희토류주 강세",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355281?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-28T02:38:00.000Z"
+    },
+    {
+     "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=762369",
+     "host": "econovill.com",
+     "at": "2026-12-27T21:20:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 40,
+    "spike": 1.1,
+    "news": true,
+    "reaction": {
+     "symbol": "GC=F",
+     "label": "금",
+     "change": -1.13,
+     "unit": "%",
+     "z": -0.7,
+     "date": "2026-12-27"
+    },
+    "why": [
+     "큰 사건 단어 '침공'",
+     "금 −1.13%"
+    ]
+   }
+  },
+  {
+   "id": "fzl2ou",
    "title": "이스라엘 헤즈볼라 공습, 군사령관 사망…이란 전쟁 재개 가능성은?",
-   "firstSeen": "2026-12-27T06:30:00.000Z",
+   "firstSeen": "2026-12-27T09:12:00.000Z",
    "lastSeen": "2026-12-27T09:12:00.000Z",
    "count": 1,
    "sources": 1,
@@ -207,62 +255,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 1.3,
+    "score": 37,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": -1.11,
+     "change": -1.13,
      "unit": "%",
      "z": -0.7,
      "date": "2026-12-27"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "금 −1.11%"
-    ]
-   }
-  },
-  {
-   "id": "r3z5wb",
-   "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
-   "firstSeen": "2026-12-27T19:59:00.000Z",
-   "lastSeen": "2026-12-27T21:20:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=762369",
-     "host": "econovill.com",
-     "at": "2026-12-27T21:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 38,
-    "spike": 1.3,
-    "news": false,
-    "reaction": {
-     "symbol": "GC=F",
-     "label": "금",
-     "change": -1.11,
-     "unit": "%",
-     "z": -0.7,
-     "date": "2026-12-27"
-    },
-    "why": [
-     "큰 사건 단어 '침공'",
-     "금 −1.11%"
+     "금 −1.13%"
     ]
    }
   },
@@ -290,20 +296,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 1.3,
+    "score": 37,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": -1.11,
+     "change": -1.13,
      "unit": "%",
      "z": -0.7,
      "date": "2026-12-27"
     },
     "why": [
      "큰 사건 단어 '침공'",
-     "금 −1.11%"
+     "금 −1.13%"
     ]
    }
   },
@@ -331,20 +337,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 1.3,
+    "score": 37,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": -1.11,
+     "change": -1.13,
      "unit": "%",
      "z": -0.7,
      "date": "2026-12-27"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "금 −1.11%"
+     "금 −1.13%"
     ]
    }
   },
@@ -372,20 +378,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 1.3,
+    "score": 37,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": -1.11,
+     "change": -1.13,
      "unit": "%",
      "z": -0.7,
      "date": "2026-12-27"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "금 −1.11%"
+     "금 −1.13%"
     ]
    }
   },
@@ -413,20 +419,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 1.3,
+    "score": 37,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": -1.11,
+     "change": -1.13,
      "unit": "%",
      "z": -0.7,
      "date": "2026-12-27"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "금 −1.11%"
+     "금 −1.13%"
     ]
    }
   },
@@ -454,20 +460,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 38,
-    "spike": 1.3,
+    "score": 37,
+    "spike": 1.1,
     "news": false,
     "reaction": {
      "symbol": "GC=F",
      "label": "금",
-     "change": -1.11,
+     "change": -1.13,
      "unit": "%",
      "z": -0.7,
      "date": "2026-12-27"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "금 −1.11%"
+     "금 −1.13%"
     ]
    }
   },
@@ -502,8 +508,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 37,
-    "spike": 0.8,
+    "score": 35,
+    "spike": 0.5,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
@@ -515,124 +521,6 @@
     },
     "why": [
      "큰 사건 단어 '탄핵소추'",
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "1uxvyay",
-   "title": "[굿모닝 오늘의 증시] 美 수출통제법 여파 지속…트럼프 서명 거부에도...",
-   "firstSeen": "2026-12-27T22:24:00.000Z",
-   "lastSeen": "2026-12-28T03:21:00.000Z",
-   "count": 15,
-   "sources": 15,
-   "topics": [
-    "politics",
-    "rates",
-    "trade",
-    "credit",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "말 바꾼 트럼프 “칩 통제법 서명 않을 것”…발효는 허용?",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749609&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-28T03:21:00.000Z"
-    },
-    {
-     "title": "트럼프, 대중국 반도체 수출통제법 서명 거부…입법 절차는 그대로",
-     "link": "https://magazine.hankyung.com/business/article/202612285313b",
-     "host": "magazine.hankyung.com",
-     "at": "2026-12-28T03:18:00.000Z"
-    },
-    {
-     "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금...",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-28T03:18:00.000Z"
-    },
-    {
-     "title": "트럼프 \"대중 반도체 수출통제법 서명 않을 것\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612281214594D4",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-28T03:15:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 32,
-    "spike": 1.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "splc2i",
-   "title": "코스피 소폭 하락 출발…외국인·기관, 장 초반 3500억 순매도",
-   "firstSeen": "2026-12-28T00:10:00.000Z",
-   "lastSeen": "2026-12-28T03:02:00.000Z",
-   "count": 10,
-   "sources": 10,
-   "topics": [
-    "rates",
-    "trade",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "외국인 '팔자'에 코스피 1% 하락…삼전닉스 동반 약세",
-     "link": "https://www.hankyung.com/article/2026122852446",
-     "host": "hankyung.com",
-     "at": "2026-12-28T03:02:00.000Z"
-    },
-    {
-     "title": "국채선물 하락 출발…한산한 연말 장세",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451465",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-28T02:10:00.000Z"
-    },
-    {
-     "title": "코스피, 반도체·자동차 대형주 약세에 1%대 하락…5170선 등락",
-     "link": "https://www.mediapen.com/news/view/1147424",
-     "host": "mediapen.com",
-     "at": "2026-12-28T01:44:00.000Z"
-    },
-    {
-     "title": "코스피, 반도체주 약세에 1%대 하락 출발...외국인·기관 동반 매도",
-     "link": "https://www.m-economynews.com/news/article.html?no=74859",
-     "host": "m-economynews.com",
-     "at": "2026-12-28T01:40:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 32,
-    "spike": 1.5,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
      "S&P500 +0.71%"
     ]
    }
@@ -661,8 +549,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 32,
-    "spike": 0.5,
+    "score": 30,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -675,6 +563,47 @@
     "why": [
      "큰 사건 단어 '대폭락'",
      "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "ntuk6k",
+   "title": "삼화전자·유니온머티리얼 등 7종목 28일 공매도 금지",
+   "firstSeen": "2026-12-28T01:56:00.000Z",
+   "lastSeen": "2026-12-28T01:56:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "policy"
+   ],
+   "critical": [
+    "policy"
+   ],
+   "links": [
+    {
+     "title": "삼화전자·유니온머티리얼 등 7종목 28일 공매도 금지",
+     "link": "http://www.kjdaily.com/article.php?aid=1798383958696346276",
+     "host": "kjdaily.com",
+     "at": "2026-12-28T01:56:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.01,
+     "unit": "%",
+     "z": -0.3,
+     "date": "2026-12-28"
+    },
+    "why": [
+     "큰 사건 단어 '공매도 금지'",
+     "코스피 −1.01%"
     ]
    }
   },
@@ -719,8 +648,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 1.5,
+    "score": 27,
+    "spike": 1.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -736,90 +665,109 @@
    }
   },
   {
-   "id": "ntuk6k",
-   "title": "삼화전자·유니온머티리얼 등 7종목 28일 공매도 금지",
-   "firstSeen": "2026-12-28T01:56:00.000Z",
-   "lastSeen": "2026-12-28T01:56:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "policy"
-   ],
-   "critical": [
-    "policy"
-   ],
-   "links": [
-    {
-     "title": "삼화전자·유니온머티리얼 등 7종목 28일 공매도 금지",
-     "link": "http://www.kjdaily.com/article.php?aid=1798383958696346276",
-     "host": "kjdaily.com",
-     "at": "2026-12-28T01:56:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 28,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -0.83,
-     "unit": "%",
-     "z": -0.3,
-     "date": "2026-12-28"
-    },
-    "why": [
-     "큰 사건 단어 '공매도 금지'",
-     "코스피 −0.83%"
-    ]
-   }
-  },
-  {
-   "id": "1ovsydr",
-   "title": "[주간 증시 전망대] 올해 마지막 3거래일…반도체 수출규제·배당락 변...",
-   "firstSeen": "2026-12-27T05:00:00.000Z",
-   "lastSeen": "2026-12-28T01:10:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "id": "splc2i",
+   "title": "코스피 하락 출발…삼성전자·SK하이닉스 약세에 1.41% 급락",
+   "firstSeen": "2026-12-28T00:10:00.000Z",
+   "lastSeen": "2026-12-28T02:10:00.000Z",
+   "count": 6,
+   "sources": 6,
    "topics": [
     "rates",
     "trade",
+    "market",
     "policy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "올해 증시 폐장까지 3거래일…코스피는 장 초반 5200선 약세",
-     "link": "https://www.segye.com/newsView/20261228504246?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-12-28T01:10:00.000Z"
+     "title": "국채선물 하락 출발…한산한 연말 장세",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451465",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-28T02:10:00.000Z"
     },
     {
-     "title": "[주간 뉴욕증시] 올해 마지막 거래 주간…FOMC 의사록·산타 랠리 주목",
-     "link": "https://www.newsis.com/view/NISX20261228_0003925223",
-     "host": "newsis.com",
-     "at": "2026-12-28T01:06:00.000Z"
-    },
-    {
-     "title": "코스피, 한 주간 1.86% 올라 5240선…올해 마지막 주 배당락·외국인 수...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135375",
-     "host": "pennmike.com",
-     "at": "2026-12-27T10:24:00.000Z"
-    },
-    {
-     "title": "[주간 증시 전망대] 올해 마지막 3거래일…반도체 수출규제·배당락 변...",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734092",
+     "title": "코스피, 5200선 내주며 하락 출발…코스닥 4거래일 연속 약세",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734160",
      "host": "the-biz.co.kr",
-     "at": "2026-12-27T05:00:00.000Z"
+     "at": "2026-12-28T01:14:00.000Z"
+    },
+    {
+     "title": "코스피, 美 대중 반도체 수출 규제 우려에 1%대 하락 출발",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=202612280955041208be44c0aacd_30",
+     "host": "beyondpost.co.kr",
+     "at": "2026-12-28T01:00:00.000Z"
+    },
+    {
+     "title": "美 반도체 수출통제 강화 우려···코스피 1% 하락 출발",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163579",
+     "host": "smartbizn.com",
+     "at": "2026-12-28T00:42:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 27,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1uxvyay",
+   "title": "[굿모닝 오늘의 증시] 美 수출통제법 여파 지속…트럼프 서명 거부에도...",
+   "firstSeen": "2026-12-27T22:24:00.000Z",
+   "lastSeen": "2026-12-28T03:33:00.000Z",
+   "count": 12,
+   "sources": 12,
+   "topics": [
+    "politics",
+    "trade",
+    "credit",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[이슈] 트럼프, 中 압박에 반도체 통제법 서명 거부 \"3차 세계대전 부를...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751760",
+     "host": "polinews.co.kr",
+     "at": "2026-12-28T03:33:00.000Z"
+    },
+    {
+     "title": "말 바꾼 트럼프 “칩 통제법 서명 않을 것”…발효는 허용?",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749609&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-28T03:21:00.000Z"
+    },
+    {
+     "title": "트럼프, 대중국 반도체 수출통제법 서명 거부…입법 절차는 그대로",
+     "link": "https://magazine.hankyung.com/business/article/202612285313b",
+     "host": "magazine.hankyung.com",
+     "at": "2026-12-28T03:18:00.000Z"
+    },
+    {
+     "title": "트럼프 \"대중 반도체 수출통제법 서명 않을 것\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612281214594D4",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-28T03:15:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
     "score": 24,
-    "spike": 1.5,
+    "spike": 0.5,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -874,8 +822,60 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 24,
-    "spike": 1.5,
+    "score": 23,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1ovsydr",
+   "title": "[주간 증시 전망대] 올해 마지막 3거래일…반도체 수출규제·배당락 변...",
+   "firstSeen": "2026-12-27T05:00:00.000Z",
+   "lastSeen": "2026-12-28T01:06:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "rates",
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[주간 뉴욕증시] 올해 마지막 거래 주간…FOMC 의사록·산타 랠리 주목",
+     "link": "https://www.newsis.com/view/NISX20261228_0003925223",
+     "host": "newsis.com",
+     "at": "2026-12-28T01:06:00.000Z"
+    },
+    {
+     "title": "코스피, 한 주간 1.86% 올라 5240선…올해 마지막 주 배당락·외국인 수...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135375",
+     "host": "pennmike.com",
+     "at": "2026-12-27T10:24:00.000Z"
+    },
+    {
+     "title": "[주간 증시 전망대] 올해 마지막 3거래일…반도체 수출규제·배당락 변...",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734092",
+     "host": "the-biz.co.kr",
+     "at": "2026-12-27T05:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 20,
+    "spike": 1.4,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -892,6 +892,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-28T03:47:47.487Z",
+   "id": "r3z5wb",
+   "level": "caution",
+   "title": "트럼프 \"칩통제법 땐 대만 침공 불가피\"…韓 반도체주·희토류주 향방 ...",
+   "why": [
+    "큰 사건 단어 '침공'",
+    "금 −1.13%"
+   ],
+   "link": "https://biz.sbs.co.kr/article_hub/20000355281?division=NAVER",
+   "delivered": false
+  },
   {
    "at": "2026-12-28T03:16:52.526Z",
    "id": "6fjsfo",
@@ -1110,18 +1122,6 @@
   },
   {
    "at": "2026-12-27T12:47:38.951Z",
-   "id": "18b0p5u",
-   "level": "caution",
-   "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "금 +0.91%"
-   ],
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311068",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-27T11:47:32.513Z",
    "id": "18b0p5u",
    "level": "caution",
    "title": "이스라엘 공습에 헤즈볼라 군사 수장 사망…중동 긴장 재고조(종합)",
