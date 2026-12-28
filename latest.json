@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-27T23:47:34.753Z",
+ "updatedAt": "2026-12-28T00:33:11.033Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,12 +10,11 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-28",
-   "last": 5246.43,
-   "change": 0,
-   "z": 0,
-   "sd": 3.271489292090862,
-   "source": "네이버 현재가",
-   "live": false,
+   "last": 5178.1298828125,
+   "change": -1.3,
+   "z": -0.4,
+   "sd": 3.2732821534835006,
+   "source": "Yahoo",
    "checked": true
   },
   {
@@ -24,12 +23,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-28",
-   "last": 737.23,
-   "change": 0,
-   "z": 0,
-   "sd": 3.2748426259267593,
+   "last": 741.05,
+   "change": 0.52,
+   "z": 0.2,
+   "sd": 3.274226080453789,
    "source": "네이버 현재가",
-   "live": false,
+   "live": true,
    "checked": true
   },
   {
@@ -63,10 +62,10 @@
    "label": "달러 환율",
    "unit": "%",
    "available": true,
-   "date": "2026-12-27",
-   "last": 1333.1800537109375,
-   "change": -0.23,
-   "z": -0.4,
+   "date": "2026-12-28",
+   "last": 1335.4000244140625,
+   "change": -0.06,
+   "z": -0.1,
    "sd": 0.5692884814885171,
    "source": "Yahoo"
   },
@@ -76,9 +75,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-27",
-   "last": 80.41999816894531,
-   "change": -0.63,
-   "z": -0.2,
+   "last": 80.1500015258789,
+   "change": -0.96,
+   "z": -0.3,
    "sd": 2.7847124818660056,
    "source": "Yahoo"
   },
@@ -88,9 +87,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-27",
-   "last": 3638.5,
-   "change": -0.22,
-   "z": -0.1,
+   "last": 3635.199951171875,
+   "change": -0.32,
+   "z": -0.2,
    "sd": 1.635515050682734,
    "source": "Yahoo"
   },
@@ -122,13 +121,13 @@
  ],
  "spikes": {
   "war": 1.7,
-  "politics": 0.9,
+  "politics": 0.6,
   "rates": 1.6,
-  "trade": 1.6,
+  "trade": 1.2,
   "fx": 0.3,
   "energy": 0.5,
-  "market": 0.6,
-  "credit": 0.2,
+  "market": 0.9,
+  "credit": -0.1,
   "disaster": 0,
   "policy": 0.2
  },
@@ -139,7 +138,7 @@
    "queries": 3
   },
   "politics": {
-   "rate": 1.1,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
@@ -149,7 +148,7 @@
    "queries": 3
   },
   "trade": {
-   "rate": 5.2,
+   "rate": 4.8,
    "saturated": 1,
    "queries": 2
   },
@@ -164,12 +163,12 @@
    "queries": 1
   },
   "market": {
-   "rate": 2.9,
+   "rate": 3.3,
    "saturated": 0,
    "queries": 3
   },
   "credit": {
-   "rate": 0.2,
+   "rate": 0,
    "saturated": 0,
    "queries": 2
   },
@@ -225,16 +224,16 @@
     "spike": 1.7,
     "news": true,
     "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.23,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -5.48,
      "unit": "%",
      "z": -0.4,
-     "date": "2026-12-27"
+     "date": "2026-12-24"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "달러 환율 −0.23%"
+     "공포지수(VIX) −5.48%"
     ]
    }
   },
@@ -272,16 +271,16 @@
     "spike": 1.7,
     "news": true,
     "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.23,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -5.48,
      "unit": "%",
      "z": -0.4,
-     "date": "2026-12-27"
+     "date": "2026-12-24"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "달러 환율 −0.23%"
+     "공포지수(VIX) −5.48%"
     ]
    }
   },
@@ -355,16 +354,57 @@
     "spike": 1.7,
     "news": false,
     "reaction": {
-     "symbol": "KRW=X",
-     "label": "달러 환율",
-     "change": -0.23,
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -5.48,
      "unit": "%",
      "z": -0.4,
-     "date": "2026-12-27"
+     "date": "2026-12-24"
     },
     "why": [
      "큰 사건 단어 '침공'",
-     "달러 환율 −0.23%"
+     "공포지수(VIX) −5.48%"
+    ]
+   }
+  },
+  {
+   "id": "j029yz",
+   "title": "공습에도 멈추지 않은 이란 핵…사찰 문 걸어 잠그고 러시아와 손잡았다",
+   "firstSeen": "2026-12-28T00:26:00.000Z",
+   "lastSeen": "2026-12-28T00:26:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "공습에도 멈추지 않은 이란 핵…사찰 문 걸어 잠그고 러시아와 손잡았다",
+     "link": "https://www.g-enews.com/view.php?ud=202612280704533545fda4f5ab74_1",
+     "host": "g-enews.com",
+     "at": "2026-12-28T00:26:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 42,
+    "spike": 1.7,
+    "news": false,
+    "reaction": {
+     "symbol": "^VIX",
+     "label": "공포지수(VIX)",
+     "change": -5.48,
+     "unit": "%",
+     "z": -0.4,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "공포지수(VIX) −5.48%"
     ]
    }
   },
@@ -417,47 +457,6 @@
    }
   },
   {
-   "id": "1ydgag9",
-   "title": "탄핵소추로 인한 직무정지의 위험성 - 헌재 마비와 입헌민주주의 붕괴 ...",
-   "firstSeen": "2026-12-27T01:43:00.000Z",
-   "lastSeen": "2026-12-27T01:43:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "politics"
-   ],
-   "critical": [
-    "politics"
-   ],
-   "links": [
-    {
-     "title": "탄핵소추로 인한 직무정지의 위험성 - 헌재 마비와 입헌민주주의 붕괴 ...",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911037&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2026-12-27T01:43:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 35,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "큰 사건 단어 '탄핵소추'",
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
    "id": "21i0up",
    "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로...",
    "firstSeen": "2026-12-27T19:44:00.000Z",
@@ -481,8 +480,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 0.6,
+    "score": 35,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -499,49 +498,50 @@
    }
   },
   {
-   "id": "1b0wn94",
-   "title": "트럼프 \"수출통제법 서명 안 해\"…떠밀리듯 中·쿠바 압박 [글로벌 뉴스...",
-   "firstSeen": "2026-12-27T21:21:00.000Z",
-   "lastSeen": "2026-12-27T23:42:00.000Z",
-   "count": 8,
+   "id": "upbrg1",
+   "title": "美 반도체 수출 규제 강화…어플라이드머티리얼즈 주가 9% 급락",
+   "firstSeen": "2026-12-27T15:00:00.000Z",
+   "lastSeen": "2026-12-28T00:31:00.000Z",
+   "count": 9,
    "sources": 8,
    "topics": [
-    "politics",
+    "war",
     "trade",
+    "market",
     "policy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "트럼프 서명 거부에도 美 대중 칩통제법 발효 전망...K반도체 영향은",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322776",
-     "host": "wolyo.co.kr",
-     "at": "2026-12-27T23:42:00.000Z"
+     "title": "美 반도체 규제 부담에 코스피 5200선 내줘…삼전닉스 1%대↓[개장시황...",
+     "link": "https://www.news1.kr/finance/market-exr/6399876",
+     "host": "news1.kr",
+     "at": "2026-12-28T00:31:00.000Z"
     },
     {
-     "title": "트럼프 서명 거부의 역설…반도체 규제 내년 발효",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49991",
-     "host": "newstopkorea.com",
-     "at": "2026-12-27T23:42:00.000Z"
+     "title": "장 초반 삼전닉스 1%대 약세…반도체 규제·수급 부담",
+     "link": "https://www.mt.co.kr/stock/2026/12/28/2026122809265179550",
+     "host": "mt.co.kr",
+     "at": "2026-12-28T00:28:00.000Z"
     },
     {
-     "title": "오늘의뉴스 - 연말 배당주 매수 마감에서 트럼프 반도체 수출통제법까지",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311591",
-     "host": "topstarnews.net",
-     "at": "2026-12-27T23:40:00.000Z"
+     "title": "코스피, 美 대중 반도체 규제 부담에 1%대 하락 출발",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158566",
+     "host": "ziksir.com",
+     "at": "2026-12-28T00:26:00.000Z"
     },
     {
-     "title": "트럼프 \"對中반도체통제법 서명 않겠다\"... 발효는 허용 방침",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892093",
-     "host": "getnews.co.kr",
-     "at": "2026-12-27T23:38:00.000Z"
+     "title": "美 반도체 규제 불확실성…코스피 장초반 1%대 하락",
+     "link": "https://news.mtn.co.kr/article/2026122809223685128",
+     "host": "news.mtn.co.kr",
+     "at": "2026-12-28T00:24:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
-    "spike": 1.6,
+    "score": 33,
+    "spike": 1.7,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -557,49 +557,89 @@
    }
   },
   {
-   "id": "19i52qo",
-   "title": "[주간 증시 전망대] 올해 마지막 3거래일…반도체 수출규제·배당락 변...",
-   "firstSeen": "2026-12-26T22:48:00.000Z",
-   "lastSeen": "2026-12-27T23:29:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "1ydgag9",
+   "title": "탄핵소추로 인한 직무정지의 위험성 - 헌재 마비와 입헌민주주의 붕괴 ...",
+   "firstSeen": "2026-12-27T01:43:00.000Z",
+   "lastSeen": "2026-12-27T01:43:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "rates",
-    "trade",
-    "policy"
+    "politics"
    ],
-   "critical": [],
+   "critical": [
+    "politics"
+   ],
    "links": [
     {
-     "title": "올해 코스피 마지막 사흘…배당락·美금리·FOMC 의사록 외인 수급은?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582658&class=53&grp=",
-     "host": "joseilbo.com",
-     "at": "2026-12-27T23:29:00.000Z"
-    },
-    {
-     "title": "올해 마지막 거래 주간⋯FOMC 의사록ㆍ미국 국채 입찰 주목 [뉴욕 인사이...",
-     "link": "https://www.etoday.co.kr/news/view/2665586",
-     "host": "etoday.co.kr",
-     "at": "2026-12-27T23:20:00.000Z"
-    },
-    {
-     "title": "[글로벌 마켓시황] 올해 마지막 거래 주간…뉴욕증시 '산타 랠리' 이어...",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911577&plink=ORI&cooper=NAVER",
+     "title": "탄핵소추로 인한 직무정지의 위험성 - 헌재 마비와 입헌민주주의 붕괴 ...",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911037&plink=ORI&cooper=NAVER",
      "host": "news.sbs.co.kr",
-     "at": "2026-12-27T22:37:00.000Z"
-    },
-    {
-     "title": "코스피, 한 주간 1.86% 올라 5240선…올해 마지막 주 배당락·외국인 수...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135375",
-     "host": "pennmike.com",
-     "at": "2026-12-27T10:24:00.000Z"
+     "at": "2026-12-27T01:43:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 1.6,
+    "score": 33,
+    "spike": 0.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "큰 사건 단어 '탄핵소추'",
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1el4qo0",
+   "title": "프리마켓부터 배당락·반도체 경계감…삼전 0.82%·SK하닉 1.27% 하락",
+   "firstSeen": "2026-12-27T23:16:00.000Z",
+   "lastSeen": "2026-12-28T00:30:00.000Z",
+   "count": 9,
+   "sources": 8,
+   "topics": [
+    "trade",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[개장시황] 코스피, 1%대 하락…반도체 수출통제법에 삼전닉스도 약세",
+     "link": "https://www.ajunews.com/view/20261228092124815",
+     "host": "ajunews.com",
+     "at": "2026-12-28T00:30:00.000Z"
+    },
+    {
+     "title": "코스피, 1%대 하락 출발‥삼성전자·SK하이닉스 동반 약세",
+     "link": "https://imnews.imbc.com/news/2026/econo/article/10003535_36932.html",
+     "host": "imnews.imbc.com",
+     "at": "2026-12-28T00:30:00.000Z"
+    },
+    {
+     "title": "코스피, 반도체주 약세에 5200선 붕괴",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325469&inflow=N",
+     "host": "newstomato.com",
+     "at": "2026-12-28T00:28:00.000Z"
+    },
+    {
+     "title": "코스피 장 초반 1%대 하락.. 반도체주 동반 약세",
+     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114914",
+     "host": "smarttoday.co.kr",
+     "at": "2026-12-28T00:28:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -618,15 +658,21 @@
    "id": "pmg78n",
    "title": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
    "firstSeen": "2026-12-27T04:37:00.000Z",
-   "lastSeen": "2026-12-27T22:48:00.000Z",
-   "count": 5,
-   "sources": 4,
+   "lastSeen": "2026-12-28T00:30:00.000Z",
+   "count": 6,
+   "sources": 5,
    "topics": [
     "rates",
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "[2027 미국 증시 전망] AI 수익성 의구심에 긴축 부담까지…월가, 내년 ...",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131937",
+     "host": "ntoday.co.kr",
+     "at": "2026-12-28T00:30:00.000Z"
+    },
     {
      "title": "월가가 보는 내년 돈의 향방은? [비즈 나우]",
      "link": "https://biz.sbs.co.kr/article_hub/20000355202?division=NAVER",
@@ -644,19 +690,71 @@
      "link": "https://www.news1.kr/world/usa-canada/6399568",
      "host": "news1.kr",
      "at": "2026-12-27T09:51:00.000Z"
-    },
-    {
-     "title": "월가, 2027년 증시 주도주로 'AI 하이퍼스케일러' 낙점",
-     "link": "https://www.mt.co.kr/world/2026/12/27/2026122711223356358",
-     "host": "mt.co.kr",
-     "at": "2026-12-27T04:53:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 26,
+    "score": 29,
     "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": 0.71,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-24"
+    },
+    "why": [
+     "S&P500 +0.71%"
+    ]
+   }
+  },
+  {
+   "id": "1b0wn94",
+   "title": "트럼프 \"수출통제법 서명 안 해\"…떠밀리듯 中·쿠바 압박 [글로벌 뉴스...",
+   "firstSeen": "2026-12-27T21:21:00.000Z",
+   "lastSeen": "2026-12-28T00:27:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "politics",
+    "trade",
+    "policy"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "트럼프 “대중 반도체 수출통제법 서명 안 할 것…미·중 관계·미국 농...",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566377",
+     "host": "ichannela.com",
+     "at": "2026-12-28T00:27:00.000Z"
+    },
+    {
+     "title": "트럼프 서명 없이 발효되는 대중 반도체 수출통제법...삼성·SK 중국 공...",
+     "link": "https://theopiniontimes.news/%eb%8c%80%ec%a4%91-%eb%b0%98%eb%8f%84%ec%b2%b4-%ec%88%98%ec%b6%9c%ed%86%b5%ec%a0%9c%eb%b2%95-%ed%8a%b8%eb%9f%bc%ed%94%84-%ec%84%9c%eb%aa%85-%ec%97%86%ec%9d%b4-%eb%b0%9c%ed%9a%a8-%ec%82%bc%ec%84%b1/",
+     "host": "theopiniontimes.news",
+     "at": "2026-12-28T00:23:00.000Z"
+    },
+    {
+     "title": "트럼프 서명 거부의 역설…반도체 규제 내년 발효",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49991",
+     "host": "newstopkorea.com",
+     "at": "2026-12-27T23:42:00.000Z"
+    },
+    {
+     "title": "[굿모닝 오늘의 증시] 美 수출통제법 여파 지속…트럼프 서명 거부에도...",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992956",
+     "host": "mbnmoney.mbn.co.kr",
+     "at": "2026-12-27T22:24:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 25,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -728,149 +826,48 @@
    }
   },
   {
-   "id": "upbrg1",
-   "title": "美 반도체 수출 규제 강화…어플라이드머티리얼즈 주가 9% 급락",
-   "firstSeen": "2026-12-27T15:00:00.000Z",
-   "lastSeen": "2026-12-27T23:22:00.000Z",
+   "id": "19i52qo",
+   "title": "[주간 증시 전망대] 올해 마지막 3거래일…반도체 수출규제·배당락 변...",
+   "firstSeen": "2026-12-26T22:48:00.000Z",
+   "lastSeen": "2026-12-27T23:29:00.000Z",
    "count": 4,
-   "sources": 3,
+   "sources": 4,
    "topics": [
-    "war",
+    "rates",
     "trade",
-    "market",
     "policy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[박정식의 국내 주식시황] 美·中 무역은 휴전, 반도체는 전쟁…코스피...",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307783",
-     "host": "newsquest.co.kr",
-     "at": "2026-12-27T23:22:00.000Z"
+     "title": "올해 코스피 마지막 사흘…배당락·美금리·FOMC 의사록 외인 수급은?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582658&class=53&grp=",
+     "host": "joseilbo.com",
+     "at": "2026-12-27T23:29:00.000Z"
     },
     {
-     "title": "[굿모닝! 글로벌 뉴욕증시] 무역 휴전은 연장, 반도체 규제는 강화…엇...",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307781",
-     "host": "newsquest.co.kr",
-     "at": "2026-12-27T23:16:00.000Z"
-    },
-    {
-     "title": "“규제 소식 하나에 5% 급락”…이번 주 삼전닉스 주가 변수는? [잇슈 머...",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749218&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-27T21:49:00.000Z"
-    },
-    {
-     "title": "美 반도체 수출 규제 강화…어플라이드머티리얼즈 주가 9% 급락",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98980",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-27T15:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 24,
-    "spike": 1.7,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "4l4w89",
-   "title": "중국, 대미 무역장벽 조사 2건 완료…\"결론은 적절한 시점에 공개\"",
-   "firstSeen": "2026-12-27T17:38:00.000Z",
-   "lastSeen": "2026-12-27T23:39:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "中상무부, 미국 무역장벽 조사 2건 마무리…결과 발표는 보류",
-     "link": "https://www.newspim.com/news/view/20261228000109",
-     "host": "newspim.com",
-     "at": "2026-12-27T23:39:00.000Z"
-    },
-    {
-     "title": "中, 美 무역장벽 조사 끝내고도 \"결론은 나중에\"…보복카드 쥐었나",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01974566645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-27T23:28:00.000Z"
-    },
-    {
-     "title": "중국, 대미 무역장벽 조사 2건 완료…\"결론은 적절한 시점에 공개\"",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855614",
-     "host": "jemin.com",
-     "at": "2026-12-27T17:38:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 22,
-    "spike": 1.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": 0.71,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-24"
-    },
-    "why": [
-     "S&P500 +0.71%"
-    ]
-   }
-  },
-  {
-   "id": "22ib8x",
-   "title": "28일 배당·대주주 절세 매매 사실상 마감…연말 증시 마지막 수급 시험...",
-   "firstSeen": "2026-12-26T11:58:00.000Z",
-   "lastSeen": "2026-12-27T23:20:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "[증시전망대] 연말 코스피, 배당 막차·대주주 회피 매매 겹친다…수급...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70321",
-     "host": "newsroad.co.kr",
+     "title": "올해 마지막 거래 주간⋯FOMC 의사록ㆍ미국 국채 입찰 주목 [뉴욕 인사이...",
+     "link": "https://www.etoday.co.kr/news/view/2665586",
+     "host": "etoday.co.kr",
      "at": "2026-12-27T23:20:00.000Z"
     },
     {
-     "title": "[마켓뷰] '배당·대주주 지정 회피' 수급 혼재…코스피 향방은",
-     "link": "https://www.yna.co.kr/view/AKR20261228016700008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-27T23:06:00.000Z"
+     "title": "코스피, 한 주간 1.86% 올라 5240선…올해 마지막 주 배당락·외국인 수...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135375",
+     "host": "pennmike.com",
+     "at": "2026-12-27T10:24:00.000Z"
     },
     {
-     "title": "28일 배당·대주주 절세 매매 사실상 마감…연말 증시 마지막 수급 시험...",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=762370",
-     "host": "econovill.com",
-     "at": "2026-12-27T22:58:00.000Z"
+     "title": "[주간 증시 전망대] 올해 마지막 3거래일…반도체 수출규제·배당락 변...",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734092",
+     "host": "the-biz.co.kr",
+     "at": "2026-12-27T05:00:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 22,
+    "score": 25,
     "spike": 1.6,
     "news": false,
     "reaction": {
@@ -887,9 +884,9 @@
    }
   },
   {
-   "id": "17f3zvq",
+   "id": "1t3bnay",
    "title": "[이번주 환율] 1330원대로 내려온 환율…연말 네고·배당금 역송금 주목",
-   "firstSeen": "2026-12-26T20:01:00.000Z",
+   "firstSeen": "2026-12-27T10:06:00.000Z",
    "lastSeen": "2026-12-27T23:23:00.000Z",
    "count": 2,
    "sources": 2,
@@ -934,6 +931,42 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-28T00:33:11.033Z",
+   "id": "18b0p5u",
+   "level": "caution",
+   "title": "이스라엘 헤즈볼라 공습, 군사령관 사망…이란 전쟁 재개 가능성은?",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "공포지수(VIX) −5.48%"
+   ],
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010705",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-28T00:33:11.033Z",
+   "id": "6fjsfo",
+   "level": "caution",
+   "title": "[아시아엔 선정 2026 국내 10대 뉴스] 대법원장 탄핵소추·대학생 시국선...",
+   "why": [
+    "큰 사건 단어 '탄핵소추'",
+    "S&P500 +0.71%"
+   ],
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3460980",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-28T00:33:11.033Z",
+   "id": "uynjbw",
+   "level": "caution",
+   "title": "러 공습에 우크라 하루 12명 사망…새해 휴전 앞두고 공방 격화",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "공포지수(VIX) −5.48%"
+   ],
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3461059",
+   "delivered": false
+  },
   {
    "at": "2026-12-27T23:27:44.760Z",
    "id": "18b0p5u",
@@ -1133,42 +1166,6 @@
    "title": "트럼프의 휴전 무색…러시아, 우크라에 다시 미사일 공격",
    "why": [
     "큰 사건 단어 '미사일 공격'",
-    "S&P500 +0.71%"
-   ],
-   "link": "https://www.ytn.co.kr/_ln/0104_202612270518000906",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-27T00:32:48.082Z",
-   "id": "khzuo0",
-   "level": "caution",
-   "title": "성탄절 휴전 끝나자마자 키이우 공습…러시아, 휴전 연장 요구엔 선 그...",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "달러 환율 −0.26%"
-   ],
-   "link": "https://www.jemin.com/news/articleView.html?idxno=855313",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-26T23:27:18.200Z",
-   "id": "l7r79n",
-   "level": "caution",
-   "title": "러·우크라 성탄절 휴전 종료 1시간 후 키이우 다시 공습 받아",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "S&P500 +0.71%"
-   ],
-   "link": "https://www.ytn.co.kr/_ln/0104_202612270518000906",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-26T22:10:31.316Z",
-   "id": "l7r79n",
-   "level": "caution",
-   "title": "러·우크라 성탄절 휴전 종료 1시간 후 키이우 다시 공습 받아",
-   "why": [
-    "큰 사건 단어 '공습'",
     "S&P500 +0.71%"
    ],
    "link": "https://www.ytn.co.kr/_ln/0104_202612270518000906",
