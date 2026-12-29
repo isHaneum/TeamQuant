@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-29T04:23:59.532Z",
+ "updatedAt": "2026-12-29T04:40:20.679Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -10,12 +10,11 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-29",
-   "last": 5196.4,
-   "change": 1.12,
+   "last": 5197.490234375,
+   "change": 1.14,
    "z": 0.3,
    "sd": 3.280203627666553,
-   "source": "네이버 현재가",
-   "live": true,
+   "source": "Yahoo",
    "checked": true
   },
   {
@@ -24,11 +23,12 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-29",
-   "last": 753.010009765625,
-   "change": 2.08,
-   "z": 0.6,
+   "last": 756.26,
+   "change": 2.52,
+   "z": 0.8,
    "sd": 3.2722562887515902,
-   "source": "Yahoo",
+   "source": "네이버 현재가",
+   "live": true,
    "checked": true
   },
   {
@@ -63,9 +63,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-29",
-   "last": 1332.780029296875,
-   "change": -0.04,
-   "z": -0.1,
+   "last": 1332.02001953125,
+   "change": -0.09,
+   "z": -0.2,
    "sd": 0.5684826604159193,
    "source": "Yahoo"
   },
@@ -75,8 +75,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-28",
-   "last": 80.97000122070312,
-   "change": 1.35,
+   "last": 80.91000366210938,
+   "change": 1.28,
    "z": 0.5,
    "sd": 2.7629527764638753,
    "source": "Yahoo"
@@ -87,9 +87,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-28",
-   "last": 3626.60009765625,
-   "change": 0.65,
-   "z": 0.4,
+   "last": 3622.5,
+   "change": 0.54,
+   "z": 0.3,
    "sd": 1.6384656926452283,
    "source": "Yahoo"
   },
@@ -120,30 +120,30 @@
   }
  ],
  "spikes": {
-  "war": 1.6,
-  "politics": 0.5,
-  "rates": 2,
+  "war": 1.7,
+  "politics": 0.2,
+  "rates": 1.8,
   "trade": 0.3,
   "fx": 0.9,
-  "energy": 0.4,
-  "market": 0.8,
+  "energy": 0.5,
+  "market": 0.9,
   "credit": 0.1,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 4.1,
+   "rate": 4.2,
    "saturated": 1,
    "queries": 3
   },
   "politics": {
-   "rate": 0.8,
+   "rate": 0.6,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 4.6,
+   "rate": 4.3,
    "saturated": 1,
    "queries": 3
   },
@@ -158,12 +158,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 2.7,
+   "rate": 3,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 3.1,
+   "rate": 3.2,
    "saturated": 1,
    "queries": 3
   },
@@ -185,73 +185,12 @@
  },
  "issues": [
   {
-   "id": "wxxm8b",
-   "title": "코스피, 美 쿠바 공습에도 상승 출발…장중 5200선 재진입",
-   "firstSeen": "2026-12-28T22:10:00.000Z",
-   "lastSeen": "2026-12-29T04:18:00.000Z",
-   "count": 24,
-   "sources": 24,
-   "topics": [
-    "war",
-    "fx",
-    "policy"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "[食전食후] 배당락에도 코스피 5200선 회복…개미 5300억 '사자'",
-     "link": "https://www.ajunews.com/view/20261229131301549",
-     "host": "ajunews.com",
-     "at": "2026-12-29T04:18:00.000Z"
-    },
-    {
-     "title": "[장중시황] 美 쿠바 공습에도 코스피 1%대 상승?한화시스템·LIG 등 방산...",
-     "link": "https://www.viva100.com/article/20261229500262",
-     "host": "viva100.com",
-     "at": "2026-12-29T03:22:00.000Z"
-    },
-    {
-     "title": "고점 매수 물린 개인…코스피 7764 넘어야 '원금 회복'",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309289",
-     "host": "financialpost.co.kr",
-     "at": "2026-12-29T02:46:00.000Z"
-    },
-    {
-     "title": "개인 매수 전환 코스피 장중 5200 회복",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355561?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-29T02:39:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 58,
-    "spike": 1.6,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 1.35,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-28"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
-    ]
-   }
-  },
-  {
    "id": "1rxvn37",
    "title": "뉴욕증시 개장 전 특징주...美 대중 반도체 수출 규제에 엔비디아↓·희...",
    "firstSeen": "2026-12-28T12:21:00.000Z",
    "lastSeen": "2026-12-29T02:27:00.000Z",
-   "count": 17,
-   "sources": 15,
+   "count": 14,
+   "sources": 12,
    "topics": [
     "war",
     "trade",
@@ -290,20 +229,139 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 58,
-    "spike": 1.6,
+    "score": 59,
+    "spike": 1.7,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 1.35,
+     "change": 1.28,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
+     "유가(WTI) +1.28%"
+    ]
+   }
+  },
+  {
+   "id": "e8h54i",
+   "title": "코스피, 장초반 1%대 반등해 5200선 공방...SK하이닉스 3%대 강세",
+   "firstSeen": "2026-12-29T00:24:00.000Z",
+   "lastSeen": "2026-12-29T04:30:00.000Z",
+   "count": 13,
+   "sources": 13,
+   "topics": [
+    "war",
+    "energy"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "“쿠바는 이란이 아니다”…美 공습에도 코스피 5200 회복, 유가·금값 ...",
+     "link": "https://www.joongang.co.kr/article/25491620",
+     "host": "joongang.co.kr",
+     "at": "2026-12-29T04:30:00.000Z"
+    },
+    {
+     "title": "[食전食후] 배당락에도 코스피 5200선 회복…개미 5300억 '사자'",
+     "link": "https://www.ajunews.com/view/20261229131301549",
+     "host": "ajunews.com",
+     "at": "2026-12-29T04:18:00.000Z"
+    },
+    {
+     "title": "고점 매수 물린 개인…코스피 7764 넘어야 '원금 회복'",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309289",
+     "host": "financialpost.co.kr",
+     "at": "2026-12-29T02:46:00.000Z"
+    },
+    {
+     "title": "개인 매수 전환 코스피 장중 5200 회복",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355561?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-29T02:39:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 59,
+    "spike": 1.7,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 1.28,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-28"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +1.28%"
+    ]
+   }
+  },
+  {
+   "id": "1rxvn37",
+   "title": "[중앙신문 12월 29일 아침뉴스] 미국의 쿠바 공습 여파 커져·재건축 초...",
+   "firstSeen": "2026-12-28T12:21:00.000Z",
+   "lastSeen": "2026-12-29T04:36:00.000Z",
+   "count": 9,
+   "sources": 8,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "[경제읽기] 美 쿠바 공습·배당락…코스피 부담 키우나",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261229133439YdH",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-29T04:36:00.000Z"
+    },
+    {
+     "title": "[장중시황] 美 쿠바 공습에도 코스피 1%대 상승?한화시스템·LIG 등 방산...",
+     "link": "https://www.viva100.com/article/20261229500262",
+     "host": "viva100.com",
+     "at": "2026-12-29T03:22:00.000Z"
+    },
+    {
+     "title": "'쿠바 공습' 악재에도…코스피, 장 초반 상승세",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261229103840IHa",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-29T01:39:00.000Z"
+    },
+    {
+     "title": "코스피 상승 출발...쿠바 공습·반도체 악재에도 오름세",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612291023331314",
+     "host": "ytn.co.kr",
+     "at": "2026-12-29T01:23:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 58,
+    "spike": 1.7,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 1.28,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-28"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +1.28%"
     ]
    }
   },
@@ -311,9 +369,9 @@
    "id": "164x2pa",
    "title": "[외환+] 원·달러 환율, 미군 쿠바 공습에 1340원 돌파",
    "firstSeen": "2026-12-28T07:54:00.000Z",
-   "lastSeen": "2026-12-29T03:42:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "lastSeen": "2026-12-29T04:40:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
     "war",
     "politics",
@@ -323,6 +381,18 @@
     "war"
    ],
    "links": [
+    {
+     "title": "트럼프의 쿠바 공습… 원·달러 환율 1330원대 초반",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088994",
+     "host": "newsclaim.co.kr",
+     "at": "2026-12-29T04:40:00.000Z"
+    },
+    {
+     "title": "안전자산은 금 아닌 달러⋯美 쿠바 공습에 ‘킹달러’ 급부상",
+     "link": "https://www.etoday.co.kr/news/view/2666338",
+     "host": "etoday.co.kr",
+     "at": "2026-12-29T04:30:00.000Z"
+    },
     {
      "title": "트럼프 '쿠바 공습'에 금융시장 출렁…원·달러 환율 1340원 돌파",
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=333624",
@@ -334,37 +404,80 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=03384966645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "host": "edaily.co.kr",
      "at": "2026-12-29T02:34:00.000Z"
-    },
-    {
-     "title": "[뉴욕마켓워치] 쿠바로 산타 걷어찬 트럼프…주식·채권↓달러↑",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451614",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-28T23:50:00.000Z"
-    },
-    {
-     "title": "[국제금융 브리핑] 미국 쿠바 공습에 달러 강세...트럼프, 추가 공격 가...",
-     "link": "https://www.tokenpost.kr/news/economy/461499",
-     "host": "tokenpost.kr",
-     "at": "2026-12-28T23:02:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 53,
-    "spike": 1.6,
+    "score": 56,
+    "spike": 1.7,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 1.35,
+     "change": 1.28,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
+     "유가(WTI) +1.28%"
+    ]
+   }
+  },
+  {
+   "id": "1430yxm",
+   "title": "美 쿠바 공습에 글로벌 금융시장 긴장⋯유가ㆍ물류 불안 고조",
+   "firstSeen": "2026-12-28T08:50:00.000Z",
+   "lastSeen": "2026-12-29T04:02:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war",
+    "fx",
+    "energy"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "쿠바 공습으로 미국 항로도 긴장",
+     "link": "https://www.naeil.com/news/read/613943?ref=naver",
+     "host": "naeil.com",
+     "at": "2026-12-29T04:02:00.000Z"
+    },
+    {
+     "title": "美 쿠바 공습에 연말 금융시장 긴장 … 증시·환율 충격 제한적, 비트코...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950130.html",
+     "host": "biz.newdaily.co.kr",
+     "at": "2026-12-29T02:16:00.000Z"
+    },
+    {
+     "title": "美 쿠바 공습에 글로벌 금융시장 긴장⋯유가ㆍ물류 불안 고조",
+     "link": "https://www.etoday.co.kr/news/view/2666024",
+     "host": "etoday.co.kr",
+     "at": "2026-12-28T08:50:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 48,
+    "spike": 1.7,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 1.28,
+     "unit": "%",
+     "z": 0.5,
+     "date": "2026-12-28"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +1.28%"
     ]
    }
   },
@@ -406,20 +519,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 47,
-    "spike": 1.6,
+    "score": 48,
+    "spike": 1.7,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 1.35,
+     "change": 1.28,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
+     "유가(WTI) +1.28%"
     ]
    }
   },
@@ -460,74 +573,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 47,
-    "spike": 1.6,
+    "score": 48,
+    "spike": 1.7,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 1.35,
+     "change": 1.28,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
-    ]
-   }
-  },
-  {
-   "id": "1ozpnf7",
-   "title": "장 초반 '5200피' 되찾은 코스피⋯美 쿠바 공습 충격 제한적",
-   "firstSeen": "2026-12-28T21:42:00.000Z",
-   "lastSeen": "2026-12-29T02:16:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "fx"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "美 쿠바 공습에 연말 금융시장 긴장 … 증시·환율 충격 제한적, 비트코...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950130.html",
-     "host": "biz.newdaily.co.kr",
-     "at": "2026-12-29T02:16:00.000Z"
-    },
-    {
-     "title": "쿠바 공습 충격 제한적...글로벌 시장이 흔들리지 않은 이유",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612291018380642",
-     "host": "ytn.co.kr",
-     "at": "2026-12-29T01:18:00.000Z"
-    },
-    {
-     "title": "장 초반 '5200피' 되찾은 코스피⋯美 쿠바 공습 충격 제한적",
-     "link": "http://www.inews24.com/view/9992822",
-     "host": "inews24.com",
-     "at": "2026-12-29T00:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 47,
-    "spike": 1.6,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 1.35,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-28"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
+     "유가(WTI) +1.28%"
     ]
    }
   },
@@ -569,32 +628,34 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 47,
-    "spike": 1.6,
+    "score": 48,
+    "spike": 1.7,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 1.35,
+     "change": 1.28,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
+     "유가(WTI) +1.28%"
     ]
    }
   },
   {
-   "id": "1430yxm",
-   "title": "美 쿠바 공습에 글로벌 금융시장 긴장⋯유가ㆍ물류 불안 고조",
-   "firstSeen": "2026-12-28T08:50:00.000Z",
-   "lastSeen": "2026-12-29T04:02:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "1bbnjxw",
+   "title": "이번엔 쿠바 때린 트럼프… 한국 증시 영향은",
+   "firstSeen": "2026-12-28T23:26:00.000Z",
+   "lastSeen": "2026-12-29T03:08:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
     "war",
+    "politics",
+    "fx",
     "energy"
    ],
    "critical": [
@@ -602,42 +663,48 @@
    ],
    "links": [
     {
-     "title": "쿠바 공습으로 미국 항로도 긴장",
-     "link": "https://www.naeil.com/news/read/613943?ref=naver",
-     "host": "naeil.com",
-     "at": "2026-12-29T04:02:00.000Z"
+     "title": "미국의 쿠바 공격… 한국 경제 영향은 미미",
+     "link": "https://m.skyedaily.com/news_view.html?ID=316927",
+     "host": "m.skyedaily.com",
+     "at": "2026-12-29T03:08:00.000Z"
     },
     {
-     "title": "美 쿠바 공습에 글로벌 금융시장 긴장⋯유가ㆍ물류 불안 고조",
-     "link": "https://www.etoday.co.kr/news/view/2666024",
-     "host": "etoday.co.kr",
-     "at": "2026-12-28T08:50:00.000Z"
+     "title": "트럼프 미국 쿠바 공습 이유는? 환율·유가·중국 증시·국내 증시 영향...",
+     "link": "https://www.christiantoday.co.kr/news/379615",
+     "host": "christiantoday.co.kr",
+     "at": "2026-12-29T01:54:00.000Z"
+    },
+    {
+     "title": "이번엔 쿠바 때린 트럼프… 한국 증시 영향은",
+     "link": "https://www.segye.com/newsView/20261229505927?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-29T01:52:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 44,
-    "spike": 1.6,
+    "score": 48,
+    "spike": 1.7,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 1.35,
+     "change": 1.28,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
+     "유가(WTI) +1.28%"
     ]
    }
   },
   {
-   "id": "1czh588",
+   "id": "1flupzz",
    "title": "[김대호 진단] 트럼프 쿠바 전쟁...최종 목표는?",
-   "firstSeen": "2026-12-28T15:00:00.000Z",
+   "firstSeen": "2026-12-28T07:42:00.000Z",
    "lastSeen": "2026-12-29T02:47:00.000Z",
    "count": 2,
    "sources": 2,
@@ -665,20 +732,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 44,
-    "spike": 1.6,
+    "score": 45,
+    "spike": 1.7,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 1.35,
+     "change": 1.28,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
+     "유가(WTI) +1.28%"
     ]
    }
   },
@@ -713,20 +780,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 44,
-    "spike": 1.6,
+    "score": 45,
+    "spike": 1.7,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 1.35,
+     "change": 1.28,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
+     "유가(WTI) +1.28%"
     ]
    }
   },
@@ -762,67 +829,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 44,
-    "spike": 1.6,
+    "score": 45,
+    "spike": 1.7,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 1.35,
+     "change": 1.28,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '호르무즈'",
-     "유가(WTI) +1.35%"
-    ]
-   }
-  },
-  {
-   "id": "1rxvn37",
-   "title": "[중앙신문 12월 29일 아침뉴스] 미국의 쿠바 공습 여파 커져·재건축 초...",
-   "firstSeen": "2026-12-28T12:21:00.000Z",
-   "lastSeen": "2026-12-29T01:30:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "전날 2% 하락 여파?...코스피, 미국 쿠바 공습에도 1%대 강세",
-     "link": "https://www.chosun.com/economy/money/2026/12/29/RETFF42HFFAGBN42OANOPF2KWY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "host": "chosun.com",
-     "at": "2026-12-29T01:30:00.000Z"
-    },
-    {
-     "title": "[중앙신문 12월 29일 아침뉴스] 미국의 쿠바 공습 여파 커져·재건축 초...",
-     "link": "https://www.jasm.co.kr/news/view/329356/?sc=Naver",
-     "host": "jasm.co.kr",
-     "at": "2026-12-28T22:10:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 44,
-    "spike": 1.6,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 1.35,
-     "unit": "%",
-     "z": 0.5,
-     "date": "2026-12-28"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
+     "유가(WTI) +1.28%"
     ]
    }
   },
@@ -858,70 +878,68 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 44,
-    "spike": 1.6,
+    "score": 45,
+    "spike": 1.7,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 1.35,
+     "change": 1.28,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
+     "유가(WTI) +1.28%"
     ]
    }
   },
   {
-   "id": "1bbnjxw",
-   "title": "이번엔 쿠바 때린 트럼프… 한국 증시 영향은",
-   "firstSeen": "2026-12-28T23:26:00.000Z",
-   "lastSeen": "2026-12-29T01:54:00.000Z",
+   "id": "59elv3",
+   "title": "비트코인, FOMC 의사록 공개 앞두고 연말 박스권…6600만원대[코인브리...",
+   "firstSeen": "2026-12-29T01:21:00.000Z",
+   "lastSeen": "2026-12-29T04:26:00.000Z",
    "count": 2,
    "sources": 2,
    "topics": [
     "war",
-    "politics",
-    "fx",
-    "energy"
+    "rates"
    ],
    "critical": [
     "war"
    ],
    "links": [
     {
-     "title": "트럼프 미국 쿠바 공습 이유는? 환율·유가·중국 증시·국내 증시 영향...",
-     "link": "https://www.christiantoday.co.kr/news/379615",
-     "host": "christiantoday.co.kr",
-     "at": "2026-12-29T01:54:00.000Z"
+     "title": "쿠바 공습에 밀렸던 비트코인 6600만원대 회복",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088988",
+     "host": "newsclaim.co.kr",
+     "at": "2026-12-29T04:26:00.000Z"
     },
     {
-     "title": "이번엔 쿠바 때린 트럼프… 한국 증시 영향은",
-     "link": "https://www.segye.com/newsView/20261229505927?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-12-29T01:52:00.000Z"
+     "title": "비트코인, FOMC 의사록 공개 앞두고 연말 박스권…6600만원대[코인브리...",
+     "link": "https://www.news1.kr/finance/blockchain-fintech/6401291",
+     "host": "news1.kr",
+     "at": "2026-12-29T01:21:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 44,
-    "spike": 1.6,
+    "score": 45,
+    "spike": 1.8,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 1.35,
+     "change": 1.28,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
+     "유가(WTI) +1.28%"
     ]
    }
   },
@@ -955,25 +973,109 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 44,
-    "spike": 1.6,
+    "score": 45,
+    "spike": 1.7,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": 1.35,
+     "change": 1.28,
      "unit": "%",
      "z": 0.5,
      "date": "2026-12-28"
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +1.35%"
+     "유가(WTI) +1.28%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-29T04:40:20.679Z",
+   "id": "1430yxm",
+   "level": "caution",
+   "title": "美 쿠바 공습에 글로벌 금융시장 긴장⋯유가ㆍ물류 불안 고조",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "유가(WTI) +1.28%"
+   ],
+   "link": "https://www.naeil.com/news/read/613943?ref=naver",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-29T04:40:20.679Z",
+   "id": "1flupzz",
+   "level": "caution",
+   "title": "[김대호 진단] 트럼프 쿠바 전쟁...최종 목표는?",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "유가(WTI) +1.28%"
+   ],
+   "link": "https://www.munhwa.com/article/11641992?ref=naver",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-29T04:40:20.679Z",
+   "id": "1mhgi80",
+   "level": "caution",
+   "title": "[송년기획] ② 2026 국내 10대 뉴스",
+   "why": [
+    "큰 사건 단어 '탄핵소추'",
+    "코스피 +1.14%"
+   ],
+   "link": "https://www.seoul.co.kr/news/society/2026/12/29/20261229014001?wlog_tag3=naver",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-29T04:40:20.679Z",
+   "id": "e8h54i",
+   "level": "caution",
+   "title": "코스피, 장초반 1%대 반등해 5200선 공방...SK하이닉스 3%대 강세",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "유가(WTI) +1.28%"
+   ],
+   "link": "https://www.joongang.co.kr/article/25491620",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-29T04:40:20.679Z",
+   "id": "ndi2ti",
+   "level": "caution",
+   "title": "쿠바 공습에 국내 증시 영향 '제한적'… 확전·반격 여부가 변수",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "유가(WTI) +1.28%"
+   ],
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135282272/1",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-29T04:40:20.679Z",
+   "id": "4szchw",
+   "level": "caution",
+   "title": "[특징주] 전날 급락한 반도체株 반등…삼성전자·SK하이닉스 강세",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "유가(WTI) +1.28%"
+   ],
+   "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97628",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-29T04:40:20.679Z",
+   "id": "59elv3",
+   "level": "caution",
+   "title": "비트코인, FOMC 의사록 공개 앞두고 연말 박스권…6600만원대[코인브리...",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "유가(WTI) +1.28%"
+   ],
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088988",
+   "delivered": false
+  },
   {
    "at": "2026-12-29T04:23:59.532Z",
    "id": "1fb3bpp",
@@ -1128,90 +1230,6 @@
     "코스피 +1.71%"
    ],
    "link": "https://www.seoul.co.kr/news/society/2026/12/29/20261229014001?wlog_tag3=naver",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-29T03:38:13.167Z",
-   "id": "ndi2ti",
-   "level": "caution",
-   "title": "쿠바 공습에 국내 증시 영향 '제한적'… 확전·반격 여부가 변수",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) +1.08%"
-   ],
-   "link": "https://www.donga.com/news/Economy/article/all/20261229/135282272/1",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-29T03:38:13.167Z",
-   "id": "uhyhvg",
-   "level": "caution",
-   "title": "美 반도체지수 반등 속...코스피·코스닥 '장 초반 상승'",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) +1.08%"
-   ],
-   "link": "http://www.yonhapnewstv.co.kr/news/MYH20261229114402KjJ",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-29T03:38:13.167Z",
-   "id": "4szchw",
-   "level": "caution",
-   "title": "[특징주] 전날 급락한 반도체株 반등…삼성전자·SK하이닉스 강세",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "코스피 +1.71%"
-   ],
-   "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97628",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-29T03:21:53.889Z",
-   "id": "1fb3bpp",
-   "level": "caution",
-   "title": "[부꾸미]\"반도체 올인은 금물\"…2027년 돈 버는 ETF, 따로 있다",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "코스피 +1.55%"
-   ],
-   "link": "https://www.ytn.co.kr/_ln/0134_202612291206340635",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-29T03:21:53.889Z",
-   "id": "1bbnjxw",
-   "level": "caution",
-   "title": "이번엔 쿠바 때린 트럼프… 한국 증시 영향은",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "코스피 +1.55%"
-   ],
-   "link": "https://www.christiantoday.co.kr/news/379615",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-29T02:56:20.234Z",
-   "id": "164x2pa",
-   "level": "caution",
-   "title": "[외환+] 원·달러 환율, 미군 쿠바 공습에 1340원 돌파",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "코스피 +1.59%"
-   ],
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03384966645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-29T02:56:20.234Z",
-   "id": "1rxvn37",
-   "level": "caution",
-   "title": "뉴욕증시 개장 전 특징주...美 대중 반도체 수출 규제에 엔비디아↓·희...",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "코스피 +1.59%"
-   ],
-   "link": "https://view.asiae.co.kr/article/2026122909100792685",
    "delivered": false
   }
  ],
