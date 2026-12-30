@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-30T19:27:20.382Z",
+ "updatedAt": "2026-12-30T19:47:50.290Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -38,8 +38,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-30",
-   "last": 7306.259765625,
-   "change": -1.18,
+   "last": 7310.35986328125,
+   "change": -1.12,
    "z": -0.8,
    "sd": 1.4227473846665333,
    "source": "Yahoo",
@@ -51,8 +51,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-30",
-   "last": 24598.716796875,
-   "change": -1.35,
+   "last": 24612.611328125,
+   "change": -1.3,
    "z": -0.7,
    "sd": 1.9367979031416171,
    "source": "Yahoo",
@@ -64,9 +64,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-30",
-   "last": 1335.1800537109375,
-   "change": -0.15,
-   "z": -0.3,
+   "last": 1335.780029296875,
+   "change": -0.1,
+   "z": -0.2,
    "sd": 0.5439490600194612,
    "source": "Yahoo"
   },
@@ -100,9 +100,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-30",
-   "last": 16.959999084472656,
-   "change": 9.07,
-   "z": 0.6,
+   "last": 17.31999969482422,
+   "change": 11.38,
+   "z": 0.8,
    "sd": 14.045793755220435,
    "source": "Yahoo",
    "checked": true
@@ -113,28 +113,28 @@
    "unit": "bp",
    "available": true,
    "date": "2026-12-30",
-   "last": 5.059999942779541,
-   "change": -0.4,
-   "z": -0.1,
+   "last": 5.052000045776367,
+   "change": -1.2,
+   "z": -0.2,
    "sd": 5.521433717777851,
    "source": "Yahoo"
   }
  ],
  "spikes": {
-  "war": -0.2,
+  "war": -0.5,
   "politics": -0.1,
   "rates": -0.6,
-  "trade": -2.5,
+  "trade": -1.5,
   "fx": -0.1,
   "energy": -0.5,
-  "market": -0.6,
-  "credit": -0.2,
+  "market": -0.5,
+  "credit": 0.1,
   "disaster": 0,
   "policy": -0.1
  },
  "rates": {
   "war": {
-   "rate": 1.7,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 3
   },
@@ -144,12 +144,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 0.8,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 0.7,
+   "rate": 1.7,
    "saturated": 0,
    "queries": 2
   },
@@ -164,12 +164,12 @@
    "queries": 1
   },
   "market": {
-   "rate": 0.8,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
   "credit": {
-   "rate": 0,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 2
   },
@@ -246,6 +246,66 @@
    }
   },
   {
+   "id": "ybxx4k",
+   "title": "러·우크라, 포로 1400명 추가 교환 돌입…개전 후 최대 규모 마무리 수...",
+   "firstSeen": "2026-12-29T20:50:00.000Z",
+   "lastSeen": "2026-12-30T19:46:00.000Z",
+   "count": 6,
+   "sources": 5,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "트럼프 “푸틴 종전 원해”…최대 규모 포로 교환에도 러·우 공방 지속",
+     "link": "https://www.segye.com/newsView/20261231500400?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-30T19:46:00.000Z"
+    },
+    {
+     "title": "러·우크라이나, 새해 휴전 앞두고 포로 350명 맞교환",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752549&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2026-12-30T18:49:00.000Z"
+    },
+    {
+     "title": "러·우크라, 새해 휴전 앞두고 포로 350명 맞교환",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612310255291549",
+     "host": "ytn.co.kr",
+     "at": "2026-12-30T17:55:00.000Z"
+    },
+    {
+     "title": "러·우크라, 새해 휴전 앞두고 포로 350명 맞교환",
+     "link": "https://www.yna.co.kr/view/AKR20261231002100108?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-30T16:37:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 43,
+    "spike": 0,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -2.91,
+     "unit": "%",
+     "z": -1.1,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "큰 사건 단어 '개전'",
+     "유가(WTI) −2.91%"
+    ]
+   }
+  },
+  {
    "id": "ejd8e",
    "title": "‘삼전·닉스’ 고점 대비 반토막 넘어…연간 47%·73% 오르며 롤러코스...",
    "firstSeen": "2026-12-30T07:52:00.000Z",
@@ -293,60 +353,49 @@
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": -1.18,
+     "change": -1.12,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-30"
     },
     "why": [
      "큰 사건 단어 '서킷브레이커'",
-     "S&P500 −1.18%"
+     "S&P500 −1.12%"
     ]
    }
   },
   {
-   "id": "ybxx4k",
-   "title": "러·우크라, 포로 1400명 추가 교환 돌입…개전 후 최대 규모 마무리 수...",
-   "firstSeen": "2026-12-29T20:50:00.000Z",
-   "lastSeen": "2026-12-30T18:49:00.000Z",
-   "count": 5,
-   "sources": 4,
+   "id": "1v9qu8b",
+   "title": "美 쿠바 공습, 러시아에 우크라이나 전쟁 정당화 명분 제공",
+   "firstSeen": "2026-12-30T11:46:00.000Z",
+   "lastSeen": "2026-12-30T19:28:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
-    "war"
+    "war",
+    "politics"
    ],
    "critical": [
     "war"
    ],
    "links": [
     {
-     "title": "러·우크라이나, 새해 휴전 앞두고 포로 350명 맞교환",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752549&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-30T18:49:00.000Z"
+     "title": "트럼프 '중국(대만!)' 발언 이어 쿠바 공습…중국에 대만 압박 명분 주나",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261231010012148",
+     "host": "asiatoday.co.kr",
+     "at": "2026-12-30T19:28:00.000Z"
     },
     {
-     "title": "러·우크라, 새해 휴전 앞두고 포로 350명 맞교환",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612310255291549",
-     "host": "ytn.co.kr",
-     "at": "2026-12-30T17:55:00.000Z"
-    },
-    {
-     "title": "러·우크라, 새해 휴전 앞두고 포로 350명 맞교환",
-     "link": "https://www.yna.co.kr/view/AKR20261231002100108?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-30T16:37:00.000Z"
-    },
-    {
-     "title": "러·우크라, 포로 700명 추가 맞교환…개전 후 최대 규모 마무리 수순(종...",
-     "link": "https://www.news1.kr/world/europe/6403778",
-     "host": "news1.kr",
-     "at": "2026-12-30T14:07:00.000Z"
+     "title": "美 쿠바 공습, 러시아에 우크라이나 전쟁 정당화 명분 제공",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95960",
+     "host": "the-today.com",
+     "at": "2026-12-30T14:22:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 40,
+    "score": 33,
     "spike": 0,
     "news": true,
     "reaction": {
@@ -358,7 +407,7 @@
      "date": "2026-12-30"
     },
     "why": [
-     "큰 사건 단어 '개전'",
+     "큰 사건 단어 '공습'",
      "유가(WTI) −2.91%"
     ]
    }
@@ -399,14 +448,14 @@
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": -1.18,
+     "change": -1.12,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-30"
     },
     "why": [
      "큰 사건 단어 '탄핵소추'",
-     "S&P500 −1.18%"
+     "S&P500 −1.12%"
     ]
    }
   },
@@ -446,14 +495,14 @@
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": -1.18,
+     "change": -1.12,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-30"
     },
     "why": [
      "큰 사건 단어 '빅스텝'",
-     "S&P500 −1.18%"
+     "S&P500 −1.12%"
     ]
    }
   },
@@ -476,47 +525,6 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548877",
      "host": "obsnews.co.kr",
      "at": "2026-12-30T11:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -2.91,
-     "unit": "%",
-     "z": -1.1,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) −2.91%"
-    ]
-   }
-  },
-  {
-   "id": "1v9qu8b",
-   "title": "美 쿠바 공습, 러시아에 우크라이나 전쟁 정당화 명분 제공",
-   "firstSeen": "2026-12-30T11:46:00.000Z",
-   "lastSeen": "2026-12-30T14:22:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "美 쿠바 공습, 러시아에 우크라이나 전쟁 정당화 명분 제공",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95960",
-     "host": "the-today.com",
-     "at": "2026-12-30T14:22:00.000Z"
     }
    ],
    "assess": {
@@ -607,20 +615,20 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 28,
-    "spike": 0,
+    "score": 29,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": -1.18,
+     "change": -1.12,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-30"
     },
     "why": [
      "큰 사건 단어 '뱅크런'",
-     "S&P500 −1.18%"
+     "S&P500 −1.12%"
     ]
    }
   },
@@ -714,9 +722,9 @@
      "at": "2026-12-30T08:36:00.000Z"
     },
     {
-     "title": "삼성전자·SK하이닉스, 올해 마지막 거래일 2%대 하락…연고점서 51~62% ...",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=413391",
-     "host": "fntoday.co.kr",
+     "title": "코스피, 올해 마지막 거래일 5177.80p 마감…반도체에 '발목'",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908648",
+     "host": "newsworks.co.kr",
      "at": "2026-12-30T08:24:00.000Z"
     }
    ],
@@ -743,20 +751,14 @@
    "id": "1btgfim",
    "title": "코스피, 올해 22.9% 상승한 5177.80 마감...우주·로봇·AI ETF ‘산타랠...",
    "firstSeen": "2026-12-30T06:33:00.000Z",
-   "lastSeen": "2026-12-30T13:20:00.000Z",
-   "count": 14,
-   "sources": 13,
+   "lastSeen": "2026-12-30T12:34:00.000Z",
+   "count": 13,
+   "sources": 12,
    "topics": [
     "market"
    ],
    "critical": [],
    "links": [
-    {
-     "title": "'9천' 찍었던 코스피 5177.8로 마감...연간 상승률 22.9%",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612302220111651",
-     "host": "ytn.co.kr",
-     "at": "2026-12-30T13:20:00.000Z"
-    },
     {
      "title": "'9000' 넘었던 코스피, 5177로 올해 마감",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=570008",
@@ -774,6 +776,12 @@
      "link": "https://www.segye.com/newsView/20261230515447?OutUrl=naver",
      "host": "segye.com",
      "at": "2026-12-30T11:33:00.000Z"
+    },
+    {
+     "title": "‘9천피’ 찍었던 코스피, 5177.8로 올해 마감… 삼성전자·SK하이닉스도...",
+     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286309",
+     "host": "womennews.co.kr",
+     "at": "2026-12-30T10:43:00.000Z"
     }
    ],
    "assess": {
@@ -785,13 +793,13 @@
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": -1.18,
+     "change": -1.12,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-30"
     },
     "why": [
-     "S&P500 −1.18%"
+     "S&P500 −1.12%"
     ]
    }
   },
@@ -842,51 +850,51 @@
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": -1.18,
+     "change": -1.12,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-30"
     },
     "why": [
-     "S&P500 −1.18%"
+     "S&P500 −1.12%"
     ]
    }
   },
   {
-   "id": "a90fue",
-   "title": "[마감 시황] '9천피' 찍고 롤러코스터 탄 2026년 증시…코스피 5,177선·코...",
-   "firstSeen": "2026-12-30T07:32:00.000Z",
-   "lastSeen": "2026-12-30T16:30:00.000Z",
+   "id": "15gkf9f",
+   "title": "연준 의사록 \"물가 진전 멈춰\"…거의 모든 참가자 추가 인상 필요성 공...",
+   "firstSeen": "2026-12-30T19:14:00.000Z",
+   "lastSeen": "2026-12-30T19:44:00.000Z",
    "count": 4,
    "sources": 4,
    "topics": [
-    "market"
+    "rates"
    ],
    "critical": [],
    "links": [
     {
-     "title": "[뉴스이슈&비즈] 9,000 찍고 5,177로 직하강… 코스피, '용두사미'의 한...",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83198",
-     "host": "issuenbiz.com",
-     "at": "2026-12-30T16:30:00.000Z"
+     "title": "美 연준 FOMC 의사록, 인플레 고착화 우려…내년 추가 인상에 무게",
+     "link": "https://www.fnnews.com/news/202612310412308674",
+     "host": "fnnews.com",
+     "at": "2026-12-30T19:44:00.000Z"
     },
     {
-     "title": "9천피 찍고 반토막…롤러코스터 탄 올해 한국 증시",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261231004906IaO",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-30T15:50:00.000Z"
+     "title": "연준 12월 의사록…\"물가 진전 정체\", 거의 모든 참석자 추가 인상 적절",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640241",
+     "host": "cbci.co.kr",
+     "at": "2026-12-30T19:20:00.000Z"
     },
     {
-     "title": "9천피 찍고 5천피로…코스피, 올해 22.9% 상승으로 폐장 [마켓인사이트...",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300160&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-30T08:59:00.000Z"
+     "title": "美 연준 의사록 \"거의 모든 위원, 추가 금리 인상 적절\"",
+     "link": "https://www.newspim.com/news/view/20261231000021",
+     "host": "newspim.com",
+     "at": "2026-12-30T19:17:00.000Z"
     },
     {
-     "title": "[마감 시황] '9천피' 찍고 롤러코스터 탄 2026년 증시…코스피 5,177선·코...",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285012",
-     "host": "businesskorea.co.kr",
-     "at": "2026-12-30T08:22:00.000Z"
+     "title": "연준 의사록 \"물가 진전 멈춰\"…거의 모든 참가자 추가 인상 필요성 공...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856429",
+     "host": "jemin.com",
+     "at": "2026-12-30T19:14:00.000Z"
     }
    ],
    "assess": {
@@ -898,13 +906,13 @@
     "reaction": {
      "symbol": "^GSPC",
      "label": "S&P500",
-     "change": -1.18,
+     "change": -1.12,
      "unit": "%",
      "z": -0.8,
      "date": "2026-12-30"
     },
     "why": [
-     "S&P500 −1.18%"
+     "S&P500 −1.12%"
     ]
    }
   },
