@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-30T12:17:22.112Z",
+ "updatedAt": "2026-12-30T12:33:16.151Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-30",
-   "last": 1332.489990234375,
-   "change": -0.35,
-   "z": -0.6,
+   "last": 1332.3299560546875,
+   "change": -0.36,
+   "z": -0.7,
    "sd": 0.5439490600194612,
    "source": "Yahoo"
   },
@@ -86,8 +86,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-30",
-   "last": 3547.60009765625,
-   "change": -0.47,
+   "last": 3547.89990234375,
+   "change": -0.46,
    "z": -0.3,
    "sd": 1.6394855296870736,
    "source": "Yahoo"
@@ -98,8 +98,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-30",
-   "last": 15.630000114440918,
-   "change": 0.51,
+   "last": 15.59000015258789,
+   "change": 0.26,
    "z": 0,
    "sd": 14.045793755220435,
    "source": "Yahoo",
@@ -120,12 +120,12 @@
  ],
  "spikes": {
   "war": -0.1,
-  "politics": 0.6,
+  "politics": 0.3,
   "rates": -0.4,
   "trade": -0.5,
   "fx": -0.1,
-  "energy": 0.1,
-  "market": 0.9,
+  "energy": -0.1,
+  "market": 0.8,
   "credit": -0.2,
   "disaster": 0,
   "policy": -0.1
@@ -137,12 +137,12 @@
    "queries": 3
   },
   "politics": {
-   "rate": 0.9,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 1.2,
+   "rate": 1.3,
    "saturated": 0,
    "queries": 3
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 2,
+   "rate": 1.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 3.1,
+   "rate": 3,
    "saturated": 0,
    "queries": 3
   },
@@ -183,6 +183,65 @@
   }
  },
  "issues": [
+  {
+   "id": "ejd8e",
+   "title": "정상 찍고 내려온 '삼전·닉스'… 6월 고점 대비 50~60%대 하락, 연간으...",
+   "firstSeen": "2026-12-30T07:52:00.000Z",
+   "lastSeen": "2026-12-30T11:37:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "market"
+   ],
+   "critical": [
+    "market"
+   ],
+   "links": [
+    {
+     "title": "1년간 23% 상승, 고점 대비 43% 하락…서킷브레이커 11회[숫자로 본 2026...",
+     "link": "https://www.khan.co.kr/article/202612302037025",
+     "host": "khan.co.kr",
+     "at": "2026-12-30T11:37:00.000Z"
+    },
+    {
+     "title": "[앵커리포트] 구천피 환호 끝...종가 고점 대비 -43%",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261230202358pO8",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-30T11:24:00.000Z"
+    },
+    {
+     "title": "롤러코스터 탄 '삼전·닉스'…고점 대비 53%·62% 하락",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2094781",
+     "host": "kado.net",
+     "at": "2026-12-30T08:34:00.000Z"
+    },
+    {
+     "title": "‘삼전·닉스’ 고점 대비 반토막 넘어…연간 47%·73% 오르며 롤러코스...",
+     "link": "https://www.globalepic.co.kr/view.php?ud=2026123017255271707cc35ccc5c_29",
+     "host": "globalepic.co.kr",
+     "at": "2026-12-30T08:30:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 46,
+    "spike": 0.8,
+    "news": true,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.16,
+     "unit": "%",
+     "z": -0.4,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "큰 사건 단어 '서킷브레이커'",
+     "코스피 −1.16%"
+    ]
+   }
+  },
   {
    "id": "189s21e",
    "title": "쿠바 랠리?…\"매수 기회\" 홍보 나선 트럼프",
@@ -226,8 +285,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 48,
-    "spike": 0.6,
+    "score": 45,
+    "spike": 0.3,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -240,65 +299,6 @@
     "why": [
      "큰 사건 단어 '공습'",
      "유가(WTI) −2.71%"
-    ]
-   }
-  },
-  {
-   "id": "ejd8e",
-   "title": "정상 찍고 내려온 '삼전·닉스'… 6월 고점 대비 50~60%대 하락, 연간으...",
-   "firstSeen": "2026-12-30T07:52:00.000Z",
-   "lastSeen": "2026-12-30T11:37:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "1년간 23% 상승, 고점 대비 43% 하락…서킷브레이커 11회[숫자로 본 2026...",
-     "link": "https://www.khan.co.kr/article/202612302037025",
-     "host": "khan.co.kr",
-     "at": "2026-12-30T11:37:00.000Z"
-    },
-    {
-     "title": "[앵커리포트] 구천피 환호 끝...종가 고점 대비 -43%",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261230202358pO8",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2026-12-30T11:24:00.000Z"
-    },
-    {
-     "title": "롤러코스터 탄 '삼전·닉스'…고점 대비 53%·62% 하락",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2094781",
-     "host": "kado.net",
-     "at": "2026-12-30T08:34:00.000Z"
-    },
-    {
-     "title": "‘삼전·닉스’ 고점 대비 반토막 넘어…연간 47%·73% 오르며 롤러코스...",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026123017255271707cc35ccc5c_29",
-     "host": "globalepic.co.kr",
-     "at": "2026-12-30T08:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 47,
-    "spike": 0.9,
-    "news": true,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.16,
-     "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "큰 사건 단어 '서킷브레이커'",
-     "코스피 −1.16%"
     ]
    }
   },
@@ -332,20 +332,20 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 36,
-    "spike": 0.6,
+    "score": 33,
+    "spike": 0.3,
     "news": true,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.35,
+     "change": -0.36,
      "unit": "%",
-     "z": -0.6,
+     "z": -0.7,
      "date": "2026-12-30"
     },
     "why": [
      "큰 사건 단어 '탄핵소추'",
-     "달러 환율 −0.35%"
+     "달러 환율 −0.36%"
     ]
    }
   },
@@ -374,8 +374,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 0.6,
+    "score": 30,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -416,8 +416,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 0.6,
+    "score": 30,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -429,48 +429,6 @@
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) −2.71%"
-    ]
-   }
-  },
-  {
-   "id": "11hom3l",
-   "title": "WTI 78.93달러·브렌트 89.37달러…호르무즈 피격에도 하락",
-   "firstSeen": "2026-12-30T06:44:00.000Z",
-   "lastSeen": "2026-12-30T06:44:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "fx",
-    "energy"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "WTI 78.93달러·브렌트 89.37달러…호르무즈 피격에도 하락",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640107",
-     "host": "cbci.co.kr",
-     "at": "2026-12-30T06:44:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 29,
-    "spike": 0.1,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -2.71,
-     "unit": "%",
-     "z": -1,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
      "유가(WTI) −2.71%"
     ]
    }
@@ -513,6 +471,48 @@
     "why": [
      "큰 사건 단어 '뱅크런'",
      "코스피 −1.16%"
+    ]
+   }
+  },
+  {
+   "id": "11hom3l",
+   "title": "WTI 78.93달러·브렌트 89.37달러…호르무즈 피격에도 하락",
+   "firstSeen": "2026-12-30T06:44:00.000Z",
+   "lastSeen": "2026-12-30T06:44:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "fx",
+    "energy"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "WTI 78.93달러·브렌트 89.37달러…호르무즈 피격에도 하락",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640107",
+     "host": "cbci.co.kr",
+     "at": "2026-12-30T06:44:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 28,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -2.71,
+     "unit": "%",
+     "z": -1,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "유가(WTI) −2.71%"
     ]
    }
   },
@@ -644,8 +644,8 @@
    "title": "올해 9000 찍었던 코스피, 5177.80 하락 마감",
    "firstSeen": "2026-12-30T06:33:00.000Z",
    "lastSeen": "2026-12-30T11:41:00.000Z",
-   "count": 16,
-   "sources": 15,
+   "count": 17,
+   "sources": 16,
    "topics": [
     "market"
    ],
@@ -670,17 +670,17 @@
      "at": "2026-12-30T11:33:00.000Z"
     },
     {
-     "title": "올해 코스피 5,177로 마감…급등락 장세",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752120&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-30T10:10:00.000Z"
+     "title": "9000 찍었던 코스피, 6개월 만에 반토막",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261231.22010010126",
+     "host": "kookje.co.kr",
+     "at": "2026-12-30T10:27:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 27,
-    "spike": 0.9,
+    "score": 26,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "^KS11",
@@ -699,15 +699,21 @@
    "id": "ufz39u",
    "title": "2026년 마지막 거래일 코스피 5177.80",
    "firstSeen": "2026-12-30T01:32:00.000Z",
-   "lastSeen": "2026-12-30T10:48:00.000Z",
-   "count": 10,
-   "sources": 10,
+   "lastSeen": "2026-12-30T12:24:00.000Z",
+   "count": 11,
+   "sources": 11,
    "topics": [
     "rates",
     "market"
    ],
    "critical": [],
    "links": [
+    {
+     "title": "코스피, 올해 마지막 거래일 5,177선 '마감'",
+     "link": "https://www.betanews.net/article/view/beta202612300121",
+     "host": "betanews.net",
+     "at": "2026-12-30T12:24:00.000Z"
+    },
     {
      "title": "코스피, 마지막 거래일 1.16% 하락…5천177.80 마감·연간 22.9% 상승",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=891058",
@@ -725,19 +731,13 @@
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451973",
      "host": "news.einfomax.co.kr",
      "at": "2026-12-30T08:56:00.000Z"
-    },
-    {
-     "title": "코스피 폐장 5,177.80 1.16%↓·코스닥 779.11 2.27%↑…2026년 마지막 정...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640150",
-     "host": "cbci.co.kr",
-     "at": "2026-12-30T08:50:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 27,
-    "spike": 0.9,
+    "score": 26,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -749,6 +749,62 @@
     },
     "why": [
      "미국 10년 금리 +0.03%p"
+    ]
+   }
+  },
+  {
+   "id": "1xvwppi",
+   "title": "9천피에 웃고 5천피에 울었다…‘롤러코스피’ 5177로 한 해 마감 [투자...",
+   "firstSeen": "2026-12-30T07:18:00.000Z",
+   "lastSeen": "2026-12-30T09:14:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "9000 찍고 4600선 밀려 ‘롤러코스피’…반도체 물린 개미 울었다",
+     "link": "https://www.sedaily.com/article/20132841?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-30T09:14:00.000Z"
+    },
+    {
+     "title": "9천피 찍고 반토막…외국인 떠난 '롤러코스피'",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355961?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-30T09:10:00.000Z"
+    },
+    {
+     "title": "9천피 찍고 5천피로…코스피, 올해 22.9% 상승으로 폐장 [마켓인사이트...",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300160&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-30T08:59:00.000Z"
+    },
+    {
+     "title": "9천피에 웃고 5천피에 울었다…‘롤러코스피’ 5177로 한 해 마감 [투자...",
+     "link": "https://biz.heraldcorp.com/article/10984422?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-30T07:18:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 18,
+    "spike": 0.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.16,
+     "unit": "%",
+     "z": -0.4,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "코스피 −1.16%"
     ]
    }
   },
@@ -793,8 +849,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 20,
-    "spike": 0.6,
+    "score": 17,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -810,114 +866,59 @@
    }
   },
   {
-   "id": "qdlzsf",
-   "title": "롤러코스터 탄 2026…사진으로 돌아보는 한 해上[노컷한컷]",
-   "firstSeen": "2026-12-30T00:01:00.000Z",
-   "lastSeen": "2026-12-30T10:09:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "1kpfdel",
+   "title": "강달러에 하이닉스 배당금 역송금 경계까지…환율 2.7원 오른 1333원 마감...",
+   "firstSeen": "2026-12-30T07:21:00.000Z",
+   "lastSeen": "2026-12-30T09:44:00.000Z",
+   "count": 6,
+   "sources": 6,
    "topics": [
-    "politics"
+    "rates",
+    "fx"
    ],
    "critical": [],
    "links": [
     {
-     "title": "‘롤러코스터 장세’의 한 해…G20 중 최고상승률이지만 체감은 ‘뚝’",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752115&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-30T10:09:00.000Z"
+     "title": "[2027 금융시장] 환율·금리 판도 바꾼 '칩 달러'…달러 흐름·내수 회복...",
+     "link": "https://www.ajunews.com/view/20261230143410251",
+     "host": "ajunews.com",
+     "at": "2026-12-30T09:44:00.000Z"
     },
     {
-     "title": "[사설] 롤러코스터 탄 증시, 새해엔 기본으로 돌아가야",
-     "link": "https://www.hani.co.kr/arti/opinion/editorial/1294401.html",
-     "host": "hani.co.kr",
-     "at": "2026-12-30T09:46:00.000Z"
+     "title": "원/달러 환율, 달러 강세에 1,333원...'FOMC 의사록' 공개 앞두고 경계",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=329359",
+     "host": "ppss.kr",
+     "at": "2026-12-30T09:40:00.000Z"
     },
     {
-     "title": "[마감 시황] '9천피' 찍고 롤러코스터 탄 2026년 증시…코스피 5,177선·코...",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285012",
-     "host": "businesskorea.co.kr",
-     "at": "2026-12-30T08:22:00.000Z"
+     "title": "원·달러 환율 1,333원 마감…FOMC 경계감",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005995336",
+     "host": "mbnmoney.mbn.co.kr",
+     "at": "2026-12-30T08:38:00.000Z"
     },
     {
-     "title": "4214.17→9114.55→5177.80…역대급 '롤러코스터' 탄 K-증시",
-     "link": "https://www.mt.co.kr/stock/2026/12/30/2026123017073134058",
-     "host": "mt.co.kr",
-     "at": "2026-12-30T08:19:00.000Z"
+     "title": "원·달러 환율, 美 긴축 경계감에 1333원…코스피 1.16% 하락",
+     "link": "https://www.betanews.net/article/view/beta202612300106",
+     "host": "betanews.net",
+     "at": "2026-12-30T08:30:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 20,
-    "spike": 0.6,
+    "score": 16,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "KRW=X",
      "label": "달러 환율",
-     "change": -0.35,
+     "change": -0.36,
      "unit": "%",
-     "z": -0.6,
+     "z": -0.7,
      "date": "2026-12-30"
     },
     "why": [
-     "달러 환율 −0.35%"
-    ]
-   }
-  },
-  {
-   "id": "1xvwppi",
-   "title": "9천피에 웃고 5천피에 울었다…‘롤러코스피’ 5177로 한 해 마감 [투자...",
-   "firstSeen": "2026-12-30T07:18:00.000Z",
-   "lastSeen": "2026-12-30T09:14:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "9000 찍고 4600선 밀려 ‘롤러코스피’…반도체 물린 개미 울었다",
-     "link": "https://www.sedaily.com/article/20132841?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-30T09:14:00.000Z"
-    },
-    {
-     "title": "9천피 찍고 반토막…외국인 떠난 '롤러코스피'",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355961?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-30T09:10:00.000Z"
-    },
-    {
-     "title": "9천피 찍고 5천피로…코스피, 올해 22.9% 상승으로 폐장 [마켓인사이트...",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300160&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-30T08:59:00.000Z"
-    },
-    {
-     "title": "9천피에 웃고 5천피에 울었다…‘롤러코스피’ 5177로 한 해 마감 [투자...",
-     "link": "https://biz.heraldcorp.com/article/10984422?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-30T07:18:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 19,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^KS11",
-     "label": "코스피",
-     "change": -1.16,
-     "unit": "%",
-     "z": -0.4,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "코스피 −1.16%"
+     "달러 환율 −0.36%"
     ]
    }
   }
