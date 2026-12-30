@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-30T16:47:38.143Z",
+ "updatedAt": "2026-12-30T17:11:07.934Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -38,9 +38,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-30",
-   "last": 7345.72021484375,
-   "change": -0.64,
-   "z": -0.5,
+   "last": 7347.10986328125,
+   "change": -0.63,
+   "z": -0.4,
    "sd": 1.4227473846665333,
    "source": "Yahoo",
    "checked": true
@@ -51,8 +51,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-30",
-   "last": 24752.38671875,
-   "change": -0.74,
+   "last": 24757.978515625,
+   "change": -0.72,
    "z": -0.4,
    "sd": 1.9367979031416171,
    "source": "Yahoo",
@@ -64,8 +64,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-30",
-   "last": 1335.3599853515625,
-   "change": -0.13,
+   "last": 1335.530029296875,
+   "change": -0.12,
    "z": -0.2,
    "sd": 0.5439490600194612,
    "source": "Yahoo"
@@ -100,9 +100,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-30",
-   "last": 16.34000015258789,
-   "change": 5.08,
-   "z": 0.4,
+   "last": 16.280000686645508,
+   "change": 4.69,
+   "z": 0.3,
    "sd": 14.045793755220435,
    "source": "Yahoo",
    "checked": true
@@ -113,18 +113,18 @@
    "unit": "bp",
    "available": true,
    "date": "2026-12-30",
-   "last": 5.059999942779541,
-   "change": -0.4,
-   "z": -0.1,
+   "last": 5.064000129699707,
+   "change": 0,
+   "z": 0,
    "sd": 5.521433717777851,
    "source": "Yahoo"
   }
  ],
  "spikes": {
-  "war": 0.2,
+  "war": 0,
   "politics": 0.2,
   "rates": -0.2,
-  "trade": -0.5,
+  "trade": -1,
   "fx": -0.1,
   "energy": -0.7,
   "market": 0.4,
@@ -134,7 +134,7 @@
  },
  "rates": {
   "war": {
-   "rate": 2.3,
+   "rate": 2.1,
    "saturated": 0,
    "queries": 3
   },
@@ -149,7 +149,7 @@
    "queries": 3
   },
   "trade": {
-   "rate": 2.8,
+   "rate": 2.3,
    "saturated": 0,
    "queries": 2
   },
@@ -291,16 +291,16 @@
     "spike": 0.4,
     "news": true,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.64,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.16,
      "unit": "%",
-     "z": -0.5,
+     "z": -0.4,
      "date": "2026-12-30"
     },
     "why": [
      "큰 사건 단어 '서킷브레이커'",
-     "S&P500 −0.64%"
+     "코스피 −1.16%"
     ]
    }
   },
@@ -338,16 +338,16 @@
     "spike": 0.2,
     "news": true,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.64,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.16,
      "unit": "%",
-     "z": -0.5,
+     "z": -0.4,
      "date": "2026-12-30"
     },
     "why": [
      "큰 사건 단어 '탄핵소추'",
-     "S&P500 −0.64%"
+     "코스피 −1.16%"
     ]
    }
   },
@@ -381,8 +381,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
-    "spike": 0.2,
+    "score": 29,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -395,6 +395,47 @@
     "why": [
      "큰 사건 단어 '개전'",
      "유가(WTI) −2.7%"
+    ]
+   }
+  },
+  {
+   "id": "10fovbo",
+   "title": "[금융의 미래 ③] AI 해킹發 뱅크런 올까…방어벽 높이는 은행들",
+   "firstSeen": "2026-12-29T21:00:00.000Z",
+   "lastSeen": "2026-12-29T21:00:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "credit"
+   ],
+   "critical": [
+    "credit"
+   ],
+   "links": [
+    {
+     "title": "[금융의 미래 ③] AI 해킹發 뱅크런 올까…방어벽 높이는 은행들",
+     "link": "http://www.newswatch.kr/news/articleView.html?idxno=82503",
+     "host": "newswatch.kr",
+     "at": "2026-12-29T21:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 29,
+    "spike": 0.1,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.16,
+     "unit": "%",
+     "z": -0.4,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "큰 사건 단어 '뱅크런'",
+     "코스피 −1.16%"
     ]
    }
   },
@@ -422,8 +463,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 0.2,
+    "score": 28,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -463,8 +504,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 30,
-    "spike": 0.2,
+    "score": 28,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -477,47 +518,6 @@
     "why": [
      "큰 사건 단어 '공습'",
      "유가(WTI) −2.7%"
-    ]
-   }
-  },
-  {
-   "id": "10fovbo",
-   "title": "[금융의 미래 ③] AI 해킹發 뱅크런 올까…방어벽 높이는 은행들",
-   "firstSeen": "2026-12-29T21:00:00.000Z",
-   "lastSeen": "2026-12-29T21:00:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "credit"
-   ],
-   "critical": [
-    "credit"
-   ],
-   "links": [
-    {
-     "title": "[금융의 미래 ③] AI 해킹發 뱅크런 올까…방어벽 높이는 은행들",
-     "link": "http://www.newswatch.kr/news/articleView.html?idxno=82503",
-     "host": "newswatch.kr",
-     "at": "2026-12-29T21:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 29,
-    "spike": 0.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.64,
-     "unit": "%",
-     "z": -0.5,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "큰 사건 단어 '뱅크런'",
-     "S&P500 −0.64%"
     ]
    }
   },
@@ -565,15 +565,72 @@
     "spike": 0.4,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.64,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.16,
      "unit": "%",
-     "z": -0.5,
+     "z": -0.4,
      "date": "2026-12-30"
     },
     "why": [
-     "S&P500 −0.64%"
+     "코스피 −1.16%"
+    ]
+   }
+  },
+  {
+   "id": "kg6kzd",
+   "title": "트럼프-푸틴 통화…\"1월 아부다비서 우크라 평화협상 재개\"(종합)",
+   "firstSeen": "2026-12-30T16:09:00.000Z",
+   "lastSeen": "2026-12-30T16:46:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "러 \"이르면 1월 아부다비서 우크라 평화협상 재개\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612310146499536",
+     "host": "ytn.co.kr",
+     "at": "2026-12-30T16:46:00.000Z"
+    },
+    {
+     "title": "트럼프·푸틴 전화 회담… 내년 1월 아부다비서 우크라 평화협상 재개",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462226",
+     "host": "newscj.com",
+     "at": "2026-12-30T16:44:00.000Z"
+    },
+    {
+     "title": "트럼프, 푸틴 전화 통화…“1월 우크라이나 평화협상 재개”",
+     "link": "https://www.joongang.co.kr/article/25492268",
+     "host": "joongang.co.kr",
+     "at": "2026-12-30T16:42:00.000Z"
+    },
+    {
+     "title": "트럼프-푸틴 40분 통화…\"1월 아부다비서 우크라 협상 재개·연말 대규모...",
+     "link": "https://www.fnnews.com/news/202612310128415129",
+     "host": "fnnews.com",
+     "at": "2026-12-30T16:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 19,
+    "spike": 0.2,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -2.7,
+     "unit": "%",
+     "z": -1,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "유가(WTI) −2.7%"
     ]
    }
   },
@@ -621,129 +678,15 @@
     "spike": 0.4,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.64,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.16,
      "unit": "%",
-     "z": -0.5,
+     "z": -0.4,
      "date": "2026-12-30"
     },
     "why": [
-     "S&P500 −0.64%"
-    ]
-   }
-  },
-  {
-   "id": "kg6kzd",
-   "title": "트럼프-푸틴 통화…\"1월 아부다비서 우크라 평화협상 재개\"(종합)",
-   "firstSeen": "2026-12-30T16:09:00.000Z",
-   "lastSeen": "2026-12-30T16:44:00.000Z",
-   "count": 6,
-   "sources": 6,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "트럼프·푸틴 전화 회담… 내년 1월 아부다비서 우크라 평화협상 재개",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462226",
-     "host": "newscj.com",
-     "at": "2026-12-30T16:44:00.000Z"
-    },
-    {
-     "title": "트럼프, 푸틴 전화 통화…“1월 우크라이나 평화협상 재개”",
-     "link": "https://www.joongang.co.kr/article/25492268",
-     "host": "joongang.co.kr",
-     "at": "2026-12-30T16:42:00.000Z"
-    },
-    {
-     "title": "트럼프-푸틴 40분 통화…\"1월 아부다비서 우크라 협상 재개·연말 대규모...",
-     "link": "https://www.fnnews.com/news/202612310128415129",
-     "host": "fnnews.com",
-     "at": "2026-12-30T16:32:00.000Z"
-    },
-    {
-     "title": "트럼프 \"푸틴, 전쟁 끝내고 평화 원하는 강한 느낌 받아\"",
-     "link": "https://www.newspim.com/news/view/20261231000013",
-     "host": "newspim.com",
-     "at": "2026-12-30T16:25:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 18,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -2.7,
-     "unit": "%",
-     "z": -1,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "유가(WTI) −2.7%"
-    ]
-   }
-  },
-  {
-   "id": "1uer0ss",
-   "title": "이달 코스피 하락에도…우주·신재생·로봇 ETF는 '산타 랠리'(종합)",
-   "firstSeen": "2026-12-30T06:26:00.000Z",
-   "lastSeen": "2026-12-30T15:04:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "war",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "코스피 제자리에도 우주항공·방산·로봇 ETF 강세",
-     "link": "https://www.kjdaily.com/article.php?aid=1798642943696744276",
-     "host": "kjdaily.com",
-     "at": "2026-12-30T15:04:00.000Z"
-    },
-    {
-     "title": "[심층취재] 찬바람 부는 코스피속 독주…우주·방산·로봇 ETF가 쓴 12월...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99435",
-     "host": "thefairnews.co.kr",
-     "at": "2026-12-30T15:00:00.000Z"
-    },
-    {
-     "title": "올해 9000 찍었던 코스피, 5177.80 하락 마감",
-     "link": "https://www.etnews.com/20261230000401",
-     "host": "etnews.com",
-     "at": "2026-12-30T07:23:00.000Z"
-    },
-    {
-     "title": "코스피, 올해 22.9% 상승한 5177.80 마감...우주·로봇·AI ETF ‘산타랠...",
-     "link": "https://www.m-economynews.com/news/article.html?no=74971",
-     "host": "m-economynews.com",
-     "at": "2026-12-30T07:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 17,
-    "spike": 0.2,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -2.7,
-     "unit": "%",
-     "z": -1,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "유가(WTI) −2.7%"
+     "코스피 −1.16%"
     ]
    }
   },
@@ -791,54 +734,54 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.64,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.16,
      "unit": "%",
-     "z": -0.5,
+     "z": -0.4,
      "date": "2026-12-30"
     },
     "why": [
-     "S&P500 −0.64%"
+     "코스피 −1.16%"
     ]
    }
   },
   {
-   "id": "r369zg",
-   "title": "원·달러 환율, 美 긴축 경계감에 1333원…코스피 1.16% 하락",
-   "firstSeen": "2026-12-30T07:18:00.000Z",
-   "lastSeen": "2026-12-30T15:58:00.000Z",
+   "id": "1uer0ss",
+   "title": "이달 코스피 하락에도…우주·신재생·로봇 ETF는 '산타 랠리'(종합)",
+   "firstSeen": "2026-12-30T06:26:00.000Z",
+   "lastSeen": "2026-12-30T15:04:00.000Z",
    "count": 5,
    "sources": 5,
    "topics": [
-    "rates",
-    "fx"
+    "war",
+    "energy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "미 국채가 하락…FOMC 의사록 경계감",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451989",
-     "host": "news.einfomax.co.kr",
-     "at": "2026-12-30T15:58:00.000Z"
+     "title": "코스피 제자리에도 우주항공·방산·로봇 ETF 강세",
+     "link": "https://www.kjdaily.com/article.php?aid=1798642943696744276",
+     "host": "kjdaily.com",
+     "at": "2026-12-30T15:04:00.000Z"
     },
     {
-     "title": "[2027 금융시장] 환율·금리 판도 바꾼 '칩 달러'…달러 흐름·내수 회복...",
-     "link": "https://www.ajunews.com/view/20261230143410251",
-     "host": "ajunews.com",
-     "at": "2026-12-30T09:44:00.000Z"
+     "title": "[심층취재] 찬바람 부는 코스피속 독주…우주·방산·로봇 ETF가 쓴 12월...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99435",
+     "host": "thefairnews.co.kr",
+     "at": "2026-12-30T15:00:00.000Z"
     },
     {
-     "title": "원/달러 환율, 달러 강세에 1,333원...'FOMC 의사록' 공개 앞두고 경계",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=329359",
-     "host": "ppss.kr",
-     "at": "2026-12-30T09:40:00.000Z"
+     "title": "올해 9000 찍었던 코스피, 5177.80 하락 마감",
+     "link": "https://www.etnews.com/20261230000401",
+     "host": "etnews.com",
+     "at": "2026-12-30T07:23:00.000Z"
     },
     {
-     "title": "원·달러 환율 1,333원 마감…FOMC 경계감",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005995336",
-     "host": "mbnmoney.mbn.co.kr",
-     "at": "2026-12-30T08:38:00.000Z"
+     "title": "코스피, 올해 22.9% 상승한 5177.80 마감...우주·로봇·AI ETF ‘산타랠...",
+     "link": "https://www.m-economynews.com/news/article.html?no=74971",
+     "host": "m-economynews.com",
+     "at": "2026-12-30T07:20:00.000Z"
     }
    ],
    "assess": {
@@ -848,15 +791,15 @@
     "spike": 0,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.64,
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -2.7,
      "unit": "%",
-     "z": -0.5,
+     "z": -1,
      "date": "2026-12-30"
     },
     "why": [
-     "S&P500 −0.64%"
+     "유가(WTI) −2.7%"
     ]
    }
   },
@@ -904,15 +847,15 @@
     "spike": 0.4,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.64,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.16,
      "unit": "%",
-     "z": -0.5,
+     "z": -0.4,
      "date": "2026-12-30"
     },
     "why": [
-     "S&P500 −0.64%"
+     "코스피 −1.16%"
     ]
    }
   },
@@ -954,15 +897,65 @@
     "spike": 0.4,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.64,
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.16,
      "unit": "%",
-     "z": -0.5,
+     "z": -0.4,
      "date": "2026-12-30"
     },
     "why": [
-     "S&P500 −0.64%"
+     "코스피 −1.16%"
+    ]
+   }
+  },
+  {
+   "id": "1y1ngg4",
+   "title": "천당과 지옥 오간 코스피·뒷걸음질 코스닥…2026 증시 결산",
+   "firstSeen": "2026-12-30T08:18:00.000Z",
+   "lastSeen": "2026-12-30T13:40:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "‘9천피’ 짧은 환희, 유례없는 널뛰기…천당과 지옥 오간 한해",
+     "link": "https://biz.heraldcorp.com/article/10984297?ref=naver",
+     "host": "biz.heraldcorp.com",
+     "at": "2026-12-30T13:40:00.000Z"
+    },
+    {
+     "title": "'9,114→5,177' 천국과 지옥 오간 코스피…개미들 울고 웃었다",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300177&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-30T13:07:00.000Z"
+    },
+    {
+     "title": "천당과 지옥 오간 코스피·뒷걸음질 코스닥…2026 증시 결산",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612300109",
+     "host": "sentv.co.kr",
+     "at": "2026-12-30T08:54:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 12,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^KS11",
+     "label": "코스피",
+     "change": -1.16,
+     "unit": "%",
+     "z": -0.4,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "코스피 −1.16%"
     ]
    }
   }
