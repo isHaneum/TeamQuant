@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-30T22:47:35.569Z",
+ "updatedAt": "2026-12-30T23:11:10.225Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -64,7 +64,7 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-30",
-   "last": 1334.77001953125,
+   "last": 1334.699951171875,
    "change": -0.18,
    "z": -0.3,
    "sd": 0.5439490600194612,
@@ -121,10 +121,10 @@
   }
  ],
  "spikes": {
-  "war": 2.2,
-  "politics": 2.4,
+  "war": 2.4,
+  "politics": 2.1,
   "rates": 1.1,
-  "trade": 1.3,
+  "trade": 1.4,
   "fx": 0.3,
   "energy": 2.4,
   "market": 2.6,
@@ -134,12 +134,12 @@
  },
  "rates": {
   "war": {
-   "rate": 5.7,
+   "rate": 6,
    "saturated": 1,
    "queries": 3
   },
   "politics": {
-   "rate": 2.2,
+   "rate": 2,
    "saturated": 0,
    "queries": 3
   },
@@ -149,7 +149,7 @@
    "queries": 3
   },
   "trade": {
-   "rate": 4.7,
+   "rate": 4.8,
    "saturated": 1,
    "queries": 2
   },
@@ -185,6 +185,68 @@
   }
  },
  "issues": [
+  {
+   "id": "j2mjbf",
+   "title": "다우 '5만선 붕괴'…금리 인상 신호에 뉴욕증시 사흘째 하락[월스트리트...",
+   "firstSeen": "2026-12-30T21:23:00.000Z",
+   "lastSeen": "2026-12-30T23:03:00.000Z",
+   "count": 14,
+   "sources": 14,
+   "topics": [
+    "rates",
+    "energy",
+    "market",
+    "policy"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "뉴욕증시, AI 규제·추가 긴축 우려에 사흘째 하락",
+     "link": "https://biz.sbs.co.kr/article_hub/20000356026?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-30T23:03:00.000Z"
+    },
+    {
+     "title": "긴축·AI 우려에 뉴욕증시 하락…다우 1%↓",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368300",
+     "host": "smedaily.co.kr",
+     "at": "2026-12-30T23:02:00.000Z"
+    },
+    {
+     "title": "[3분증시] 뉴욕증시, AI 불확실성·금리 우려에 하락",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261231075203Uku",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2026-12-30T22:53:00.000Z"
+    },
+    {
+     "title": "뉴욕증시 3거래일 연속 하락…연준 '빅스텝' 우려에 다우 5만선 붕괴",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163972",
+     "host": "smartbizn.com",
+     "at": "2026-12-30T22:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 66,
+    "spike": 2.6,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -1.9,
+     "unit": "%",
+     "z": -0.7,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "유가(WTI) −1.9%"
+    ]
+   }
+  },
   {
    "id": "kg6kzd",
    "title": "트럼프-푸틴 통화...\"이르면 1월 우크라 종전 협상 재개\"",
@@ -246,12 +308,134 @@
    }
   },
   {
+   "id": "15gkf9f",
+   "title": "美 연준 FOMC 의사록, 인플레 고착화 우려…내년 추가 인상에 무게",
+   "firstSeen": "2026-12-30T19:14:00.000Z",
+   "lastSeen": "2026-12-30T23:00:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "12월 FOMC서 대부분 위원들 추가 금리 인상 공감대",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149119",
+     "host": "opinionnews.co.kr",
+     "at": "2026-12-30T23:00:00.000Z"
+    },
+    {
+     "title": "유가 급락에도...금값 & 금 ETF '하락' · 은값 '뚝', FOMC 의사록은?",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174484",
+     "host": "choicenews.co.kr",
+     "at": "2026-12-30T22:54:00.000Z"
+    },
+    {
+     "title": "12월 FOMC 의사록 \"금리 추가 인상 대다수 지지\"…일부 '빅스텝' 거론",
+     "link": "https://news.tf.co.kr/read/world/2407410.htm",
+     "host": "news.tf.co.kr",
+     "at": "2026-12-30T22:53:00.000Z"
+    },
+    {
+     "title": "美 연준 FOMC 의사록, 인플레 고착화 우려…내년 추가 인상에 무게",
+     "link": "https://www.fnnews.com/news/202612310412308674",
+     "host": "fnnews.com",
+     "at": "2026-12-30T19:44:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 58,
+    "spike": 2.6,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -1.9,
+     "unit": "%",
+     "z": -0.7,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "유가(WTI) −1.9%"
+    ]
+   }
+  },
+  {
+   "id": "hgtgyj",
+   "title": "[금/유가] 연준 추가 금리 인상 전망에 금값 5주래 최저…유가 3%대 급락",
+   "firstSeen": "2026-12-30T21:19:00.000Z",
+   "lastSeen": "2026-12-30T23:08:00.000Z",
+   "count": 4,
+   "sources": 3,
+   "topics": [
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "[잠든 사이 월가] 연준 '추가 인상' 의사록 공개에 다우 5만 선 아래로",
+     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=39114",
+     "host": "junggi.co.kr",
+     "at": "2026-12-30T23:08:00.000Z"
+    },
+    {
+     "title": "[경제 직썰] 미 연준, '물가 우선' 기조 확인…1월 추가 인상·빅스텝 현...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=159142",
+     "host": "ziksir.com",
+     "at": "2026-12-30T23:00:00.000Z"
+    },
+    {
+     "title": "[브라질증시] 연준 추가 금리 인상 우려에 약보합…연간 4.33%↑",
+     "link": "https://www.newspim.com/news/view/20261231000031",
+     "host": "newspim.com",
+     "at": "2026-12-30T22:18:00.000Z"
+    },
+    {
+     "title": "[금/유가] 연준 추가 금리 인상 전망에 금값 5주래 최저…유가 3%대 급락",
+     "link": "https://www.newspim.com/news/view/20261231000029",
+     "host": "newspim.com",
+     "at": "2026-12-30T21:24:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 56,
+    "spike": 2.6,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -1.9,
+     "unit": "%",
+     "z": -0.7,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "유가(WTI) −1.9%"
+    ]
+   }
+  },
+  {
    "id": "189s21e",
    "title": "쿠바 폭격하고 '랠리' 운운…트럼프 \"지정학적 충격은 매수 기회\"",
    "firstSeen": "2026-12-29T21:21:00.000Z",
-   "lastSeen": "2026-12-30T07:15:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "lastSeen": "2026-12-30T23:07:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
     "war",
     "politics"
@@ -260,6 +444,12 @@
     "war"
    ],
    "links": [
+    {
+     "title": "자기 입으로 직접 “역사적인 주식 매수 기회”…‘6개월 뒤 15% 상승’...",
+     "link": "https://www.sedaily.com/article/20132929?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-30T23:07:00.000Z"
+    },
     {
      "title": "주가 +15% 띄우려고 쿠바 공습?…트럼프 “지정학적 충격이 매수 기회”...",
      "link": "https://nownews.seoul.co.kr/news/newsView.php?id=20261230601020&wlog_tag3=naver",
@@ -276,7 +466,7 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 50,
+    "score": 53,
     "spike": 2.4,
     "news": true,
     "reaction": {
@@ -290,6 +480,53 @@
     "why": [
      "큰 사건 단어 '공습'",
      "유가(WTI) −1.9%"
+    ]
+   }
+  },
+  {
+   "id": "1jahr0g",
+   "title": "9000의 환호 4500의 공포…극한 롤러코스터에 사이드카 107회",
+   "firstSeen": "2026-12-30T21:00:00.000Z",
+   "lastSeen": "2026-12-30T23:06:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "market"
+   ],
+   "critical": [
+    "market"
+   ],
+   "links": [
+    {
+     "title": "9000피의 환호에서 급락장까지…2026년 증시 '롤러코스터'",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733865",
+     "host": "cstimes.com",
+     "at": "2026-12-30T23:06:00.000Z"
+    },
+    {
+     "title": "9000의 환호 4500의 공포…극한 롤러코스터에 사이드카 107회",
+     "link": "https://www.news1.kr/finance/general-stock/6403675",
+     "host": "news1.kr",
+     "at": "2026-12-30T21:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 52,
+    "spike": 2.6,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.84,
+     "unit": "%",
+     "z": -0.6,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "큰 사건 단어 '사이드카'",
+     "S&P500 −0.84%"
     ]
    }
   },
@@ -324,8 +561,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 49,
-    "spike": 2.2,
+    "score": 50,
+    "spike": 2.4,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -338,47 +575,6 @@
     "why": [
      "큰 사건 단어 '공습'",
      "유가(WTI) −1.9%"
-    ]
-   }
-  },
-  {
-   "id": "1jahr0g",
-   "title": "9000의 환호 4500의 공포…극한 롤러코스터에 사이드카 107회",
-   "firstSeen": "2026-12-30T21:00:00.000Z",
-   "lastSeen": "2026-12-30T21:00:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "market"
-   ],
-   "critical": [
-    "market"
-   ],
-   "links": [
-    {
-     "title": "9000의 환호 4500의 공포…극한 롤러코스터에 사이드카 107회",
-     "link": "https://www.news1.kr/finance/general-stock/6403675",
-     "host": "news1.kr",
-     "at": "2026-12-30T21:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 49,
-    "spike": 2.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.84,
-     "unit": "%",
-     "z": -0.6,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "큰 사건 단어 '사이드카'",
-     "S&P500 −0.84%"
     ]
    }
   },
@@ -425,47 +621,6 @@
    }
   },
   {
-   "id": "1v9qu8b",
-   "title": "美 쿠바 공습, 러시아에 우크라이나 전쟁 정당화 명분 제공",
-   "firstSeen": "2026-12-30T11:46:00.000Z",
-   "lastSeen": "2026-12-30T14:22:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "美 쿠바 공습, 러시아에 우크라이나 전쟁 정당화 명분 제공",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95960",
-     "host": "the-today.com",
-     "at": "2026-12-30T14:22:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 46,
-    "spike": 2.2,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -1.9,
-     "unit": "%",
-     "z": -0.7,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) −1.9%"
-    ]
-   }
-  },
-  {
    "id": "l28vwf",
    "title": "[2026년 한국 경제 뒤흔든 7대 사건] 호르무즈 막히자 138달러, 휴전 뒤...",
    "firstSeen": "2026-12-30T21:02:00.000Z",
@@ -490,8 +645,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 46,
-    "spike": 2.2,
+    "score": 47,
+    "spike": 2.4,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -508,61 +663,49 @@
    }
   },
   {
-   "id": "j2mjbf",
-   "title": "다우 '5만선 붕괴'…금리 인상 신호에 뉴욕증시 사흘째 하락[월스트리트...",
-   "firstSeen": "2026-12-30T21:23:00.000Z",
-   "lastSeen": "2026-12-30T22:43:00.000Z",
-   "count": 15,
-   "sources": 15,
+   "id": "c1u7uq",
+   "title": "\"금리 더 올린다는 연준\"…증권가선 벌써 '긴축 종료론'",
+   "firstSeen": "2026-12-30T11:58:00.000Z",
+   "lastSeen": "2026-12-30T23:01:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
-    "rates",
-    "energy",
-    "market",
-    "policy"
+    "rates"
    ],
-   "critical": [],
+   "critical": [
+    "rates"
+   ],
    "links": [
     {
-     "title": "뉴욕증시, 3일 연속 하락‥다우 5만선 밑으로",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10004389_37012.html",
-     "host": "imnews.imbc.com",
-     "at": "2026-12-30T22:43:00.000Z"
+     "title": "물가 못 잡은 美 연준, 내년에도 금리 올린다…빅스텝 가능성도 거론",
+     "link": "https://www.dailian.co.kr/news/view/1734155/?sc=Naver",
+     "host": "dailian.co.kr",
+     "at": "2026-12-30T23:01:00.000Z"
     },
     {
-     "title": "[속보]뉴욕증시 3대 지수 동반 하락…다우 5만선 붕괴, 나스닥 0.83% 내려",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640270",
-     "host": "cbci.co.kr",
-     "at": "2026-12-30T22:40:00.000Z"
-    },
-    {
-     "title": "美 증시, 추가 긴축 우려에 사흘째 하락…다우 5만선 붕괴 [투자360]",
-     "link": "https://biz.heraldcorp.com/article/10984766?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-30T22:40:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, 매파적 연준·AI 투자 우려에 사흘째 하락...다우 5만선 붕괴",
-     "link": "https://www.m-economynews.com/news/article.html?no=74979",
-     "host": "m-economynews.com",
-     "at": "2026-12-30T22:38:00.000Z"
+     "title": "\"금리 더 올린다는 연준\"…증권가선 벌써 '긴축 종료론'",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=157053",
+     "host": "bizwnews.com",
+     "at": "2026-12-30T11:58:00.000Z"
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 41,
-    "spike": 2.6,
-    "news": false,
+    "level": "caution",
+    "label": "주의",
+    "score": 40,
+    "spike": 1.1,
+    "news": true,
     "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -1.9,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.84,
      "unit": "%",
-     "z": -0.7,
+     "z": -0.6,
      "date": "2026-12-30"
     },
     "why": [
-     "유가(WTI) −1.9%"
+     "큰 사건 단어 '빅스텝'",
+     "S&P500 −0.84%"
     ]
    }
   },
@@ -697,81 +840,42 @@
    }
   },
   {
-   "id": "3wocu1",
-   "title": "[美 연준 12월 FOMC 의사록] \"추가 금리인상 적절\"…일부 '빅스텝' 거론",
-   "firstSeen": "2026-12-30T20:55:00.000Z",
-   "lastSeen": "2026-12-30T22:34:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates"
-   ],
-   "critical": [
-    "rates"
-   ],
-   "links": [
-    {
-     "title": "[美 연준 12월 FOMC 의사록] \"추가 금리인상 적절\"…일부 '빅스텝' 거론",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309681",
-     "host": "financialpost.co.kr",
-     "at": "2026-12-30T22:34:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 37,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.84,
-     "unit": "%",
-     "z": -0.6,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "큰 사건 단어 '빅스텝'",
-     "S&P500 −0.84%"
-    ]
-   }
-  },
-  {
-   "id": "1btgfim",
-   "title": "코스피, 1.16% 내린 5,177 마감…변동성에도 올해 22.9% 상승",
-   "firstSeen": "2026-12-30T06:33:00.000Z",
-   "lastSeen": "2026-12-30T11:33:00.000Z",
+   "id": "1jg51od",
+   "title": "올해 가장 많이 오른 ETF '사이버보안'…하락률 1위는 '곱버스'",
+   "firstSeen": "2026-12-30T22:00:00.000Z",
+   "lastSeen": "2026-12-30T23:04:00.000Z",
    "count": 4,
    "sources": 4,
    "topics": [
+    "war",
+    "energy",
     "market"
    ],
    "critical": [],
    "links": [
     {
-     "title": "‘9000피’ 찍었던 롤러코스피 43.2% 하락 마감",
-     "link": "https://www.segye.com/newsView/20261230515447?OutUrl=naver",
-     "host": "segye.com",
-     "at": "2026-12-30T11:33:00.000Z"
+     "title": "올해 상승률 1위 ETF는 '사이버보안'…하락률 1위는 '곱버스'",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892555",
+     "host": "getnews.co.kr",
+     "at": "2026-12-30T23:04:00.000Z"
     },
     {
-     "title": "‘9천피’ 찍었던 코스피, 5177.8로 올해 마감… 삼성전자·SK하이닉스도...",
-     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286309",
-     "host": "womennews.co.kr",
-     "at": "2026-12-30T10:43:00.000Z"
+     "title": "올해 '곱버스' 울고 '사이버보안' 웃었다...1월 유망 ETF는",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310008&t=NN",
+     "host": "wowtv.co.kr",
+     "at": "2026-12-30T22:22:00.000Z"
     },
     {
-     "title": "[마감시황] 코스피 1.16% 내린 5177.80 마감···외인·기관 1조1657억 순...",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=807403",
-     "host": "weeklytoday.com",
-     "at": "2026-12-30T09:10:00.000Z"
+     "title": "90% 가까이 오른 사이버보안 ETF…안랩·지니언스도 주시",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519454",
+     "host": "pinpointnews.co.kr",
+     "at": "2026-12-30T22:14:00.000Z"
     },
     {
-     "title": "코스피, 1.16% 내린 5,177 마감…변동성에도 올해 22.9% 상승",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270219",
-     "host": "whitepaper.co.kr",
-     "at": "2026-12-30T09:00:00.000Z"
+     "title": "올해 가장 많이 오른 ETF '사이버보안'…하락률 1위는 '곱버스'",
+     "link": "https://www.yna.co.kr/view/AKR20261230150200008?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-30T22:00:00.000Z"
     }
    ],
    "assess": {
@@ -781,15 +885,15 @@
     "spike": 2.6,
     "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.84,
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": -1.9,
      "unit": "%",
-     "z": -0.6,
+     "z": -0.7,
      "date": "2026-12-30"
     },
     "why": [
-     "S&P500 −0.84%"
+     "유가(WTI) −1.9%"
     ]
    }
   },
@@ -843,61 +947,33 @@
      "유가(WTI) −1.9%"
     ]
    }
-  },
-  {
-   "id": "1jg51od",
-   "title": "올해 가장 많이 오른 ETF '사이버보안'…하락률 1위는 '곱버스'",
-   "firstSeen": "2026-12-30T22:00:00.000Z",
-   "lastSeen": "2026-12-30T22:22:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "올해 '곱버스' 울고 '사이버보안' 웃었다...1월 유망 ETF는",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310008&t=NN",
-     "host": "wowtv.co.kr",
-     "at": "2026-12-30T22:22:00.000Z"
-    },
-    {
-     "title": "90% 가까이 오른 사이버보안 ETF…안랩·지니언스도 주시",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519454",
-     "host": "pinpointnews.co.kr",
-     "at": "2026-12-30T22:14:00.000Z"
-    },
-    {
-     "title": "올해 가장 많이 오른 ETF '사이버보안'…하락률 1위는 '곱버스'",
-     "link": "https://www.yna.co.kr/view/AKR20261230150200008?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2026-12-30T22:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 30,
-    "spike": 2.6,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -1.9,
-     "unit": "%",
-     "z": -0.7,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "유가(WTI) −1.9%"
-    ]
-   }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-30T23:11:10.225Z",
+   "id": "c1u7uq",
+   "level": "caution",
+   "title": "\"금리 더 올린다는 연준\"…증권가선 벌써 '긴축 종료론'",
+   "why": [
+    "큰 사건 단어 '빅스텝'",
+    "S&P500 −0.84%"
+   ],
+   "link": "https://www.dailian.co.kr/news/view/1734155/?sc=Naver",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-30T23:11:10.225Z",
+   "id": "1jahr0g",
+   "level": "caution",
+   "title": "9000의 환호 4500의 공포…극한 롤러코스터에 사이드카 107회",
+   "why": [
+    "큰 사건 단어 '사이드카'",
+    "S&P500 −0.84%"
+   ],
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=733865",
+   "delivered": false
+  },
   {
    "at": "2026-12-30T22:47:35.569Z",
    "id": "s2ogqk",
@@ -1112,30 +1188,6 @@
     "코스피 −1.16%"
    ],
    "link": "https://www.khan.co.kr/article/202612302037025",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-30T12:17:22.112Z",
-   "id": "189s21e",
-   "level": "caution",
-   "title": "쿠바 랠리?…\"매수 기회\" 홍보 나선 트럼프",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) −2.71%"
-   ],
-   "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004296_37004.html",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-30T12:17:22.112Z",
-   "id": "16m9fzw",
-   "level": "caution",
-   "title": "[투데이 라인업] 국회 탄핵소추단, 기자 간담회 진행 / 전국 대학가 학...",
-   "why": [
-    "큰 사건 단어 '탄핵소추'",
-    "달러 환율 −0.35%"
-   ],
-   "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459248",
    "delivered": false
   }
  ],
