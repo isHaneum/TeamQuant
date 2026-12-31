@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-31T05:13:28.243Z",
+ "updatedAt": "2026-12-31T05:28:11.915Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-31",
-   "last": 1329.6400146484375,
-   "change": -0.07,
-   "z": -0.1,
+   "last": 1328.1400146484375,
+   "change": -0.18,
+   "z": -0.3,
    "sd": 0.5474161853118671,
    "source": "Yahoo"
   },
@@ -73,11 +73,11 @@
    "label": "유가(WTI)",
    "unit": "%",
    "available": true,
-   "date": "2026-12-30",
-   "last": 76.36000061035156,
-   "change": -3.26,
-   "z": -1.2,
-   "sd": 2.757239326318359,
+   "date": "2026-12-31",
+   "last": 79.19000244140625,
+   "change": 3.71,
+   "z": 1.3,
+   "sd": 2.777454043144905,
    "source": "Yahoo"
   },
   {
@@ -85,11 +85,11 @@
    "label": "금",
    "unit": "%",
    "available": true,
-   "date": "2026-12-30",
-   "last": 3533.60009765625,
-   "change": -0.86,
-   "z": -0.5,
-   "sd": 1.6394855296870736,
+   "date": "2026-12-31",
+   "last": 3588,
+   "change": 1.54,
+   "z": 0.9,
+   "sd": 1.6413191638544407,
    "source": "Yahoo"
   },
   {
@@ -120,15 +120,15 @@
  ],
  "spikes": {
   "war": 0.1,
-  "politics": 1.5,
-  "rates": 0.9,
-  "trade": 0.8,
+  "politics": 1.2,
+  "rates": 0.6,
+  "trade": 0.5,
   "fx": -0.1,
-  "energy": 2.3,
+  "energy": 2.1,
   "market": 0.1,
-  "credit": -0.2,
+  "credit": 0.1,
   "disaster": 0,
-  "policy": -0.1
+  "policy": 0.3
  },
  "rates": {
   "war": {
@@ -137,17 +137,17 @@
    "queries": 3
   },
   "politics": {
-   "rate": 1.6,
+   "rate": 1.4,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 3.3,
-   "saturated": 1,
+   "rate": 2.8,
+   "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 4,
+   "rate": 3.7,
    "saturated": 1,
    "queries": 2
   },
@@ -157,8 +157,8 @@
    "queries": 1
   },
   "energy": {
-   "rate": 6.7,
-   "saturated": 1,
+   "rate": 6.3,
+   "saturated": 0,
    "queries": 1
   },
   "market": {
@@ -167,7 +167,7 @@
    "queries": 3
   },
   "credit": {
-   "rate": 0,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 2
   },
@@ -177,12 +177,72 @@
    "queries": 1
   },
   "policy": {
-   "rate": 0,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 1
   }
  },
  "issues": [
+  {
+   "id": "311cmx",
+   "title": "美 수뇌부 이란 공습 재개 논의…트럼프 결정만 남았나",
+   "firstSeen": "2026-12-31T02:23:00.000Z",
+   "lastSeen": "2026-12-31T05:23:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "[종합] \"트럼프, 대이란 추가 공습 검토\"...마러라고서 안보 회의",
+     "link": "https://www.newspim.com/news/view/20261231000622",
+     "host": "newspim.com",
+     "at": "2026-12-31T05:23:00.000Z"
+    },
+    {
+     "title": "트럼프, 이란 대규모 공습 재개 검토…이스라엘, 경계 태세 최고(종합)",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930984",
+     "host": "newsis.com",
+     "at": "2026-12-31T02:38:00.000Z"
+    },
+    {
+     "title": "쿠바 때린 트럼프, 또 이란 공격하나…美 안보 수뇌부 긴급 소집",
+     "link": "https://www.joongang.co.kr/article/25492392",
+     "host": "joongang.co.kr",
+     "at": "2026-12-31T02:33:00.000Z"
+    },
+    {
+     "title": "美 수뇌부 이란 공습 재개 논의…트럼프 결정만 남았나",
+     "link": "https://www.mt.co.kr/world/2026/12/31/2026123109525882717",
+     "host": "mt.co.kr",
+     "at": "2026-12-31T02:23:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 51,
+    "spike": 1.2,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 3.71,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +3.71%"
+    ]
+   }
+  },
   {
    "id": "j2mjbf",
    "title": "FOMC '빅스텝' 공포…다우 5만선 내주며 3거래일 하락",
@@ -227,8 +287,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 52,
-    "spike": 0.9,
+    "score": 50,
+    "spike": 0.6,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
@@ -245,9 +305,9 @@
    }
   },
   {
-   "id": "15gkf9f",
+   "id": "hgtgyj",
    "title": "美 연준 FOMC 의사록, 인플레 고착화 우려…내년 추가 인상에 무게",
-   "firstSeen": "2026-12-30T19:14:00.000Z",
+   "firstSeen": "2026-12-30T19:44:00.000Z",
    "lastSeen": "2026-12-31T04:32:00.000Z",
    "count": 8,
    "sources": 7,
@@ -286,8 +346,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 50,
-    "spike": 0.9,
+    "score": 48,
+    "spike": 0.6,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
@@ -304,66 +364,12 @@
    }
   },
   {
-   "id": "311cmx",
-   "title": "美 수뇌부 이란 공습 재개 논의…트럼프 결정만 남았나",
-   "firstSeen": "2026-12-31T02:23:00.000Z",
-   "lastSeen": "2026-12-31T02:38:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "트럼프, 이란 대규모 공습 재개 검토…이스라엘, 경계 태세 최고(종합)",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930984",
-     "host": "newsis.com",
-     "at": "2026-12-31T02:38:00.000Z"
-    },
-    {
-     "title": "쿠바 때린 트럼프, 또 이란 공격하나…美 안보 수뇌부 긴급 소집",
-     "link": "https://www.joongang.co.kr/article/25492392",
-     "host": "joongang.co.kr",
-     "at": "2026-12-31T02:33:00.000Z"
-    },
-    {
-     "title": "美 수뇌부 이란 공습 재개 논의…트럼프 결정만 남았나",
-     "link": "https://www.mt.co.kr/world/2026/12/31/2026123109525882717",
-     "host": "mt.co.kr",
-     "at": "2026-12-31T02:23:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 49,
-    "spike": 1.5,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -3.26,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) −3.26%"
-    ]
-   }
-  },
-  {
    "id": "1dplc28",
    "title": "올해 소비자물가 2.7% 상승…고유가에 4년 만에 상승 전환",
    "firstSeen": "2026-12-30T23:01:00.000Z",
    "lastSeen": "2026-12-31T05:07:00.000Z",
-   "count": 12,
-   "sources": 12,
+   "count": 11,
+   "sources": 11,
    "topics": [
     "war",
     "energy"
@@ -399,18 +405,18 @@
     "level": "watch",
     "label": "참고",
     "score": 41,
-    "spike": 2.3,
+    "spike": 2.1,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": -3.26,
+     "change": 3.71,
      "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-30"
+     "z": 1.3,
+     "date": "2026-12-31"
     },
     "why": [
-     "유가(WTI) −3.26%"
+     "유가(WTI) +3.71%"
     ]
    }
   },
@@ -439,8 +445,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 40,
-    "spike": 1.5,
+    "score": 38,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -486,8 +492,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 38,
-    "spike": 0.9,
+    "score": 36,
+    "spike": 0.6,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
@@ -500,65 +506,6 @@
     "why": [
      "큰 사건 단어 '빅스텝'",
      "S&P500 −0.84%"
-    ]
-   }
-  },
-  {
-   "id": "1jg51od",
-   "title": "400조 시대 연 ETF...2026년 최고 수익률 테마는 '사이버보안'...하락률 ...",
-   "firstSeen": "2026-12-30T22:00:00.000Z",
-   "lastSeen": "2026-12-31T02:46:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "war",
-    "trade",
-    "energy",
-    "policy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "올해 가장 많이 오른 ETF는 '이것'…하락률 1위는 '곱버스'",
-     "link": "https://biz.sbs.co.kr/article_hub/20000356078?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-31T02:46:00.000Z"
-    },
-    {
-     "title": "올해 '사이버보안' ETF 가장 많이 올라…'곱버스'는 하락률 1위",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83555",
-     "host": "newsfc.co.kr",
-     "at": "2026-12-31T02:24:00.000Z"
-    },
-    {
-     "title": "2026년 수익률 1위 ETF는 '사이버보안'",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368306",
-     "host": "smedaily.co.kr",
-     "at": "2026-12-31T01:40:00.000Z"
-    },
-    {
-     "title": "올해 최고 효자 ETF '사이버보안'…중국 ETF 줄줄이 부진",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309691",
-     "host": "financialpost.co.kr",
-     "at": "2026-12-30T23:30:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 36,
-    "spike": 2.3,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": -3.26,
-     "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "유가(WTI) −3.26%"
     ]
    }
   },
@@ -669,130 +616,6 @@
    }
   },
   {
-   "id": "bnf48v",
-   "title": "연준의 '매파' 본색...‘50bp 빅스텝’ 공포가 다시 온다",
-   "firstSeen": "2026-12-30T19:52:00.000Z",
-   "lastSeen": "2026-12-30T19:52:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates"
-   ],
-   "critical": [
-    "rates"
-   ],
-   "links": [
-    {
-     "title": "연준의 '매파' 본색...‘50bp 빅스텝’ 공포가 다시 온다",
-     "link": "https://www.g-enews.com/view.php?ud=202612310444036917e250e8e188_1",
-     "host": "g-enews.com",
-     "at": "2026-12-30T19:52:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 35,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.84,
-     "unit": "%",
-     "z": -0.6,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "큰 사건 단어 '빅스텝'",
-     "S&P500 −0.84%"
-    ]
-   }
-  },
-  {
-   "id": "1b6ndxa",
-   "title": "[채권/외환] 연준 '빅스텝' 가능성에도 美 국채금리 혼조…달러, 유로 대...",
-   "firstSeen": "2026-12-30T20:49:00.000Z",
-   "lastSeen": "2026-12-30T22:28:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates",
-    "fx"
-   ],
-   "critical": [
-    "rates"
-   ],
-   "links": [
-    {
-     "title": "[채권/외환] 연준 '빅스텝' 가능성에도 美 국채금리 혼조…달러, 유로 대...",
-     "link": "https://www.newspim.com/news/view/20261231000035",
-     "host": "newspim.com",
-     "at": "2026-12-30T22:28:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 35,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.84,
-     "unit": "%",
-     "z": -0.6,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "큰 사건 단어 '빅스텝'",
-     "S&P500 −0.84%"
-    ]
-   }
-  },
-  {
-   "id": "12m52bu",
-   "title": "美연준, 인플레이션 둔화 '정체' 판단…일부 위원 '빅스텝' 인상 꺼내",
-   "firstSeen": "2026-12-30T19:16:00.000Z",
-   "lastSeen": "2026-12-31T01:52:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates"
-   ],
-   "critical": [
-    "rates"
-   ],
-   "links": [
-    {
-     "title": "美연준, 인플레이션 둔화 '정체' 판단…일부 위원 '빅스텝' 인상 꺼내",
-     "link": "https://www.theguru.co.kr/news/article.html?no=111729",
-     "host": "theguru.co.kr",
-     "at": "2026-12-31T01:52:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 35,
-    "spike": 0.9,
-    "news": false,
-    "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.84,
-     "unit": "%",
-     "z": -0.6,
-     "date": "2026-12-30"
-    },
-    "why": [
-     "큰 사건 단어 '빅스텝'",
-     "S&P500 −0.84%"
-    ]
-   }
-  },
-  {
    "id": "zvd1ef",
    "title": "[이시각헤드라인] 12월 31일 라이브투데이",
    "firstSeen": "2026-12-30T22:31:00.000Z",
@@ -834,18 +657,18 @@
     "level": "watch",
     "label": "참고",
     "score": 33,
-    "spike": 2.3,
+    "spike": 2.1,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": -3.26,
+     "change": 3.71,
      "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-30"
+     "z": 1.3,
+     "date": "2026-12-31"
     },
     "why": [
-     "유가(WTI) −3.26%"
+     "유가(WTI) +3.71%"
     ]
    }
   },
@@ -892,18 +715,142 @@
     "level": "watch",
     "label": "참고",
     "score": 33,
-    "spike": 2.3,
+    "spike": 2.1,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": -3.26,
+     "change": 3.71,
      "unit": "%",
-     "z": -1.2,
+     "z": 1.3,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "유가(WTI) +3.71%"
+    ]
+   }
+  },
+  {
+   "id": "bnf48v",
+   "title": "연준의 '매파' 본색...‘50bp 빅스텝’ 공포가 다시 온다",
+   "firstSeen": "2026-12-30T19:52:00.000Z",
+   "lastSeen": "2026-12-30T19:52:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "연준의 '매파' 본색...‘50bp 빅스텝’ 공포가 다시 온다",
+     "link": "https://www.g-enews.com/view.php?ud=202612310444036917e250e8e188_1",
+     "host": "g-enews.com",
+     "at": "2026-12-30T19:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 33,
+    "spike": 0.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.84,
+     "unit": "%",
+     "z": -0.6,
      "date": "2026-12-30"
     },
     "why": [
-     "유가(WTI) −3.26%"
+     "큰 사건 단어 '빅스텝'",
+     "S&P500 −0.84%"
+    ]
+   }
+  },
+  {
+   "id": "1b6ndxa",
+   "title": "[채권/외환] 연준 '빅스텝' 가능성에도 美 국채금리 혼조…달러, 유로 대...",
+   "firstSeen": "2026-12-30T20:49:00.000Z",
+   "lastSeen": "2026-12-30T22:28:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates",
+    "fx"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "[채권/외환] 연준 '빅스텝' 가능성에도 美 국채금리 혼조…달러, 유로 대...",
+     "link": "https://www.newspim.com/news/view/20261231000035",
+     "host": "newspim.com",
+     "at": "2026-12-30T22:28:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 33,
+    "spike": 0.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.84,
+     "unit": "%",
+     "z": -0.6,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "S&P500 −0.84%"
+    ]
+   }
+  },
+  {
+   "id": "k33avo",
+   "title": "美연준, 인플레이션 둔화 '정체' 판단…일부 위원 '빅스텝' 인상 꺼내",
+   "firstSeen": "2026-12-31T01:52:00.000Z",
+   "lastSeen": "2026-12-31T01:52:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "美연준, 인플레이션 둔화 '정체' 판단…일부 위원 '빅스텝' 인상 꺼내",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111729",
+     "host": "theguru.co.kr",
+     "at": "2026-12-31T01:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 33,
+    "spike": 0.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.84,
+     "unit": "%",
+     "z": -0.6,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "S&P500 −0.84%"
     ]
    }
   },
@@ -948,24 +895,88 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 27,
-    "spike": 1.5,
+    "score": 26,
+    "spike": 1.2,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
-     "change": -3.26,
+     "change": 3.71,
      "unit": "%",
-     "z": -1.2,
-     "date": "2026-12-30"
+     "z": 1.3,
+     "date": "2026-12-31"
     },
     "why": [
-     "유가(WTI) −3.26%"
+     "유가(WTI) +3.71%"
+    ]
+   }
+  },
+  {
+   "id": "llc58o",
+   "title": "[뉴욕채권] 단기물 강세 속 스팁…위험회피에 놀랍지 않았던 의사록",
+   "firstSeen": "2026-12-30T22:52:00.000Z",
+   "lastSeen": "2026-12-30T22:52:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "[뉴욕채권] 단기물 강세 속 스팁…위험회피에 놀랍지 않았던 의사록",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452005",
+     "host": "news.einfomax.co.kr",
+     "at": "2026-12-30T22:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 24,
+    "spike": 2.1,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 3.71,
+     "unit": "%",
+     "z": 1.3,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "유가(WTI) +3.71%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-31T05:28:11.915Z",
+   "id": "hgtgyj",
+   "level": "caution",
+   "title": "美 연준 FOMC 의사록, 인플레 고착화 우려…내년 추가 인상에 무게",
+   "why": [
+    "큰 사건 단어 '빅스텝'",
+    "S&P500 −0.84%"
+   ],
+   "link": "http://coinreaders.com/282209",
+   "delivered": false
+  },
+  {
+   "at": "2026-12-31T05:28:11.915Z",
+   "id": "311cmx",
+   "level": "caution",
+   "title": "美 수뇌부 이란 공습 재개 논의…트럼프 결정만 남았나",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "유가(WTI) +3.71%"
+   ],
+   "link": "https://www.newspim.com/news/view/20261231000622",
+   "delivered": false
+  },
   {
    "at": "2026-12-31T04:47:44.502Z",
    "id": "15gkf9f",
@@ -1180,30 +1191,6 @@
     "유가(WTI) +2.79%"
    ],
    "link": "https://swtvnews.com/news/newsview.php?ncode=1065577114305122",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-31T01:47:51.344Z",
-   "id": "1780mux",
-   "level": "caution",
-   "title": "9114 찍고 3211조 증발…개미 속 터지는 코스피 ‘G20 상승률 1위’",
-   "why": [
-    "큰 사건 단어 '사이드카'",
-    "S&P500 −0.84%"
-   ],
-   "link": "https://www.g-enews.com/view.php?ud=202612310854525393923c501012_1",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-31T01:47:51.344Z",
-   "id": "s2ogqk",
-   "level": "caution",
-   "title": "연준 ‘빅스텝’ 가능성에 AI 기술 경쟁 격화…다우 5만선 밑으로[데일...",
-   "why": [
-    "큰 사건 단어 '빅스텝'",
-    "S&P500 −0.84%"
-   ],
-   "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200940",
    "delivered": false
   }
  ],
