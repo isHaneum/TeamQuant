@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2026-12-31T09:28:04.930Z",
+ "updatedAt": "2026-12-31T09:47:28.015Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -62,9 +62,9 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-31",
-   "last": 1330.8399658203125,
-   "change": 0.02,
-   "z": 0,
+   "last": 1331.25,
+   "change": 0.05,
+   "z": 0.1,
    "sd": 0.5474161853118671,
    "source": "Yahoo"
   },
@@ -98,8 +98,8 @@
    "unit": "%",
    "available": true,
    "date": "2026-12-31",
-   "last": 17.770000457763672,
-   "change": 5.65,
+   "last": 17.709999084472656,
+   "change": 5.29,
    "z": 0.4,
    "sd": 14.066406191137725,
    "source": "Yahoo",
@@ -119,30 +119,30 @@
   }
  ],
  "spikes": {
-  "war": 1.1,
-  "politics": 2.5,
-  "rates": 1.3,
+  "war": 1.2,
+  "politics": 2.2,
+  "rates": 1.2,
   "trade": 0.6,
   "fx": 2.7,
   "energy": 2.2,
-  "market": 0.2,
+  "market": 0.1,
   "credit": -0.2,
   "disaster": 0,
   "policy": 0.3
  },
  "rates": {
   "war": {
-   "rate": 4,
+   "rate": 4.1,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 2.3,
+   "rate": 2.1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 4.1,
+   "rate": 3.9,
    "saturated": 1,
    "queries": 3
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 2.1,
+   "rate": 1.9,
    "saturated": 0,
    "queries": 3
   },
@@ -184,16 +184,15 @@
  },
  "issues": [
   {
-   "id": "1f0cytc",
-   "title": "[종합] \"트럼프, 대이란 추가 공습 검토\"...마러라고서 안보 회의",
-   "firstSeen": "2026-12-31T05:23:00.000Z",
+   "id": "311cmx",
+   "title": "쿠바 공습 이틀 만에 다시 이란?… 트럼프, 대규모 공격 재개 검토",
+   "firstSeen": "2026-12-31T02:23:00.000Z",
    "lastSeen": "2026-12-31T07:52:00.000Z",
-   "count": 8,
-   "sources": 8,
+   "count": 4,
+   "sources": 4,
    "topics": [
     "war",
-    "politics",
-    "energy"
+    "politics"
    ],
    "critical": [
     "war"
@@ -212,23 +211,73 @@
      "at": "2026-12-31T06:34:00.000Z"
     },
     {
-     "title": "무의미해진 \"군사 목표 달성\" 선언… 트럼프, 이란 추가 공격 검토",
-     "link": "https://www.hankookilbo.com/news/article/A2026123111570001742?did=NA",
-     "host": "hankookilbo.com",
-     "at": "2026-12-31T06:18:00.000Z"
+     "title": "트럼프, 대이란 대규모 공습 재개 고심…이스라엘군 비상 경계 태세",
+     "link": "https://www.news1.kr/world/usa-canada/6404560",
+     "host": "news1.kr",
+     "at": "2026-12-31T05:44:00.000Z"
     },
     {
-     "title": "트럼프 이란 공격 재개 검토에 국제유가 출렁… 마러라고 각료회의 소집",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089461",
-     "host": "newsclaim.co.kr",
-     "at": "2026-12-31T06:18:00.000Z"
+     "title": "쿠바 공습 이틀 만에 다시 이란?… 트럼프, 대규모 공격 재개 검토",
+     "link": "https://www.segye.com/newsView/20261231510097?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2026-12-31T05:37:00.000Z"
     }
    ],
    "assess": {
     "level": "urgent",
     "label": "긴급",
-    "score": 78,
-    "spike": 2.5,
+    "score": 70,
+    "spike": 2.2,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.61,
+     "unit": "%",
+     "z": 2,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +5.61%(평소의 2배)"
+    ]
+   }
+  },
+  {
+   "id": "1f0cytc",
+   "title": "무의미해진 \"군사 목표 달성\" 선언… 트럼프, 이란 추가 공격 검토",
+   "firstSeen": "2026-12-31T05:23:00.000Z",
+   "lastSeen": "2026-12-31T09:41:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "politics",
+    "energy",
+    "market"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "트럼프 '이란 재공습 검토 보도'에 유가 5%대 급등",
+     "link": "https://www.yna.co.kr/view/AKR20261231151100009?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2026-12-31T09:41:00.000Z"
+    },
+    {
+     "title": "무의미해진 \"군사 목표 달성\" 선언… 트럼프, 이란 추가 공격 검토",
+     "link": "https://www.hankookilbo.com/news/article/A2026123111570001742?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-31T06:18:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 64,
+    "spike": 2.2,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -270,8 +319,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 63,
-    "spike": 2.5,
+    "score": 61,
+    "spike": 2.2,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -312,8 +361,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 63,
-    "spike": 2.5,
+    "score": 61,
+    "spike": 2.2,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -373,12 +422,66 @@
    }
   },
   {
+   "id": "1o7xq8d",
+   "title": "[숫자로 본 2026 코스피]외국인 순매도·사이드카·서킷브레이커…역대...",
+   "firstSeen": "2026-12-30T23:05:00.000Z",
+   "lastSeen": "2026-12-31T09:02:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "fx",
+    "market"
+   ],
+   "critical": [
+    "market"
+   ],
+   "links": [
+    {
+     "title": "[2026 금융시장 결산] 코스피 22.87% 상승ㆍ환율 106원 하락···외국인 ...",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=807500",
+     "host": "weeklytoday.com",
+     "at": "2026-12-31T09:02:00.000Z"
+    },
+    {
+     "title": "[2006년 시장 분석] 외국인 232조원 순매도…코스피 22.9% 상승이 감추고...",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285087",
+     "host": "businesskorea.co.kr",
+     "at": "2026-12-31T07:46:00.000Z"
+    },
+    {
+     "title": "[숫자로 본 2026 코스피]외국인 순매도·사이드카·서킷브레이커…역대...",
+     "link": "https://view.asiae.co.kr/article/2026123108492340791",
+     "host": "view.asiae.co.kr",
+     "at": "2026-12-31T00:07:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 56,
+    "spike": 2.7,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.84,
+     "unit": "%",
+     "z": -0.6,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "큰 사건 단어 '사이드카'",
+     "S&P500 −0.84%"
+    ]
+   }
+  },
+  {
    "id": "px57yd",
    "title": "FOMC '빅스텝' 공포…다우 5만선 내주며 3거래일 하락",
    "firstSeen": "2026-12-30T22:20:00.000Z",
    "lastSeen": "2026-12-31T04:32:00.000Z",
-   "count": 12,
-   "sources": 12,
+   "count": 11,
+   "sources": 11,
    "topics": [
     "rates",
     "market"
@@ -394,12 +497,6 @@
      "at": "2026-12-31T04:32:00.000Z"
     },
     {
-     "title": "다우 5만 선 무너졌다… 연준 긴축 신호에 뉴욕증시 3일째 약세",
-     "link": "https://theopiniontimes.news/%eb%8b%a4%ec%9a%b0-5%eb%a7%8c-%ec%84%a0-%eb%ac%b4%eb%84%88%ec%a1%8c%eb%8b%a4-%ec%97%b0%ec%a4%80-%ea%b8%b4%ec%b6%95-%ec%8b%a0%ed%98%b8%ec%97%90-%eb%89%b4%ec%9a%95%ec%a6%9d%ec%8b%9c-3%ec%9d%bc/",
-     "host": "theopiniontimes.news",
-     "at": "2026-12-31T02:50:00.000Z"
-    },
-    {
      "title": "다우 5만선 붕괴…코스피 5177로 한 해 마감",
      "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200940",
      "host": "mstoday.co.kr",
@@ -410,13 +507,78 @@
      "link": "https://www.ppss.kr/news/articleView.html?idxno=329419",
      "host": "ppss.kr",
      "at": "2026-12-31T00:45:00.000Z"
+    },
+    {
+     "title": "증시 오늘 '핫이슈'…\"다우지수 '5만선 붕괴'\"",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005995686",
+     "host": "mbnmoney.mbn.co.kr",
+     "at": "2026-12-31T00:30:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
     "score": 55,
-    "spike": 1.3,
+    "spike": 1.2,
+    "news": true,
+    "reaction": {
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.84,
+     "unit": "%",
+     "z": -0.6,
+     "date": "2026-12-30"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "S&P500 −0.84%"
+    ]
+   }
+  },
+  {
+   "id": "i9xaai",
+   "title": "美 연준 FOMC 의사록, 인플레 고착화 우려…내년 추가 인상에 무게",
+   "firstSeen": "2026-12-30T19:44:00.000Z",
+   "lastSeen": "2026-12-31T09:28:00.000Z",
+   "count": 9,
+   "sources": 8,
+   "topics": [
+    "rates"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "물가 못 잡은 연준…새해 벽두부터 금리 인상 예고(종합)",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03611286645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2026-12-31T09:28:00.000Z"
+    },
+    {
+     "title": "美 추가 인상 시사에 물가도 들썩…한은 새해부터 '딜레마'",
+     "link": "https://biz.sbs.co.kr/article_hub/20000356190?division=NAVER",
+     "host": "biz.sbs.co.kr",
+     "at": "2026-12-31T09:18:00.000Z"
+    },
+    {
+     "title": "美연준, 내년 추가 금리 인상 공감대…일부 ‘빅스텝’ 언급도",
+     "link": "https://www.sedaily.com/article/20133253?ref=naver",
+     "host": "sedaily.com",
+     "at": "2026-12-31T08:39:00.000Z"
+    },
+    {
+     "title": "AI 열풍에 물가 잡기 어려워진 美연준… 내년 금리 인상 가속화 가능성",
+     "link": "https://www.hankookilbo.com/news/article/A2026123108150003035?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2026-12-31T06:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 54,
+    "spike": 1.2,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
@@ -436,9 +598,9 @@
    "id": "kz5co3",
    "title": "휘발유 최고가격제 1월 1일부로 해제…경유·등유는 유지",
    "firstSeen": "2026-12-31T09:00:00.000Z",
-   "lastSeen": "2026-12-31T09:26:00.000Z",
-   "count": 20,
-   "sources": 20,
+   "lastSeen": "2026-12-31T09:46:00.000Z",
+   "count": 19,
+   "sources": 19,
    "topics": [
     "war",
     "energy"
@@ -446,28 +608,28 @@
    "critical": [],
    "links": [
     {
-     "title": "휘발유 최고가격제 10개월 만에 해제…정유업계 손실보전 갈등은 '현재...",
-     "link": "https://www.asiatime.co.kr/article/20261231500325",
-     "host": "asiatime.co.kr",
-     "at": "2026-12-31T09:26:00.000Z"
+     "title": "새해부터 휘발유 최고가격제 해제…정부 \"20원 인하 예상\"",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202612310071",
+     "host": "ikbc.co.kr",
+     "at": "2026-12-31T09:46:00.000Z"
     },
     {
-     "title": "석유 최고가격, 휘발유 1월1일부터 해제…수출제한도",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=231108",
-     "host": "energy-news.co.kr",
-     "at": "2026-12-31T09:22:00.000Z"
+     "title": "[속보] 휘발유 최고가격제 내일부터 해제…경유·등유는 동결",
+     "link": "https://www.donga.com/news/Society/article/all/20261231/135300231/2",
+     "host": "donga.com",
+     "at": "2026-12-31T09:38:00.000Z"
     },
     {
-     "title": "휘발유 최고가격제 1월1일부터 해제…경유·등유는 동결",
-     "link": "https://www.ddaily.co.kr/page/view/2026123118194054879",
-     "host": "ddaily.co.kr",
-     "at": "2026-12-31T09:20:00.000Z"
+     "title": "휘발유 최고가격제 새해 첫날 해제…경유·등유는 유지",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908857",
+     "host": "newsworks.co.kr",
+     "at": "2026-12-31T09:32:00.000Z"
     },
     {
-     "title": "1월 1일부터 휘발유 최고가격제 해제…경유·등유는 유지",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612311723192660553",
-     "host": "dnews.co.kr",
-     "at": "2026-12-31T09:20:00.000Z"
+     "title": "휘발유 최고가격제, 새해 첫날 '해제'…유종별 단계적 정상화 착수",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309903",
+     "host": "financialpost.co.kr",
+     "at": "2026-12-31T09:32:00.000Z"
     }
    ],
    "assess": {
@@ -490,49 +652,91 @@
    }
   },
   {
-   "id": "i9xaai",
-   "title": "美 연준 FOMC 의사록, 인플레 고착화 우려…내년 추가 인상에 무게",
-   "firstSeen": "2026-12-30T19:44:00.000Z",
-   "lastSeen": "2026-12-31T09:18:00.000Z",
-   "count": 8,
-   "sources": 7,
+   "id": "1onyxjr",
+   "title": "[美 쿠바 공습] 침묵하는 밴스, 전면 나선 루비오…엇갈린 대권 행보",
+   "firstSeen": "2026-12-31T06:12:00.000Z",
+   "lastSeen": "2026-12-31T06:12:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "rates"
+    "war"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "[美 쿠바 공습] 침묵하는 밴스, 전면 나선 루비오…엇갈린 대권 행보",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931314",
+     "host": "newsis.com",
+     "at": "2026-12-31T06:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 53,
+    "spike": 1.2,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.61,
+     "unit": "%",
+     "z": 2,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +5.61%(평소의 2배)"
+    ]
+   }
+  },
+  {
+   "id": "1w1ku4u",
+   "title": "[오늘증시] 산타 랠리 실종된 뉴욕증시… AI·긴축 우려에 3일째 하락",
+   "firstSeen": "2026-12-30T21:56:00.000Z",
+   "lastSeen": "2026-12-31T07:36:00.000Z",
+   "count": 6,
+   "sources": 6,
+   "topics": [
+    "rates",
+    "policy"
    ],
    "critical": [
     "rates"
    ],
    "links": [
     {
-     "title": "美 추가 인상 시사에 물가도 들썩…한은 새해부터 '딜레마'",
-     "link": "https://biz.sbs.co.kr/article_hub/20000356190?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-31T09:18:00.000Z"
+     "title": "美 연준, 물가 둔화 정체에 추가 긴축 예고…일부 '빅스텝' 가능성도 제...",
+     "link": "https://www.betanews.net/article/view/beta202612310086",
+     "host": "betanews.net",
+     "at": "2026-12-31T07:36:00.000Z"
     },
     {
-     "title": "美연준, 내년 추가 금리 인상 공감대…일부 ‘빅스텝’ 언급도",
-     "link": "https://www.sedaily.com/article/20133253?ref=naver",
-     "host": "sedaily.com",
-     "at": "2026-12-31T08:39:00.000Z"
+     "title": "‘빅스텝’ 언급까지…연준, 새해 추가 긴축 예고에 뉴욕증시 사흘째 하...",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1294499.html",
+     "host": "hani.co.kr",
+     "at": "2026-12-31T04:38:00.000Z"
     },
     {
-     "title": "AI 열풍에 물가 잡기 어려워진 美연준… 내년 금리 인상 가속화 가능성",
-     "link": "https://www.hankookilbo.com/news/article/A2026123108150003035?did=NA",
-     "host": "hankookilbo.com",
-     "at": "2026-12-31T06:36:00.000Z"
+     "title": "다우 5만 선 무너졌다… 연준 긴축 신호에 뉴욕증시 3일째 약세",
+     "link": "https://theopiniontimes.news/%eb%8b%a4%ec%9a%b0-5%eb%a7%8c-%ec%84%a0-%eb%ac%b4%eb%84%88%ec%a1%8c%eb%8b%a4-%ec%97%b0%ec%a4%80-%ea%b8%b4%ec%b6%95-%ec%8b%a0%ed%98%b8%ec%97%90-%eb%89%b4%ec%9a%95%ec%a6%9d%ec%8b%9c-3%ec%9d%bc/",
+     "host": "theopiniontimes.news",
+     "at": "2026-12-31T02:50:00.000Z"
     },
     {
-     "title": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753079&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2026-12-31T06:25:00.000Z"
+     "title": "산타 랠리 대신 찾아온 긴축 공포…뉴욕증시, 3거래일째 하락",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=334013",
+     "host": "thepublic.kr",
+     "at": "2026-12-31T02:30:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 53,
-    "spike": 1.3,
+    "score": 51,
+    "spike": 1.2,
     "news": true,
     "reaction": {
      "symbol": "^GSPC",
@@ -589,120 +793,19 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 52,
-    "spike": 2.5,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.61,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "유가(WTI) +5.61%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "1onyxjr",
-   "title": "[美 쿠바 공습] 침묵하는 밴스, 전면 나선 루비오…엇갈린 대권 행보",
-   "firstSeen": "2026-12-31T06:12:00.000Z",
-   "lastSeen": "2026-12-31T06:12:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "[美 쿠바 공습] 침묵하는 밴스, 전면 나선 루비오…엇갈린 대권 행보",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931314",
-     "host": "newsis.com",
-     "at": "2026-12-31T06:12:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 52,
-    "spike": 1.1,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.61,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) +5.61%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "1w1ku4u",
-   "title": "[오늘증시] 산타 랠리 실종된 뉴욕증시… AI·긴축 우려에 3일째 하락",
-   "firstSeen": "2026-12-30T21:56:00.000Z",
-   "lastSeen": "2026-12-31T07:36:00.000Z",
-   "count": 5,
-   "sources": 5,
-   "topics": [
-    "rates",
-    "policy"
-   ],
-   "critical": [
-    "rates"
-   ],
-   "links": [
-    {
-     "title": "美 연준, 물가 둔화 정체에 추가 긴축 예고…일부 '빅스텝' 가능성도 제...",
-     "link": "https://www.betanews.net/article/view/beta202612310086",
-     "host": "betanews.net",
-     "at": "2026-12-31T07:36:00.000Z"
-    },
-    {
-     "title": "‘빅스텝’ 언급까지…연준, 새해 추가 긴축 예고에 뉴욕증시 사흘째 하...",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1294499.html",
-     "host": "hani.co.kr",
-     "at": "2026-12-31T04:38:00.000Z"
-    },
-    {
-     "title": "산타 랠리 대신 찾아온 긴축 공포…뉴욕증시, 3거래일째 하락",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=334013",
-     "host": "thepublic.kr",
-     "at": "2026-12-31T02:30:00.000Z"
-    },
-    {
-     "title": "뉴욕증시, AI 규제·추가 긴축 우려에 사흘째 하락 [굿모닝 마켓]",
-     "link": "https://biz.sbs.co.kr/article_hub/20000356028?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2026-12-30T23:33:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
     "score": 50,
-    "spike": 1.3,
-    "news": true,
+    "spike": 2.2,
+    "news": false,
     "reaction": {
-     "symbol": "^GSPC",
-     "label": "S&P500",
-     "change": -0.84,
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.61,
      "unit": "%",
-     "z": -0.6,
-     "date": "2026-12-30"
+     "z": 2,
+     "date": "2026-12-31"
     },
     "why": [
-     "큰 사건 단어 '빅스텝'",
-     "S&P500 −0.84%"
+     "유가(WTI) +5.61%(평소의 2배)"
     ]
    }
   },
@@ -773,8 +876,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 48,
-    "spike": 2.5,
+    "score": 46,
+    "spike": 2.2,
     "news": false,
     "reaction": {
      "symbol": "^GSPC",
@@ -787,65 +890,6 @@
     "why": [
      "큰 사건 단어 '사이드카'",
      "S&P500 −0.84%"
-    ]
-   }
-  },
-  {
-   "id": "dbxsan",
-   "title": "석유 최고가격 9개월만에 단계적 해제…산업차관 \"휘발유 20원 인하 기대...",
-   "firstSeen": "2026-12-31T09:00:00.000Z",
-   "lastSeen": "2026-12-31T09:02:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "war",
-    "politics",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "새해 휘발유 최고가격제 해제…ℓ당 20원 추가 인하 전망",
-     "link": "https://www.metroseoul.co.kr/article/20261231500167",
-     "host": "metroseoul.co.kr",
-     "at": "2026-12-31T09:02:00.000Z"
-    },
-    {
-     "title": "휘발유 최고가격 10개월 만에 해제…정부 \"20원 인하 기대\"",
-     "link": "https://news.mtn.co.kr/article/2026123115315966153",
-     "host": "news.mtn.co.kr",
-     "at": "2026-12-31T09:02:00.000Z"
-    },
-    {
-     "title": "새해 첫날 휘발유 최고가격제 해제…리터당 20원 인하 기대",
-     "link": "https://www.nocutnews.co.kr/news/6629850?utm_source=naver&utm_medium=article&utm_campaign=20261231180042",
-     "host": "nocutnews.co.kr",
-     "at": "2026-12-31T09:01:00.000Z"
-    },
-    {
-     "title": "석유 최고가격 9개월만에 단계적 해제…산업차관 \"휘발유 20원 인하 기대...",
-     "link": "https://www.mt.co.kr/economy/2026/12/31/2026123116303810570",
-     "host": "mt.co.kr",
-     "at": "2026-12-31T09:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 47,
-    "spike": 2.5,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.61,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "유가(WTI) +5.61%(평소의 2배)"
     ]
    }
   },
@@ -906,61 +950,21 @@
      "유가(WTI) +5.61%(평소의 2배)"
     ]
    }
-  },
-  {
-   "id": "14frpxo",
-   "title": "[글로벌 특징주] 전쟁·금리·AI에 울고 웃은 2026 글로벌 시장… 세계 ...",
-   "firstSeen": "2026-12-30T16:23:00.000Z",
-   "lastSeen": "2026-12-31T02:10:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "반도체에 울고 웃은 코스피…9000피 환희는 너무 짧았다",
-     "link": "https://biz.heraldcorp.com/article/10985151?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2026-12-31T02:10:00.000Z"
-    },
-    {
-     "title": "트럼프와 젠슨 황에 울고 웃은 한국 증시...새해엔 '롤러코스피'서 벗어...",
-     "link": "https://sateconomy.co.kr/news/view/1065608133342813",
-     "host": "sateconomy.co.kr",
-     "at": "2026-12-30T21:00:00.000Z"
-    },
-    {
-     "title": "[글로벌 특징주] 전쟁·금리·AI에 울고 웃은 2026 글로벌 시장… 세계 ...",
-     "link": "https://www.newspim.com/news/view/20261231000012",
-     "host": "newspim.com",
-     "at": "2026-12-30T16:23:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 44,
-    "spike": 2.5,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.61,
-     "unit": "%",
-     "z": 2,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "유가(WTI) +5.61%(평소의 2배)"
-    ]
-   }
   }
  ],
  "alerts": [
+  {
+   "at": "2026-12-31T09:47:28.015Z",
+   "id": "311cmx",
+   "level": "urgent",
+   "title": "쿠바 공습 이틀 만에 다시 이란?… 트럼프, 대규모 공격 재개 검토",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "유가(WTI) +5.61%(평소의 2배)"
+   ],
+   "link": "https://www.hankyung.com/article/2026123140181",
+   "delivered": false
+  },
   {
    "at": "2026-12-31T09:28:04.930Z",
    "id": "i9xaai",
@@ -1187,18 +1191,6 @@
     "S&P500 −0.84%"
    ],
    "link": "https://www.hankookilbo.com/news/article/A2026123108150003035?did=NA",
-   "delivered": false
-  },
-  {
-   "at": "2026-12-31T06:50:52.860Z",
-   "id": "s2ogqk",
-   "level": "caution",
-   "title": "FOMC '빅스텝' 공포…다우 5만선 내주며 3거래일 하락",
-   "why": [
-    "큰 사건 단어 '빅스텝'",
-    "S&P500 −0.84%"
-   ],
-   "link": "http://coinreaders.com/282207",
    "delivered": false
   }
  ],
