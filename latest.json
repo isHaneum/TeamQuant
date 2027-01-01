@@ -1,7 +1,7 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2027-01-01T06:50:07.379Z",
- "mode": "watch",
+ "updatedAt": "2027-01-01T07:04:48.014Z",
+ "mode": "briefing",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
   {
@@ -120,11 +120,11 @@
  ],
  "spikes": {
   "war": 0.2,
-  "politics": 0.1,
-  "rates": -0.2,
+  "politics": -0.1,
+  "rates": -0.3,
   "trade": 0.6,
   "fx": -0.2,
-  "energy": 1.3,
+  "energy": 0.9,
   "market": -0.7,
   "credit": 0.1,
   "disaster": 0,
@@ -133,16 +133,16 @@
  "rates": {
   "war": {
    "rate": 2.6,
-   "saturated": 0,
+   "saturated": 1,
    "queries": 3
   },
   "politics": {
-   "rate": 0.7,
+   "rate": 0.6,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 1.8,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 5.7,
+   "rate": 4.7,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 0.6,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 3
   },
@@ -230,8 +230,8 @@
    "assess": {
     "level": "urgent",
     "label": "긴급",
-    "score": 75,
-    "spike": 1.3,
+    "score": 72,
+    "spike": 0.9,
     "news": true,
     "reaction": {
      "symbol": "^TNX",
@@ -279,8 +279,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 65,
-    "spike": 1.3,
+    "score": 62,
+    "spike": 0.9,
     "news": true,
     "reaction": {
      "symbol": "^TNX",
@@ -293,6 +293,66 @@
     "why": [
      "큰 사건 단어 '빅스텝'",
      "미국 10년 금리 +0.14%p(평소의 2.6배)"
+    ]
+   }
+  },
+  {
+   "id": "1uasth4",
+   "title": "트럼프 “이란 공습 임박한 것 없어”…참모진 이견 속 3일 테헤란 5개국...",
+   "firstSeen": "2027-01-01T03:53:00.000Z",
+   "lastSeen": "2027-01-01T07:03:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "트럼프 “임박한 건 없다”…이란 추가 타격 결론 못 내려",
+     "link": "https://www.sedaily.com/article/20133424?ref=naver",
+     "host": "sedaily.com",
+     "at": "2027-01-01T07:03:00.000Z"
+    },
+    {
+     "title": "트럼프, 이란 공격 \"임박한 건 없다\"지만… 이란, 5개국 외무장관 불러...",
+     "link": "https://www.hankookilbo.com/news/article/A2027010114090004603?did=NA",
+     "host": "hankookilbo.com",
+     "at": "2027-01-01T05:19:00.000Z"
+    },
+    {
+     "title": "트럼프 \"이란 타격 임박한 행동 없어\"…이란은 역내 외교 회담 시사",
+     "link": "https://www.mt.co.kr/world/2027/01/01/2027010113154234784",
+     "host": "mt.co.kr",
+     "at": "2027-01-01T04:46:00.000Z"
+    },
+    {
+     "title": "트럼프 “이란 공습 임박한 것 없어”…참모진 이견 속 3일 테헤란 5개국...",
+     "link": "https://www.dt.co.kr/article/12103410?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2027-01-01T03:53:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "urgent",
+    "label": "긴급",
+    "score": 55,
+    "spike": 0.2,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.91,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +5.91%(평소의 2.1배)"
     ]
    }
   },
@@ -329,8 +389,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 58,
-    "spike": 1.3,
+    "score": 55,
+    "spike": 0.9,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -342,48 +402,6 @@
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +5.91%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "h07y56",
-   "title": "[美증시 특징주] 유가 폭등에 항공사·여행테마주 '털썩'…제트블루 13%...",
-   "firstSeen": "2026-12-31T22:28:00.000Z",
-   "lastSeen": "2026-12-31T22:28:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "energy",
-    "market"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "[美증시 특징주] 유가 폭등에 항공사·여행테마주 '털썩'…제트블루 13%...",
-     "link": "https://www.mediapen.com/news/view/1148387",
-     "host": "mediapen.com",
-     "at": "2026-12-31T22:28:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 55,
-    "spike": 1.3,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '유가 폭등'",
      "유가(WTI) +5.91%(평소의 2.1배)"
     ]
    }
@@ -444,45 +462,33 @@
    }
   },
   {
-   "id": "1uasth4",
-   "title": "트럼프 “이란 공습 임박한 것 없어”…참모진 이견 속 3일 테헤란 5개국...",
-   "firstSeen": "2027-01-01T03:53:00.000Z",
-   "lastSeen": "2027-01-01T05:19:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "id": "h07y56",
+   "title": "[美증시 특징주] 유가 폭등에 항공사·여행테마주 '털썩'…제트블루 13%...",
+   "firstSeen": "2026-12-31T22:28:00.000Z",
+   "lastSeen": "2026-12-31T22:28:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "war",
-    "politics"
+    "energy",
+    "market"
    ],
    "critical": [
-    "war"
+    "energy"
    ],
    "links": [
     {
-     "title": "트럼프, 이란 공격 \"임박한 건 없다\"지만… 이란, 5개국 외무장관 불러...",
-     "link": "https://www.hankookilbo.com/news/article/A2027010114090004603?did=NA",
-     "host": "hankookilbo.com",
-     "at": "2027-01-01T05:19:00.000Z"
-    },
-    {
-     "title": "트럼프 \"이란 타격 임박한 행동 없어\"…이란은 역내 외교 회담 시사",
-     "link": "https://www.mt.co.kr/world/2027/01/01/2027010113154234784",
-     "host": "mt.co.kr",
-     "at": "2027-01-01T04:46:00.000Z"
-    },
-    {
-     "title": "트럼프 “이란 공습 임박한 것 없어”…참모진 이견 속 3일 테헤란 5개국...",
-     "link": "https://www.dt.co.kr/article/12103410?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2027-01-01T03:53:00.000Z"
+     "title": "[美증시 특징주] 유가 폭등에 항공사·여행테마주 '털썩'…제트블루 13%...",
+     "link": "https://www.mediapen.com/news/view/1148387",
+     "host": "mediapen.com",
+     "at": "2026-12-31T22:28:00.000Z"
     }
    ],
    "assess": {
-    "level": "urgent",
-    "label": "긴급",
+    "level": "watch",
+    "label": "참고",
     "score": 52,
-    "spike": 0.2,
-    "news": true,
+    "spike": 0.9,
+    "news": false,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
@@ -492,7 +498,7 @@
      "date": "2026-12-31"
     },
     "why": [
-     "큰 사건 단어 '공습'",
+     "큰 사건 단어 '유가 폭등'",
      "유가(WTI) +5.91%(평소의 2.1배)"
     ]
    }
@@ -808,8 +814,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 43,
-    "spike": 1.3,
+    "score": 40,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -821,63 +827,6 @@
     },
     "why": [
      "미국 10년 금리 +0.14%p(평소의 2.6배)"
-    ]
-   }
-  },
-  {
-   "id": "pww8n",
-   "title": "휘발유 '최고가격제' 1월 1일부로 해제…경유·등유는 유지",
-   "firstSeen": "2026-12-31T23:46:00.000Z",
-   "lastSeen": "2027-01-01T04:46:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "war",
-    "energy"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "산업부, 휘발유 최고가격제 1일부터 해제…경유·등유는 유지",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449644",
-     "host": "econonews.co.kr",
-     "at": "2027-01-01T04:46:00.000Z"
-    },
-    {
-     "title": "휘발유 최고가격, 1월1일부로 해제…경유·등유는 현행 가격 유지",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148979165&call_from=naver_news",
-     "host": "korea.kr",
-     "at": "2027-01-01T04:02:00.000Z"
-    },
-    {
-     "title": "새해 첫날부터 휘발유 최고가격 해제…경유·등유는 동결",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=933620",
-     "host": "namdonews.com",
-     "at": "2027-01-01T03:34:00.000Z"
-    },
-    {
-     "title": "휘발유 '최고가격제' 1월 1일부로 해제…경유·등유는 유지",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368343",
-     "host": "smedaily.co.kr",
-     "at": "2027-01-01T03:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 39,
-    "spike": 1.3,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "유가(WTI) +5.91%(평소의 2.1배)"
     ]
    }
   },
@@ -905,8 +854,49 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 37,
-    "spike": 1.3,
+    "score": 34,
+    "spike": 0.9,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 14.4,
+     "unit": "bp",
+     "z": 2.6,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "미국 10년 금리 +0.14%p(평소의 2.6배)"
+    ]
+   }
+  },
+  {
+   "id": "19tysqw",
+   "title": "새해 첫날 비트코인 6600만원대…투자심리는 여전히 '극단적 공포'",
+   "firstSeen": "2027-01-01T01:12:00.000Z",
+   "lastSeen": "2027-01-01T01:12:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "새해 첫날 비트코인 6600만원대…투자심리는 여전히 '극단적 공포'",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932184",
+     "host": "newsis.com",
+     "at": "2027-01-01T01:12:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 34,
+    "spike": 0.9,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -923,6 +913,18 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2027-01-01T07:04:48.014Z",
+   "id": "n4nfbo",
+   "level": "caution",
+   "title": "G20 1위 코스피, 9100 찍고 5100 마감...사이드카만 65회",
+   "why": [
+    "큰 사건 단어 '사이드카'",
+    "S&P500 −0.9%"
+   ],
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=647348",
+   "delivered": false
+  },
   {
    "at": "2027-01-01T06:37:57.568Z",
    "id": "v6wdrg",
@@ -1147,28 +1149,54 @@
    ],
    "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=109311",
    "delivered": false
-  },
-  {
-   "at": "2027-01-01T03:32:30.236Z",
-   "id": "t10q3p",
-   "level": "urgent",
-   "title": "쿠바 공습 직후, 트럼프 측근 관련 기업 주가 폭등",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) +5.61%(평소의 2배)"
-   ],
-   "link": "https://nownews.seoul.co.kr/news/newsView.php?id=20270101601003&wlog_tag3=naver",
-   "delivered": false
   }
  ],
  "briefing": {
-  "id": "2027-01-01-pre",
+  "id": "2027-01-01-close",
   "version": "I1-2026-11-06",
-  "slot": "pre",
-  "title": "장 전 브리핑",
-  "at": "2026-12-31T23:31:43.154Z",
-  "headline": "S&P500 −0.9% · 나스닥 −0.96% · 달러 환율 −0.02% · 긴급 2건 · 주의 3건: 뉴욕증시, 유가·국채금리 급등에 낙폭 확대…나스닥 1.09%↓",
+  "slot": "close",
+  "title": "국내 장 마감 브리핑",
+  "at": "2027-01-01T07:04:48.014Z",
+  "headline": "코스피 −1.16% · 코스닥 +2.27% · 달러 환율 −0.51% · 긴급 2건 · 주의 3건: 이란 공습 검토에 美 국채금리·유가 급등…증시 나흘째 하락",
   "markets": [
+   {
+    "symbol": "^KS11",
+    "label": "코스피",
+    "unit": "%",
+    "available": true,
+    "date": "2026-12-30",
+    "last": 5177.7998046875,
+    "change": -1.16,
+    "z": -0.4,
+    "sd": 3.2800044300449773,
+    "source": "Yahoo",
+    "checked": true
+   },
+   {
+    "symbol": "^KQ11",
+    "label": "코스닥",
+    "unit": "%",
+    "available": true,
+    "date": "2026-12-30",
+    "last": 779.1099853515625,
+    "change": 2.27,
+    "z": 0.7,
+    "sd": 3.2464291310504962,
+    "source": "Yahoo",
+    "checked": true
+   },
+   {
+    "symbol": "KRW=X",
+    "label": "달러 환율",
+    "unit": "%",
+    "available": true,
+    "date": "2027-01-01",
+    "last": 1326.800048828125,
+    "change": -0.51,
+    "z": -0.9,
+    "sd": 0.5470292079975033,
+    "source": "Yahoo"
+   },
    {
     "symbol": "^GSPC",
     "label": "S&P500",
@@ -1183,39 +1211,14 @@
     "checked": true
    },
    {
-    "symbol": "^IXIC",
-    "label": "나스닥",
-    "unit": "%",
-    "available": true,
-    "date": "2026-12-31",
-    "last": 24493.16796875,
-    "change": -0.96,
-    "z": -0.5,
-    "sd": 1.9326102389255873,
-    "source": "Yahoo",
-    "checked": true
-   },
-   {
-    "symbol": "KRW=X",
-    "label": "달러 환율",
-    "unit": "%",
-    "available": true,
-    "date": "2026-12-31",
-    "last": 1330.31005859375,
-    "change": -0.02,
-    "z": 0,
-    "sd": 0.5474161853118671,
-    "source": "Yahoo"
-   },
-   {
     "symbol": "CL=F",
     "label": "유가(WTI)",
     "unit": "%",
     "available": true,
     "date": "2026-12-31",
-    "last": 80.63999938964844,
-    "change": 5.61,
-    "z": 2,
+    "last": 80.87000274658203,
+    "change": 5.91,
+    "z": 2.1,
     "sd": 2.777454043144905,
     "source": "Yahoo"
    },
@@ -1231,34 +1234,23 @@
     "sd": 14.066406191137725,
     "source": "Yahoo",
     "checked": true
-   },
-   {
-    "symbol": "^TNX",
-    "label": "미국 10년 금리",
-    "unit": "bp",
-    "available": true,
-    "date": "2026-12-31",
-    "last": 5.199999809265137,
-    "change": 14.4,
-    "z": 2.6,
-    "sd": 5.499601902013933,
-    "source": "Yahoo"
    }
   ],
   "unusual": [
-   "유가(WTI) +5.61% · 평소 하루 움직임의 2배",
+   "유가(WTI) +5.91% · 평소 하루 움직임의 2.1배",
    "미국 10년 금리 +0.14%p · 평소 하루 움직임의 2.6배"
   ],
   "issues": [
    {
-    "id": "1sivvrn",
-    "title": "뉴욕증시, 유가·국채금리 급등에 낙폭 확대…나스닥 1.09%↓",
-    "firstSeen": "2026-12-31T14:35:00.000Z",
-    "lastSeen": "2026-12-31T23:04:00.000Z",
-    "count": 10,
-    "sources": 10,
+    "id": "v6wdrg",
+    "title": "이란 공습 검토에 美 국채금리·유가 급등…증시 나흘째 하락",
+    "firstSeen": "2026-12-31T21:16:00.000Z",
+    "lastSeen": "2027-01-01T06:02:00.000Z",
+    "count": 6,
+    "sources": 6,
     "topics": [
      "war",
+     "politics",
      "rates",
      "trade",
      "energy",
@@ -1269,35 +1261,35 @@
     ],
     "links": [
      {
-      "title": "이란 공습 검토에 美 국채금리·유가 급등…증시 나흘째 하락",
-      "link": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190017.html",
-      "host": "news.tvchosun.com",
-      "at": "2026-12-31T23:04:00.000Z"
+      "title": "[오후판] 프리포트 맥모란 주가 13.67% 급등…구리 관세 발효",
+      "link": "http://coinreaders.com/282464",
+      "host": "coinreaders.com",
+      "at": "2027-01-01T06:02:00.000Z"
      },
      {
-      "title": "뉴욕증시, 새해 앞두고 나흘 연속 하락… 유가·금리 급등",
-      "link": "https://biz.chosun.com/stock/overseas_stock/2027/01/01/TEFJQCCDEND2PEOASJL7PKQM3U/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-      "host": "biz.chosun.com",
-      "at": "2026-12-31T23:02:00.000Z"
+      "title": "뉴욕증시, 연말 마지막 거래일 일제히 하락...이란·관세·금리 ‘삼중고...",
+      "link": "https://www.m-economynews.com/news/article.html?no=75038",
+      "host": "m-economynews.com",
+      "at": "2027-01-01T04:34:00.000Z"
      },
      {
-      "title": "뉴욕증시, 유가 급등ㆍ구리 관세 우려에 하락⋯나스닥 0.96%↓ [종합]",
-      "link": "https://www.etoday.co.kr/news/view/2667545",
-      "host": "etoday.co.kr",
-      "at": "2026-12-31T22:18:00.000Z"
+      "title": "뉴욕증시, 2026년 마지막 거래일 나흘째 하락…이란 공습 검토·구리 관...",
+      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065581766246550",
+      "host": "megaeconomy.co.kr",
+      "at": "2027-01-01T03:00:00.000Z"
      },
      {
-      "title": "[오늘의 글로벌마켓] 뉴욕증시, 유가 및 국채금리 급등 속 3대지수 하락...",
-      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149145",
-      "host": "opinionnews.co.kr",
-      "at": "2026-12-31T22:10:00.000Z"
+      "title": "트럼프 관세·수입금지 발표 유가·금리 급등으로 새해 시작",
+      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56651",
+      "host": "koreareport.co.kr",
+      "at": "2027-01-01T00:18:00.000Z"
      }
     ],
     "assess": {
      "level": "urgent",
      "label": "긴급",
-     "score": 94,
-     "spike": 3.4,
+     "score": 72,
+     "spike": 0.9,
      "news": true,
      "reaction": {
       "symbol": "^TNX",
@@ -1309,112 +1301,44 @@
      },
      "why": [
       "큰 사건 단어 '공습'",
-      "기사 급증",
       "미국 10년 금리 +0.14%p(평소의 2.6배)"
      ]
     }
    },
    {
-    "id": "1i0c5c7",
-    "title": "미 국채가 급락…이란 불안·구리 관세에 인플레 우려 재점화",
-    "firstSeen": "2026-12-31T15:58:00.000Z",
-    "lastSeen": "2026-12-31T23:08:00.000Z",
-    "count": 3,
-    "sources": 3,
+    "id": "i9xaai",
+    "title": "[금리·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
+    "firstSeen": "2026-12-30T19:44:00.000Z",
+    "lastSeen": "2027-01-01T04:36:00.000Z",
+    "count": 2,
+    "sources": 2,
     "topics": [
-     "war",
      "rates",
      "trade",
-     "market"
-    ],
-    "critical": [
-     "war"
-    ],
-    "links": [
-     {
-      "title": "美, 1월1일부터 정제 구리 수입품에 15% 관세 부과",
-      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149147",
-      "host": "opinionnews.co.kr",
-      "at": "2026-12-31T23:08:00.000Z"
-     },
-     {
-      "title": "이란 공습설·구리 관세까지…빛바랜 4년 연속 랠리[뉴욕마감]",
-      "link": "https://www.mt.co.kr/world/2027/01/01/2027010106325053725",
-      "host": "mt.co.kr",
-      "at": "2026-12-31T21:36:00.000Z"
-     },
-     {
-      "title": "미 국채가 급락…이란 불안·구리 관세에 인플레 우려 재점화",
-      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452154",
-      "host": "news.einfomax.co.kr",
-      "at": "2026-12-31T15:58:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "caution",
-     "label": "주의",
-     "score": 83,
-     "spike": 3.4,
-     "news": true,
-     "reaction": {
-      "symbol": "^TNX",
-      "label": "미국 10년 금리",
-      "change": 14.4,
-      "unit": "bp",
-      "z": 2.6,
-      "date": "2026-12-31"
-     },
-     "why": [
-      "큰 사건 단어 '공습'",
-      "기사 급증",
-      "미국 10년 금리 +0.14%p(평소의 2.6배)",
-      "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-     ]
-    }
-   },
-   {
-    "id": "ptrccl",
-    "title": "[뉴욕마감] 4거래일 연속 하락…'산타 랠리' 기대 약화 속 한 해 마감",
-    "firstSeen": "2026-12-31T07:52:00.000Z",
-    "lastSeen": "2026-12-31T23:10:00.000Z",
-    "count": 3,
-    "sources": 3,
-    "topics": [
-     "war",
-     "rates",
-     "trade",
-     "energy",
-     "market"
-    ],
-    "critical": [
-     "war",
      "energy"
     ],
+    "critical": [
+     "rates"
+    ],
     "links": [
      {
-      "title": "‘산타 랠리’ 실종…이란·관세·금리 삼중고에 뉴욕증시 뚝",
-      "link": "https://www.newstopkorea.com/ko-kr/articles/50087",
-      "host": "newstopkorea.com",
-      "at": "2026-12-31T23:10:00.000Z"
+      "title": "\"빅스텝도 일리 있었다\" 연준 12월 의사록 충격… AI·관세·유가가 부른...",
+      "link": "https://www.eroun.net/news/articleView.html?idxno=101331",
+      "host": "eroun.net",
+      "at": "2027-01-01T04:36:00.000Z"
      },
      {
-      "title": "[뉴욕증시] 이란 공습설·유가 폭등에 나스닥 236P 하락 …'산타 랠리' ...",
-      "link": "https://www.g-enews.com/view.php?ud=20270101063824929e250e8e188_1",
-      "host": "g-enews.com",
-      "at": "2026-12-31T21:44:00.000Z"
-     },
-     {
-      "title": "[뉴욕마감] 4거래일 연속 하락…'산타 랠리' 기대 약화 속 한 해 마감",
-      "link": "https://www.news1.kr/world/international-economy/6405128",
-      "host": "news1.kr",
-      "at": "2026-12-31T21:18:00.000Z"
+      "title": "[금리·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
+      "link": "http://coinreaders.com/282454",
+      "host": "coinreaders.com",
+      "at": "2027-01-01T04:32:00.000Z"
      }
     ],
     "assess": {
      "level": "caution",
      "label": "주의",
-     "score": 83,
-     "spike": 3.4,
+     "score": 62,
+     "spike": 0.9,
      "news": true,
      "reaction": {
       "symbol": "^TNX",
@@ -1425,122 +1349,78 @@
       "date": "2026-12-31"
      },
      "why": [
-      "큰 사건 단어 '공습'",
-      "기사 급증",
-      "미국 10년 금리 +0.14%p(평소의 2.6배)",
-      "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+      "큰 사건 단어 '빅스텝'",
+      "미국 10년 금리 +0.14%p(평소의 2.6배)"
      ]
     }
    },
    {
-    "id": "89gyko",
-    "title": "[분석] 경제제재서 직접 군사행동으로…美 쿠바 공습에 엇갈린 현지 시...",
-    "firstSeen": "2026-12-31T20:00:00.000Z",
-    "lastSeen": "2026-12-31T20:00:00.000Z",
-    "count": 1,
-    "sources": 1,
-    "topics": [
-     "war",
-     "trade"
-    ],
-    "critical": [
-     "war"
-    ],
-    "links": [
-     {
-      "title": "[분석] 경제제재서 직접 군사행동으로…美 쿠바 공습에 엇갈린 현지 시...",
-      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309943",
-      "host": "financialpost.co.kr",
-      "at": "2026-12-31T20:00:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "watch",
-     "label": "참고",
-     "score": 68,
-     "spike": 3.4,
-     "news": false,
-     "reaction": {
-      "symbol": "CL=F",
-      "label": "유가(WTI)",
-      "change": 5.61,
-      "unit": "%",
-      "z": 2,
-      "date": "2026-12-31"
-     },
-     "why": [
-      "큰 사건 단어 '공습'",
-      "기사 급증",
-      "유가(WTI) +5.61%(평소의 2배)"
-     ]
-    }
-   },
-   {
-    "id": "v73ddr",
-    "title": "러·우크라, 새해 휴전 첫날 포로 350명씩 교환",
-    "firstSeen": "2026-12-31T08:02:00.000Z",
-    "lastSeen": "2026-12-31T14:56:00.000Z",
-    "count": 5,
+    "id": "1uasth4",
+    "title": "트럼프 “이란 공습 임박한 것 없어”…참모진 이견 속 3일 테헤란 5개국...",
+    "firstSeen": "2027-01-01T03:53:00.000Z",
+    "lastSeen": "2027-01-01T07:03:00.000Z",
+    "count": 4,
     "sources": 4,
     "topics": [
-     "war"
+     "war",
+     "politics"
     ],
     "critical": [
      "war"
     ],
     "links": [
      {
-      "title": "러·우, 새해 '48시간 휴전' 돌입…개전 후 최대 3,404명 포로 교환 마무...",
-      "link": "https://www.jemin.com/news/articleView.html?idxno=856600",
-      "host": "jemin.com",
-      "at": "2026-12-31T14:56:00.000Z"
+      "title": "트럼프 “임박한 건 없다”…이란 추가 타격 결론 못 내려",
+      "link": "https://www.sedaily.com/article/20133424?ref=naver",
+      "host": "sedaily.com",
+      "at": "2027-01-01T07:03:00.000Z"
      },
      {
-      "title": "러·우크라, 48시간 '새해 휴전' 돌입…첫날부터 합의 위반 비난전(종합...",
-      "link": "https://www.news1.kr/world/europe/6405084",
-      "host": "news1.kr",
-      "at": "2026-12-31T13:07:00.000Z"
+      "title": "트럼프, 이란 공격 \"임박한 건 없다\"지만… 이란, 5개국 외무장관 불러...",
+      "link": "https://www.hankookilbo.com/news/article/A2027010114090004603?did=NA",
+      "host": "hankookilbo.com",
+      "at": "2027-01-01T05:19:00.000Z"
      },
      {
-      "title": "러·우크라, 개전후 최대 3404명 포로 교환 마무리…추가 교환 가능성(종...",
-      "link": "https://www.news1.kr/world/europe/6405072",
-      "host": "news1.kr",
-      "at": "2026-12-31T12:31:00.000Z"
+      "title": "트럼프 \"이란 타격 임박한 행동 없어\"…이란은 역내 외교 회담 시사",
+      "link": "https://www.mt.co.kr/world/2027/01/01/2027010113154234784",
+      "host": "mt.co.kr",
+      "at": "2027-01-01T04:46:00.000Z"
      },
      {
-      "title": "러·우크라, 새해 휴전 첫날 포로 350명씩 추가 맞교환",
-      "link": "https://www.ytn.co.kr/_ln/0104_202612312117156973",
-      "host": "ytn.co.kr",
-      "at": "2026-12-31T12:17:00.000Z"
+      "title": "트럼프 “이란 공습 임박한 것 없어”…참모진 이견 속 3일 테헤란 5개국...",
+      "link": "https://www.dt.co.kr/article/12103410?ref=naver",
+      "host": "dt.co.kr",
+      "at": "2027-01-01T03:53:00.000Z"
      }
     ],
     "assess": {
      "level": "urgent",
      "label": "긴급",
-     "score": 67,
-     "spike": 1.7,
+     "score": 55,
+     "spike": 0.2,
      "news": true,
      "reaction": {
       "symbol": "CL=F",
       "label": "유가(WTI)",
-      "change": 5.61,
+      "change": 5.91,
       "unit": "%",
-      "z": 2,
+      "z": 2.1,
       "date": "2026-12-31"
      },
      "why": [
-      "큰 사건 단어 '개전'",
-      "유가(WTI) +5.61%(평소의 2배)"
+      "큰 사건 단어 '공습'",
+      "유가(WTI) +5.91%(평소의 2.1배)"
      ]
     }
    },
    {
-    "id": "140s9ek",
-    "title": "트럼프, 이란 공습 재개 저울질…\"결정은 아직\" 확전 기로",
-    "firstSeen": "2026-12-31T05:37:00.000Z",
-    "lastSeen": "2026-12-31T22:56:00.000Z",
-    "count": 5,
-    "sources": 4,
+    "id": "5ek5kh",
+    "title": "유럽증시, 트럼프의 이란 추가 공격 검토 소식에 약보합… 연간 기준 4년...",
+    "firstSeen": "2026-12-31T16:35:00.000Z",
+    "lastSeen": "2027-01-01T01:36:00.000Z",
+    "count": 2,
+    "sources": 2,
     "topics": [
      "war",
      "politics",
@@ -1552,62 +1432,147 @@
     ],
     "links": [
      {
-      "title": "국제유가, 對이란 추가공습 재개 검토설에 급등... WTI 5.9%↑",
-      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892666",
-      "host": "getnews.co.kr",
-      "at": "2026-12-31T22:56:00.000Z"
+      "title": "트럼프, 이란 추가 공습 검토에 국제유가 6% 급등…브렌트유 배럴당 89달...",
+      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=414022",
+      "host": "fntoday.co.kr",
+      "at": "2027-01-01T01:36:00.000Z"
      },
      {
-      "title": "트럼프 이란 공습 재개 검토설에 국제유가 급등…WTI 5.9%↑",
-      "link": "https://biz.sbs.co.kr/article_hub/20000356210?division=NAVER",
-      "host": "biz.sbs.co.kr",
-      "at": "2026-12-31T22:27:00.000Z"
-     },
-     {
-      "title": "트럼프 \"이란 폭격 결정 안 해\"‥시장은 흔들",
-      "link": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004618_37012.html",
-      "host": "imnews.imbc.com",
-      "at": "2026-12-31T22:20:00.000Z"
-     },
-     {
-      "title": "트럼프 \"이란 폭격 결정 안 해\"‥시장은 흔들",
-      "link": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004583_37012.html",
-      "host": "imnews.imbc.com",
-      "at": "2026-12-31T21:12:00.000Z"
+      "title": "유럽증시, 트럼프의 이란 추가 공격 검토 소식에 약보합… 연간 기준 4년...",
+      "link": "https://www.newspim.com/news/view/20270101000036",
+      "host": "newspim.com",
+      "at": "2026-12-31T16:35:00.000Z"
      }
     ],
     "assess": {
      "level": "caution",
      "label": "주의",
-     "score": 67,
-     "spike": 1.8,
+     "score": 55,
+     "spike": 0.9,
      "news": true,
      "reaction": {
       "symbol": "CL=F",
       "label": "유가(WTI)",
-      "change": 5.61,
+      "change": 5.91,
       "unit": "%",
-      "z": 2,
+      "z": 2.1,
       "date": "2026-12-31"
      },
      "why": [
       "큰 사건 단어 '공습'",
-      "유가(WTI) +5.61%(평소의 2배)",
-      "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+      "유가(WTI) +5.91%(평소의 2.1배)"
+     ]
+    }
+   },
+   {
+    "id": "t10q3p",
+    "title": "쿠바 공습 직후, 트럼프 측근 관련 기업 주가 폭등",
+    "firstSeen": "2026-12-31T06:31:00.000Z",
+    "lastSeen": "2027-01-01T04:56:00.000Z",
+    "count": 3,
+    "sources": 3,
+    "topics": [
+     "war",
+     "politics",
+     "market"
+    ],
+    "critical": [
+     "war"
+    ],
+    "links": [
+     {
+      "title": "베네수·이란·쿠바 때린 트럼프… 새해엔 어디로 향하나",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3462843",
+      "host": "newscj.com",
+      "at": "2027-01-01T04:56:00.000Z"
+     },
+     {
+      "title": "쿠바 다음엔 또 이란?...트럼프, 공습으로 새해 여나?",
+      "link": "https://www.ytn.co.kr/_ln/0104_202701011048484873",
+      "host": "ytn.co.kr",
+      "at": "2027-01-01T01:48:00.000Z"
+     },
+     {
+      "title": "쿠바 공습 직후, 트럼프 측근 관련 기업 주가 폭등",
+      "link": "https://www.donga.com/news/Inter/article/all/20270101/135300692/2",
+      "host": "donga.com",
+      "at": "2026-12-31T16:45:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 52,
+     "spike": 0.2,
+     "news": true,
+     "reaction": {
+      "symbol": "CL=F",
+      "label": "유가(WTI)",
+      "change": 5.91,
+      "unit": "%",
+      "z": 2.1,
+      "date": "2026-12-31"
+     },
+     "why": [
+      "큰 사건 단어 '공습'",
+      "유가(WTI) +5.91%(평소의 2.1배)"
+     ]
+    }
+   },
+   {
+    "id": "h07y56",
+    "title": "[美증시 특징주] 유가 폭등에 항공사·여행테마주 '털썩'…제트블루 13%...",
+    "firstSeen": "2026-12-31T22:28:00.000Z",
+    "lastSeen": "2026-12-31T22:28:00.000Z",
+    "count": 1,
+    "sources": 1,
+    "topics": [
+     "energy",
+     "market"
+    ],
+    "critical": [
+     "energy"
+    ],
+    "links": [
+     {
+      "title": "[美증시 특징주] 유가 폭등에 항공사·여행테마주 '털썩'…제트블루 13%...",
+      "link": "https://www.mediapen.com/news/view/1148387",
+      "host": "mediapen.com",
+      "at": "2026-12-31T22:28:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "watch",
+     "label": "참고",
+     "score": 52,
+     "spike": 0.9,
+     "news": false,
+     "reaction": {
+      "symbol": "CL=F",
+      "label": "유가(WTI)",
+      "change": 5.91,
+      "unit": "%",
+      "z": 2.1,
+      "date": "2026-12-31"
+     },
+     "why": [
+      "큰 사건 단어 '유가 폭등'",
+      "유가(WTI) +5.91%(평소의 2.1배)"
      ]
     }
    }
   ],
   "alerts": [
    {
-    "id": "1sivvrn",
-    "title": "뉴욕증시, 유가·국채금리 급등에 낙폭 확대…나스닥 1.09%↓",
-    "firstSeen": "2026-12-31T14:35:00.000Z",
-    "lastSeen": "2026-12-31T23:04:00.000Z",
-    "count": 10,
-    "sources": 10,
+    "id": "v6wdrg",
+    "title": "이란 공습 검토에 美 국채금리·유가 급등…증시 나흘째 하락",
+    "firstSeen": "2026-12-31T21:16:00.000Z",
+    "lastSeen": "2027-01-01T06:02:00.000Z",
+    "count": 6,
+    "sources": 6,
     "topics": [
      "war",
+     "politics",
      "rates",
      "trade",
      "energy",
@@ -1618,35 +1583,35 @@
     ],
     "links": [
      {
-      "title": "이란 공습 검토에 美 국채금리·유가 급등…증시 나흘째 하락",
-      "link": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190017.html",
-      "host": "news.tvchosun.com",
-      "at": "2026-12-31T23:04:00.000Z"
+      "title": "[오후판] 프리포트 맥모란 주가 13.67% 급등…구리 관세 발효",
+      "link": "http://coinreaders.com/282464",
+      "host": "coinreaders.com",
+      "at": "2027-01-01T06:02:00.000Z"
      },
      {
-      "title": "뉴욕증시, 새해 앞두고 나흘 연속 하락… 유가·금리 급등",
-      "link": "https://biz.chosun.com/stock/overseas_stock/2027/01/01/TEFJQCCDEND2PEOASJL7PKQM3U/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-      "host": "biz.chosun.com",
-      "at": "2026-12-31T23:02:00.000Z"
+      "title": "뉴욕증시, 연말 마지막 거래일 일제히 하락...이란·관세·금리 ‘삼중고...",
+      "link": "https://www.m-economynews.com/news/article.html?no=75038",
+      "host": "m-economynews.com",
+      "at": "2027-01-01T04:34:00.000Z"
      },
      {
-      "title": "뉴욕증시, 유가 급등ㆍ구리 관세 우려에 하락⋯나스닥 0.96%↓ [종합]",
-      "link": "https://www.etoday.co.kr/news/view/2667545",
-      "host": "etoday.co.kr",
-      "at": "2026-12-31T22:18:00.000Z"
+      "title": "뉴욕증시, 2026년 마지막 거래일 나흘째 하락…이란 공습 검토·구리 관...",
+      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065581766246550",
+      "host": "megaeconomy.co.kr",
+      "at": "2027-01-01T03:00:00.000Z"
      },
      {
-      "title": "[오늘의 글로벌마켓] 뉴욕증시, 유가 및 국채금리 급등 속 3대지수 하락...",
-      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149145",
-      "host": "opinionnews.co.kr",
-      "at": "2026-12-31T22:10:00.000Z"
+      "title": "트럼프 관세·수입금지 발표 유가·금리 급등으로 새해 시작",
+      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56651",
+      "host": "koreareport.co.kr",
+      "at": "2027-01-01T00:18:00.000Z"
      }
     ],
     "assess": {
      "level": "urgent",
      "label": "긴급",
-     "score": 94,
-     "spike": 3.4,
+     "score": 72,
+     "spike": 0.9,
      "news": true,
      "reaction": {
       "symbol": "^TNX",
@@ -1658,112 +1623,44 @@
      },
      "why": [
       "큰 사건 단어 '공습'",
-      "기사 급증",
       "미국 10년 금리 +0.14%p(평소의 2.6배)"
      ]
     }
    },
    {
-    "id": "1i0c5c7",
-    "title": "미 국채가 급락…이란 불안·구리 관세에 인플레 우려 재점화",
-    "firstSeen": "2026-12-31T15:58:00.000Z",
-    "lastSeen": "2026-12-31T23:08:00.000Z",
-    "count": 3,
-    "sources": 3,
+    "id": "i9xaai",
+    "title": "[금리·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
+    "firstSeen": "2026-12-30T19:44:00.000Z",
+    "lastSeen": "2027-01-01T04:36:00.000Z",
+    "count": 2,
+    "sources": 2,
     "topics": [
-     "war",
      "rates",
      "trade",
-     "market"
-    ],
-    "critical": [
-     "war"
-    ],
-    "links": [
-     {
-      "title": "美, 1월1일부터 정제 구리 수입품에 15% 관세 부과",
-      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149147",
-      "host": "opinionnews.co.kr",
-      "at": "2026-12-31T23:08:00.000Z"
-     },
-     {
-      "title": "이란 공습설·구리 관세까지…빛바랜 4년 연속 랠리[뉴욕마감]",
-      "link": "https://www.mt.co.kr/world/2027/01/01/2027010106325053725",
-      "host": "mt.co.kr",
-      "at": "2026-12-31T21:36:00.000Z"
-     },
-     {
-      "title": "미 국채가 급락…이란 불안·구리 관세에 인플레 우려 재점화",
-      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452154",
-      "host": "news.einfomax.co.kr",
-      "at": "2026-12-31T15:58:00.000Z"
-     }
-    ],
-    "assess": {
-     "level": "caution",
-     "label": "주의",
-     "score": 83,
-     "spike": 3.4,
-     "news": true,
-     "reaction": {
-      "symbol": "^TNX",
-      "label": "미국 10년 금리",
-      "change": 14.4,
-      "unit": "bp",
-      "z": 2.6,
-      "date": "2026-12-31"
-     },
-     "why": [
-      "큰 사건 단어 '공습'",
-      "기사 급증",
-      "미국 10년 금리 +0.14%p(평소의 2.6배)",
-      "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-     ]
-    }
-   },
-   {
-    "id": "ptrccl",
-    "title": "[뉴욕마감] 4거래일 연속 하락…'산타 랠리' 기대 약화 속 한 해 마감",
-    "firstSeen": "2026-12-31T07:52:00.000Z",
-    "lastSeen": "2026-12-31T23:10:00.000Z",
-    "count": 3,
-    "sources": 3,
-    "topics": [
-     "war",
-     "rates",
-     "trade",
-     "energy",
-     "market"
-    ],
-    "critical": [
-     "war",
      "energy"
     ],
+    "critical": [
+     "rates"
+    ],
     "links": [
      {
-      "title": "‘산타 랠리’ 실종…이란·관세·금리 삼중고에 뉴욕증시 뚝",
-      "link": "https://www.newstopkorea.com/ko-kr/articles/50087",
-      "host": "newstopkorea.com",
-      "at": "2026-12-31T23:10:00.000Z"
+      "title": "\"빅스텝도 일리 있었다\" 연준 12월 의사록 충격… AI·관세·유가가 부른...",
+      "link": "https://www.eroun.net/news/articleView.html?idxno=101331",
+      "host": "eroun.net",
+      "at": "2027-01-01T04:36:00.000Z"
      },
      {
-      "title": "[뉴욕증시] 이란 공습설·유가 폭등에 나스닥 236P 하락 …'산타 랠리' ...",
-      "link": "https://www.g-enews.com/view.php?ud=20270101063824929e250e8e188_1",
-      "host": "g-enews.com",
-      "at": "2026-12-31T21:44:00.000Z"
-     },
-     {
-      "title": "[뉴욕마감] 4거래일 연속 하락…'산타 랠리' 기대 약화 속 한 해 마감",
-      "link": "https://www.news1.kr/world/international-economy/6405128",
-      "host": "news1.kr",
-      "at": "2026-12-31T21:18:00.000Z"
+      "title": "[금리·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
+      "link": "http://coinreaders.com/282454",
+      "host": "coinreaders.com",
+      "at": "2027-01-01T04:32:00.000Z"
      }
     ],
     "assess": {
      "level": "caution",
      "label": "주의",
-     "score": 83,
-     "spike": 3.4,
+     "score": 62,
+     "spike": 0.9,
      "news": true,
      "reaction": {
       "symbol": "^TNX",
@@ -1774,79 +1671,78 @@
       "date": "2026-12-31"
      },
      "why": [
-      "큰 사건 단어 '공습'",
-      "기사 급증",
-      "미국 10년 금리 +0.14%p(평소의 2.6배)",
-      "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+      "큰 사건 단어 '빅스텝'",
+      "미국 10년 금리 +0.14%p(평소의 2.6배)"
      ]
     }
    },
    {
-    "id": "v73ddr",
-    "title": "러·우크라, 새해 휴전 첫날 포로 350명씩 교환",
-    "firstSeen": "2026-12-31T08:02:00.000Z",
-    "lastSeen": "2026-12-31T14:56:00.000Z",
-    "count": 5,
+    "id": "1uasth4",
+    "title": "트럼프 “이란 공습 임박한 것 없어”…참모진 이견 속 3일 테헤란 5개국...",
+    "firstSeen": "2027-01-01T03:53:00.000Z",
+    "lastSeen": "2027-01-01T07:03:00.000Z",
+    "count": 4,
     "sources": 4,
     "topics": [
-     "war"
+     "war",
+     "politics"
     ],
     "critical": [
      "war"
     ],
     "links": [
      {
-      "title": "러·우, 새해 '48시간 휴전' 돌입…개전 후 최대 3,404명 포로 교환 마무...",
-      "link": "https://www.jemin.com/news/articleView.html?idxno=856600",
-      "host": "jemin.com",
-      "at": "2026-12-31T14:56:00.000Z"
+      "title": "트럼프 “임박한 건 없다”…이란 추가 타격 결론 못 내려",
+      "link": "https://www.sedaily.com/article/20133424?ref=naver",
+      "host": "sedaily.com",
+      "at": "2027-01-01T07:03:00.000Z"
      },
      {
-      "title": "러·우크라, 48시간 '새해 휴전' 돌입…첫날부터 합의 위반 비난전(종합...",
-      "link": "https://www.news1.kr/world/europe/6405084",
-      "host": "news1.kr",
-      "at": "2026-12-31T13:07:00.000Z"
+      "title": "트럼프, 이란 공격 \"임박한 건 없다\"지만… 이란, 5개국 외무장관 불러...",
+      "link": "https://www.hankookilbo.com/news/article/A2027010114090004603?did=NA",
+      "host": "hankookilbo.com",
+      "at": "2027-01-01T05:19:00.000Z"
      },
      {
-      "title": "러·우크라, 개전후 최대 3404명 포로 교환 마무리…추가 교환 가능성(종...",
-      "link": "https://www.news1.kr/world/europe/6405072",
-      "host": "news1.kr",
-      "at": "2026-12-31T12:31:00.000Z"
+      "title": "트럼프 \"이란 타격 임박한 행동 없어\"…이란은 역내 외교 회담 시사",
+      "link": "https://www.mt.co.kr/world/2027/01/01/2027010113154234784",
+      "host": "mt.co.kr",
+      "at": "2027-01-01T04:46:00.000Z"
      },
      {
-      "title": "러·우크라, 새해 휴전 첫날 포로 350명씩 추가 맞교환",
-      "link": "https://www.ytn.co.kr/_ln/0104_202612312117156973",
-      "host": "ytn.co.kr",
-      "at": "2026-12-31T12:17:00.000Z"
+      "title": "트럼프 “이란 공습 임박한 것 없어”…참모진 이견 속 3일 테헤란 5개국...",
+      "link": "https://www.dt.co.kr/article/12103410?ref=naver",
+      "host": "dt.co.kr",
+      "at": "2027-01-01T03:53:00.000Z"
      }
     ],
     "assess": {
      "level": "urgent",
      "label": "긴급",
-     "score": 67,
-     "spike": 1.7,
+     "score": 55,
+     "spike": 0.2,
      "news": true,
      "reaction": {
       "symbol": "CL=F",
       "label": "유가(WTI)",
-      "change": 5.61,
+      "change": 5.91,
       "unit": "%",
-      "z": 2,
+      "z": 2.1,
       "date": "2026-12-31"
      },
      "why": [
-      "큰 사건 단어 '개전'",
-      "유가(WTI) +5.61%(평소의 2배)"
+      "큰 사건 단어 '공습'",
+      "유가(WTI) +5.91%(평소의 2.1배)"
      ]
     }
    },
    {
-    "id": "140s9ek",
-    "title": "트럼프, 이란 공습 재개 저울질…\"결정은 아직\" 확전 기로",
-    "firstSeen": "2026-12-31T05:37:00.000Z",
-    "lastSeen": "2026-12-31T22:56:00.000Z",
-    "count": 5,
-    "sources": 4,
+    "id": "5ek5kh",
+    "title": "유럽증시, 트럼프의 이란 추가 공격 검토 소식에 약보합… 연간 기준 4년...",
+    "firstSeen": "2026-12-31T16:35:00.000Z",
+    "lastSeen": "2027-01-01T01:36:00.000Z",
+    "count": 2,
+    "sources": 2,
     "topics": [
      "war",
      "politics",
@@ -1858,53 +1754,95 @@
     ],
     "links": [
      {
-      "title": "국제유가, 對이란 추가공습 재개 검토설에 급등... WTI 5.9%↑",
-      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892666",
-      "host": "getnews.co.kr",
-      "at": "2026-12-31T22:56:00.000Z"
+      "title": "트럼프, 이란 추가 공습 검토에 국제유가 6% 급등…브렌트유 배럴당 89달...",
+      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=414022",
+      "host": "fntoday.co.kr",
+      "at": "2027-01-01T01:36:00.000Z"
      },
      {
-      "title": "트럼프 이란 공습 재개 검토설에 국제유가 급등…WTI 5.9%↑",
-      "link": "https://biz.sbs.co.kr/article_hub/20000356210?division=NAVER",
-      "host": "biz.sbs.co.kr",
-      "at": "2026-12-31T22:27:00.000Z"
-     },
-     {
-      "title": "트럼프 \"이란 폭격 결정 안 해\"‥시장은 흔들",
-      "link": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004618_37012.html",
-      "host": "imnews.imbc.com",
-      "at": "2026-12-31T22:20:00.000Z"
-     },
-     {
-      "title": "트럼프 \"이란 폭격 결정 안 해\"‥시장은 흔들",
-      "link": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004583_37012.html",
-      "host": "imnews.imbc.com",
-      "at": "2026-12-31T21:12:00.000Z"
+      "title": "유럽증시, 트럼프의 이란 추가 공격 검토 소식에 약보합… 연간 기준 4년...",
+      "link": "https://www.newspim.com/news/view/20270101000036",
+      "host": "newspim.com",
+      "at": "2026-12-31T16:35:00.000Z"
      }
     ],
     "assess": {
      "level": "caution",
      "label": "주의",
-     "score": 67,
-     "spike": 1.8,
+     "score": 55,
+     "spike": 0.9,
      "news": true,
      "reaction": {
       "symbol": "CL=F",
       "label": "유가(WTI)",
-      "change": 5.61,
+      "change": 5.91,
       "unit": "%",
-      "z": 2,
+      "z": 2.1,
       "date": "2026-12-31"
      },
      "why": [
       "큰 사건 단어 '공습'",
-      "유가(WTI) +5.61%(평소의 2배)",
-      "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+      "유가(WTI) +5.91%(평소의 2.1배)"
+     ]
+    }
+   },
+   {
+    "id": "t10q3p",
+    "title": "쿠바 공습 직후, 트럼프 측근 관련 기업 주가 폭등",
+    "firstSeen": "2026-12-31T06:31:00.000Z",
+    "lastSeen": "2027-01-01T04:56:00.000Z",
+    "count": 3,
+    "sources": 3,
+    "topics": [
+     "war",
+     "politics",
+     "market"
+    ],
+    "critical": [
+     "war"
+    ],
+    "links": [
+     {
+      "title": "베네수·이란·쿠바 때린 트럼프… 새해엔 어디로 향하나",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3462843",
+      "host": "newscj.com",
+      "at": "2027-01-01T04:56:00.000Z"
+     },
+     {
+      "title": "쿠바 다음엔 또 이란?...트럼프, 공습으로 새해 여나?",
+      "link": "https://www.ytn.co.kr/_ln/0104_202701011048484873",
+      "host": "ytn.co.kr",
+      "at": "2027-01-01T01:48:00.000Z"
+     },
+     {
+      "title": "쿠바 공습 직후, 트럼프 측근 관련 기업 주가 폭등",
+      "link": "https://www.donga.com/news/Inter/article/all/20270101/135300692/2",
+      "host": "donga.com",
+      "at": "2026-12-31T16:45:00.000Z"
+     }
+    ],
+    "assess": {
+     "level": "caution",
+     "label": "주의",
+     "score": 52,
+     "spike": 0.2,
+     "news": true,
+     "reaction": {
+      "symbol": "CL=F",
+      "label": "유가(WTI)",
+      "change": 5.91,
+      "unit": "%",
+      "z": 2.1,
+      "date": "2026-12-31"
+     },
+     "why": [
+      "큰 사건 단어 '공습'",
+      "유가(WTI) +5.91%(평소의 2.1배)"
      ]
     }
    }
   ],
-  "text": "[장 전 브리핑] 01-01 08:31\n요약: 알림 이슈 긴급 2건 · 주의 3건\n평소보다 크게 움직인 지표: 유가(WTI), 미국 10년 금리\n\n시장 · 전 거래일 대비\nS&P500 −0.9%\n나스닥 −0.96%\n달러 환율 −0.02%\n유가(WTI) +5.61% · 평소의 2배\n공포지수(VIX) +5.17%\n미국 10년 금리 +0.14%p · 평소의 2.6배\n(평소의 n배 = 최근 3개월 보통 하루 움직임의 n배)\n\n주요 이슈 · 긴급·주의 먼저\n1. [긴급] 뉴욕증시, 유가·국채금리 급등에 낙폭 확대…나스닥 1.09%↓\n   언론사 10곳 · 전쟁·지정학, 금리·통화, 관세·무역, 유가·원자재, 증시 급변\n   https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190017.html\n2. [긴급] 러·우크라, 새해 휴전 첫날 포로 350명씩 교환\n   언론사 4곳 · 전쟁·지정학\n   https://www.jemin.com/news/articleView.html?idxno=856600\n3. [주의] 미 국채가 급락…이란 불안·구리 관세에 인플레 우려 재점화\n   언론사 3곳 · 전쟁·지정학, 금리·통화, 관세·무역, 증시 급변\n   http://www.opinionnews.co.kr/news/articleView.html?idxno=149147\n4. [주의] [뉴욕마감] 4거래일 연속 하락…'산타 랠리' 기대 약화 속 한 해 마감\n   언론사 3곳 · 전쟁·지정학, 금리·통화, 관세·무역, 유가·원자재, 증시 급변\n   https://www.newstopkorea.com/ko-kr/articles/50087\n5. [분석] 경제제재서 직접 군사행동으로…美 쿠바 공습에 엇갈린 현지 시...\n   언론사 1곳 · 전쟁·지정학, 관세·무역\n   https://www.financialpost.co.kr/news/articleView.html?idxno=309943\n\n기사 제목과 시세를 정해진 규칙으로 모았습니다. 원인을 단정하지 않으며 매수·매도 권유가 아닙니다.",
+  "text": "[국내 장 마감 브리핑] 01-01 16:04\n요약: 알림 이슈 긴급 2건 · 주의 3건\n평소보다 크게 움직인 지표: 유가(WTI), 미국 10년 금리\n\n시장 · 전 거래일 대비\n코스피 −1.16% · 12-30 기준\n코스닥 +2.27% · 12-30 기준\n달러 환율 −0.51%\nS&P500 −0.9% · 12-31 기준\n유가(WTI) +5.91% · 평소의 2.1배 · 12-31 기준\n공포지수(VIX) +5.17% · 12-31 기준\n미국 10년 금리 +0.14%p · 평소의 2.6배 · 12-31 기준\n(평소의 n배 = 최근 3개월 보통 하루 움직임의 n배)\n\n주요 이슈 · 긴급·주의 먼저\n1. [긴급] 이란 공습 검토에 美 국채금리·유가 급등…증시 나흘째 하락\n   언론사 6곳 · 전쟁·지정학, 선거·정치, 금리·통화, 관세·무역, 유가·원자재, 증시 급변\n   http://coinreaders.com/282464\n2. [긴급] 트럼프 “이란 공습 임박한 것 없어”…참모진 이견 속 3일 테헤란 5개국...\n   언론사 4곳 · 전쟁·지정학, 선거·정치\n   https://www.sedaily.com/article/20133424?ref=naver\n3. [주의] [금리·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...\n   언론사 2곳 · 금리·통화, 관세·무역, 유가·원자재\n   https://www.eroun.net/news/articleView.html?idxno=101331\n4. [주의] 유럽증시, 트럼프의 이란 추가 공격 검토 소식에 약보합… 연간 기준 4년...\n   언론사 2곳 · 전쟁·지정학, 선거·정치, 유가·원자재, 증시 급변\n   https://www.fntoday.co.kr/news/articleView.html?idxno=414022\n5. [주의] 쿠바 공습 직후, 트럼프 측근 관련 기업 주가 폭등\n   언론사 3곳 · 전쟁·지정학, 선거·정치, 증시 급변\n   https://www.newscj.com/news/articleView.html?idxno=3462843\n\n기사 제목과 시세를 정해진 규칙으로 모았습니다. 원인을 단정하지 않으며 매수·매도 권유가 아닙니다.",
   "delivered": false
  },
  "problems": []
