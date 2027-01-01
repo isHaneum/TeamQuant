@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2027-01-01T07:47:44.153Z",
+ "updatedAt": "2027-01-01T08:16:24.345Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": -0.1,
+  "war": -0.3,
   "politics": -0.8,
-  "rates": -0.7,
+  "rates": -0.8,
   "trade": 0.6,
   "fx": -0.2,
-  "energy": 0.8,
-  "market": -0.5,
+  "energy": 0.3,
+  "market": -0.6,
   "credit": 0.1,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 2.1,
+   "rate": 1.7,
    "saturated": 0,
    "queries": 3
   },
@@ -142,7 +142,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 1,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
@@ -157,12 +157,12 @@
    "queries": 1
   },
   "energy": {
-   "rate": 4.7,
+   "rate": 3.3,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 0.9,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
@@ -231,8 +231,8 @@
    "assess": {
     "level": "urgent",
     "label": "긴급",
-    "score": 71,
-    "spike": 0.8,
+    "score": 70,
+    "spike": 0.6,
     "news": true,
     "reaction": {
      "symbol": "^TNX",
@@ -280,8 +280,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 61,
-    "spike": 0.8,
+    "score": 60,
+    "spike": 0.6,
     "news": true,
     "reaction": {
      "symbol": "^TNX",
@@ -348,48 +348,6 @@
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +5.91%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "h07y56",
-   "title": "[美증시 특징주] 유가 폭등에 항공사·여행테마주 '털썩'…제트블루 13%...",
-   "firstSeen": "2026-12-31T22:28:00.000Z",
-   "lastSeen": "2026-12-31T22:28:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "energy",
-    "market"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "[美증시 특징주] 유가 폭등에 항공사·여행테마주 '털썩'…제트블루 13%...",
-     "link": "https://www.mediapen.com/news/view/1148387",
-     "host": "mediapen.com",
-     "at": "2026-12-31T22:28:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 51,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '유가 폭등'",
      "유가(WTI) +5.91%(평소의 2.1배)"
     ]
    }
@@ -546,6 +504,48 @@
     },
     "why": [
      "큰 사건 단어 '공습'",
+     "유가(WTI) +5.91%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "h07y56",
+   "title": "[美증시 특징주] 유가 폭등에 항공사·여행테마주 '털썩'…제트블루 13%...",
+   "firstSeen": "2026-12-31T22:28:00.000Z",
+   "lastSeen": "2026-12-31T22:28:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "energy",
+    "market"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "[美증시 특징주] 유가 폭등에 항공사·여행테마주 '털썩'…제트블루 13%...",
+     "link": "https://www.mediapen.com/news/view/1148387",
+     "host": "mediapen.com",
+     "at": "2026-12-31T22:28:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 47,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.91,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '유가 폭등'",
      "유가(WTI) +5.91%(평소의 2.1배)"
     ]
    }
@@ -711,8 +711,139 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 39,
-    "spike": 0.8,
+    "score": 35,
+    "spike": 0.3,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 14.4,
+     "unit": "bp",
+     "z": 2.6,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "미국 10년 금리 +0.14%p(평소의 2.6배)"
+    ]
+   }
+  },
+  {
+   "id": "1ui3br1",
+   "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
+   "firstSeen": "2027-01-01T01:46:00.000Z",
+   "lastSeen": "2027-01-01T07:41:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "politics",
+    "rates"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "유럽 증시, 2년 연속 뉴욕증시 눌렀다…\"AI 영향 덜 받아\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919634&plink=ORI&cooper=NAVER",
+     "host": "news.sbs.co.kr",
+     "at": "2027-01-01T07:41:00.000Z"
+    },
+    {
+     "title": "유럽증시, 2년 연속 뉴욕 눌렀다…“AI 영향 덜 받아”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754007&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2027-01-01T02:14:00.000Z"
+    },
+    {
+     "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101033500009?input=1195m",
+     "host": "yna.co.kr",
+     "at": "2027-01-01T01:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 33,
+    "spike": 0,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 14.4,
+     "unit": "bp",
+     "z": 2.6,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "미국 10년 금리 +0.14%p(평소의 2.6배)"
+    ]
+   }
+  },
+  {
+   "id": "1dusrlf",
+   "title": "2027 코스피 전망 4300~9000… 연준 금리·반도체 수출통제가 변수",
+   "firstSeen": "2026-12-31T21:00:00.000Z",
+   "lastSeen": "2026-12-31T22:44:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates",
+    "trade"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "2027 코스피 전망 4300~9000… 연준 금리·반도체 수출통제가 변수",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089570",
+     "host": "newsclaim.co.kr",
+     "at": "2026-12-31T22:44:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 32,
+    "spike": 0.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 14.4,
+     "unit": "bp",
+     "z": 2.6,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "미국 10년 금리 +0.14%p(평소의 2.6배)"
+    ]
+   }
+  },
+  {
+   "id": "1jfd3va",
+   "title": "산타 없이 끝난 2026년 뉴욕증시…3대 지수 나흘째↓ [뉴욕증시]",
+   "firstSeen": "2026-12-31T21:37:00.000Z",
+   "lastSeen": "2027-01-01T00:58:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "politics",
+    "rates",
+    "trade",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "산타 없이 끝난 2026년 뉴욕증시…3대 지수 나흘째↓ [뉴욕증시]",
+     "link": "https://www.mk.co.kr/article/12247640",
+     "host": "mk.co.kr",
+     "at": "2027-01-01T00:58:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 32,
+    "spike": 0.6,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -769,8 +900,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 35,
-    "spike": 0.8,
+    "score": 31,
+    "spike": 0.3,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -784,141 +915,21 @@
      "유가(WTI) +5.91%(평소의 2.1배)"
     ]
    }
-  },
-  {
-   "id": "1ui3br1",
-   "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
-   "firstSeen": "2027-01-01T01:46:00.000Z",
-   "lastSeen": "2027-01-01T07:41:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "politics",
-    "rates"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "유럽 증시, 2년 연속 뉴욕증시 눌렀다…\"AI 영향 덜 받아\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919634&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2027-01-01T07:41:00.000Z"
-    },
-    {
-     "title": "유럽증시, 2년 연속 뉴욕 눌렀다…“AI 영향 덜 받아”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754007&ref=A",
-     "host": "news.kbs.co.kr",
-     "at": "2027-01-01T02:14:00.000Z"
-    },
-    {
-     "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101033500009?input=1195m",
-     "host": "yna.co.kr",
-     "at": "2027-01-01T01:46:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 14.4,
-     "unit": "bp",
-     "z": 2.6,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "미국 10년 금리 +0.14%p(평소의 2.6배)"
-    ]
-   }
-  },
-  {
-   "id": "9tkt75",
-   "title": "한국증시 전망, 코스피 5000선 위협받나…삼성전자·SK하이닉스에 겹친...",
-   "firstSeen": "2026-12-31T16:52:00.000Z",
-   "lastSeen": "2026-12-31T22:48:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "한국증시 전망, 코스피 5000선 위협받나…삼성전자·SK하이닉스에 겹친...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315749",
-     "host": "topstarnews.net",
-     "at": "2026-12-31T22:48:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 14.4,
-     "unit": "bp",
-     "z": 2.6,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "미국 10년 금리 +0.14%p(평소의 2.6배)"
-    ]
-   }
-  },
-  {
-   "id": "19tysqw",
-   "title": "새해 첫날 비트코인 6600만원대…투자심리는 여전히 '극단적 공포'",
-   "firstSeen": "2027-01-01T01:12:00.000Z",
-   "lastSeen": "2027-01-01T01:12:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "rates",
-    "energy",
-    "market"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "새해 첫날 비트코인 6600만원대…투자심리는 여전히 '극단적 공포'",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932184",
-     "host": "newsis.com",
-     "at": "2027-01-01T01:12:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 33,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 14.4,
-     "unit": "bp",
-     "z": 2.6,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "미국 10년 금리 +0.14%p(평소의 2.6배)"
-    ]
-   }
   }
  ],
  "alerts": [
+  {
+   "at": "2027-01-01T08:16:24.345Z",
+   "id": "n4nfbo",
+   "level": "caution",
+   "title": "G20 1위 코스피, 9100 찍고 5100 마감...사이드카만 65회",
+   "why": [
+    "큰 사건 단어 '사이드카'",
+    "S&P500 −0.9%"
+   ],
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=647348",
+   "delivered": false
+  },
   {
    "at": "2027-01-01T07:47:44.153Z",
    "id": "v6wdrg",
@@ -1143,17 +1154,6 @@
     "유가(WTI) +5.61%(평소의 2배)"
    ],
    "link": "https://www.ytn.co.kr/_ln/0104_202701011125127984",
-   "delivered": false
-  },
-  {
-   "at": "2027-01-01T04:47:59.509Z",
-   "id": "1v5djh6",
-   "level": "caution",
-   "title": "뉴욕증시, '산타랠리' 없이 마감…나흘 연속 ↓",
-   "why": [
-    "미국 10년 금리 +0.14%p(평소의 2.6배)"
-   ],
-   "link": "https://www.m-economynews.com/news/article.html?no=75038",
    "delivered": false
   }
  ],
