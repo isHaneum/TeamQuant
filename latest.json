@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2027-01-01T22:27:21.491Z",
+ "updatedAt": "2027-01-01T22:47:30.949Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": -0.7,
+  "war": -0.6,
   "politics": -0.6,
-  "rates": -0.6,
-  "trade": -0.3,
+  "rates": -0.4,
+  "trade": 0.4,
   "fx": -0.2,
-  "energy": -1,
-  "market": -0.3,
-  "credit": -0.2,
+  "energy": -0.7,
+  "market": -0.2,
+  "credit": 0.1,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 1.1,
+   "rate": 1.2,
    "saturated": 0,
    "queries": 3
   },
@@ -142,12 +142,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 1.3,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 2.8,
+   "rate": 3.7,
    "saturated": 0,
    "queries": 2
   },
@@ -157,17 +157,17 @@
    "queries": 1
   },
   "energy": {
-   "rate": 0.3,
+   "rate": 1,
    "saturated": 0,
    "queries": 1
   },
   "market": {
-   "rate": 1.3,
+   "rate": 1.4,
    "saturated": 0,
    "queries": 3
   },
   "credit": {
-   "rate": 0,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 2
   },
@@ -229,8 +229,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 61,
-    "spike": 0,
+    "score": 64,
+    "spike": 0.4,
     "news": true,
     "reaction": {
      "symbol": "^TNX",
@@ -242,6 +242,55 @@
     },
     "why": [
      "큰 사건 단어 '공습'",
+     "미국 10년 금리 +0.14%p(평소의 2.6배)"
+    ]
+   }
+  },
+  {
+   "id": "ht09tp",
+   "title": "[금리·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
+   "firstSeen": "2027-01-01T04:32:00.000Z",
+   "lastSeen": "2027-01-01T04:36:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "rates",
+    "trade",
+    "energy"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "\"빅스텝도 일리 있었다\" 연준 12월 의사록 충격… AI·관세·유가가 부른...",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=101331",
+     "host": "eroun.net",
+     "at": "2027-01-01T04:36:00.000Z"
+    },
+    {
+     "title": "[금리·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
+     "link": "http://coinreaders.com/282454",
+     "host": "coinreaders.com",
+     "at": "2027-01-01T04:32:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 58,
+    "spike": 0.4,
+    "news": true,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 14.4,
+     "unit": "bp",
+     "z": 2.6,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
      "미국 10년 금리 +0.14%p(평소의 2.6배)"
     ]
    }
@@ -303,49 +352,6 @@
     "why": [
      "큰 사건 단어 '공습'",
      "유가(WTI) +5.91%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "10wxpda",
-   "title": "\"빅스텝도 일리 있었다\" 연준 12월 의사록 충격… AI·관세·유가가 부른...",
-   "firstSeen": "2027-01-01T04:36:00.000Z",
-   "lastSeen": "2027-01-01T04:36:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates",
-    "trade",
-    "energy"
-   ],
-   "critical": [
-    "rates"
-   ],
-   "links": [
-    {
-     "title": "\"빅스텝도 일리 있었다\" 연준 12월 의사록 충격… AI·관세·유가가 부른...",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=101331",
-     "host": "eroun.net",
-     "at": "2027-01-01T04:36:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 52,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 14.4,
-     "unit": "bp",
-     "z": 2.6,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '빅스텝'",
-     "미국 10년 금리 +0.14%p(평소의 2.6배)"
     ]
    }
   },
@@ -491,8 +497,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 48,
-    "spike": 0,
+    "score": 51,
+    "spike": 0.4,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -776,9 +782,9 @@
    "id": "ffnr93",
    "title": "[해외시황] 뉴욕증시, 이란·관세·고금리 '겹악재'에 2026년 하락 마감...",
    "firstSeen": "2026-12-31T14:10:00.000Z",
-   "lastSeen": "2027-01-01T04:00:00.000Z",
-   "count": 3,
-   "sources": 3,
+   "lastSeen": "2027-01-01T07:45:00.000Z",
+   "count": 4,
+   "sources": 4,
    "topics": [
     "war",
     "rates",
@@ -786,6 +792,12 @@
    ],
    "critical": [],
    "links": [
+    {
+     "title": "뉴욕증시, 나흘 연속 하락 마감",
+     "link": "https://www.segye.com/newsView/20270101507437?OutUrl=naver",
+     "host": "segye.com",
+     "at": "2027-01-01T07:45:00.000Z"
+    },
     {
      "title": "[마켓펄스] '산타랠리 없었다'···뉴욕증시 2026년 거래 마감",
      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=132125",
@@ -808,8 +820,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 0,
+    "score": 39,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -877,43 +889,39 @@
    }
   },
   {
-   "id": "4ccqxo",
-   "title": "오늘 금(금값, 금시세) 1월1일, 순금 18K 등 새해 첫 얼마?",
-   "firstSeen": "2027-01-01T01:14:00.000Z",
-   "lastSeen": "2027-01-01T15:00:00.000Z",
-   "count": 3,
+   "id": "1jfd3va",
+   "title": "산타 없이 끝난 2026년 뉴욕증시…3대 지수 나흘째↓ [뉴욕증시]",
+   "firstSeen": "2026-12-31T21:37:00.000Z",
+   "lastSeen": "2027-01-01T01:47:00.000Z",
+   "count": 2,
    "sources": 2,
    "topics": [
+    "war",
+    "politics",
     "rates",
-    "fx",
+    "trade",
     "energy"
    ],
    "critical": [],
    "links": [
     {
-     "title": "금(금값, 금시세) 순금·18K 등 가격은?…2027년 향방, 연준 긴축·달러에...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640600",
-     "host": "cbci.co.kr",
-     "at": "2027-01-01T15:00:00.000Z"
+     "title": "뉴욕증시, 나흘 연속 하락…'산타' 없이 마무리",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20270101104636wIG",
+     "host": "yonhapnewstv.co.kr",
+     "at": "2027-01-01T01:47:00.000Z"
     },
     {
-     "title": "[금시세] 국제 금값 2027년 새해, 18k 얼마?",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114438",
-     "host": "gametoc.co.kr",
-     "at": "2027-01-01T06:34:00.000Z"
-    },
-    {
-     "title": "오늘 금(금값, 금시세) 1월1일, 순금 18K 등 새해 첫 얼마?",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640552",
-     "host": "cbci.co.kr",
-     "at": "2027-01-01T01:14:00.000Z"
+     "title": "산타 없이 끝난 2026년 뉴욕증시…3대 지수 나흘째↓ [뉴욕증시]",
+     "link": "https://www.mk.co.kr/article/12247640",
+     "host": "mk.co.kr",
+     "at": "2027-01-01T00:58:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 31,
-    "spike": 0,
+    "score": 33,
+    "spike": 0.4,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -930,6 +938,30 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2027-01-01T22:47:30.949Z",
+   "id": "bdt0l9",
+   "level": "caution",
+   "title": "韓 생존키트 470%↑…현금 인출 쇄도, 뱅크런 부른 공포 뭐길래",
+   "why": [
+    "큰 사건 단어 '뱅크런'",
+    "S&P500 −0.9%"
+   ],
+   "link": "https://www.etoday.co.kr/news/view/2667595",
+   "delivered": false
+  },
+  {
+   "at": "2027-01-01T22:47:30.949Z",
+   "id": "ht09tp",
+   "level": "caution",
+   "title": "[금리·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
+   "why": [
+    "큰 사건 단어 '빅스텝'",
+    "미국 10년 금리 +0.14%p(평소의 2.6배)"
+   ],
+   "link": "https://www.eroun.net/news/articleView.html?idxno=101331",
+   "delivered": false
+  },
   {
    "at": "2027-01-01T22:27:21.491Z",
    "id": "5ek5kh",
@@ -1144,30 +1176,6 @@
     "미국 10년 금리 +0.14%p(평소의 2.6배)"
    ],
    "link": "https://www.eroun.net/news/articleView.html?idxno=101331",
-   "delivered": false
-  },
-  {
-   "at": "2027-01-01T13:47:22.274Z",
-   "id": "segpsu",
-   "level": "caution",
-   "title": "이스라엘군 이란 보복 경계 격상…휴전 뒤 공습 압박하던 이스라엘 대신...",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) +5.91%(평소의 2.1배)"
-   ],
-   "link": "https://www.hankyung.com/article/2027010154267",
-   "delivered": false
-  },
-  {
-   "at": "2027-01-01T13:27:28.976Z",
-   "id": "184bo03",
-   "level": "urgent",
-   "title": "트럼프, 이란 추가 공습 검토에 국제유가 6% 급등…브렌트유 배럴당 89달...",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) +5.91%(평소의 2.1배)"
-   ],
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919733&plink=ORI&cooper=NAVER",
    "delivered": false
   }
  ],
