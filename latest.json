@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2027-01-01T01:13:56.977Z",
+ "updatedAt": "2027-01-01T01:27:29.796Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -120,13 +120,13 @@
  ],
  "spikes": {
   "war": 1.1,
-  "politics": 0.1,
+  "politics": 0.3,
   "rates": 1.9,
   "trade": 3.2,
   "fx": -0.2,
   "energy": 1.8,
   "market": 0.4,
-  "credit": -0.2,
+  "credit": 0.1,
   "disaster": 0,
   "policy": -0.2
  },
@@ -137,7 +137,7 @@
    "queries": 3
   },
   "politics": {
-   "rate": 0.7,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
@@ -167,7 +167,7 @@
    "queries": 3
   },
   "credit": {
-   "rate": 0,
+   "rate": 0.2,
    "saturated": 0,
    "queries": 2
   },
@@ -209,7 +209,7 @@
      "at": "2027-01-01T00:18:00.000Z"
     },
     {
-     "title": "[뉴욕증시] 유가 급등·구리 관세, 나흘째 하락···연간 애플 24%↑·엔...",
+     "title": "[뉴욕증시] 유가 급등·구리 관세, 나흘째 하락···연간 모더나 750%↑...",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=647467",
      "host": "seoulfn.com",
      "at": "2026-12-31T23:23:00.000Z"
@@ -615,6 +615,50 @@
    }
   },
   {
+   "id": "184bo03",
+   "title": "트럼프, 이란 때리고 호르무즈 막힌 2026년…브렌트유, 1년 새 48% 폭등",
+   "firstSeen": "2026-12-31T10:28:00.000Z",
+   "lastSeen": "2027-01-01T01:16:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "energy",
+    "market"
+   ],
+   "critical": [
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "트럼프, 이란 때리고 호르무즈 막힌 2026년…브렌트유, 1년 새 48% 폭등",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932147",
+     "host": "newsis.com",
+     "at": "2027-01-01T01:16:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 57,
+    "spike": 1.8,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.61,
+     "unit": "%",
+     "z": 2,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '호르무즈'",
+     "유가(WTI) +5.61%(평소의 2배)"
+    ]
+   }
+  },
+  {
    "id": "1cwkh29",
    "title": "\"전쟁·금리 변수에 증시 출렁…긴축 종료 시 코스피 8000 가능\"",
    "firstSeen": "2026-12-31T15:00:00.000Z",
@@ -662,9 +706,9 @@
    }
   },
   {
-   "id": "v73ddr",
+   "id": "1x5rt4i",
    "title": "러·우, 새해 '48시간 휴전' 돌입…개전 후 최대 3,404명 포로 교환 마무...",
-   "firstSeen": "2026-12-31T08:02:00.000Z",
+   "firstSeen": "2026-12-31T10:28:00.000Z",
    "lastSeen": "2026-12-31T14:56:00.000Z",
    "count": 1,
    "sources": 1,
@@ -699,48 +743,6 @@
     "why": [
      "큰 사건 단어 '개전'",
      "유가(WTI) +5.61%(평소의 2배)"
-    ]
-   }
-  },
-  {
-   "id": "2p9lzh",
-   "title": "“2027년 AI 쏠림 줄이고 美·아시아 주식 담아라”…금·우량채권으로...",
-   "firstSeen": "2026-12-31T21:32:00.000Z",
-   "lastSeen": "2026-12-31T21:32:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "politics",
-    "rates",
-    "trade"
-   ],
-   "critical": [],
-   "links": [
-    {
-     "title": "“2027년 AI 쏠림 줄이고 美·아시아 주식 담아라”…금·우량채권으로...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01649846648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2026-12-31T21:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 52,
-    "spike": 3.2,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 14.4,
-     "unit": "bp",
-     "z": 2.6,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "기사 급증",
-     "미국 10년 금리 +0.14%p(평소의 2.6배)"
     ]
    }
   },
