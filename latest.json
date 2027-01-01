@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2027-01-01T09:47:28.288Z",
+ "updatedAt": "2027-01-01T10:12:08.960Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -120,9 +120,9 @@
  ],
  "spikes": {
   "war": 0,
-  "politics": 0,
+  "politics": 0.2,
   "rates": -0.6,
-  "trade": 0,
+  "trade": -0.4,
   "fx": -0.2,
   "energy": 0.8,
   "market": -0.5,
@@ -137,7 +137,7 @@
    "queries": 3
   },
   "politics": {
-   "rate": 0.6,
+   "rate": 0.8,
    "saturated": 0,
    "queries": 3
   },
@@ -147,7 +147,7 @@
    "queries": 3
   },
   "trade": {
-   "rate": 3.3,
+   "rate": 2.8,
    "saturated": 0,
    "queries": 2
   },
@@ -393,8 +393,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 52,
-    "spike": 0,
+    "score": 53,
+    "spike": 0.2,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -484,9 +484,51 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 48,
-    "spike": 0,
+    "score": 49,
+    "spike": 0.2,
     "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.91,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +5.91%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "iq36jx",
+   "title": "쿠바 공습부터 프랑스 대선까지…2027년 세계는 어디로 가나[구정은의 ...",
+   "firstSeen": "2027-01-01T04:52:00.000Z",
+   "lastSeen": "2027-01-01T04:52:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "쿠바 공습부터 프랑스 대선까지…2027년 세계는 어디로 가나[구정은의 ...",
+     "link": "https://weekly.khan.co.kr/article/202701011352001",
+     "host": "weekly.khan.co.kr",
+     "at": "2027-01-01T04:52:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 46,
+    "spike": 0.2,
+    "news": false,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
@@ -538,48 +580,6 @@
     },
     "why": [
      "큰 사건 단어 '침공'",
-     "유가(WTI) +5.91%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "iq36jx",
-   "title": "쿠바 공습부터 프랑스 대선까지…2027년 세계는 어디로 가나[구정은의 ...",
-   "firstSeen": "2027-01-01T04:52:00.000Z",
-   "lastSeen": "2027-01-01T04:52:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "쿠바 공습부터 프랑스 대선까지…2027년 세계는 어디로 가나[구정은의 ...",
-     "link": "https://weekly.khan.co.kr/article/202701011352001",
-     "host": "weekly.khan.co.kr",
-     "at": "2027-01-01T04:52:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 45,
-    "spike": 0,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
      "유가(WTI) +5.91%(평소의 2.1배)"
     ]
    }
@@ -754,8 +754,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 33,
-    "spike": 0,
+    "score": 35,
+    "spike": 0.2,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
