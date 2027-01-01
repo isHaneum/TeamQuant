@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2027-01-01T08:16:24.345Z",
+ "updatedAt": "2027-01-01T08:31:02.491Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -121,18 +121,18 @@
  "spikes": {
   "war": -0.3,
   "politics": -0.8,
-  "rates": -0.8,
+  "rates": -0.7,
   "trade": 0.6,
   "fx": -0.2,
   "energy": 0.3,
-  "market": -0.6,
+  "market": -0.5,
   "credit": 0.1,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 1.7,
+   "rate": 1.8,
    "saturated": 0,
    "queries": 3
   },
@@ -142,7 +142,7 @@
    "queries": 3
   },
   "rates": {
-   "rate": 0.9,
+   "rate": 1,
    "saturated": 0,
    "queries": 3
   },
@@ -162,7 +162,7 @@
    "queries": 1
   },
   "market": {
-   "rate": 0.8,
+   "rate": 0.9,
    "saturated": 0,
    "queries": 3
   },
@@ -357,8 +357,8 @@
    "title": "뉴욕증시, '산타랠리' 없이 마감…나흘 연속 ↓",
    "firstSeen": "2026-12-31T22:48:00.000Z",
    "lastSeen": "2027-01-01T07:45:00.000Z",
-   "count": 14,
-   "sources": 13,
+   "count": 13,
+   "sources": 12,
    "topics": [
     "war",
     "rates",
@@ -709,8 +709,8 @@
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
+    "level": "watch",
+    "label": "참고",
     "score": 35,
     "spike": 0.3,
     "news": false,
@@ -859,65 +859,78 @@
    }
   },
   {
-   "id": "pww8n",
-   "title": "휘발유 최고가격, 1월1일부로 해제…경유·등유는 현행 가격 유지",
-   "firstSeen": "2026-12-31T23:46:00.000Z",
-   "lastSeen": "2027-01-01T07:47:00.000Z",
-   "count": 4,
-   "sources": 4,
+   "id": "n4nfbo",
+   "title": "G20 1위 코스피, 9100 찍고 5100 마감...사이드카만 65회",
+   "firstSeen": "2026-12-31T04:06:00.000Z",
+   "lastSeen": "2027-01-01T06:30:00.000Z",
+   "count": 2,
+   "sources": 2,
    "topics": [
-    "war",
-    "energy",
     "market"
    ],
-   "critical": [],
+   "critical": [
+    "market"
+   ],
    "links": [
     {
-     "title": "휘발유 최고가격제 해제 …'가격신호' 누른 정책 비용 컸다 [사설]",
-     "link": "https://www.mk.co.kr/article/12247765",
-     "host": "mk.co.kr",
-     "at": "2027-01-01T07:47:00.000Z"
+     "title": "[데스크 칼럼] 상처뿐인 영광, G20 증시 상승률 1위",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=647348",
+     "host": "seoulfn.com",
+     "at": "2027-01-01T06:30:00.000Z"
     },
     {
-     "title": "휘발유 최고가격제 10개월 만에 해제... 경유·등유는 유지",
-     "link": "https://vop.co.kr/A00001698452.html",
-     "host": "vop.co.kr",
-     "at": "2027-01-01T07:42:00.000Z"
-    },
-    {
-     "title": "산업부, 휘발유 최고가격제 1일부터 해제…경유·등유는 유지",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449644",
-     "host": "econonews.co.kr",
-     "at": "2027-01-01T04:46:00.000Z"
-    },
-    {
-     "title": "휘발유 최고가격, 1월1일부로 해제…경유·등유는 현행 가격 유지",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148979165&call_from=naver_news",
-     "host": "korea.kr",
-     "at": "2027-01-01T04:02:00.000Z"
+     "title": "G20 1위 코스피, 9100 찍고 5100 마감...사이드카만 65회",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=109311",
+     "host": "womentimes.co.kr",
+     "at": "2026-12-31T08:36:00.000Z"
     }
    ],
    "assess": {
-    "level": "watch",
-    "label": "참고",
+    "level": "caution",
+    "label": "주의",
     "score": 31,
-    "spike": 0.3,
-    "news": false,
+    "spike": 0,
+    "news": true,
     "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
+     "symbol": "^GSPC",
+     "label": "S&P500",
+     "change": -0.9,
      "unit": "%",
-     "z": 2.1,
+     "z": -0.6,
      "date": "2026-12-31"
     },
     "why": [
-     "유가(WTI) +5.91%(평소의 2.1배)"
+     "큰 사건 단어 '사이드카'",
+     "S&P500 −0.9%"
     ]
    }
   }
  ],
  "alerts": [
+  {
+   "at": "2027-01-01T08:31:02.491Z",
+   "id": "t10q3p",
+   "level": "caution",
+   "title": "쿠바 공습 직후, 트럼프 측근 관련 기업 주가 폭등",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "유가(WTI) +5.91%(평소의 2.1배)"
+   ],
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3462843",
+   "delivered": false
+  },
+  {
+   "at": "2027-01-01T08:31:02.491Z",
+   "id": "1emfck9",
+   "level": "urgent",
+   "title": "트럼프 \"이란 공격 결정 안 해\"...이란 \"중동 전면전\" 위협",
+   "why": [
+    "큰 사건 단어 '전면전'",
+    "유가(WTI) +5.91%(평소의 2.1배)"
+   ],
+   "link": "https://www.ytn.co.kr/_ln/0104_202701011625076278",
+   "delivered": false
+  },
   {
    "at": "2027-01-01T08:16:24.345Z",
    "id": "n4nfbo",
@@ -1130,30 +1143,6 @@
     "유가(WTI) +5.91%(평소의 2.1배)"
    ],
    "link": "https://www.hankookilbo.com/news/article/A2027010114090004603?did=NA",
-   "delivered": false
-  },
-  {
-   "at": "2027-01-01T04:47:59.509Z",
-   "id": "t10q3p",
-   "level": "caution",
-   "title": "쿠바 공습 직후, 트럼프 측근 관련 기업 주가 폭등",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) +5.61%(평소의 2배)"
-   ],
-   "link": "https://nownews.seoul.co.kr/news/newsView.php?id=20270101601003&wlog_tag3=naver",
-   "delivered": false
-  },
-  {
-   "at": "2027-01-01T04:47:59.509Z",
-   "id": "1emfck9",
-   "level": "caution",
-   "title": "트럼프 \"이란 폭격 결정 안 해\"‥시장은 흔들",
-   "why": [
-    "큰 사건 단어 '전면전'",
-    "유가(WTI) +5.61%(평소의 2배)"
-   ],
-   "link": "https://www.ytn.co.kr/_ln/0104_202701011125127984",
    "delivered": false
   }
  ],
