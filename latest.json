@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2027-01-02T17:27:22.344Z",
+ "updatedAt": "2027-01-02T17:47:31.651Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -122,7 +122,7 @@
   "war": 0.1,
   "politics": -0.5,
   "rates": -1,
-  "trade": -1.2,
+  "trade": -1.1,
   "fx": -0.2,
   "energy": 0.4,
   "market": -0.9,
@@ -132,7 +132,7 @@
  },
  "rates": {
   "war": {
-   "rate": 2.8,
+   "rate": 2.9,
    "saturated": 0,
    "queries": 3
   },
@@ -147,7 +147,7 @@
    "queries": 3
   },
   "trade": {
-   "rate": 1.7,
+   "rate": 1.8,
    "saturated": 0,
    "queries": 2
   },
@@ -183,6 +183,69 @@
   }
  },
  "issues": [
+  {
+   "id": "1hwbn88",
+   "title": "“중동행 유조선 공격 표적” 이란 초강수에…국제유가 100달러·K-에너지...",
+   "firstSeen": "2027-01-02T06:32:00.000Z",
+   "lastSeen": "2027-01-02T16:04:00.000Z",
+   "count": 5,
+   "sources": 5,
+   "topics": [
+    "war",
+    "politics",
+    "fx",
+    "energy"
+   ],
+   "critical": [
+    "war",
+    "energy"
+   ],
+   "links": [
+    {
+     "title": "[美이란재공습]\"유가 다시 100달러 간다\"…이란 '유조선 금지'에 공급 공...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01125046648594112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2027-01-02T16:04:00.000Z"
+    },
+    {
+     "title": "중동 확전·유조선 접안 금지에…정부 \"필요한 모든 조치 신속 시행\"(종...",
+     "link": "https://www.news1.kr/economy/trend/6405735",
+     "host": "news1.kr",
+     "at": "2027-01-02T10:09:00.000Z"
+    },
+    {
+     "title": "“유조선 접안 금지”…호르무즈 전면 봉쇄",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000567192",
+     "host": "ichannela.com",
+     "at": "2027-01-02T09:54:00.000Z"
+    },
+    {
+     "title": "이란, \"오늘 밤부터 유조선 접안 금지...트럼프 공습에 초강수, 기름값...",
+     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69425?feed=na",
+     "host": "jibs.co.kr",
+     "at": "2027-01-02T09:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "urgent",
+    "label": "긴급",
+    "score": 60,
+    "spike": 0.4,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.91,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +5.91%(평소의 2.1배)"
+    ]
+   }
+  },
   {
    "id": "wpew9r",
    "title": "美, 이란 재공습…휘발유 최고가격제 부활 검토",
@@ -226,8 +289,8 @@
     }
    ],
    "assess": {
-    "level": "urgent",
-    "label": "긴급",
+    "level": "caution",
+    "label": "주의",
     "score": 60,
     "spike": 0.4,
     "news": true,
@@ -241,7 +304,8 @@
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +5.91%(평소의 2.1배)"
+     "유가(WTI) +5.91%(평소의 2.1배)",
+     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
     ]
    }
   },
@@ -454,66 +518,6 @@
    }
   },
   {
-   "id": "v26syg",
-   "title": "이란 “유조선 들어오면 공격”... 호르무즈 봉쇄, 피의 보복 예고",
-   "firstSeen": "2027-01-02T05:32:00.000Z",
-   "lastSeen": "2027-01-02T14:28:00.000Z",
-   "count": 4,
-   "sources": 4,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "이란 유조선 부두 이탈 1시간 시한… 호르무즈 해협 사실상 봉쇄에 국제...",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089775",
-     "host": "newsclaim.co.kr",
-     "at": "2027-01-02T14:28:00.000Z"
-    },
-    {
-     "title": "“유조선 들어오면 공격”…호르무즈 닫은 이란, ‘피의 보복’ 예고",
-     "link": "https://www.joongang.co.kr/article/25492844",
-     "host": "joongang.co.kr",
-     "at": "2027-01-02T10:16:00.000Z"
-    },
-    {
-     "title": "“유조선 접안 금지”…호르무즈 전면 봉쇄",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000567192",
-     "host": "ichannela.com",
-     "at": "2027-01-02T09:54:00.000Z"
-    },
-    {
-     "title": "이란 “유조선 들어오면 공격”... 호르무즈 봉쇄, 피의 보복 예고",
-     "link": "https://www.chosun.com/international/international_general/2027/01/02/EWZMD3XQ7RDK5CWYQTK3TAYSBM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "host": "chosun.com",
-     "at": "2027-01-02T08:37:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 54,
-    "spike": 0.1,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '호르무즈'",
-     "유가(WTI) +5.91%(평소의 2.1배)",
-     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-    ]
-   }
-  },
-  {
    "id": "1olmxw3",
    "title": "새해 첫날 이란 때린 트럼프…국제유가 다시 100달러 넘나",
    "firstSeen": "2027-01-02T02:56:00.000Z",
@@ -567,63 +571,6 @@
     "why": [
      "큰 사건 단어 '공습'",
      "유가(WTI) +5.91%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1hwbn88",
-   "title": "“중동행 유조선 공격 표적” 이란 초강수에…국제유가 100달러·K-에너지...",
-   "firstSeen": "2027-01-02T06:32:00.000Z",
-   "lastSeen": "2027-01-02T16:04:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "politics",
-    "fx",
-    "energy"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "[美이란재공습]\"유가 다시 100달러 간다\"…이란 '유조선 금지'에 공급 공...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01125046648594112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "host": "edaily.co.kr",
-     "at": "2027-01-02T16:04:00.000Z"
-    },
-    {
-     "title": "이란, \"오늘 밤부터 유조선 접안 금지...트럼프 공습에 초강수, 기름값...",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69425?feed=na",
-     "host": "jibs.co.kr",
-     "at": "2027-01-02T09:02:00.000Z"
-    },
-    {
-     "title": "“중동행 유조선 공격 표적” 이란 초강수에…국제유가 100달러·K-에너지...",
-     "link": "https://www.dt.co.kr/article/12103460?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2027-01-02T06:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 54,
-    "spike": 0.4,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) +5.91%(평소의 2.1배)",
-     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
     ]
    }
   },
@@ -956,9 +903,63 @@
      "유가(WTI) +5.91%(평소의 2.1배)"
     ]
    }
+  },
+  {
+   "id": "1dq5i9n",
+   "title": "[美이란재공습] 하나증권 \"전쟁보단 국제유가 상승기간이 중요\"",
+   "firstSeen": "2027-01-02T05:14:00.000Z",
+   "lastSeen": "2027-01-02T05:14:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "energy"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "[美이란재공습] 하나증권 \"전쟁보단 국제유가 상승기간이 중요\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01403846648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2027-01-02T05:14:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 48,
+    "spike": 0.4,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.91,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +5.91%(평소의 2.1배)"
+    ]
+   }
   }
  ],
  "alerts": [
+  {
+   "at": "2027-01-02T17:47:31.651Z",
+   "id": "1hwbn88",
+   "level": "urgent",
+   "title": "“중동행 유조선 공격 표적” 이란 초강수에…국제유가 100달러·K-에너지...",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "유가(WTI) +5.91%(평소의 2.1배)"
+   ],
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01125046648594112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "delivered": false
+  },
   {
    "at": "2027-01-02T17:09:56.762Z",
    "id": "1olmxw3",
@@ -1189,19 +1190,6 @@
     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
    ],
    "link": "http://coinreaders.com/282670",
-   "delivered": false
-  },
-  {
-   "at": "2027-01-02T14:10:29.595Z",
-   "id": "1hwbn88",
-   "level": "caution",
-   "title": "“중동행 유조선 공격 표적” 이란 초강수에…국제유가 100달러·K-에너지...",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) +5.91%(평소의 2.1배)",
-    "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-   ],
-   "link": "https://www.etoday.co.kr/news/view/2667634",
    "delivered": false
   }
  ],
