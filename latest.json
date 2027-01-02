@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2027-01-02T18:13:10.984Z",
+ "updatedAt": "2027-01-02T18:28:55.730Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,12 +119,12 @@
   }
  ],
  "spikes": {
-  "war": 0.1,
-  "politics": -0.6,
+  "war": 0,
+  "politics": -0.8,
   "rates": -1.1,
   "trade": -2,
   "fx": 0.2,
-  "energy": 0.3,
+  "energy": 0.1,
   "market": -1.1,
   "credit": -0.2,
   "disaster": 0,
@@ -132,12 +132,12 @@
  },
  "rates": {
   "war": {
-   "rate": 2.8,
+   "rate": 2.7,
    "saturated": 0,
    "queries": 3
   },
   "politics": {
-   "rate": 0.2,
+   "rate": 0.1,
    "saturated": 0,
    "queries": 3
   },
@@ -147,7 +147,7 @@
    "queries": 3
   },
   "trade": {
-   "rate": 0.8,
+   "rate": 0.7,
    "saturated": 0,
    "queries": 2
   },
@@ -157,7 +157,7 @@
    "queries": 1
   },
   "energy": {
-   "rate": 4,
+   "rate": 3.7,
    "saturated": 0,
    "queries": 1
   },
@@ -229,8 +229,8 @@
    "assess": {
     "level": "urgent",
     "label": "긴급",
-    "score": 59,
-    "spike": 0.3,
+    "score": 58,
+    "spike": 0.2,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -288,7 +288,7 @@
     "level": "caution",
     "label": "주의",
     "score": 58,
-    "spike": 0.3,
+    "spike": 0.2,
     "news": true,
     "reaction": {
      "symbol": "^TNX",
@@ -393,8 +393,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 54,
-    "spike": 0.3,
+    "score": 53,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -437,8 +437,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 54,
-    "spike": 0.3,
+    "score": 53,
+    "spike": 0.1,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -494,8 +494,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 53,
-    "spike": 0.3,
+    "score": 52,
+    "spike": 0.2,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -550,8 +550,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 53,
-    "spike": 0.3,
+    "score": 52,
+    "spike": 0.2,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -592,8 +592,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 53,
-    "spike": 0.1,
+    "score": 52,
+    "spike": 0,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
@@ -647,7 +647,7 @@
     "level": "caution",
     "label": "주의",
     "score": 51,
-    "spike": 0.1,
+    "spike": 0,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -708,7 +708,7 @@
     "level": "caution",
     "label": "주의",
     "score": 50,
-    "spike": 0.1,
+    "spike": 0,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -722,55 +722,6 @@
      "큰 사건 단어 '공습'",
      "유가(WTI) +5.91%(평소의 2.1배)",
      "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-    ]
-   }
-  },
-  {
-   "id": "lrxkvk",
-   "title": "브렌트유, 주말 거래서 11% 급등…美·이스라엘 이란 공격 재개 여파",
-   "firstSeen": "2027-01-01T23:39:00.000Z",
-   "lastSeen": "2027-01-02T17:54:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "energy",
-    "market"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "미국-이스라엘, 이란 공습 재개... 국제유가 급등 우려",
-     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307804",
-     "host": "todayenergy.kr",
-     "at": "2027-01-02T17:54:00.000Z"
-    },
-    {
-     "title": "브렌트유, 주말 거래서 11% 급등…美·이스라엘 이란 공격 재개 여파",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452231",
-     "host": "news.einfomax.co.kr",
-     "at": "2027-01-02T17:00:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 50,
-    "spike": 0.3,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) +5.91%(평소의 2.1배)"
     ]
    }
   },
@@ -811,7 +762,7 @@
     "level": "caution",
     "label": "주의",
     "score": 49,
-    "spike": 0.1,
+    "spike": 0,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -860,7 +811,7 @@
     "level": "caution",
     "label": "주의",
     "score": 48,
-    "spike": 0.1,
+    "spike": 0,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -902,6 +853,55 @@
      "link": "https://www.khan.co.kr/article/202701030002001",
      "host": "khan.co.kr",
      "at": "2027-01-02T15:02:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 48,
+    "spike": 0,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.91,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +5.91%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "lrxkvk",
+   "title": "브렌트유, 주말 거래서 11% 급등…美·이스라엘 이란 공격 재개 여파",
+   "firstSeen": "2027-01-01T23:39:00.000Z",
+   "lastSeen": "2027-01-02T17:54:00.000Z",
+   "count": 2,
+   "sources": 2,
+   "topics": [
+    "war",
+    "energy",
+    "market"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "미국-이스라엘, 이란 공습 재개... 국제유가 급등 우려",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307804",
+     "host": "todayenergy.kr",
+     "at": "2027-01-02T17:54:00.000Z"
+    },
+    {
+     "title": "브렌트유, 주말 거래서 11% 급등…美·이스라엘 이란 공격 재개 여파",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452231",
+     "host": "news.einfomax.co.kr",
+     "at": "2027-01-02T17:00:00.000Z"
     }
    ],
    "assess": {
