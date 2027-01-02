@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2027-01-02T00:28:09.914Z",
+ "updatedAt": "2027-01-02T00:51:10.510Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,12 +119,12 @@
   }
  ],
  "spikes": {
-  "war": 0.6,
-  "politics": -0.6,
-  "rates": -0.6,
+  "war": 0.8,
+  "politics": -0.8,
+  "rates": -0.4,
   "trade": 0.5,
   "fx": -0.2,
-  "energy": 0.8,
+  "energy": 1.6,
   "market": -0.6,
   "credit": 0.5,
   "disaster": 0,
@@ -132,17 +132,17 @@
  },
  "rates": {
   "war": {
-   "rate": 3.3,
-   "saturated": 0,
+   "rate": 3.6,
+   "saturated": 1,
    "queries": 3
   },
   "politics": {
-   "rate": 0.2,
+   "rate": 0.1,
    "saturated": 0,
    "queries": 3
   },
   "rates": {
-   "rate": 1.3,
+   "rate": 1.6,
    "saturated": 0,
    "queries": 3
   },
@@ -157,8 +157,8 @@
    "queries": 1
   },
   "energy": {
-   "rate": 4.7,
-   "saturated": 0,
+   "rate": 6.7,
+   "saturated": 1,
    "queries": 1
   },
   "market": {
@@ -230,8 +230,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 71,
-    "spike": 0.8,
+    "score": 78,
+    "spike": 1.6,
     "news": true,
     "reaction": {
      "symbol": "^TNX",
@@ -251,50 +251,52 @@
    "id": "segpsu",
    "title": "美·이스라엘, 대규모 공습 재개...이란 최고지도자 암살 시도",
    "firstSeen": "2027-01-01T08:38:00.000Z",
-   "lastSeen": "2027-01-02T00:24:00.000Z",
-   "count": 9,
-   "sources": 7,
+   "lastSeen": "2027-01-02T00:48:00.000Z",
+   "count": 12,
+   "sources": 11,
    "topics": [
     "war",
     "politics",
     "fx",
     "energy",
+    "market",
     "disaster"
    ],
    "critical": [
-    "war"
+    "war",
+    "energy"
    ],
    "links": [
     {
-     "title": "美-이스라엘, 이란 대규모 공습 재개…이란도 미사일 보복 발사(종합)",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452206",
-     "host": "news.einfomax.co.kr",
-     "at": "2027-01-02T00:24:00.000Z"
+     "title": "휘발유값 1800원선 붕괴 눈앞···美 이란 공습 재개에 하락세 꺾이나",
+     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426167",
+     "host": "sisajournal-e.com",
+     "at": "2027-01-02T00:48:00.000Z"
     },
     {
-     "title": "트럼프, 새해 벽두 이란 공습 전면 재개…이란도 미사일 반격, 중동 확전...",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10296",
-     "host": "moneystorm.kr",
-     "at": "2027-01-02T00:02:00.000Z"
+     "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
+     "link": "https://www.mk.co.kr/article/12247957",
+     "host": "mk.co.kr",
+     "at": "2027-01-02T00:43:00.000Z"
     },
     {
-     "title": "美·이스라엘, 이란 대규모 공습 재개…중동 확전 위기",
-     "link": "https://www.kbmaeil.com/article/20270102500037",
-     "host": "kbmaeil.com",
-     "at": "2027-01-01T23:52:00.000Z"
+     "title": "美 이란 공습 재개에 국제유가 긴장…브렌트유 90달러, 추가 급등 우려",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794277",
+     "host": "slist.kr",
+     "at": "2027-01-02T00:38:00.000Z"
     },
     {
-     "title": "국제유가 다시 100달러 넘나…트럼프, 이란 공습 재개",
-     "link": "https://www.mt.co.kr/world/2027/01/02/2027010208383376867",
-     "host": "mt.co.kr",
-     "at": "2027-01-01T23:50:00.000Z"
+     "title": "미·이스라엘, 이란 대규모 공습 재개…글로벌 시장 혼란·유가 폭등 우...",
+     "link": "https://www.g-enews.com/view.php?ud=202701020925061164e250e8e188_1",
+     "host": "g-enews.com",
+     "at": "2027-01-02T00:34:00.000Z"
     }
    ],
    "assess": {
     "level": "urgent",
     "label": "긴급",
-    "score": 67,
-    "spike": 0.8,
+    "score": 74,
+    "spike": 1.6,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -307,6 +309,49 @@
     "why": [
      "큰 사건 단어 '공습'",
      "유가(WTI) +5.91%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "10wxpda",
+   "title": "\"빅스텝도 일리 있었다\" 연준 12월 의사록 충격… AI·관세·유가가 부른...",
+   "firstSeen": "2027-01-01T04:36:00.000Z",
+   "lastSeen": "2027-01-01T04:36:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "rates",
+    "trade",
+    "energy"
+   ],
+   "critical": [
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "\"빅스텝도 일리 있었다\" 연준 12월 의사록 충격… AI·관세·유가가 부른...",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=101331",
+     "host": "eroun.net",
+     "at": "2027-01-01T04:36:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 65,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 14.4,
+     "unit": "bp",
+     "z": 2.6,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '빅스텝'",
+     "미국 10년 금리 +0.14%p(평소의 2.6배)"
     ]
    }
   },
@@ -354,8 +399,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 58,
-    "spike": 0.6,
+    "score": 60,
+    "spike": 0.8,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -414,8 +459,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 58,
-    "spike": 0.6,
+    "score": 60,
+    "spike": 0.8,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -432,104 +477,12 @@
    }
   },
   {
-   "id": "1jb6zkl",
-   "title": "[금리·물가 예측] 영란은행 4월 동결 확률 39%…하루 새 17%p 하락",
-   "firstSeen": "2027-01-01T10:32:00.000Z",
-   "lastSeen": "2027-01-01T23:32:00.000Z",
-   "count": 2,
-   "sources": 1,
-   "topics": [
-    "war",
-    "rates",
-    "fx"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "[코인 예측] 비트코인(BTC) 4만 6,000달러 터치 확률 45%…공습설에 하루...",
-     "link": "http://coinreaders.com/282551",
-     "host": "coinreaders.com",
-     "at": "2027-01-01T23:32:00.000Z"
-    },
-    {
-     "title": "[금리·물가 예측] 영란은행 4월 동결 확률 39%…하루 새 17%p 하락",
-     "link": "http://coinreaders.com/282492",
-     "host": "coinreaders.com",
-     "at": "2027-01-01T10:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 58,
-    "spike": 0.6,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 14.4,
-     "unit": "bp",
-     "z": 2.6,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "미국 10년 금리 +0.14%p(평소의 2.6배)"
-    ]
-   }
-  },
-  {
-   "id": "10wxpda",
-   "title": "\"빅스텝도 일리 있었다\" 연준 12월 의사록 충격… AI·관세·유가가 부른...",
-   "firstSeen": "2027-01-01T04:36:00.000Z",
-   "lastSeen": "2027-01-01T04:36:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "rates",
-    "trade",
-    "energy"
-   ],
-   "critical": [
-    "rates"
-   ],
-   "links": [
-    {
-     "title": "\"빅스텝도 일리 있었다\" 연준 12월 의사록 충격… AI·관세·유가가 부른...",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=101331",
-     "host": "eroun.net",
-     "at": "2027-01-01T04:36:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 58,
-    "spike": 0.8,
-    "news": false,
-    "reaction": {
-     "symbol": "^TNX",
-     "label": "미국 10년 금리",
-     "change": 14.4,
-     "unit": "bp",
-     "z": 2.6,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '빅스텝'",
-     "미국 10년 금리 +0.14%p(평소의 2.6배)"
-    ]
-   }
-  },
-  {
    "id": "1f9g0mb",
    "title": "쿠바 다음 또 이란?…트럼프, 새해 벽두 ‘공습 버튼’ 만지작",
    "firstSeen": "2027-01-01T11:19:00.000Z",
-   "lastSeen": "2027-01-01T23:54:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "lastSeen": "2027-01-02T00:02:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
     "war",
     "politics",
@@ -539,6 +492,12 @@
     "war"
    ],
    "links": [
+    {
+     "title": "트럼프, 새해 벽두 이란 공습 전면 재개…이란도 미사일 반격, 중동 확전...",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10296",
+     "host": "moneystorm.kr",
+     "at": "2027-01-02T00:02:00.000Z"
+    },
     {
      "title": "美 민주당, 트럼프 이란 공습 재개하자마자 \"다음 주 전쟁 종식 법안 추...",
      "link": "https://www.newspim.com/news/view/20270102000012",
@@ -555,7 +514,7 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 54,
+    "score": 57,
     "spike": 0.8,
     "news": true,
     "reaction": {
@@ -568,7 +527,8 @@
     },
     "why": [
      "큰 사건 단어 '공습'",
-     "유가(WTI) +5.91%(평소의 2.1배)"
+     "유가(WTI) +5.91%(평소의 2.1배)",
+     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
     ]
    }
   },
@@ -603,8 +563,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 52,
-    "spike": 0.6,
+    "score": 54,
+    "spike": 0.8,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -651,8 +611,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 52,
-    "spike": 0.6,
+    "score": 54,
+    "spike": 0.8,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -692,8 +652,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 49,
-    "spike": 0.6,
+    "score": 51,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -733,8 +693,8 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 49,
-    "spike": 0.6,
+    "score": 51,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -751,32 +711,32 @@
    }
   },
   {
-   "id": "1gmhw3i",
-   "title": "쿠바 공습한 트럼프…中 태양광이 눈엣가시?[기후로운 경제생활]",
-   "firstSeen": "2027-01-01T20:02:00.000Z",
-   "lastSeen": "2027-01-01T20:02:00.000Z",
+   "id": "1wea09u",
+   "title": "[시세] 카르다노(ADA) 이란 공습설에 밀렸다…0.1224달러",
+   "firstSeen": "2027-01-02T00:32:00.000Z",
+   "lastSeen": "2027-01-02T00:32:00.000Z",
    "count": 1,
    "sources": 1,
    "topics": [
     "war",
-    "politics"
+    "fx"
    ],
    "critical": [
     "war"
    ],
    "links": [
     {
-     "title": "쿠바 공습한 트럼프…中 태양광이 눈엣가시?[기후로운 경제생활]",
-     "link": "https://www.nocutnews.co.kr/news/6630059?utm_source=naver&utm_medium=article&utm_campaign=20270102091903",
-     "host": "nocutnews.co.kr",
-     "at": "2027-01-01T20:02:00.000Z"
+     "title": "[시세] 카르다노(ADA) 이란 공습설에 밀렸다…0.1224달러",
+     "link": "http://coinreaders.com/282576",
+     "host": "coinreaders.com",
+     "at": "2027-01-02T00:32:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 49,
-    "spike": 0.6,
+    "score": 51,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -793,74 +753,31 @@
    }
   },
   {
-   "id": "mk6fma",
-   "title": "영국, 테헤란 대사관 직원 일시 철수…트럼프 대이란 재공습 검토 속 중...",
-   "firstSeen": "2027-01-01T21:52:00.000Z",
-   "lastSeen": "2027-01-01T21:52:00.000Z",
+   "id": "11kibx0",
+   "title": "기름값 내려가나 했더니…이란 공습에 정부 긴급 점검",
+   "firstSeen": "2027-01-02T00:46:00.000Z",
+   "lastSeen": "2027-01-02T00:46:00.000Z",
    "count": 1,
    "sources": 1,
    "topics": [
-    "war",
-    "politics"
+    "war"
    ],
    "critical": [
     "war"
    ],
    "links": [
     {
-     "title": "영국, 테헤란 대사관 직원 일시 철수…트럼프 대이란 재공습 검토 속 중...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856836",
-     "host": "jemin.com",
-     "at": "2027-01-01T21:52:00.000Z"
+     "title": "기름값 내려가나 했더니…이란 공습에 정부 긴급 점검",
+     "link": "https://news.mtn.co.kr/article/2027010209412728151",
+     "host": "news.mtn.co.kr",
+     "at": "2027-01-02T00:46:00.000Z"
     }
    ],
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 49,
-    "spike": 0.6,
-    "news": false,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) +5.91%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1uasth4",
-   "title": "트럼프 “미, ‘갈수록 노골적 행보’에 이란 정권 공습”…이스라엘 “...",
-   "firstSeen": "2027-01-01T03:53:00.000Z",
-   "lastSeen": "2027-01-01T23:39:00.000Z",
-   "count": 1,
-   "sources": 1,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "트럼프 “미, ‘갈수록 노골적 행보’에 이란 정권 공습”…이스라엘 “...",
-     "link": "https://www.voakorea.com/a/8242853.html",
-     "host": "voakorea.com",
-     "at": "2027-01-01T23:39:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "watch",
-    "label": "참고",
-    "score": 49,
-    "spike": 0.6,
+    "score": 51,
+    "spike": 0.8,
     "news": false,
     "reaction": {
      "symbol": "CL=F",
@@ -918,8 +835,90 @@
    "assess": {
     "level": "watch",
     "label": "참고",
-    "score": 41,
-    "spike": 0.6,
+    "score": 42,
+    "spike": 0.8,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 14.4,
+     "unit": "bp",
+     "z": 2.6,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "미국 10년 금리 +0.14%p(평소의 2.6배)"
+    ]
+   }
+  },
+  {
+   "id": "1tpw1fn",
+   "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+   "firstSeen": "2026-12-31T21:22:00.000Z",
+   "lastSeen": "2027-01-01T09:03:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "politics",
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+     "link": "https://www.hankyung.com/article/2027010152391",
+     "host": "hankyung.com",
+     "at": "2027-01-01T09:03:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 1.6,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 14.4,
+     "unit": "bp",
+     "z": 2.6,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "미국 10년 금리 +0.14%p(평소의 2.6배)"
+    ]
+   }
+  },
+  {
+   "id": "v6wdrg",
+   "title": "중동 전운에 유가·금리 동반 급등…美 10년물 금리 27년 만에 최고",
+   "firstSeen": "2026-12-31T21:16:00.000Z",
+   "lastSeen": "2027-01-01T11:39:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "rates",
+    "energy",
+    "market"
+   ],
+   "critical": [],
+   "links": [
+    {
+     "title": "중동 전운에 유가·금리 동반 급등…美 10년물 금리 27년 만에 최고",
+     "link": "https://www.sedaily.com/article/20133451?ref=naver",
+     "host": "sedaily.com",
+     "at": "2027-01-01T11:39:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 40,
+    "spike": 1.6,
     "news": false,
     "reaction": {
      "symbol": "^TNX",
