@@ -1,6 +1,6 @@
 {
  "version": "I1-2026-11-06",
- "updatedAt": "2027-01-02T09:47:15.165Z",
+ "updatedAt": "2027-01-02T10:10:27.056Z",
  "mode": "watch",
  "newsSource": "네이버 뉴스 검색(배포 서버 경유)",
  "markets": [
@@ -119,20 +119,20 @@
   }
  ],
  "spikes": {
-  "war": 1,
+  "war": 0.9,
   "politics": -0.9,
-  "rates": -1.3,
-  "trade": -1.6,
+  "rates": -1.2,
+  "trade": -1.8,
   "fx": -0.2,
   "energy": 1.4,
   "market": -1.1,
-  "credit": 0.1,
+  "credit": -0.2,
   "disaster": 0,
   "policy": -0.2
  },
  "rates": {
   "war": {
-   "rate": 4.3,
+   "rate": 4.1,
    "saturated": 1,
    "queries": 3
   },
@@ -142,12 +142,12 @@
    "queries": 3
   },
   "rates": {
-   "rate": 0.2,
+   "rate": 0.3,
    "saturated": 0,
    "queries": 3
   },
   "trade": {
-   "rate": 1.3,
+   "rate": 1,
    "saturated": 0,
    "queries": 2
   },
@@ -167,7 +167,7 @@
    "queries": 3
   },
   "credit": {
-   "rate": 0.2,
+   "rate": 0,
    "saturated": 0,
    "queries": 2
   },
@@ -184,14 +184,16 @@
  },
  "issues": [
   {
-   "id": "2khrd",
-   "title": "[美이란재공습]靑 긴급 NSC 회의…국민·기업·선박 안전 점검",
-   "firstSeen": "2027-01-02T09:19:00.000Z",
-   "lastSeen": "2027-01-02T09:46:00.000Z",
-   "count": 5,
-   "sources": 5,
+   "id": "1fdq5sh",
+   "title": "정부 \"중동 상황 다시 엄중…금융시장 변동성 확대 가능성에 대비\"",
+   "firstSeen": "2027-01-02T09:42:00.000Z",
+   "lastSeen": "2027-01-02T10:08:00.000Z",
+   "count": 7,
+   "sources": 7,
    "topics": [
-    "war"
+    "war",
+    "energy",
+    "market"
    ],
    "critical": [
     "war",
@@ -199,35 +201,35 @@
    ],
    "links": [
     {
-     "title": "靑, 美·이스라엘 이란 공습에 긴급회의…\"국민·기업 보호 조치 지속\"",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2324482",
-     "host": "daejonilbo.com",
-     "at": "2027-01-02T09:46:00.000Z"
+     "title": "정부, 이란 상황 24시간 점검…“국제유가·금융시장 급변 시 신속 조치...",
+     "link": "https://www.ekn.kr/web/view.php?key=20270102025410542",
+     "host": "ekn.kr",
+     "at": "2027-01-02T10:08:00.000Z"
     },
     {
-     "title": "靑, 美·이스라엘 이란 공습에 긴급 NSC 실무회의…국민 안전·경제 영향...",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794321",
-     "host": "slist.kr",
-     "at": "2027-01-02T09:36:00.000Z"
+     "title": "재경차관 \"유가·금융시장 크게 흔들리면 필요한 모든 조치 시행\"",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452225",
+     "host": "news.einfomax.co.kr",
+     "at": "2027-01-02T10:02:00.000Z"
     },
     {
-     "title": "[美 이란 재공격]靑, 긴급 NSC 실무조정회의…국민·선박 안전 점검(종합...",
-     "link": "https://www.newsis.com/view/NISX20270102_0003932771",
-     "host": "newsis.com",
-     "at": "2027-01-02T09:27:00.000Z"
+     "title": "정부, 이란 공습 재개에 24시간 점검체계 가동…“필요한 모든 조치 신...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754498&ref=A",
+     "host": "news.kbs.co.kr",
+     "at": "2027-01-02T10:00:00.000Z"
     },
     {
-     "title": "靑 긴급 NSC 실무회의…“중동 정세 면밀 주시·국민과 기업 보호”",
-     "link": "https://www.dt.co.kr/article/12103474?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2027-01-02T09:24:00.000Z"
+     "title": "이란 공습 재개에 정부 긴급회의…\"유가·금융시장 흔들리면 모든 조치...",
+     "link": "https://www.news1.kr/economy/trend/6405732",
+     "host": "news1.kr",
+     "at": "2027-01-02T09:56:00.000Z"
     }
    ],
    "assess": {
     "level": "urgent",
     "label": "긴급",
-    "score": 72,
-    "spike": 1,
+    "score": 77,
+    "spike": 1.4,
     "news": true,
     "reaction": {
      "symbol": "^TNX",
@@ -240,6 +242,69 @@
     "why": [
      "큰 사건 단어 '공습'",
      "미국 10년 금리 +0.14%p(평소의 2.6배)"
+    ]
+   }
+  },
+  {
+   "id": "fbkd4y",
+   "title": "휘발유 최고가격제 해제 하루 만에 중동발 악재…정부, 재도입 검토",
+   "firstSeen": "2027-01-02T07:18:00.000Z",
+   "lastSeen": "2027-01-02T10:08:00.000Z",
+   "count": 7,
+   "sources": 7,
+   "topics": [
+    "war",
+    "energy",
+    "market"
+   ],
+   "critical": [
+    "war",
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "'최고가격제 해제' 하루 만에 찬물…이란 공습에 기름값 불안",
+     "link": "https://news.jtbc.co.kr/article/NB12335968?influxDiv=NAVER",
+     "host": "news.jtbc.co.kr",
+     "at": "2027-01-02T10:08:00.000Z"
+    },
+    {
+     "title": "이란전 재개에 정부 비상…휘발유 최고가격제 부활 검토",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125378",
+     "host": "4th.kr",
+     "at": "2027-01-02T10:06:00.000Z"
+    },
+    {
+     "title": "정부, 휘발유 최고가격제 재도입 검토… 해제 하루 만에 긴급회의",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463087",
+     "host": "newscj.com",
+     "at": "2027-01-02T10:00:00.000Z"
+    },
+    {
+     "title": "정부, 중동發 유가·금융시장 충격 대비…휘발유 최고가격제 재도입 검...",
+     "link": "https://www.nocutnews.co.kr/news/6630225?utm_source=naver&utm_medium=article&utm_campaign=20270102185806",
+     "host": "nocutnews.co.kr",
+     "at": "2027-01-02T09:59:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 77,
+    "spike": 1.4,
+    "news": true,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 14.4,
+     "unit": "bp",
+     "z": 2.6,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "미국 10년 금리 +0.14%p(평소의 2.6배)",
+     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
     ]
    }
   },
@@ -357,6 +422,124 @@
    }
   },
   {
+   "id": "1hwbn88",
+   "title": "이란 공습 재개에 국제유가 100달러 경고등…에너지 공급망 비상",
+   "firstSeen": "2027-01-02T04:28:00.000Z",
+   "lastSeen": "2027-01-02T07:35:00.000Z",
+   "count": 4,
+   "sources": 4,
+   "topics": [
+    "war",
+    "fx",
+    "energy",
+    "market"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "[美이란재공습] 국제유가 재급등 우려...100달러 돌파하나",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01466166648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2027-01-02T07:35:00.000Z"
+    },
+    {
+     "title": "“중동행 유조선 공격 표적” 이란 초강수에…국제유가 100달러·K-에너지...",
+     "link": "https://www.dt.co.kr/article/12103460?ref=naver",
+     "host": "dt.co.kr",
+     "at": "2027-01-02T06:32:00.000Z"
+    },
+    {
+     "title": "유가 100달러 비상...경기둔화·물가상승 우려",
+     "link": "https://www.ytn.co.kr/_ln/0104_202701021516115938",
+     "host": "ytn.co.kr",
+     "at": "2027-01-02T06:16:00.000Z"
+    },
+    {
+     "title": "이란 공습 재개에 국제유가 100달러 경고등…에너지 공급망 비상",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=763173",
+     "host": "econovill.com",
+     "at": "2027-01-02T04:28:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 65,
+    "spike": 1.4,
+    "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.91,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +5.91%(평소의 2.1배)",
+     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+    ]
+   }
+  },
+  {
+   "id": "12et6s5",
+   "title": "靑, 美·이스라엘 이란 공습에 긴급회의…\"국민·기업 보호 조치 지속\"",
+   "firstSeen": "2027-01-02T09:10:00.000Z",
+   "lastSeen": "2027-01-02T09:58:00.000Z",
+   "count": 3,
+   "sources": 3,
+   "topics": [
+    "war"
+   ],
+   "critical": [
+    "war",
+    "rates"
+   ],
+   "links": [
+    {
+     "title": "靑, 이란 공습에 긴급 NSC 실무조정회의…교민·기업 안전 점검",
+     "link": "https://news.tf.co.kr/read/ptoday/2408047.htm",
+     "host": "news.tf.co.kr",
+     "at": "2027-01-02T09:58:00.000Z"
+    },
+    {
+     "title": "靑, 美 이란 공습에 긴급 NSC 회의…“국민·기업·선박 안전 최우선 점...",
+     "link": "https://www.ekn.kr/web/view.php?key=20270102029230539",
+     "host": "ekn.kr",
+     "at": "2027-01-02T09:52:00.000Z"
+    },
+    {
+     "title": "靑, 美·이스라엘 이란 공습에 긴급회의…\"국민·기업 보호 조치 지속\"",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2324482",
+     "host": "daejonilbo.com",
+     "at": "2027-01-02T09:46:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "caution",
+    "label": "주의",
+    "score": 65,
+    "spike": 0.9,
+    "news": true,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 14.4,
+     "unit": "bp",
+     "z": 2.6,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "미국 10년 금리 +0.14%p(평소의 2.6배)",
+     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+    ]
+   }
+  },
+  {
    "id": "31njqh",
    "title": "‘중동 화약고’ 폭발에 코인부터 뚫렸다…비트코인 4만7000달러대 급락",
    "firstSeen": "2027-01-02T04:04:00.000Z",
@@ -401,8 +584,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 65,
-    "spike": 1,
+    "score": 64,
+    "spike": 0.9,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -416,6 +599,58 @@
      "큰 사건 단어 '공습'",
      "유가(WTI) +5.91%(평소의 2.1배)",
      "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+    ]
+   }
+  },
+  {
+   "id": "1kh68be",
+   "title": "1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체·금리 4대...",
+   "firstSeen": "2027-01-01T22:34:00.000Z",
+   "lastSeen": "2027-01-02T01:20:00.000Z",
+   "count": 2,
+   "sources": 1,
+   "topics": [
+    "war",
+    "politics",
+    "rates",
+    "trade",
+    "fx",
+    "energy"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "트럼프 이란 공습 재개… 요르단 미사일 대응에 1월 4일 증시 비상",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089712",
+     "host": "newsclaim.co.kr",
+     "at": "2027-01-02T01:20:00.000Z"
+    },
+    {
+     "title": "1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체·금리 4대...",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690",
+     "host": "newsclaim.co.kr",
+     "at": "2027-01-01T22:34:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 64,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "^TNX",
+     "label": "미국 10년 금리",
+     "change": 14.4,
+     "unit": "bp",
+     "z": 2.6,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "미국 10년 금리 +0.14%p(평소의 2.6배)"
     ]
    }
   },
@@ -506,321 +741,8 @@
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 62,
-    "spike": 1,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) +5.91%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1h3a4kk",
-   "title": "트럼프 이란 공습 재개… 요르단 미사일 대응에 1월 4일 증시 비상",
-   "firstSeen": "2027-01-02T01:20:00.000Z",
-   "lastSeen": "2027-01-02T06:16:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "politics",
-    "fx",
-    "energy"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "유가 100달러 비상...경기둔화·물가상승 우려",
-     "link": "https://www.ytn.co.kr/_ln/0104_202701021516115938",
-     "host": "ytn.co.kr",
-     "at": "2027-01-02T06:16:00.000Z"
-    },
-    {
-     "title": "이란 공습 재개에 국제유가 100달러 경고등…에너지 공급망 비상",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=763173",
-     "host": "econovill.com",
-     "at": "2027-01-02T04:28:00.000Z"
-    },
-    {
-     "title": "트럼프 이란 공습 재개… 요르단 미사일 대응에 1월 4일 증시 비상",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089712",
-     "host": "newsclaim.co.kr",
-     "at": "2027-01-02T01:20:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 62,
-    "spike": 1.4,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) +5.91%(평소의 2.1배)",
-     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-    ]
-   }
-  },
-  {
-   "id": "v26syg",
-   "title": "이란, 중동 곳곳에 대대적 보복…8개월여만에 전면전 위기",
-   "firstSeen": "2027-01-02T05:32:00.000Z",
-   "lastSeen": "2027-01-02T06:34:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "이란 미사일 반격…사우디·UAE 등 중동 확전 위기",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316499",
-     "host": "topstarnews.net",
-     "at": "2027-01-02T06:34:00.000Z"
-    },
-    {
-     "title": "美·이스라엘 공습 재개에 이란 대규모 보복…중동 전면전 위기",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1328044",
-     "host": "jeonmae.co.kr",
-     "at": "2027-01-02T06:34:00.000Z"
-    },
-    {
-     "title": "이란, 중동 곳곳에 대대적 보복…8개월여만에 전면전 위기",
-     "link": "https://biz.sbs.co.kr/article_hub/20000356326?division=NAVER",
-     "host": "biz.sbs.co.kr",
-     "at": "2027-01-02T05:36:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 59,
-    "spike": 1,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '전면전'",
-     "유가(WTI) +5.91%(평소의 2.1배)",
-     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-    ]
-   }
-  },
-  {
-   "id": "oqmvcm",
-   "title": "美·이스라엘, 이란 최고지도자 겨냥 대공습…8개월 만에 다시 불붙은 ...",
-   "firstSeen": "2027-01-02T00:32:00.000Z",
-   "lastSeen": "2027-01-02T09:13:00.000Z",
-   "count": 3,
-   "sources": 3,
-   "topics": [
-    "war",
-    "politics"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "[데일리안 오늘뉴스 종합] 美·이스라엘, 새해 벽두 이란 대공습·트럼프...",
-     "link": "https://www.dailian.co.kr/news/view/1734925/?sc=Naver",
-     "host": "dailian.co.kr",
-     "at": "2027-01-02T09:13:00.000Z"
-    },
-    {
-     "title": "美·이스라엘, 8개월 만에 이란 대규모 공습…최고지도자 생사 불명(종...",
-     "link": "https://www.news1.kr/world/usa-canada/6405716",
-     "host": "news1.kr",
-     "at": "2027-01-02T09:10:00.000Z"
-    },
-    {
-     "title": "美·이스라엘, 이란 최고지도자 겨냥 대공습…8개월 만에 다시 불붙은 ...",
-     "link": "https://biz.heraldcorp.com/article/10986277?ref=naver",
-     "host": "biz.heraldcorp.com",
-     "at": "2027-01-02T07:28:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 59,
-    "spike": 1,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) +5.91%(평소의 2.1배)",
-     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-    ]
-   }
-  },
-  {
-   "id": "11kibx0",
-   "title": "美, 이란 공습 재개에 출렁이는 국제유가...산업부 \"원유 수급 긴급 점검...",
-   "firstSeen": "2027-01-02T00:46:00.000Z",
-   "lastSeen": "2027-01-02T09:20:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "energy"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "美 이란 공습에 정부 긴급 점검…“1월 원유 수급 영향 제한적”",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202701021809348120600",
-     "host": "dnews.co.kr",
-     "at": "2027-01-02T09:20:00.000Z"
-    },
-    {
-     "title": "美, 이란 공습 재개에 출렁이는 국제유가...산업부 \"원유 수급 긴급 점검...",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=736255",
-     "host": "hidomin.com",
-     "at": "2027-01-02T03:54:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 59,
-    "spike": 1.4,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '공습'",
-     "유가(WTI) +5.91%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "m1pq7x",
-   "title": "다시 유조선 통제하는 이란...새해부터 유가 대란 터질지 초긴장",
-   "firstSeen": "2027-01-02T06:03:00.000Z",
-   "lastSeen": "2027-01-02T09:27:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "energy"
-   ],
-   "critical": [
-    "war",
-    "energy"
-   ],
-   "links": [
-    {
-     "title": "[자막뉴스] 미·이 재침공에 이란 \"호르무즈 통제\"..새해부터 유가 대란...",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920393&plink=ORI&cooper=NAVER",
-     "host": "news.sbs.co.kr",
-     "at": "2027-01-02T09:27:00.000Z"
-    },
-    {
-     "title": "다시 유조선 통제하는 이란...새해부터 유가 대란 터질지 초긴장",
-     "link": "https://www.mk.co.kr/article/12248003",
-     "host": "mk.co.kr",
-     "at": "2027-01-02T06:03:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 59,
-    "spike": 1.4,
-    "news": true,
-    "reaction": {
-     "symbol": "CL=F",
-     "label": "유가(WTI)",
-     "change": 5.91,
-     "unit": "%",
-     "z": 2.1,
-     "date": "2026-12-31"
-    },
-    "why": [
-     "큰 사건 단어 '침공'",
-     "유가(WTI) +5.91%(평소의 2.1배)"
-    ]
-   }
-  },
-  {
-   "id": "1hwbn88",
-   "title": "“중동행 유조선 공격 표적” 이란 초강수에…국제유가 100달러·K-에너지...",
-   "firstSeen": "2027-01-02T06:32:00.000Z",
-   "lastSeen": "2027-01-02T09:02:00.000Z",
-   "count": 2,
-   "sources": 2,
-   "topics": [
-    "war",
-    "politics",
-    "fx",
-    "energy"
-   ],
-   "critical": [
-    "war"
-   ],
-   "links": [
-    {
-     "title": "이란, \"오늘 밤부터 유조선 접안 금지...트럼프 공습에 초강수, 기름값...",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69425?feed=na",
-     "host": "jibs.co.kr",
-     "at": "2027-01-02T09:02:00.000Z"
-    },
-    {
-     "title": "“중동행 유조선 공격 표적” 이란 초강수에…국제유가 100달러·K-에너지...",
-     "link": "https://www.dt.co.kr/article/12103460?ref=naver",
-     "host": "dt.co.kr",
-     "at": "2027-01-02T06:32:00.000Z"
-    }
-   ],
-   "assess": {
-    "level": "caution",
-    "label": "주의",
-    "score": 59,
-    "spike": 1.4,
+    "score": 61,
+    "spike": 0.9,
     "news": true,
     "reaction": {
      "symbol": "CL=F",
@@ -893,39 +815,87 @@
    }
   },
   {
-   "id": "1h3a4kk",
-   "title": "이란 공습에 이틀 새 18% 폭락했던 코스피…지난해 악몽 되풀이?",
-   "firstSeen": "2027-01-02T02:00:00.000Z",
-   "lastSeen": "2027-01-02T06:11:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "oqmvcm",
+   "title": "미·이스라엘 '이란 공습'...이란도 즉각 반격",
+   "firstSeen": "2027-01-02T00:32:00.000Z",
+   "lastSeen": "2027-01-02T10:05:00.000Z",
+   "count": 3,
+   "sources": 3,
    "topics": [
-    "war",
-    "market"
+    "war"
    ],
    "critical": [
     "war"
    ],
    "links": [
     {
-     "title": "이틀 새 18% 폭락 악몽 또 오나...이란 공습에 떨고 있는 개미들",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69414?feed=na",
-     "host": "jibs.co.kr",
-     "at": "2027-01-02T06:11:00.000Z"
+     "title": "美·이스라엘 이란 공습 재개…정부 “시장 흔들리면 즉각 대응”",
+     "link": "https://www.sedaily.com/article/20133535?ref=naver",
+     "host": "sedaily.com",
+     "at": "2027-01-02T10:05:00.000Z"
     },
     {
-     "title": "이란 공습에 이틀 새 18% 폭락했던 코스피…지난해 악몽 되풀이?",
-     "link": "https://www.newspim.com/news/view/20270102000080",
-     "host": "newspim.com",
-     "at": "2027-01-02T04:35:00.000Z"
+     "title": "이란 미사일 반격…사우디·UAE 등 중동 확전 위기",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316499",
+     "host": "topstarnews.net",
+     "at": "2027-01-02T06:34:00.000Z"
+    },
+    {
+     "title": "미·이스라엘 '이란 공습'...이란도 즉각 반격",
+     "link": "https://www.ytn.co.kr/_ln/0104_202701021415032694",
+     "host": "ytn.co.kr",
+     "at": "2027-01-02T05:15:00.000Z"
     }
    ],
    "assess": {
     "level": "caution",
     "label": "주의",
-    "score": 56,
-    "spike": 1,
+    "score": 58,
+    "spike": 0.9,
     "news": true,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.91,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +5.91%(평소의 2.1배)",
+     "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+    ]
+   }
+  },
+  {
+   "id": "1h3a4kk",
+   "title": "美 이란 공습에 새해 코스피 비상…고유가에 AI 투자 둔화 우려까지",
+   "firstSeen": "2027-01-02T02:00:00.000Z",
+   "lastSeen": "2027-01-02T02:00:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "energy"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "美 이란 공습에 새해 코스피 비상…고유가에 AI 투자 둔화 우려까지",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452215",
+     "host": "news.einfomax.co.kr",
+     "at": "2027-01-02T02:00:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 56,
+    "spike": 1.4,
+    "news": false,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
@@ -941,38 +911,75 @@
    }
   },
   {
-   "id": "1h3a4kk",
-   "title": "[박준규의 이슈언박싱] 휘발유 가격 족쇄 풀자마자 이란 공습…새해 기...",
-   "firstSeen": "2027-01-02T02:00:00.000Z",
-   "lastSeen": "2027-01-02T06:43:00.000Z",
-   "count": 2,
-   "sources": 2,
+   "id": "11kibx0",
+   "title": "美, 이란 공습 재개에 출렁이는 국제유가...산업부 \"원유 수급 긴급 점검...",
+   "firstSeen": "2027-01-02T00:46:00.000Z",
+   "lastSeen": "2027-01-02T03:54:00.000Z",
+   "count": 1,
+   "sources": 1,
    "topics": [
-    "war"
+    "war",
+    "energy"
    ],
    "critical": [
     "war"
    ],
    "links": [
     {
-     "title": "휘발유 상한 풀자마자 공습…산업계 긴장",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20270102154254ElU",
-     "host": "yonhapnewstv.co.kr",
-     "at": "2027-01-02T06:43:00.000Z"
-    },
-    {
-     "title": "[박준규의 이슈언박싱] 휘발유 가격 족쇄 풀자마자 이란 공습…새해 기...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135840",
-     "host": "pennmike.com",
-     "at": "2027-01-02T06:16:00.000Z"
+     "title": "美, 이란 공습 재개에 출렁이는 국제유가...산업부 \"원유 수급 긴급 점검...",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=736255",
+     "host": "hidomin.com",
+     "at": "2027-01-02T03:54:00.000Z"
     }
    ],
    "assess": {
-    "level": "caution",
-    "label": "주의",
+    "level": "watch",
+    "label": "참고",
     "score": 56,
-    "spike": 1,
-    "news": true,
+    "spike": 1.4,
+    "news": false,
+    "reaction": {
+     "symbol": "CL=F",
+     "label": "유가(WTI)",
+     "change": 5.91,
+     "unit": "%",
+     "z": 2.1,
+     "date": "2026-12-31"
+    },
+    "why": [
+     "큰 사건 단어 '공습'",
+     "유가(WTI) +5.91%(평소의 2.1배)"
+    ]
+   }
+  },
+  {
+   "id": "1dq5i9n",
+   "title": "[美이란재공습] 하나증권 \"전쟁보단 국제유가 상승기간이 중요\"",
+   "firstSeen": "2027-01-02T05:14:00.000Z",
+   "lastSeen": "2027-01-02T05:14:00.000Z",
+   "count": 1,
+   "sources": 1,
+   "topics": [
+    "war",
+    "energy"
+   ],
+   "critical": [
+    "war"
+   ],
+   "links": [
+    {
+     "title": "[美이란재공습] 하나증권 \"전쟁보단 국제유가 상승기간이 중요\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01403846648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "host": "edaily.co.kr",
+     "at": "2027-01-02T05:14:00.000Z"
+    }
+   ],
+   "assess": {
+    "level": "watch",
+    "label": "참고",
+    "score": 56,
+    "spike": 1.4,
+    "news": false,
     "reaction": {
      "symbol": "CL=F",
      "label": "유가(WTI)",
@@ -989,6 +996,56 @@
   }
  ],
  "alerts": [
+  {
+   "at": "2027-01-02T10:10:27.056Z",
+   "id": "f13wbx",
+   "level": "caution",
+   "title": "'쿠바 공습' 이후 이란 재폭격…트럼프, 10일 전부터 계획했다",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "유가(WTI) +5.91%(평소의 2.1배)"
+   ],
+   "link": "https://www.ajunews.com/view/20270102172317616",
+   "delivered": false
+  },
+  {
+   "at": "2027-01-02T10:10:27.056Z",
+   "id": "1fdq5sh",
+   "level": "urgent",
+   "title": "정부 \"중동 상황 다시 엄중…금융시장 변동성 확대 가능성에 대비\"",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "미국 10년 금리 +0.14%p(평소의 2.6배)"
+   ],
+   "link": "https://www.ekn.kr/web/view.php?key=20270102025410542",
+   "delivered": false
+  },
+  {
+   "at": "2027-01-02T10:10:27.056Z",
+   "id": "fbkd4y",
+   "level": "caution",
+   "title": "휘발유 최고가격제 해제 하루 만에 중동발 악재…정부, 재도입 검토",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "미국 10년 금리 +0.14%p(평소의 2.6배)",
+    "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+   ],
+   "link": "https://news.jtbc.co.kr/article/NB12335968?influxDiv=NAVER",
+   "delivered": false
+  },
+  {
+   "at": "2027-01-02T10:10:27.056Z",
+   "id": "12et6s5",
+   "level": "caution",
+   "title": "靑, 美·이스라엘 이란 공습에 긴급회의…\"국민·기업 보호 조치 지속\"",
+   "why": [
+    "큰 사건 단어 '공습'",
+    "미국 10년 금리 +0.14%p(평소의 2.6배)",
+    "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
+   ],
+   "link": "https://news.tf.co.kr/read/ptoday/2408047.htm",
+   "delivered": false
+  },
   {
    "at": "2027-01-02T09:47:15.165Z",
    "id": "1yu52gr",
@@ -1183,55 +1240,6 @@
     "유가(WTI) +5.91%(평소의 2.1배)"
    ],
    "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69425?feed=na",
-   "delivered": false
-  },
-  {
-   "at": "2027-01-02T08:47:27.884Z",
-   "id": "f13wbx",
-   "level": "caution",
-   "title": "'쿠바 공습' 이후 이란 재폭격…트럼프, 10일 전부터 계획했다",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) +5.91%(평소의 2.1배)"
-   ],
-   "link": "https://www.ajunews.com/view/20270102172317616",
-   "delivered": false
-  },
-  {
-   "at": "2027-01-02T08:27:46.533Z",
-   "id": "1yu52gr",
-   "level": "caution",
-   "title": "[KDF 시황] 5000선에서 한 해 마무리한 코스피…2027년 향방은",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) +5.91%(평소의 2.1배)",
-    "같은 시장 움직임에 더 큰 이슈가 있어 한 단계 낮춤"
-   ],
-   "link": "https://www.kbmaeil.com/article/20270102500106",
-   "delivered": false
-  },
-  {
-   "at": "2027-01-02T08:27:46.533Z",
-   "id": "11kibx0",
-   "level": "caution",
-   "title": "美, 이란 공습 재개에 출렁이는 국제유가...산업부 \"원유 수급 긴급 점검...",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) +5.91%(평소의 2.1배)"
-   ],
-   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640727",
-   "delivered": false
-  },
-  {
-   "at": "2027-01-02T08:27:46.533Z",
-   "id": "1h3a4kk",
-   "level": "caution",
-   "title": "이란 공습에 이틀 새 18% 폭락했던 코스피…지난해 악몽 되풀이?",
-   "why": [
-    "큰 사건 단어 '공습'",
-    "유가(WTI) +5.91%(평소의 2.1배)"
-   ],
-   "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69414?feed=na",
    "delivered": false
   }
  ],
